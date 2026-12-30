@@ -1,0 +1,87 @@
+{
+ "title": "The Great Stink",
+ "background": "#efe0bd",
+ "panels": [
+  [788, 1350],
+  [788, 1350],
+  [788, 1350]
+ ],
+ "sources": "London Museum, UK Parliament",
+ "guess": {
+  "beforePanel": 3,
+  "q": "How long did the sewer bill take to become law?",
+  "options": [
+   "18 months",
+   "18 days",
+   "18 years"
+  ],
+  "answer": 1,
+  "explain": "Nothing speeds up politics like breathing it."
+ },
+ "quiz": [
+  {
+   "q": "What caused the Great Stink?",
+   "options": [
+    "A gas leak",
+    "Sewage in the Thames and a hot summer",
+    "A burning tannery"
+   ],
+   "answer": 1,
+   "explain": "London dumped its waste in the river, then the heat baked it."
+  },
+  {
+   "q": "What year was it?",
+   "options": [
+    "1758",
+    "1918",
+    "1858"
+   ],
+   "answer": 2,
+   "explain": "The summer of 1858."
+  },
+  {
+   "q": "What did they soak the curtains in?",
+   "options": [
+    "Chloride of lime",
+    "Perfume",
+    "Gin"
+   ],
+   "answer": 0,
+   "explain": "It was meant to block the smell."
+  },
+  {
+   "q": "Who built the new sewers?",
+   "options": [
+    "Benjamin Disraeli",
+    "Joseph Bazalgette",
+    "Charles Dickens"
+   ],
+   "answer": 1,
+   "explain": "Disraeli proposed the bill. Bazalgette was the engineer."
+  },
+  {
+   "q": "When was the work completed?",
+   "options": [
+    "1859",
+    "1901",
+    "1875"
+   ],
+   "answer": 2,
+   "explain": "The law took 18 days. The tunnels took until 1875."
+  }
+ ],
+ "links": [
+  {
+   "label": "The Great Stink, London Museum",
+   "url": "https://www.londonmuseum.org.uk/collections/london-stories/great-stink-of-1858/"
+  },
+  {
+   "label": "Bazalgette's sewer, London Museum",
+   "url": "https://www.londonmuseum.org.uk/collections/london-stories/how-bazalgette-built-londons-first-super-sewer/"
+  },
+  {
+   "label": "Thames purification, UK Parliament",
+   "url": "https://www.parliament.uk/about/living-heritage/building/palace/estatehistory/from-the-parliamentary-collections/thames/estimatethamespurification/"
+  }
+ ]
+}

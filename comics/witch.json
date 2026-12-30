@@ -1,0 +1,77 @@
+{
+ "title": "Night Witches",
+ "background": "#17130f",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "sources": "Wikipedia",
+ "guess": {
+  "beforePanel": 4,
+  "q": "How do they sneak up on the enemy?",
+  "options": [
+   "Idle the engine and glide",
+   "Paint the planes black",
+   "Fly upside down"
+  ],
+  "answer": 0,
+  "explain": "No roar. Just wind."
+ },
+ "quiz": [
+  {
+   "q": "Who formed the regiment?",
+   "options": [
+    "Irina Sebrova",
+    "Marina Raskova",
+    "Joseph Stalin"
+   ],
+   "answer": 1,
+   "explain": "A famous aviator with useful contacts."
+  },
+  {
+   "q": "What was the Po-2 built for?",
+   "options": [
+    "Training",
+    "Racing",
+    "Carrying tanks"
+   ],
+   "answer": 0,
+   "explain": "It was a 1928 trainer."
+  },
+  {
+   "q": "Why did German fighters struggle to shoot it down?",
+   "options": [
+    "It was invisible",
+    "It was too fast",
+    "It was too slow"
+   ],
+   "answer": 2,
+   "explain": "Its top speed was below their stalling speed."
+  },
+  {
+   "q": "What did they fly without until 1944?",
+   "options": [
+    "Maps",
+    "Parachutes",
+    "Bombs"
+   ],
+   "answer": 1,
+   "explain": "Weight, and they flew very low."
+  },
+  {
+   "q": "Why were they called witches?",
+   "options": [
+    "Supposedly, they sounded like broomsticks",
+    "They wore pointed hats",
+    "They flew on Halloween"
+   ],
+   "answer": 0,
+   "explain": "The story is often told, but hard to prove."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "title": "The Best Party",
+ "background": "#bfe3e4",
+ "panels": [
+  [865, 1350],
+  [865, 1350],
+  [865, 1350],
+  [865, 1350],
+  [722, 1350]
+ ],
+ "sources": "The Reykjavík Grapevine, The Guardian, The Rumpus, Taipei Times",
+ "guess": {
+  "beforePanel": 4,
+  "q": "He won. What did he ask of his coalition partner?",
+  "options": [
+   "Lower taxes",
+   "Have you seen all of The Wire?",
+   "A bigger office"
+  ],
+  "answer": 1,
+  "explain": "All five seasons."
+ },
+ "quiz": [
+  {
+   "q": "What was Jón Gnarr's job before politics?",
+   "options": [
+    "Banker",
+    "Comedian",
+    "Weatherman"
+   ],
+   "answer": 1,
+   "explain": "He ran as a joke. Then he won."
+  },
+  {
+   "q": "What happened in Iceland in 2008?",
+   "options": [
+    "Its biggest banks collapsed",
+    "A volcano closed parliament",
+    "It joined the EU"
+   ],
+   "answer": 0,
+   "explain": "Furious people banged pots and pans outside parliament."
+  },
+  {
+   "q": "How many of the 15 council seats did the Best Party win?",
+   "options": [
+    "3",
+    "9",
+    "6"
+   ],
+   "answer": 2,
+   "explain": "Six. They needed eight to control the council."
+  },
+  {
+   "q": "Which party joined them in a coalition?",
+   "options": [
+    "The Independence Party",
+    "The Social Democrats",
+    "The Left-Greens"
+   ],
+   "answer": 1,
+   "explain": "They brought 3 seats, which made 9 together."
+  },
+  {
+   "q": "How many votes separated the top two parties?",
+   "options": [
+    "About 6,600",
+    "Exactly 6",
+    "About 660"
+   ],
+   "answer": 2,
+   "explain": "A tiny gap, and it was enough."
+  }
+ ],
+ "links": [
+  {
+   "label": "Jón's story, The Guardian",
+   "url": "https://www.theguardian.com/world/2014/sep/15/jon-gnarr-comedian-mayor-iceland"
+  },
+  {
+   "label": "Pledges, Taipei Times",
+   "url": "https://www.taipeitimes.com/News/feat/archives/2010/06/27/2003476477"
+  },
+  {
+   "label": "Votes, The Reykjavík Grapevine",
+   "url": "https://grapevine.is/news/2010/05/30/final-results-from-city-elections/"
+  },
+  {
+   "label": "The Wire, The Rumpus",
+   "url": "https://therumpus.net/2012/08/23/the-comedian-mayor-the-rumpus-interview-with-jon-gnarr/"
+  },
+  {
+   "label": "Free swims, The Reykjavík Grapevine",
+   "url": "https://grapevine.is/news/2010/06/21/news-children-and-teens-swim-for-free/"
+  },
+  {
+   "label": "Fees, The Reykjavík Grapevine",
+   "url": "https://grapevine.is/news/2011/11/02/best-party-keeps-promise-to-break-promises/"
+  },
+  {
+   "label": "Farewell, The Reykjavík Grapevine",
+   "url": "https://grapevine.is/news/2014/06/17/jon-gnarr-is-no-longer-mayor-of-reykjavik/"
+  }
+ ]
+}

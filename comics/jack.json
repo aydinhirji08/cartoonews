@@ -1,0 +1,82 @@
+{
+ "title": "Mad Jack",
+ "background": "#f6e7c4",
+ "panels": [
+  [1100, 896],
+  [936, 1261],
+  [936, 1329],
+  [1100, 542],
+  [812, 916],
+  [1100, 883],
+  [1100, 555],
+  [1100, 597],
+  [1100, 525],
+  [1100, 544],
+  [1100, 707],
+  [1100, 741]
+ ],
+ "sources": "Wikipedia, HistoryNet, Boing Boing",
+ "guess": {
+  "beforePanel": 6,
+  "q": "Two men. One sword. How many prisoners do they take?",
+  "options": [
+   "4",
+   "19",
+   "42"
+  ],
+  "answer": 2,
+  "explain": "42. With a sword."
+ },
+ "quiz": [
+  {
+   "q": "Who helped Jack capture the German post?",
+   "options": [
+    "One corporal",
+    "A tank crew",
+    "Winston Churchill"
+   ],
+   "answer": 0,
+   "explain": "Just Jack and one corporal."
+  },
+  {
+   "q": "Why did Berlin think Jack was important?",
+   "options": [
+    "He was a famous actor",
+    "They thought Winston was family",
+    "He outranked everyone"
+   ],
+   "answer": 1,
+   "explain": "Same last name. No relation."
+  },
+  {
+   "q": "Which part is probably a myth?",
+   "options": [
+    "The bagpipes",
+    "The sword",
+    "The bow kill"
+   ],
+   "answer": 2,
+   "explain": "He later said a lorry had crushed his bows."
+  },
+  {
+   "q": "What did Jack play during the Norway landing?",
+   "options": [
+    "Drums",
+    "Bagpipes",
+    "A trumpet"
+   ],
+   "answer": 1,
+   "explain": "He piped them ashore, then charged."
+  },
+  {
+   "q": "He lost his sword in a fight. What next?",
+   "options": [
+    "He took a rifle",
+    "He went home",
+    "He walked back for it"
+   ],
+   "answer": 2,
+   "explain": "A US patrol told him he was going the wrong way."
+  }
+ ]
+}

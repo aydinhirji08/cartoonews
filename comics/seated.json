@@ -1,0 +1,89 @@
+{
+ "title": "Please Remain Seated",
+ "background": "#efe0bd",
+ "panels": [
+  [846, 1350],
+  [846, 1350],
+  [846, 1350],
+  [846, 1350],
+  [846, 1350]
+ ],
+ "sources": "SIGAR report 15-57-SP, White House archives, Council on Foreign Relations",
+ "guess": {
+  "beforePanel": 3,
+  "q": "Three generals said cancel it. What happened?",
+  "options": [
+   "It was cancelled",
+   "It became a gym",
+   "They built it anyway"
+  ],
+  "answer": 2,
+  "explain": "Of course they did."
+ },
+ "quiz": [
+  {
+   "q": "About how much did the unused HQ cost?",
+   "options": [
+    "$3.6 million",
+    "$36 million",
+    "$360 million"
+   ],
+   "answer": 1,
+   "explain": "About $36 million, according to the US watchdog SIGAR."
+  },
+  {
+   "q": "How many generals recommended cancelling it?",
+   "options": [
+    "Three",
+    "None",
+    "Twelve"
+   ],
+   "answer": 0,
+   "explain": "A fourth general overruled them."
+  },
+  {
+   "q": "Why was it not cancelled?",
+   "options": [
+    "The Taliban objected",
+    "It was already finished",
+    "The money was already set aside"
+   ],
+   "answer": 2,
+   "explain": "Congress had funded it, so handing it back was called \"not prudent.\""
+  },
+  {
+   "q": "How big was the building?",
+   "options": [
+    "6,400 square feet",
+    "64,000 square feet",
+    "640,000 square feet"
+   ],
+   "answer": 1,
+   "explain": "Bigger than an American football field."
+  },
+  {
+   "q": "Who ended up with the base in 2014?",
+   "options": [
+    "The Afghan government",
+    "The British army",
+    "A chair company"
+   ],
+   "answer": 0,
+   "explain": "The Americans never moved into the HQ."
+  }
+ ],
+ "links": [
+  {
+   "label": "The HQ report, SIGAR 15-57-SP",
+   "url": "https://www.sigar.mil/Portals/147/Files/Reports/Special-Projects/Special-Projects-Review/SIGAR-15-57-SP.pdf"
+  },
+  {
+   "label": "The surge, White House archives",
+   "url": "https://obamawhitehouse.archives.gov/the-press-office/remarks-president-address-nation-way-forward-afghanistan-and-pakistan/"
+  },
+  {
+   "label": "War timeline, Council on Foreign Relations",
+   "url": "https://www.cfr.org/articles/us-war-afghanistan"
+  }
+ ]
+}

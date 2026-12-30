@@ -1,0 +1,84 @@
+{
+ "title": "Castle Itter",
+ "background": "#fbf5e6",
+ "panels": [
+  [1100, 951],
+  [1100, 699],
+  [952, 952],
+  [952, 952],
+  [1100, 553],
+  [1100, 537],
+  [1100, 576],
+  [1100, 1074],
+  [952, 932],
+  [952, 932],
+  [1100, 553],
+  [1100, 548],
+  [952, 1012],
+  [952, 1012]
+ ],
+ "sources": "HistoryNet, Wikipedia",
+ "guess": {
+  "beforePanel": 4,
+  "q": "Who rides off for help on a bicycle?",
+  "options": [
+   "A spy",
+   "The cook",
+   "A general"
+  ],
+  "answer": 1,
+  "explain": "Andreas Krobot. He makes soup."
+ },
+ "quiz": [
+  {
+   "q": "Who fought on the same side here?",
+   "options": [
+    "Americans and Germans",
+    "French and SS",
+    "Italians and Swiss"
+   ],
+   "answer": 0,
+   "explain": "One of only two known times in the war."
+  },
+  {
+   "q": "Who was locked in the castle?",
+   "options": [
+    "British spies",
+    "Austrian royals",
+    "Famous French leaders"
+   ],
+   "answer": 2,
+   "explain": "Most of them could not stand each other."
+  },
+  {
+   "q": "What was Jean Borotra famous for?",
+   "options": [
+    "Tennis",
+    "Cooking",
+    "Painting"
+   ],
+   "answer": 0,
+   "explain": "A Wimbledon champion who sprinted through SS lines."
+  },
+  {
+   "q": "Who died saving Paul Reynaud?",
+   "options": [
+    "Jack Lee",
+    "Major Sepp Gangl",
+    "The cook"
+   ],
+   "answer": 1,
+   "explain": "A German officer who had joined the Resistance."
+  },
+  {
+   "q": "What happened to the tank, Besotten Jenny?",
+   "options": [
+    "It got lost",
+    "It was stolen",
+    "It was blown up"
+   ],
+   "answer": 2,
+   "explain": "The man fixing the radio climbed out unhurt."
+  }
+ ]
+}

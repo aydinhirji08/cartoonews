@@ -1,0 +1,77 @@
+{
+ "title": "The Great Escape",
+ "background": "#10131f",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "sources": "Wikipedia",
+ "guess": {
+  "beforePanel": 6,
+  "q": "They reach the end of the tunnel. What's wrong?",
+  "options": [
+   "It is flooded",
+   "It stops short of the trees",
+   "It comes up in the kitchen"
+  ],
+  "answer": 1,
+  "explain": "So close. So fucking short."
+ },
+ "quiz": [
+  {
+   "q": "What were the three tunnels called?",
+   "options": [
+    "Tom, Dick and Harry",
+    "North, East and West",
+    "Alpha, Bravo and Charlie"
+   ],
+   "answer": 0,
+   "explain": "Harry was the one they used."
+  },
+  {
+   "q": "What were the \"penguins\" doing?",
+   "options": [
+    "Swimming to freedom",
+    "Sewing fake uniforms",
+    "Hiding sand in their trousers"
+   ],
+   "answer": 2,
+   "explain": "They shuffled as the sand trickled out."
+  },
+  {
+   "q": "What did they build the tunnel from?",
+   "options": [
+    "Stolen bed boards",
+    "Bricks",
+    "Aircraft parts"
+   ],
+   "answer": 0,
+   "explain": "About 4,000 of them."
+  },
+  {
+   "q": "How many men got out?",
+   "options": [
+    "3",
+    "76",
+    "220"
+   ],
+   "answer": 1,
+   "explain": "The plan was 220."
+  },
+  {
+   "q": "How many made it to safety?",
+   "options": [
+    "3",
+    "26",
+    "73"
+   ],
+   "answer": 0,
+   "explain": "Hitler had 50 of the recaptured men murdered."
+  }
+ ]
+}

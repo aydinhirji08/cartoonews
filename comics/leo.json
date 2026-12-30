@@ -1,0 +1,85 @@
+{
+ "title": "Léo Major",
+ "background": "#0a1730",
+ "panels": [
+  [1100, 916],
+  [1000, 1334],
+  [1000, 1334],
+  [1100, 487],
+  [1100, 534],
+  [1100, 628],
+  [1000, 1086],
+  [1000, 1086],
+  [1100, 1052],
+  [1100, 564],
+  [1100, 567],
+  [1100, 518],
+  [1100, 520],
+  [1000, 1012],
+  [1000, 1012]
+ ],
+ "sources": "Veterans Affairs Canada, Wikipedia",
+ "guess": {
+  "beforePanel": 3,
+  "q": "He loses the sight in one eye. What does he tell the doctors?",
+  "options": [
+   "Send me home",
+   "I only need one eye",
+   "Which eye?"
+  ],
+  "answer": 1,
+  "explain": "That is how his son remembers him telling it."
+ },
+ "quiz": [
+  {
+   "q": "Which city did he walk into alone?",
+   "options": [
+    "Amsterdam",
+    "Zwolle",
+    "Brussels"
+   ],
+   "answer": 1,
+   "explain": "About 50,000 people lived there."
+  },
+  {
+   "q": "Who volunteered to go with him?",
+   "options": [
+    "Willy Arseneault",
+    "Jack Churchill",
+    "His brother"
+   ],
+   "answer": 0,
+   "explain": "His best friend, who was killed that night."
+  },
+  {
+   "q": "What were the Canadians about to do to the city?",
+   "options": [
+    "Skip it",
+    "Buy it",
+    "Shell it"
+   ],
+   "answer": 2,
+   "explain": "His report got the shelling called off."
+  },
+  {
+   "q": "What do people still argue about?",
+   "options": [
+    "How many Germans he fought",
+    "Whether he was Canadian",
+    "Which city it was"
+   ],
+   "answer": 0,
+   "explain": "The garrison was probably already leaving."
+  },
+  {
+   "q": "What did he win in two different wars?",
+   "options": [
+    "The lottery",
+    "A seat in parliament",
+    "The Distinguished Conduct Medal"
+   ],
+   "answer": 2,
+   "explain": "Once for Zwolle, once in Korea."
+  }
+ ]
+}

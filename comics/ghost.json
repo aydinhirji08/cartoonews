@@ -1,0 +1,88 @@
+{
+ "title": "The Ghost Army",
+ "background": "#ffd3df",
+ "panels": [
+  [1100, 917],
+  [982, 1337],
+  [985, 1401],
+  [1100, 576],
+  [932, 873],
+  [960, 925],
+  [972, 1020],
+  [985, 1020],
+  [1100, 530],
+  [1100, 592],
+  [972, 1041],
+  [981, 997],
+  [1100, 781],
+  [1100, 501],
+  [1100, 409],
+  [1012, 1252],
+  [965, 1252],
+  [1100, 592]
+ ],
+ "sources": "Smithsonian, National WWII Museum, Wikipedia",
+ "guess": {
+  "beforePanel": 2,
+  "q": "How did four men lift a tank?",
+  "options": [
+   "Teamwork",
+   "It was a balloon",
+   "A very big lever"
+  ],
+  "answer": 1,
+  "explain": "Rubber, full of air."
+ },
+ "quiz": [
+  {
+   "q": "How far away could you hear the fake tanks?",
+   "options": [
+    "1 mile",
+    "15 miles",
+    "100 miles"
+   ],
+   "answer": 1,
+   "explain": "Giant speakers did the work."
+  },
+  {
+   "q": "What was trick number four?",
+   "options": [
+    "Gossip in cafés",
+    "Invisible paint",
+    "Carrier pigeons"
+   ],
+   "answer": 0,
+   "explain": "Fake badges and loud lies."
+  },
+  {
+   "q": "Which river was the big 1945 bluff about?",
+   "options": [
+    "The Thames",
+    "The Seine",
+    "The Rhine"
+   ],
+   "answer": 2,
+   "explain": "Operation Viersen, March 1945."
+  },
+  {
+   "q": "What were the fake tanks made of?",
+   "options": [
+    "Plywood",
+    "Cardboard",
+    "Rubber"
+   ],
+   "answer": 2,
+   "explain": "Inflatable rubber. Please deflate responsibly."
+  },
+  {
+   "q": "Who did the unit recruit?",
+   "options": [
+    "Artists and ad people",
+    "Professional spies",
+    "Tank mechanics"
+   ],
+   "answer": 0,
+   "explain": "Painters, set designers and actors."
+  }
+ ]
+}

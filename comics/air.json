@@ -1,0 +1,140 @@
+{
+ "title": "Shared Air",
+ "background": "#cfe6e2",
+ "panels": [
+  [750, 1350],
+  [750, 1350],
+  [750, 1350],
+  [750, 1350],
+  [750, 1350],
+  [750, 1350],
+  [750, 1350],
+  [750, 1350],
+  [750, 1350],
+  [750, 1350],
+  [750, 1350],
+  [750, 310]
+ ],
+ "sources": "WHO, CDC, Health Canada, Public Health Agency of Canada, Government of Alberta",
+ "guess": {
+  "beforePanel": 5,
+  "q": "Two rehearsals, a week apart. Which one spread the virus?",
+  "options": [
+   "March 3",
+   "March 10",
+   "Both equally"
+  ],
+  "answer": 1,
+  "explain": "Look at who went, and when they got sick."
+ },
+ "quiz": [
+  {
+   "q": "How many people went to the March 10 rehearsal?",
+   "options": [
+    "12",
+    "61",
+    "122"
+   ],
+   "answer": 1,
+   "explain": "The choir had 122 members. 61 came that night."
+  },
+  {
+   "q": "How many attendees got sick, counting the first singer?",
+   "options": [
+    "3",
+    "20",
+    "53"
+   ],
+   "answer": 2,
+   "explain": "53 of 61. That is most of the room."
+  },
+  {
+   "q": "Which clue pointed to March 10?",
+   "options": [
+    "Most people got sick within days of it",
+    "The piano was dirty",
+    "A camera recorded it"
+   ],
+   "answer": 0,
+   "explain": "49 of the 53 first felt ill from March 11 to 15."
+  },
+  {
+   "q": "Why does wiping the piano not solve it?",
+   "options": [
+    "The virus only lives on microphones",
+    "Pianos cannot be cleaned",
+    "Tiny particles float in the air"
+   ],
+   "answer": 2,
+   "explain": "Fresh air and filters deal with what you breathe."
+  },
+  {
+   "q": "What is presymptomatic spread?",
+   "options": [
+    "Passing it on before you feel ill",
+    "Getting sick twice",
+    "Catching it from a surface"
+   ],
+   "answer": 0,
+   "explain": "It likely happened at the Singapore singing class."
+  }
+ ],
+ "links": [
+  {
+   "label": "First reports from Wuhan, WHO",
+   "url": "https://www.who.int/europe/emergencies/situations/covid-19"
+  },
+  {
+   "label": "Pandemic timeline, WHO",
+   "url": "https://www.who.int/news-room/detail/27-04-2020-who-timeline---COVID-19"
+  },
+  {
+   "label": "Briefing on 11 March 2020, WHO",
+   "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020"
+  },
+  {
+   "label": "Skagit County choir, CDC",
+   "url": "https://www.cdc.gov/mmwr/volumes/69/wr/mm6919e6.htm"
+  },
+  {
+   "label": "How it travels through air, WHO",
+   "url": "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-how-is-it-transmitted"
+  },
+  {
+   "label": "Singapore study, CDC",
+   "url": "https://www.cdc.gov/mmwr/volumes/69/wr/mm6914e1.htm"
+  },
+  {
+   "label": "Prevention, Canada",
+   "url": "https://www.canada.ca/en/public-health/services/diseases/2019-novel-coronavirus-infection/prevention-risks.html"
+  },
+  {
+   "label": "School closures, Alberta (PDF)",
+   "url": "https://open.alberta.ca/dataset/dae4329f-265c-4b1f-adb4-3c6fdcf9eef1/resource/7d5c6c61-dd2a-43d0-9352-204b5e463243/download/jus-public-health-emergencies-governance-review-panel-appendices.pdf#page=77"
+  },
+  {
+   "label": "Slowing the surge, Canada",
+   "url": "https://www.canada.ca/en/public-health/news/2020/08/statement-from-the-chief-public-health-officer-of-canada-on-august-9-2020.html"
+  },
+  {
+   "label": "First vaccine, Health Canada",
+   "url": "https://www.canada.ca/en/health-canada/news/2020/12/health-canada-authorizes-first-covid-19-vaccine0.html"
+  },
+  {
+   "label": "How mRNA vaccines work, Health Canada",
+   "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/type-mrna.html"
+  },
+  {
+   "label": "Vaccine protection, WHO",
+   "url": "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-(covid-19)-vaccines"
+  },
+  {
+   "label": "Long COVID, WHO",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-(long-covid)"
+  },
+  {
+   "label": "Ventilation, Canada",
+   "url": "https://www.canada.ca/en/public-health/services/diseases/2019-novel-coronavirus-infection/guidance-documents/guide-home-ventilation-covid-19-pandemic.html"
+  }
+ ]
+}

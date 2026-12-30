@@ -1,0 +1,87 @@
+{
+ "title": "Garbo",
+ "background": "#0e0e10",
+ "panels": [
+  [1100, 982],
+  [986, 1160],
+  [985, 1160],
+  [1100, 530],
+  [1100, 1161],
+  [821, 1257],
+  [952, 780],
+  [964, 780],
+  [1100, 519],
+  [1100, 746],
+  [1100, 442],
+  [1100, 505],
+  [976, 960],
+  [1001, 960],
+  [1100, 589],
+  [1100, 551],
+  [1100, 573]
+ ],
+ "sources": "Wikipedia",
+ "guess": {
+  "beforePanel": 3,
+  "q": "He offers to spy for Britain. What do they say?",
+  "options": [
+   "Yes, please",
+   "No. Three times",
+   "Who are you?"
+  ],
+  "answer": 1,
+  "explain": "Three times. So he went to the Germans."
+ },
+ "quiz": [
+  {
+   "q": "How many of his 27 agents were real?",
+   "options": [
+    "None",
+    "Three",
+    "All of them"
+   ],
+   "answer": 0,
+   "explain": "Every single one was invented."
+  },
+  {
+   "q": "Where did he write his first \"London\" reports?",
+   "options": [
+    "London",
+    "Glasgow",
+    "Lisbon"
+   ],
+   "answer": 2,
+   "explain": "With a tourist guide and library books."
+  },
+  {
+   "q": "Where did the Germans wait for an invasion that never came?",
+   "options": [
+    "Calais",
+    "Normandy",
+    "Lisbon"
+   ],
+   "answer": 0,
+   "explain": "They guarded Calais while the Allies fought in Normandy."
+  },
+  {
+   "q": "Who was his partner at MI5?",
+   "options": [
+    "Tomás Harris",
+    "James Bond",
+    "Friedrich Knappe-Ratey"
+   ],
+   "answer": 0,
+   "explain": "Harris spoke Spanish. Knappe-Ratey was his German contact."
+  },
+  {
+   "q": "What did both Britain and Germany give him?",
+   "options": [
+    "A prison cell",
+    "A medal",
+    "A house"
+   ],
+   "answer": 1,
+   "explain": "An Iron Cross and an MBE. Awkward."
+  }
+ ]
+}

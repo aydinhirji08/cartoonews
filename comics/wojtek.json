@@ -1,0 +1,88 @@
+{
+ "title": "Wojtek",
+ "background": "#f7ebcb",
+ "panels": [
+  [1100, 671],
+  [968, 912],
+  [966, 912],
+  [1100, 457],
+  [1100, 1022],
+  [802, 1052],
+  [1100, 536],
+  [1100, 513],
+  [1100, 570],
+  [792, 892],
+  [1100, 859],
+  [1100, 570],
+  [1100, 637],
+  [968, 812],
+  [966, 812],
+  [1100, 547],
+  [1100, 570],
+  [1100, 637]
+ ],
+ "sources": "polishhistory.pl, Wikipedia, Forces News",
+ "guess": {
+  "beforePanel": 10,
+  "q": "No pets allowed on the ship. What does the army do?",
+  "options": [
+   "Leaves him in Egypt",
+   "Hides him in a coat",
+   "Drafts him"
+  ],
+  "answer": 2,
+  "explain": "Private Wojtek, reporting for duty."
+ },
+ "quiz": [
+  {
+   "q": "Which country's army did Wojtek join?",
+   "options": [
+    "Poland",
+    "Britain",
+    "Russia"
+   ],
+   "answer": 0,
+   "explain": "Exiled Poles who had come through Iran."
+  },
+  {
+   "q": "Why was there a Polish army in Iran?",
+   "options": [
+    "They were on holiday",
+    "The Soviets had deported them, then let them go",
+    "Iran invaded Poland"
+   ],
+   "answer": 1,
+   "explain": "They were freed after Germany attacked the USSR in 1941."
+  },
+  {
+   "q": "What was his job at Monte Cassino?",
+   "options": [
+    "Guarding prisoners",
+    "Finding mines",
+    "Hauling ammunition"
+   ],
+   "answer": 2,
+   "explain": "Several witnesses said they saw it."
+  },
+  {
+   "q": "What were his first meals?",
+   "options": [
+    "Condensed milk from a vodka bottle",
+    "Army biscuits",
+    "Fish"
+   ],
+   "answer": 0,
+   "explain": "He had trouble swallowing."
+  },
+  {
+   "q": "Where did he live after the war?",
+   "options": [
+    "Warsaw",
+    "Edinburgh Zoo",
+    "A circus"
+   ],
+   "answer": 1,
+   "explain": "Old comrades kept visiting until he died in 1963."
+  }
+ ]
+}

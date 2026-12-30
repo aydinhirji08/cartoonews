@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Cartoonews</title>
+<meta name="claude:search" content="A website for learning history through short, funny comics. Scroll endlessly through comics, swipe panels, guess what happens, take quizzes and chapter tests, and sink a friend's battleship on the leaderboard. Bold vintage comic look with five tabs: home, free learn, courses, quizzes and send. Similar to a language-learning app, but for history comics.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="app">
+<header><button class="logo" id="logo" aria-label="Cartoonews, go home">Cartoonews</button><span class="pills"><span class="pill" title="Day streak"><svg viewBox="0 0 16 18"><path d="M8 1c1 4 6 5 6 10a6 6 0 0 1-12 0c0-3 2-4 2-6 2 1 3 2 3 3 1-2 1-4 1-7z" fill="#cf2f2a" stroke="#14100e" stroke-width="1.5"/></svg><span id="streak">25</span></span><span class="pill"><span id="pts">180</span> pts</span></span></header>
+<main>
+<section class="view" id="v-home"><div class="hs" id="homeS"><div class="scene" id="scene"></div><div class="pad" id="board"></div><div class="pad" id="me"></div></div><div class="dots" id="homeD"></div></section>
+<section class="view" id="v-free-learn"><div id="feed"></div></section>
+<section class="view" id="v-courses"><div class="pad" id="cList"><h2>Pick a course</h2><input class="srch" id="q" type="search" placeholder="Search history" aria-label="Search courses" autocomplete="off"><div class="tiles" id="tiles"></div></div><div id="cMap" hidden style="display:none;flex-direction:column;height:100%"></div></section>
+<section class="view" id="v-quizzes"><div class="pad" id="qz"></div></section>
+<section class="view" id="v-send"><div class="pad" id="sd"></div></section>
+</main>
+<nav id="nav" aria-label="Main"></nav>
+<div id="sheet" role="dialog" aria-modal="true"></div><div id="zoom"></div><div id="toast" role="status"></div>
+</div>
+<script src="js/app.js"></script>
+</body></html>

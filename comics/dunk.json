@@ -1,0 +1,77 @@
+{
+ "title": "Dunkirk",
+ "background": "#f2e5c8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "sources": "Wikipedia, English Heritage, World History Encyclopedia, Daily Mail",
+ "guess": {
+  "beforePanel": 5,
+  "q": "His boat has never carried more than 21 people. How many soldiers does he bring home?",
+  "options": [
+   "25",
+   "60",
+   "127"
+  ],
+  "answer": 2,
+  "explain": "One hundred and twenty-seven."
+ },
+ "quiz": [
+  {
+   "q": "Why were small boats needed?",
+   "options": [
+    "Big ships could not reach the shallow beach",
+    "They were faster",
+    "The Navy had no ships"
+   ],
+   "answer": 0,
+   "explain": "Many ferried men out to the big ships."
+  },
+  {
+   "q": "What had Charles Lightoller already survived?",
+   "options": [
+    "A plane crash",
+    "The Titanic",
+    "A volcano"
+   ],
+   "answer": 1,
+   "explain": "He was its most senior surviving officer."
+  },
+  {
+   "q": "Who crewed most of the small boats?",
+   "options": [
+    "Their owners",
+    "Fish",
+    "Sailors and volunteers"
+   ],
+   "answer": 2,
+   "explain": "Very few owners sailed their own."
+  },
+  {
+   "q": "About how many soldiers were rescued?",
+   "options": [
+    "45,000",
+    "338,000",
+    "Two million"
+   ],
+   "answer": 1,
+   "explain": "45,000 was the first guess."
+  },
+  {
+   "q": "What did the German army do just before the evacuation?",
+   "options": [
+    "Stopped for three days",
+    "Ran out of fuel",
+    "Went home"
+   ],
+   "answer": 0,
+   "explain": "Historians still argue about why."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "title": "Mincemeat",
+ "background": "#e9755b",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "sources": "Wikipedia",
+ "guess": {
+  "beforePanel": 2,
+  "q": "How do you hand Hitler fake secrets?",
+  "options": [
+   "By pigeon",
+   "On a dead body",
+   "By asking nicely"
+  ],
+  "answer": 1,
+  "explain": "A corpse with a briefcase."
+ },
+ "quiz": [
+  {
+   "q": "What did the Allies really plan to invade?",
+   "options": [
+    "Greece",
+    "Sicily",
+    "Spain"
+   ],
+   "answer": 1,
+   "explain": "Greece was the lie."
+  },
+  {
+   "q": "Who was \"Major William Martin\" really?",
+   "options": [
+    "Probably Glyndwr Michael",
+    "Ewen Montagu",
+    "A mannequin"
+   ],
+   "answer": 0,
+   "explain": "A homeless man whose real name was added to the grave in 1997."
+  },
+  {
+   "q": "What was in his pockets?",
+   "options": [
+    "A pistol",
+    "A map of Berlin",
+    "Love letters and a bank notice"
+   ],
+   "answer": 2,
+   "explain": "A whole fake life."
+  },
+  {
+   "q": "Where did the body wash up?",
+   "options": [
+    "Spain",
+    "Italy",
+    "France"
+   ],
+   "answer": 0,
+   "explain": "Spanish officials let the Germans see the letters."
+  },
+  {
+   "q": "What did Hitler do?",
+   "options": [
+    "Ignored it",
+    "Moved troops toward Greece and Sardinia",
+    "Surrendered"
+   ],
+   "answer": 1,
+   "explain": "Sicily got nothing extra."
+  }
+ ]
+}

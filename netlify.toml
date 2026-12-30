@@ -1,0 +1,4 @@
+# Plain files, nothing to build: Netlify serves this folder as it is.
+[build]
+  publish = "."
+  command = ""
