@@ -1,0 +1,112 @@
+{
+ "title": "Fleet Treats",
+ "background": "#f8d3d8",
+ "panels": [
+  [1024, 512],
+  [511, 519],
+  [513, 519],
+  [461, 505],
+  [563, 505],
+  [512, 512],
+  [512, 512],
+  [512, 563],
+  [512, 563],
+  [1024, 461]
+ ],
+ "alt": [
+  "Pacific, 1945. Eddie dreams of hugging a huge ice cream cone. Lou says, “You’re talking in your sleep again.”",
+  "Eddie writes, “Dear Betty, I miss you more than anything.”",
+  "Lou peers over his shoulder. “Even ice cream?”",
+  "Eddie crumples the first draft. “Dear Betty, I miss you very much.”",
+  "Big ships could make ice cream. Small crews often went without. Eddie spots an aircraft carrier. “Requesting a transfer.”",
+  "The U.S. Navy had a floating ice cream factory on a concrete barge. “Is it coming our way?”",
+  "The barge needed a tow. Lou points at the tug. “Depends where that little bastard’s going.”",
+  "The freezer could make ten U.S. gallons in seven minutes. “Next!”",
+  "At sunset sailors enjoy a boost to morale. “Tastes like the place on Third.”",
+  "“That was the last scoop.” Eddie writes, “Dear Betty, you’re back in first place.”"
+ ],
+ "sources": "Navy Times, U.S. Naval Institute, U.S. Army history",
+ "links": [
+  {
+   "label": "Navy Times",
+   "url": "https://www.navytimes.com/off-duty/military-culture/2021/07/21/that-time-the-navy-spent-a-million-dollars-on-an-ice-cream-barge/"
+  },
+  {
+   "label": "U.S. Naval Institute",
+   "url": "https://www.usni.org/magazines/proceedings/1945/january/professional-notes"
+  },
+  {
+   "label": "U.S. Army history",
+   "url": "https://history.army.mil/portals/143/Images/Publications/catalog/10-21.pdf#page=493"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "What did the U.S. Navy use to get ice cream to small crews?",
+  "options": [
+   "A floating factory on a concrete barge",
+   "Insulated torpedo tubes",
+   "A fleet of ice cream seaplanes"
+  ],
+  "answer": 0,
+  "explain": "Somewhere, a tugboat captain had the most popular job in the Pacific."
+ },
+ "recap": [
+  "A tug moved the barge. The machinery on board kept food cold.",
+  "Refrigerated barges also carried frozen meat and fresh produce.",
+  "Ten U.S. gallons in seven minutes is about 38 litres. That’s a lot of spoons."
+ ],
+ "note": "Eddie, Lou, Betty and the letters are fictional. The floating freezers were real.",
+ "quiz": [
+  {
+   "q": "Why was Eddie eyeing the carrier?",
+   "options": [
+    "Better stationery",
+    "Less time on deck",
+    "Big ships could make their own ice cream."
+   ],
+   "answer": 2,
+   "explain": "A small patrol craft often lacked the equipment."
+  },
+  {
+   "q": "How did the floating factory get around?",
+   "options": [
+    "A tug towed it.",
+    "It used sails.",
+    "It had its own propellers."
+   ],
+   "answer": 0,
+   "explain": "Refrigeration machinery was on board. Propulsion was another matter."
+  },
+  {
+   "q": "How much could the freezer make in seven minutes?",
+   "options": [
+    "10 scoops",
+    "10 U.S. gallons",
+    "10 barrels"
+   ],
+   "answer": 1,
+   "explain": "That’s roughly 38 litres in seven minutes."
+  },
+  {
+   "q": "What else could refrigerated barges carry?",
+   "options": [
+    "Fresh fruit and frozen meat",
+    "Only ice cream",
+    "Only mail"
+   ],
+   "answer": 0,
+   "explain": "A cold store kept perishable supplies edible during long journeys."
+  },
+  {
+   "q": "Why did a familiar dessert matter so far from home?",
+   "options": [
+    "It was a navigation aid.",
+    "It replaced drinking water.",
+    "It lifted morale."
+   ],
+   "answer": 2,
+   "explain": "For tired crews, a taste of home could be as welcome as a letter."
+  }
+ ]
+}

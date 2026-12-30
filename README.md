@@ -32,6 +32,7 @@ Add `--split` if each page holds several panels. Then:
 2. Fill in `sources` and `quiz` in `comics/enigma.json`. Copy the shape from `comics/mince.json`. `answer` counts from 0. `beforePanel` counts from 1.
 3. To put it on a WWII map, replace a planned title in `courses.json` with `"@enigma"`. For another topic, add its id to that topic's `comics` list, like Modern World.
 4. Optional: add `links` in the comic's file so readers can open the sources. See `comics/stink.json`.
+5. Optional: `recap` adds a "Now you know" card before the quiz, `note` says what is invented, and `alt` describes each panel for screen readers. See `comics/truck.json`.
 
 ## Working together
 

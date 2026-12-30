@@ -67,3 +67,4 @@ nav{grid-area:1/2;display:flex;justify-content:center;gap:6px;padding:0}nav butt
 @media(max-width:899.9px){.sl img{width:auto;height:auto;max-width:100%;max-height:calc(100dvh - 266px);margin:auto;aspect-ratio:var(--ar)}.sl>button{display:flex;justify-content:center;align-items:center}}
 @media(min-width:900px){nav button[aria-current=page],nav button[aria-current=page]:hover{background:var(--k);color:var(--y)}}
 .src summary{cursor:pointer;padding:8px 0;text-decoration:underline}.src a{display:block;padding:7px 0;color:var(--n)}
+.rc{padding-left:20px;margin:0}.rc li{margin:9px 0}.nt{font-size:13px;margin-top:12px;opacity:.8}

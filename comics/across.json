@@ -1,0 +1,112 @@
+{
+ "title": "11 Across",
+ "background": "#f3df9a",
+ "panels": [
+  [1024, 551],
+  [514, 513],
+  [510, 513],
+  [506, 472],
+  [518, 472],
+  [512, 565],
+  [512, 565],
+  [1024, 465],
+  [512, 506],
+  [512, 506]
+ ],
+ "alt": [
+  "England, May 1944. A nervous man studies a crossword. “Still stuck?” “I know the answer. That’s the problem.”",
+  "Utah and Omaha appeared as answers in the Daily Telegraph crossword that May.",
+  "These were also secret names for two beaches where American troops would land on D-Day.",
+  "May 27. Another answer arrives. “Eight letters. Starts with O.”",
+  "Overlord, the code name for the invasion of Normandy. The investigator spills his tea. “Oh, for God’s sake.”",
+  "MI5 questioned Leonard Dawe, the headmaster who wrote the puzzles. “Have you brought a note from your mother?”",
+  "The investigator sits on a school chair. “No, sir.” Investigators found no proof of spying.",
+  "In 1984, former pupil Ronald French said he’d picked up words from troops near school and suggested them to Dawe. “That’ll fit.”",
+  "The printed answers are real. Nobody has proved how all the words got there.",
+  "An older man still studies the crossword. “Still stuck?” “Forty bloody years.”"
+ ],
+ "sources": "The Guardian, Sky History, 1984 press archive",
+ "links": [
+  {
+   "label": "The Guardian",
+   "url": "https://www.theguardian.com/crosswords/crossword-blog/2014/may/12/crossword-unsolved-mystery-d-day-puzzles-leonard-dawe"
+  },
+  {
+   "label": "Sky History",
+   "url": "https://www.history.co.uk/articles/mystery-d-day-crossword-puzzles"
+  },
+  {
+   "label": "1984 press archive",
+   "url": "https://www.reaganlibrary.gov/public/2024-07/40-533-5708464-161-013-2024.pdf#page=67"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "Who did British intelligence question about the puzzles?",
+  "options": [
+   "A newspaper delivery driver",
+   "A school headmaster",
+   "An American general"
+  ],
+  "answer": 1,
+  "explain": "The man who set the puzzles also set homework."
+ },
+ "recap": [
+  "Utah and Omaha were two of the five D-Day landing beaches.",
+  "MI5 questioned Leonard Dawe. Investigators found no proof of spying.",
+  "A pupil’s later account offers an explanation. The origin of every answer is still uncertain."
+ ],
+ "note": "Dawe and French were real. The investigator is a composite. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where did the suspicious words appear?",
+   "options": [
+    "In a weather report",
+    "In the clues to one puzzle",
+    "In answers to several crosswords"
+   ],
+   "answer": 2,
+   "explain": "The words appeared across multiple editions of the Daily Telegraph."
+  },
+  {
+   "q": "What did Utah and Omaha mean to the invasion planners?",
+   "options": [
+    "Two landing beaches",
+    "Two ships",
+    "Two American generals"
+   ],
+   "answer": 0,
+   "explain": "American troops would land at both beaches in Normandy."
+  },
+  {
+   "q": "What was Overlord?",
+   "options": [
+    "The headmaster’s nickname",
+    "The plan to invade Normandy",
+    "The newspaper’s Sunday edition"
+   ],
+   "answer": 1,
+   "explain": "That eight-letter answer named the wider operation."
+  },
+  {
+   "q": "What did Ronald French later say he had done?",
+   "options": [
+    "Passed orders to Germany",
+    "Printed the newspaper",
+    "Suggested words he heard from troops"
+   ],
+   "answer": 2,
+   "explain": "It was a former pupil’s recollection decades after the event."
+  },
+  {
+   "q": "What can we say with confidence?",
+   "options": [
+    "The words appeared and MI5 investigated.",
+    "Dawe worked for Germany.",
+    "One pupil supplied every word."
+   ],
+   "answer": 0,
+   "explain": "The printed puzzles survive. A deliberate leak was never established."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "title": "Nice Truck!",
+ "background": "#f6e3b4",
+ "panels": [
+  [1024, 516],
+  [512, 495],
+  [512, 495],
+  [512, 525],
+  [512, 525],
+  [512, 565],
+  [512, 565],
+  [512, 503],
+  [512, 503],
+  [1024, 468]
+ ],
+ "alt": [
+  "Alf holds a paintbrush over a British tank in Egypt. “What colour do you want the tank?” Sarge replies, “Truck.”",
+  "German reconnaissance planes can see for miles. Britain’s Eighth Army plans to attack in the north.",
+  "Operation Bertram must hide the tanks. Alf looks across the empty desert. “Behind what?”",
+  "Crews put truck-shaped sunshields over tanks at night. “Does this make my tank look big?”",
+  "In the south, the army wants pilots to spot a water pipeline. Alf holds up a mug. “Lovely. When can we drink from it?”",
+  "“Never.” Sarge holds up a crushed petrol can, the material for the fake pipe.",
+  "Crews fill the trench and reuse the cans farther along at night. “I’ve laid this bloody mile twice.”",
+  "The unfinished pipeline suggests a big attack weeks away in the south.",
+  "October 23, 1942. A tank sheds its cover. The main attack comes that night, in the north.",
+  "The deception helped surprise the German and Italian defenders. By November 4 the Allies had won. “Is that real tea?” “It’s doing a very good impression.”"
+ ],
+ "sources": "Imperial War Museums, National Army Museum, Operation Bertram",
+ "links": [
+  {
+   "label": "Imperial War Museums",
+   "url": "https://www.iwm.org.uk/sites/default/files/files/2023-10/spies_large_print_guide.pdf#page=13"
+  },
+  {
+   "label": "National Army Museum",
+   "url": "https://www.nam.ac.uk/explore/battle-alamein"
+  },
+  {
+   "label": "Operation Bertram",
+   "url": "https://warhistory.org/article/operation-bertram-the-cover-plan-for-el-alamein-ii/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "How much water could that pipeline carry?",
+  "options": [
+   "Enough for one platoon",
+   "Enough for the whole army",
+   "Not a single drop"
+  ],
+  "answer": 2,
+  "explain": "Alf brought a mug to a mirage."
+ },
+ "recap": [
+  "A sunshield gave a real tank the outline of a truck.",
+  "The pipeline hinted at both a place and a date. Both were wrong.",
+  "The fighting continued until November 4. Surprise was only part of the victory."
+ ],
+ "note": "Alf and Sarge are fictional. The truck disguises and the petrol cans were real.",
+ "quiz": [
+  {
+   "q": "Why was Alf short on hiding places?",
+   "options": [
+    "The desert was visible from the air.",
+    "His tank was painted red.",
+    "All the tents had been moved."
+   ],
+   "answer": 0,
+   "explain": "A plane could spot a build-up across the open desert."
+  },
+  {
+   "q": "What would a pilot see over a tank fitted with a sunshield?",
+   "options": [
+    "A tent",
+    "A supply truck",
+    "A smaller tank"
+   ],
+   "answer": 1,
+   "explain": "The removable cover changed the tank’s outline."
+  },
+  {
+   "q": "How did the crew make a little material stretch for miles?",
+   "options": [
+    "They dug in circles.",
+    "They painted the sand.",
+    "They moved the same cans at night."
+   ],
+   "answer": 2,
+   "explain": "They filled the old trench and reused the cans farther along."
+  },
+  {
+   "q": "Why make the pipeline look unfinished?",
+   "options": [
+    "To suggest the attack was still weeks away.",
+    "To invite a plumbing inspection.",
+    "To disguise the northern coast."
+   ],
+   "answer": 0,
+   "explain": "An army that still needed water looked unready to attack."
+  },
+  {
+   "q": "Which part of the bluff mattered most on October 23?",
+   "options": [
+    "The Allies attacked south, as expected.",
+    "The main attack came in the north.",
+    "The Allies delayed until November."
+   ],
+   "answer": 1,
+   "explain": "The northern tanks were ready while the southern pipeline still looked unfinished."
+  }
+ ]
+}
