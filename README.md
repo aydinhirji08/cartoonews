@@ -61,6 +61,6 @@ Add `--split` if each page holds several panels. Then:
 - Sign-in does not work on a plain local server. Test it on a Netlify preview.
 - After updating `@netlify/identity`, run `npm install` and `npm run identity`.
 
-## Not real yet
+## Friends
 
-Friends and their scores are sample data.
+`netlify/functions/friends.mjs` keeps each person's friends, code and challenges. Opening `/#add-CODE` asks before adding. Friends see points, streaks, comics, quiz scores and medals, never emails or time spent. Until someone has a friend, the battle on the home page is against a pretend ship.
