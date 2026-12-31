@@ -15,6 +15,7 @@ Then open http://localhost:8000. Opening index.html directly will not work, beca
 | One comic's title, quiz, guess or sources | `comics/<id>.json` |
 | Order of comics in Free Learn | `comics/list.json` |
 | Courses, chapters and planned cartoons | `courses.json` |
+| Collectible characters, course crews and everything they say | `characters.json` |
 | Colours and layout | `css/style.css` (computer layout is at the bottom) |
 | How the site behaves | `js/app.js` |
 | Pictures | `img/<id>-0.jpg`, `img/<id>-1.jpg` and so on |
@@ -33,6 +34,11 @@ Add `--split` if each page holds several panels. Then:
 3. To put it on a WWII map, replace a planned title in `courses.json` with `"@enigma"`. For another topic, add its id to that topic's `comics` list, like Modern World.
 4. Optional: add `links` in the comic's file so readers can open the sources. See `comics/stink.json`.
 5. Optional: `recap` adds a "Now you know" card before the quiz, `note` says what is invented, and `alt` describes each panel for screen readers. See `comics/truck.json`.
+
+## Characters
+
+- **Collectibles.** Finishing a comic and its quiz unlocks its character. A perfect quiz turns it gold. Not every comic has one. To add one, put the comic's id under `collect` in `characters.json` and save a see-through picture as `img/star-<id>.webp` (400 by 480).
+- **Course crews.** `courses` in `characters.json` says who belongs to which course. Each crew member needs `img/crew-<id>-happy.webp` and `img/crew-<id>-cross.webp`. In their lines, `{left}` becomes the number of unread comics and `{next}` the next title.
 
 ## Working together
 

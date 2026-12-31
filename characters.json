@@ -1,0 +1,330 @@
+{
+ "collect": {
+  "wojtek": {
+   "name": "Private Wojtek",
+   "line": "The bear with a pay book",
+   "fact": "The Polish army signed him up as a real soldier. Witnesses say he hauled ammunition at Monte Cassino. He retired to Edinburgh Zoo."
+  },
+  "jack": {
+   "name": "Mad Jack",
+   "line": "Brought a sword to a gunfight",
+   "fact": "He and one corporal captured 42 men in a night. He also lost his sword in a fight and walked back to get it."
+  },
+  "garbo": {
+   "name": "Garbo",
+   "line": "27 agents, zero of them real",
+   "fact": "He wrote his first London reports from Lisbon with a guidebook. Germany gave him an Iron Cross. Britain gave him an MBE."
+  },
+  "ghost": {
+   "name": "The Balloon Tank",
+   "line": "Please deflate responsibly",
+   "fact": "The Ghost Army fought with rubber tanks and giant speakers. You could hear its fake tanks from 15 miles away."
+  },
+  "leo": {
+   "name": "Léo Major",
+   "line": "One eye, one city",
+   "fact": "He walked into Zwolle at night and his report got the shelling of the city called off. He won the same medal in two different wars."
+  },
+  "witch": {
+   "name": "The Night Witch",
+   "line": "Bombs away, engine off",
+   "fact": "She flew a wooden trainer so slow that fighters struggled to shoot it down. No parachute until 1944."
+  },
+  "jerboa": {
+   "name": "The Jerboa",
+   "line": "Tiny rodent, enormous ears",
+   "fact": "The badge of the Desert Rats. At Beda Fomm about 2,000 men blocked a whole retreating army."
+  },
+  "tobruk": {
+   "name": "The Tobruk Rat",
+   "line": "Insulted, then decorated",
+   "fact": "Nazi radio called the defenders rats. They liked it so much they made their own medals out of scrap metal."
+  },
+  "hakeim": {
+   "name": "La Miss",
+   "line": "No brakes, no problem",
+   "fact": "Susan Travers drove her general out through a minefield at night. Later she officially joined the French Foreign Legion."
+  },
+  "treats": {
+   "name": "Captain Scoop",
+   "line": "Most popular man in the Pacific",
+   "fact": "The US Navy's floating ice cream factory could make 10 gallons in seven minutes. A tug had to tow it."
+  },
+  "stink": {
+   "name": "The Stink",
+   "line": "Smells like 1858",
+   "fact": "Sewage plus a hot summer made the Thames unbearable. Parliament passed the sewer law in 18 days."
+  },
+  "party": {
+   "name": "The Towel Bear",
+   "line": "A campaign promise",
+   "fact": "Iceland's Best Party promised a polar bear for the zoo and free towels at the pools. It won 6 of 15 council seats."
+  }
+ },
+ "crew": {
+  "sarge": {
+   "name": "Sergeant Grimsby",
+   "role": "Shouts because he cares",
+   "lines": {
+    "start": [
+     "Read them all, then take the test. My nan did it in a day, and she's dead.",
+     "New chapter! On your feet. Start with {next}."
+    ],
+    "going": [
+     "{left} to go. I've seen glaciers move faster, but I'm proud of you.",
+     "Don't stop now. {next} is right there."
+    ],
+    "test": [
+     "All read? Then take the test, soldier. 7 out of 10 and I'll nearly smile."
+    ],
+    "waiting": [
+     "You've read everything we've drawn here. Bloody well done. More is coming."
+    ],
+    "passed": [
+     "You passed. I'm not crying. It's sand."
+    ],
+    "locked": [
+     "Halt! Pass the test before this one first."
+    ],
+    "win": [
+     "Outstanding! Don't tell the others I said that.",
+     "That's how it's done!"
+    ],
+    "lose": [
+     "What the hell was that? Read it again. I believe in you. Quietly."
+    ],
+    "tap": [
+     "Eyes front!",
+     "I'm not angry. This is my face.",
+     "Drop and give me one more comic."
+    ]
+   }
+  },
+  "pigeon": {
+   "name": "Biscuit",
+   "role": "Messenger pigeon, Europe",
+   "lines": {
+    "start": [
+     "Coo! Message for you: start with {next}."
+    ],
+    "going": [
+     "I flew through gunfire to tell you this: {left} to go.",
+     "Message from HQ: read {next}. Also, send bread."
+    ],
+    "test": [
+     "Urgent message: you're ready for the test. Coo!"
+    ],
+    "waiting": [
+     "No more messages here yet. I'll be on the roof."
+    ],
+    "passed": [
+     "You passed! I told everyone. I'm a messenger, it's my whole job."
+    ],
+    "locked": [
+     "I can fly over this gate. You need to pass the last test."
+    ],
+    "win": [
+     "COO! I'm telling everyone!",
+     "Direct hit. And I know about hitting things from above."
+    ],
+    "lose": [
+     "I'll tell HQ the message got lost. Go again."
+    ],
+    "tap": [
+     "Coo.",
+     "Got any bread?",
+     "I have a rank, you know."
+    ]
+   }
+  },
+  "camel": {
+   "name": "Gladys",
+   "role": "Camel, North Africa",
+   "lines": {
+    "start": [
+     "It's a long desert, darling. Start with {next}."
+    ],
+    "going": [
+     "{left} more and we rest. I say that to everyone. It's a lie.",
+     "I've walked across Libya, darling. You can manage {next}."
+    ],
+    "test": [
+     "You've crossed the whole desert. The test is just a puddle, darling."
+    ],
+    "waiting": [
+     "Nothing but sand past here for now. We wait. I'm good at waiting."
+    ],
+    "passed": [
+     "Passed! I'd clap, but, well. Hooves."
+    ],
+    "locked": [
+     "Not yet, darling. Finish the last test first."
+    ],
+    "win": [
+     "Gorgeous work, darling!",
+     "I only spit at people who do badly. You're safe."
+    ],
+    "lose": [
+     "I could spit right now. Try again, darling."
+    ],
+    "tap": [
+     "Do NOT touch the hump.",
+     "I haven't had a drink since Tuesday.",
+     "Yes, these are my real lashes."
+    ]
+   }
+  },
+  "cat": {
+   "name": "Chief",
+   "role": "Ship's cat, Pacific",
+   "lines": {
+    "start": [
+     "I run this ship. Start with {next}."
+    ],
+    "going": [
+     "{left} left. I'd help, but I'm napping.",
+     "Read {next}. Then feed me."
+    ],
+    "test": [
+     "The test is ready. Knock it off the table."
+    ],
+    "waiting": [
+     "That's all the comics in this ocean so far. Wake me when there are more."
+    ],
+    "passed": [
+     "You passed. I brought you a dead fish."
+    ],
+    "locked": [
+     "Closed. I'd open it, then not go in."
+    ],
+    "win": [
+     "Acceptable. That's the highest rank I give."
+    ],
+    "lose": [
+     "I've seen mice do better. Again."
+    ],
+    "tap": [
+     "Meow, sailor.",
+     "I outrank you.",
+     "This is my chair."
+    ]
+   }
+  },
+  "lady": {
+   "name": "Lady Peg",
+   "role": "Victorian London",
+   "lines": {
+    "start": [
+     "Do come in. Mind the smell. Everyone minds the smell."
+    ],
+    "going": [
+     "{left} more to read, and the peg stays on."
+    ],
+    "waiting": [
+     "You've read all of London so far. I may remove the peg. No. No, I may not."
+    ],
+    "win": [
+     "Splendid! One could almost breathe in."
+    ],
+    "lose": [
+     "That stinks, dear, and I'd know. Once more."
+    ],
+    "tap": [
+     "Is that you or the river?"
+    ]
+   }
+  },
+  "phone": {
+   "name": "Buffer",
+   "role": "Modern World",
+   "lines": {
+    "start": [
+     "Hi! I'm from 2003. What did I miss?"
+    ],
+    "going": [
+     "{left} unread. That's {left} more than my battery can take."
+    ],
+    "waiting": [
+     "All caught up! Now can we play Snake?"
+    ],
+    "win": [
+     "New high score! I'd screenshot it, but I can't."
+    ],
+    "lose": [
+     "Connection lost. Turn your brain off and on again."
+    ],
+    "tap": [
+     "1 bar of signal. Living the dream."
+    ]
+   }
+  },
+  "crouton": {
+   "name": "Corporal Crouton",
+   "role": "Napoleon",
+   "lines": {
+    "soon": [
+     "The Emperor is not ready. Also, I can't see a thing under this hat."
+    ]
+   }
+  },
+  "bust": {
+   "name": "Chip",
+   "role": "Ancient Greece",
+   "lines": {
+    "soon": [
+     "I've been standing here for 2,400 years. You can wait a bit longer."
+    ]
+   }
+  },
+  "eagle": {
+   "name": "Baldwin",
+   "role": "Founding Fathers",
+   "lines": {
+    "soon": [
+     "We hold this truth to be self-evident: the comics aren't drawn yet."
+    ]
+   }
+  },
+  "mummy": {
+   "name": "Tut-Tut",
+   "role": "Ancient Egypt",
+   "lines": {
+    "soon": [
+     "Still wrapping this one up."
+    ]
+   }
+  }
+ },
+ "courses": {
+  "WWII Europe": [
+   "sarge",
+   "pigeon"
+  ],
+  "WWII Africa": [
+   "sarge",
+   "camel"
+  ],
+  "WWII Pacific": [
+   "sarge",
+   "cat"
+  ],
+  "Victorian London": [
+   "lady"
+  ],
+  "Modern World": [
+   "phone"
+  ],
+  "Napoleon": [
+   "crouton"
+  ],
+  "Ancient Greece": [
+   "bust"
+  ],
+  "Founding Fathers": [
+   "eagle"
+  ],
+  "Ancient Egypt": [
+   "mummy"
+  ]
+ }
+}
