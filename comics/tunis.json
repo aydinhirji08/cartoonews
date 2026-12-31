@@ -1,0 +1,110 @@
+{
+ "title": "We Give Up",
+ "background": "#d6eef4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WE GIVE UP. Tunisia, 7 May 1943. The Allies burst into Tunis so fast that German officers are still sitting in cafes. Some are having a drink. “Is that a TAXI?” “Is he GERMAN?”",
+  "The people of Tunis went mad with joy. They threw flowers at the tanks and climbed all over them. The tanks were trying to have a battle. “Have a flower! Have ten!” “I can't see out, madam.”",
+  "Then the whole army gave up at once. Six Germans turned up cheering, in a cart pulled by horses covered in decorations. “Good morning! We surrender!” “Did you bring a PONY?”",
+  "There were not enough guards. Thousands of prisoners were told which way to go, and drove themselves to prison. It was about 50 miles. “Excuse me. Which way to prison?” “Straight on. Left at the camel.”",
+  "One German general sent a message asking what the terms were. The answer was two words long: \"Unconditional surrender.\" “He wants a deal.” “Ask if he wants lunch.”",
+  "By 13 May about 240,000 soldiers had been captured. The Allies had expected far fewer. They ran short of camps, food and patience. “Table for 240,000, please.” “Did you book?”",
+  "After three years the war in North Africa was over. \"We are masters of the North African shores,\" wrote General Alexander. Tens of thousands of people had been killed on both sides. “So many of them.” “And Italy still to come.”"
+ ],
+ "sources": "Papers Past, Royal Irish, History of War, Wikipedia",
+ "links": [
+  {
+   "label": "Press, 14 May 1943, Papers Past",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/CHP19430514.2.37.3"
+  },
+  {
+   "label": "Grey River Argus, 15 May 1943, Papers Past",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/GRA19430515.2.34"
+  },
+  {
+   "label": "Surrender of Axis forces in North Africa, Royal Irish",
+   "url": "https://www.royal-irish.com/events/surrender-of-axis-forces-in-north-africa"
+  },
+  {
+   "label": "Operation Strike, History of War",
+   "url": "https://www.historyofwar.org/articles/operation_strike.html"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "There are too many prisoners and not enough guards. What happens?",
+  "options": [
+   "They all go home",
+   "They drive themselves to prison",
+   "They build a boat"
+  ],
+  "answer": 1,
+  "explain": "They followed the signs."
+ },
+ "recap": [
+  "The Allies took about as many prisoners in Tunisia as the Soviets had at Stalingrad.",
+  "Many German and Italian soldiers had no ships or planes left to escape in.",
+  "With North Africa won, the Allies could attack Italy across the sea."
+ ],
+ "note": "The cart, the self-driving prisoners and the \"terms\" message were in newspapers at the time. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did people in Tunis throw at the tanks?",
+   "options": [
+    "Flowers",
+    "Rocks",
+    "Fish"
+   ],
+   "answer": 0,
+   "explain": "They were very happy."
+  },
+  {
+   "q": "How did six Germans arrive to surrender?",
+   "options": [
+    "By submarine",
+    "In a cart with decorated horses",
+    "On skis"
+   ],
+   "answer": 1,
+   "explain": "Cheering."
+  },
+  {
+   "q": "How did many prisoners get to the camps?",
+   "options": [
+    "By parachute",
+    "They were carried",
+    "They drove themselves"
+   ],
+   "answer": 2,
+   "explain": "With no guards."
+  },
+  {
+   "q": "What was the answer to the general who asked for terms?",
+   "options": [
+    "Unconditional surrender",
+    "Maybe",
+    "Ask your mother"
+   ],
+   "answer": 0,
+   "explain": "Two words."
+  },
+  {
+   "q": "What came next?",
+   "options": [
+    "A holiday",
+    "The invasion of Sicily",
+    "The end of the war"
+   ],
+   "answer": 1,
+   "explain": "Two months later."
+  }
+ ]
+}

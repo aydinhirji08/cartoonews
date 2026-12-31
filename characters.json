@@ -144,6 +144,21 @@
    "name": "The Tin Can",
    "line": "Small, rattly, very brave",
    "fact": "Sailors called small warships tin cans. At Samar a few of them faced the biggest battleship ever built."
+  },
+  "trousers": {
+   "name": "The General's Trousers",
+   "line": "Lost at sea. Worth a fortune.",
+   "fact": "General Mark Clark lost his trousers in the waves after a secret meeting in Algeria. There was gold with them."
+  },
+  "popguns": {
+   "name": "The Pop Gun",
+   "line": "Nobody knows what I am",
+   "fact": "General Fredendall used his own made-up code. His soldiers could not understand it either."
+  },
+  "devil": {
+   "name": "Sandor",
+   "line": "Fast. Not bulletproof.",
+   "fact": "Sandor was the white horse of Amedeo Guillet, the Devil Commander. The British captured him later in 1941."
   }
  },
  "crew": {

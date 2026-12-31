@@ -1,0 +1,110 @@
+{
+ "title": "The Letter",
+ "background": "#dff0dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE LETTER. Nigeria, 1942. The British Army wants volunteers. Isaac Fadoyebo joins up without asking his father. “You are SIXTEEN!” “I leave tomorrow.”",
+  "He was sent to Burma as a medic. About 100,000 African soldiers fought there. In March 1944 his unit was ambushed on a river. Many of his friends were killed. “I cannot walk.” “Then I will stay with you.” Name tag: Isaac Fadoyebo (Nigeria). Name tag: David Kagbo (Sierra Leone).",
+  "They were both badly wounded, and hundreds of miles from help. Then some rice farmers found them. “Who are you?” “Friends. I hope.”",
+  "A farmer called Shuyiman hid them in his own home. If the Japanese found them, his whole family could be killed. “You could die for this.” “Eat your rice.” Name tag: Shuyiman (Rice farmer).",
+  "They stayed for nine months. The two soldiers took local names and learned to talk to the family. When patrols came near, they kept very, very still. “Stop snoring.” “I have to breathe, David.”",
+  "At last British troops arrived. Isaac went home to Nigeria. Everybody had been told that he was dead. They threw dust at him, to see if he was a ghost. “It didn't go through him!” “Can I come in now?”",
+  "He never forgot them. In 2011, when he was an old man, a film maker found Shuyiman's family in Burma and gave them his thank-you letter. “My father always spoke of him.” “He always spoke of you.”"
+ ],
+ "sources": "Al Jazeera, Mail & Guardian, Wikipedia",
+ "links": [
+  {
+   "label": "The Burma Boy passes into history, Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2012/11/14/the-burma-boy-passes-into-history"
+  },
+  {
+   "label": "The Burma Boy, Al Jazeera",
+   "url": "https://www.aljazeera.com/program/al-jazeera-correspondent/2012/7/22/the-burma-boy/"
+  },
+  {
+   "label": "A soldier of misfortune, Mail & Guardian",
+   "url": "https://mg.co.za/?p=72223"
+  },
+  {
+   "label": "Isaac Fadoyebo, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Isaac_Fadoyebo"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "Isaac comes home. Why do people throw dust at him?",
+  "options": [
+   "He smells",
+   "To see if he is a ghost",
+   "It is his birthday"
+  ],
+  "answer": 1,
+  "explain": "They had been told he was dead."
+ },
+ "recap": [
+  "The troops in Burma were often called the Forgotten Army. The Africans in it were forgotten most of all.",
+  "Many had hoped that fighting for Britain would bring their countries freedom. Nigeria became independent in 1960.",
+  "Shuyiman's family were Rohingya, a Muslim people. Since then most Rohingya have been driven out of Myanmar, as Burma is now called."
+ ],
+ "note": "The farmers, the dust and the letter are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where was Isaac from?",
+   "options": [
+    "Burma",
+    "Nigeria",
+    "Scotland"
+   ],
+   "answer": 1,
+   "explain": "He left home at 16."
+  },
+  {
+   "q": "Who hid him and David?",
+   "options": [
+    "A family of rice farmers",
+    "A king",
+    "The Japanese army"
+   ],
+   "answer": 0,
+   "explain": "At the risk of their own lives."
+  },
+  {
+   "q": "How long did they hide?",
+   "options": [
+    "One night",
+    "A week",
+    "Nine months"
+   ],
+   "answer": 2,
+   "explain": "In the family's home and nearby."
+  },
+  {
+   "q": "Why did people throw dust at him?",
+   "options": [
+    "To test if he was a ghost",
+    "They disliked him",
+    "To clean him"
+   ],
+   "answer": 0,
+   "explain": "Everybody thought he had died."
+  },
+  {
+   "q": "What happened to his thank-you letter?",
+   "options": [
+    "It was lost",
+    "It reached the farmer's family",
+    "He ate it"
+   ],
+   "answer": 1,
+   "explain": "More than 65 years later."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "The Devil",
+ "background": "#f4dcc4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE DEVIL. Eritrea, East Africa, January 1941. Italy rules here, and the British are attacking. Lieutenant Amedeo Guillet has a very old idea. “They have tanks, sir.” “We have horses.”",
+  "He was Italian. His riders were Eritrean, Ethiopian and Yemeni. They were fighting for a country that ruled over them. “You could go home.” “I follow you. Not Italy.” Name tag: Amedeo Guillet (\"The Devil Commander\").",
+  "At dawn the British and Indian troops were just waking up. Then about 250 horsemen came galloping straight at their cannons. “Are those HORSES?” “What bloody century is this?”",
+  "They got within 30 yards of the guns. The charge gave the Italian army time to escape. Many of the riders were killed, including Guillet's friend Renato Togni. His own horse was shot under him.",
+  "Italy lost East Africa soon after. Guillet did not surrender. He fought on for months with a small band, blowing up bridges and trains. “Find that man!” “He was here an hour ago.”",
+  "When he ran out of everything, he hid in the open as a poor Yemeni water seller called Ahmed. British soldiers came looking for him. “Seen an Italian officer?” “Never. Water?”",
+  "He escaped by sea to Yemen, looked after the king's horses, and lived to be 101. Years later the British officer who had hunted him became his friend. “I spoke to you once, did I?” “You still owe me for the water.”"
+ ],
+ "sources": "History Today, Al-Bab, Comando Supremo, Wikipedia",
+ "links": [
+  {
+   "label": "The Battle of Keren, History Today",
+   "url": "https://www.historytoday.com/archive/battle-keren"
+  },
+  {
+   "label": "Amedeo Guillet, Al-Bab",
+   "url": "https://al-bab.com/albab-orig/albab/bys/articles/guillet08.htm"
+  },
+  {
+   "label": "Amedeo Guillet, Comando Supremo",
+   "url": "https://comandosupremo.com/?p=3971"
+  },
+  {
+   "label": "Amedeo Guillet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Amedeo_Guillet"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The British are hunting him. How does he hide?",
+  "options": [
+   "In a cave",
+   "As a water seller, in plain sight",
+   "On the moon"
+  ],
+  "answer": 1,
+  "explain": "They asked him for directions."
+ },
+ "recap": [
+  "Italy ruled Eritrea as a colony, and thousands of Eritreans had to choose whether to fight in its army.",
+  "Brave does not always mean on the right side. Guillet fought for Mussolini's Italy, though he hated its race laws.",
+  "Sources disagree about exactly how many riders took part."
+ ],
+ "note": "The charge and the disguise are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Guillet charge the British with?",
+   "options": [
+    "Tanks",
+    "Horses",
+    "Bicycles"
+   ],
+   "answer": 1,
+   "explain": "In 1941."
+  },
+  {
+   "q": "Where were most of his riders from?",
+   "options": [
+    "East Africa and Yemen",
+    "Norway",
+    "Brazil"
+   ],
+   "answer": 0,
+   "explain": "They served in Italy's colonial army."
+  },
+  {
+   "q": "What did the charge do for the Italian army?",
+   "options": [
+    "Nothing",
+    "Fed it",
+    "Gave it time to get away"
+   ],
+   "answer": 2,
+   "explain": "At a terrible price."
+  },
+  {
+   "q": "What was his disguise?",
+   "options": [
+    "A water seller",
+    "A nun",
+    "A tree"
+   ],
+   "answer": 0,
+   "explain": "He called himself Ahmed."
+  },
+  {
+   "q": "How old was he when he died?",
+   "options": [
+    "41",
+    "101",
+    "71"
+   ],
+   "answer": 1,
+   "explain": "In 2010."
+  }
+ ]
+}

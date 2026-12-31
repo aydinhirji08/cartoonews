@@ -1,0 +1,110 @@
+{
+ "title": "The Race",
+ "background": "#f6ecc4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE RACE. July 1943. The Allies land in Sicily. General Patton is American. General Montgomery is British. They cannot stand each other. “Sicily is mine.” “Is it, George?”",
+  "The plan gave Montgomery the best road to Messina, the city everybody wanted. Patton had to guard his side. He was not made for guarding. “You just keep them off me.” “I am NOT your babysitter!”",
+  "So he drove right round the island the other way. \"This is a horse race,\" he wrote, \"in which the prestige of the U.S. Army is at stake.\" “Who are we racing?” “The BRITISH!”",
+  "Then a cart and two mules blocked a bridge and held up the whole column. Patton was furious. He had the mules shot. “Sir, he is only a farmer.” “Clear that bridge!”",
+  "In two hospitals he met soldiers who had no wounds that he could see. They were ill with fear and exhaustion. He slapped them and called them cowards. “I guess I can't take it.” “General, stop. This man is ill.”",
+  "Patton reached Messina on 17 August, a few hours before the British. He had won. But more than 100,000 enemy soldiers had already left by boat. “So where are the enemy?” “Italy. They waved.”",
+  "Eisenhower made him say sorry to the men he had hit, and to the whole army. Today doctors know that war can injure your mind. It is an illness, not cowardice. “I was wrong to do it.” “Yes, sir. You were.”"
+ ],
+ "sources": "Warfare History Network, History.com, US Army history, Wikipedia",
+ "links": [
+  {
+   "label": "The Race to Messina: Patton's Fall from Grace, Warfare History Network",
+   "url": "https://warfarehistorynetwork.com/article/the-race-to-messina-george-s-pattons-fall-from-grace/"
+  },
+  {
+   "label": "Patton wins race to Messina, History.com",
+   "url": "https://www.history.com/this-day-in-history/august-17/patton-wins-race-to-messina"
+  },
+  {
+   "label": "Sicily and the Surrender of Italy, US Army",
+   "url": "https://ibiblio.org/hyperwar/USA/USA-MTO-Sicily/USA-MTO-Sicily-21.html"
+  },
+  {
+   "label": "Patton slapping incidents, Wikipedia",
+   "url": "https://www.wikipedia.com/wiki/Patton_slapping_incident"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "Patton wins the race to Messina. What has gone wrong?",
+  "options": [
+   "He is in the wrong city",
+   "The enemy army has escaped",
+   "He forgot his helmet"
+  ],
+  "answer": 1,
+  "explain": "They crossed to mainland Italy by boat."
+ },
+ "recap": [
+  "The invasion of Sicily led Italy to throw out Mussolini, on 25 July 1943.",
+  "What Patton called cowardice is now called combat stress or PTSD.",
+  "The soldiers who escaped from Sicily fought the Allies in Italy for almost two more years."
+ ],
+ "note": "The rivalry, the mules and the slapping are real. The first patient's words are his own, and most of the other dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who was Patton racing?",
+   "options": [
+    "Rommel",
+    "Montgomery",
+    "A horse"
+   ],
+   "answer": 1,
+   "explain": "They were on the same side."
+  },
+  {
+   "q": "Where was the finish line?",
+   "options": [
+    "Messina",
+    "Paris",
+    "Cairo"
+   ],
+   "answer": 0,
+   "explain": "The closest city to mainland Italy."
+  },
+  {
+   "q": "What was wrong with the men he slapped?",
+   "options": [
+    "Nothing",
+    "They were spies",
+    "They were ill from the stress of war"
+   ],
+   "answer": 2,
+   "explain": "He called them cowards. They were not."
+  },
+  {
+   "q": "Who won the race?",
+   "options": [
+    "Patton",
+    "Montgomery",
+    "The mules"
+   ],
+   "answer": 0,
+   "explain": "By a few hours."
+  },
+  {
+   "q": "Why was it not a perfect win?",
+   "options": [
+    "It rained",
+    "The enemy army had got away",
+    "He was late"
+   ],
+   "answer": 1,
+   "explain": "More than 100,000 of them."
+  }
+ ]
+}

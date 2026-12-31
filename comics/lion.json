@@ -1,0 +1,106 @@
+{
+ "title": "Five Years",
+ "background": "#e6e8cc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: FIVE YEARS. Geneva, 1936. Italy has invaded Ethiopia. Emperor Haile Selassie asks the world for help. Almost nobody gives it. “You promised to help us.” “We are very sorry.”",
+  "Italian planes dropped poison gas on soldiers and on villages. In February 1937 Italian troops murdered thousands of people in the capital, Addis Ababa. Ethiopians still remember them every year.",
+  "Ethiopia never gave up. Fighters called Patriots stayed in the mountains for five years. Many of them were women. “How long can we go on?” “Longer than they can.” Name tag: A Patriot (Arbegnoch in Amharic).",
+  "In 1940 Italy joined the war against Britain, and at last there was help. In January 1941 the Emperor walked back over the border. “It is a long way to the capital.” “I know the way.” Name tag: Orde Wingate (British officer). Name tag: Haile Selassie (Emperor).",
+  "Their army was tiny, so they attacked at night and made it look enormous. Whole forts gave up. “How many are there?!” “I'm not going out to count.”",
+  "On 5 May 1941 he rode into Addis Ababa, exactly five years after the Italians had taken it. He told his people not to take revenge. “You came back.” “You never left.”",
+  "Ethiopia was one of the first countries to be freed in the war. It was mostly Ethiopians, Indians and other Africans who did the fighting. “Did the world say sorry?” “Not really. But they learned our name.”"
+ ],
+ "sources": "Ohio State Origins, Imperial War Museums, Warfare History Network",
+ "links": [
+  {
+   "label": "Emperor Haile Selassie I Returns Triumphant, Ohio State Origins",
+   "url": "https://origins.osu.edu/milestones/may-2016-emperor-haile-selassie-i-returns-triumphant-ethiopia"
+  },
+  {
+   "label": "How Italy Was Defeated in East Africa in 1941, Imperial War Museums",
+   "url": "https://www.iwm.org.uk/history/how-italy-was-defeated-in-east-africa-in-1941"
+  },
+  {
+   "label": "South Africans in the Breech, Warfare History Network",
+   "url": "https://warfarehistorynetwork.com/article/south-africans-in-the-breech/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Their army is tiny. How do they win?",
+  "options": [
+   "They ask nicely",
+   "They make it look huge, at night",
+   "They wait for snow"
+  ],
+  "answer": 1,
+  "explain": "Bluff works best in the dark."
+ },
+ "recap": [
+  "In 1936 Haile Selassie warned the world that other countries would be next. \"It is us today,\" he said.",
+  "He is remembered as a hero of the war. Later his own rule was harsh, and he was overthrown in 1974.",
+  "The last Italian troops in East Africa gave up in November 1941."
+ ],
+ "note": "The events are real. All of the dialogue in the pictures is invented.",
+ "quiz": [
+  {
+   "q": "Who invaded Ethiopia in 1935?",
+   "options": [
+    "Italy",
+    "Canada",
+    "Japan"
+   ],
+   "answer": 0,
+   "explain": "The world did very little about it."
+  },
+  {
+   "q": "Who were the Patriots?",
+   "options": [
+    "A sports team",
+    "Ethiopians who kept fighting",
+    "Italian pilots"
+   ],
+   "answer": 1,
+   "explain": "For five years."
+  },
+  {
+   "q": "How did the small army beat big forts?",
+   "options": [
+    "With elephants",
+    "With a giant drum",
+    "Night attacks and bluff"
+   ],
+   "answer": 2,
+   "explain": "It looked much bigger than it was."
+  },
+  {
+   "q": "When did the Emperor return to the capital?",
+   "options": [
+    "Five years to the day after it fell",
+    "The next morning",
+    "In 1960"
+   ],
+   "answer": 0,
+   "explain": "5 May 1941."
+  },
+  {
+   "q": "What did he tell people about revenge?",
+   "options": [
+    "Hurry up",
+    "Not to take it",
+    "To wait a week"
+   ],
+   "answer": 1,
+   "explain": "He asked them to treat prisoners well."
+  }
+ ]
+}

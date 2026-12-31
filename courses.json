@@ -71,16 +71,16 @@
     "name": "Torch to Tunis",
     "map": "map-africa2",
     "cartoons": [
-     "Operation Torch",
-     "Casablanca",
-     "Kasserine",
-     "Ethiopia fights",
-     "East Africa",
-     "African Rifles",
-     "Tuskegee pilots",
-     "Mareth Line",
-     "Tunis falls",
-     "Next: Sicily"
+     "@trousers",
+     "@handshake",
+     "@popguns",
+     "@lion",
+     "@devil",
+     "@isaac",
+     "@tuskegee",
+     "@ngarimu",
+     "@tunis",
+     "@race"
     ]
    }
   ],

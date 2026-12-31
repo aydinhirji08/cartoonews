@@ -1,0 +1,110 @@
+{
+ "title": "Red Tails",
+ "background": "#d5e8f4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: RED TAILS. 1941. The US Army keeps Black and white soldiers apart. It has never had a Black pilot. Now it is told to train some, at Tuskegee, Alabama. “You can't be pilots.” “Says who?”",
+  "Eleanor Roosevelt, the president's wife, visited. She asked \"Chief\" Anderson if Black people could really fly. Then she climbed into his plane to find out. “Take me up, please.” “Your guards look upset.” Name tag: Eleanor Roosevelt (First Lady). Name tag: Chief Anderson (Flying teacher).",
+  "The course was brutal and many were thrown out. In 1943 the 99th Squadron, led by Benjamin O. Davis Jr, was ready. The army still would not send them to war. “What else do they want?” “They want us to quit.” Name tag: Benjamin O. Davis Jr (Squadron leader).",
+  "At last they got to North Africa, with second-hand planes. Hardly anybody told them how the fighting worked. “This one has a hole in it.” “That one has two. Swap?”",
+  "In June 1943 they helped bomb Pantelleria, an island full of Italian guns. It gave up, almost without a fight on the ground. In July Charles Hall shot down their first enemy plane. “What do you want for a prize?” “A cold bottle of Coke.” Name tag: Charles Hall (From Indiana).",
+  "Later they guarded big bombers over Europe, and painted their tails bright red. Bomber crews were very glad to see them. More than 60 of the airmen were killed. “Who are the red tails?” “We are.”",
+  "They came home to the same rules. There were still separate doors, even for heroes. In 1948 President Truman ordered the armed forces to stop keeping people apart. “We beat the Nazis.” “Now we have to beat this.”"
+ ],
+ "sources": "US Army, National Museum of the US Air Force, History.com, ABMC",
+ "links": [
+  {
+   "label": "Tuskegee Airmen Soared to New Heights, US Army",
+   "url": "https://www.army.mil/article/3028/tuskegee_airmen_soared_to_new_heights"
+  },
+  {
+   "label": "Davis Leads the 99th into Combat, National Museum of the US Air Force",
+   "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196718/davis-leads-the-99th-into-combat/"
+  },
+  {
+   "label": "Tuskegee Airmen, History.com",
+   "url": "https://www.history.com/articles/tuskegee-airmen"
+  },
+  {
+   "label": "Tuskegee Airmen Broke Barriers, ABMC",
+   "url": "https://abmc.gov/news-events/news/tuskegee-airmen-broke-barriers-changed-future-us-military"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "People say Black pilots cannot fly. What does Eleanor Roosevelt do?",
+  "options": [
+   "Writes a poem",
+   "Goes flying with one",
+   "Agrees"
+  ],
+  "answer": 1,
+  "explain": "The photo was in newspapers everywhere."
+ },
+ "recap": [
+  "The Tuskegee Airmen flew more than 15,000 missions by single planes and shot down 112 enemy aircraft.",
+  "People used to say they never lost a bomber. They did lose a few, but far fewer than most groups.",
+  "Nearly 1,000 pilots trained at Tuskegee, along with thousands of mechanics, nurses and cooks."
+ ],
+ "note": "The flight, the hand-me-down planes and the bottle of Coke are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the US Army do at the time?",
+   "options": [
+    "Keep Black and white soldiers apart",
+    "Ban planes",
+    "Train only women"
+   ],
+   "answer": 0,
+   "explain": "This was called segregation."
+  },
+  {
+   "q": "Who went flying with Chief Anderson?",
+   "options": [
+    "Churchill",
+    "Eleanor Roosevelt",
+    "A dog"
+   ],
+   "answer": 1,
+   "explain": "Her staff were not happy."
+  },
+  {
+   "q": "Where did the 99th first go to war?",
+   "options": [
+    "Alaska",
+    "Japan",
+    "North Africa"
+   ],
+   "answer": 2,
+   "explain": "In spring 1943."
+  },
+  {
+   "q": "What colour were their tails?",
+   "options": [
+    "Red",
+    "Pink",
+    "Green"
+   ],
+   "answer": 0,
+   "explain": "That is how they got their nickname."
+  },
+  {
+   "q": "What happened in 1948?",
+   "options": [
+    "They retired",
+    "The forces were ordered to end segregation",
+    "They flew to the moon"
+   ],
+   "answer": 1,
+   "explain": "By President Truman."
+  }
+ ]
+}

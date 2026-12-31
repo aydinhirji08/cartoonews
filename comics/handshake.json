@@ -1,0 +1,106 @@
+{
+ "title": "Say Cheese",
+ "background": "#d6efee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SAY CHEESE. Casablanca, January 1943. Roosevelt and Churchill meet to plan the rest of the war. Stalin is invited, but he is busy in Stalingrad. “Sun! Sea! Oranges!” “And a war, Winston.”",
+  "There was one problem. France had two generals, and each one thought that he was in charge of it. “I am France.” “No. I am France.” Name tag: Henri Giraud (French general). Name tag: Charles de Gaulle (Also a French general).",
+  "De Gaulle would not even come. Churchill had to threaten to stop paying for his army. He arrived a week late, in a terrible mood. “How was your flight?” “Allied.”",
+  "Roosevelt wanted a photograph of the two men being friends. They were not friends. “Just shake hands. For the cameras.” “With HIM?”",
+  "They did it so fast that half the photographers missed it. So they were asked to do it again. “Once more! With a smile!” “That WAS the smile.”",
+  "Then Roosevelt told the reporters that the enemy must give in completely. No deals. Churchill said later that he had not known it was coming. “Unconditional surrender!” “Oh. We're saying that NOW?”",
+  "They also agreed to invade Sicily next. That meant no landing in France in 1943. The Soviets, who were losing thousands of people every day, were furious. “Who tells Stalin?” “You have such a lovely voice.”"
+ ],
+ "sources": "World History Encyclopedia, FDR Library, International Churchill Society",
+ "links": [
+  {
+   "label": "Casablanca Conference, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Casablanca_Conference/"
+  },
+  {
+   "label": "The Casablanca Conference, FDR Library",
+   "url": "https://fdr.blogs.archives.gov/2017/01/10/the-casablanca-conference-unconditional-surrender/"
+  },
+  {
+   "label": "The Casablanca Conference, International Churchill Society",
+   "url": "https://winstonchurchill.org/publications/finest-hour/finest-hour-200/the-casablanca-conference/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The two French generals shake hands. What goes wrong?",
+  "options": [
+   "They fall over",
+   "It is too quick, so they do it again",
+   "A camel walks past"
+  ],
+  "answer": 1,
+  "explain": "The photographers were not ready."
+ },
+ "recap": [
+  "Unconditional surrender meant that Germany, Italy and Japan could not make a deal to keep their leaders.",
+  "Historians still argue about whether that made the war longer.",
+  "De Gaulle soon pushed Giraud aside and led France after it was freed."
+ ],
+ "note": "The handshake, the late arrival and the surprise announcement are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who missed the meeting?",
+   "options": [
+    "Churchill",
+    "Stalin",
+    "Roosevelt"
+   ],
+   "answer": 1,
+   "explain": "He was in the middle of a huge battle."
+  },
+  {
+   "q": "What was the problem with the French generals?",
+   "options": [
+    "Each wanted to be in charge",
+    "They were twins",
+    "They were asleep"
+   ],
+   "answer": 0,
+   "explain": "They could not stand each other."
+  },
+  {
+   "q": "What did Roosevelt make them do?",
+   "options": [
+    "Dance",
+    "Arm wrestle",
+    "Shake hands for photos"
+   ],
+   "answer": 2,
+   "explain": "Twice."
+  },
+  {
+   "q": "What does unconditional surrender mean?",
+   "options": [
+    "Giving in with no deal",
+    "Taking a holiday",
+    "Swapping hats"
+   ],
+   "answer": 0,
+   "explain": "No promises are made in return."
+  },
+  {
+   "q": "Where did they agree to invade next?",
+   "options": [
+    "Norway",
+    "Sicily",
+    "Japan"
+   ],
+   "answer": 1,
+   "explain": "In July 1943."
+  }
+ ]
+}

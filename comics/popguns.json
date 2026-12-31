@@ -1,0 +1,106 @@
+{
+ "title": "Pop Guns",
+ "background": "#f2ddc0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: POP GUNS. Tunisia, early 1943. The Americans are new to this war. General Lloyd Fredendall is in charge. He is 70 miles from the fighting. “Where's the front?” “Over there. Somewhere.”",
+  "He had 200 engineers dig him a shelter inside a canyon. It took them weeks. His men called it \"Lloyd's Very Last Resort\". “We're short of trenches, sir.” “Mine is coming along nicely.” Name tag: Lloyd Fredendall (US general).",
+  "He loved secret code. The trouble was that he made it up himself. This was a real order, over the phone. “\"Move your command, i.e., the walking boys, pop guns, Baker's outfit...\"” “The WHAT boys?”",
+  "Nobody could understand it. That included the enemy, but it also included everyone else. “What the hell is a pop gun?” “I'm one of the walking boys!”",
+  "In February Rommel's tanks smashed through at Kasserine Pass. The Americans were pushed back 50 miles. About 6,500 were killed, wounded or captured. “Fall back!” “Where is our support?”",
+  "General Eisenhower replaced him with George Patton. When he arrived, Patton wanted to know why everybody was still having breakfast. “HELMETS ON! You too, cook!” “I'm making EGGS!”",
+  "The army learned fast. It changed its leaders, its training and the way it fought. Fredendall was sent home, and promoted. “They PROMOTED him?” “He's further from the front now.”"
+ ],
+ "sources": "HistoryNet, History.com, Warfare History Network",
+ "links": [
+  {
+   "label": "What the US Army Learned at Kasserine Pass, HistoryNet",
+   "url": "https://historynet.com/learned-kasserine-pass/"
+  },
+  {
+   "label": "The Battle of Kasserine Pass, History.com",
+   "url": "https://www.history.com/articles/eisenhower-wwii-battle-kasserine-pass"
+  },
+  {
+   "label": "The Failure of General Lloyd Fredendall, Warfare History Network",
+   "url": "https://warfarehistorynetwork.com/article/the-battle-of-kasserine-pass-and-the-failure-of-general-lloyd-fredendall/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "What were the \"walking boys\"?",
+  "options": [
+   "A band",
+   "Foot soldiers",
+   "Ducks"
+  ],
+  "answer": 1,
+  "explain": "He could have just said infantry."
+ },
+ "recap": [
+  "Kasserine was the first big battle between American and German troops.",
+  "The Germans could not keep going and pulled back within a week.",
+  "Fredendall never visited the front line during the battle."
+ ],
+ "note": "The hideout and the order in quote marks are real. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where was the general's headquarters?",
+   "options": [
+    "On the front line",
+    "About 70 miles behind it",
+    "On a boat"
+   ],
+   "answer": 1,
+   "explain": "Dug into a canyon."
+  },
+  {
+   "q": "What did his men call it?",
+   "options": [
+    "Lloyd's Very Last Resort",
+    "Home sweet home",
+    "The Ritz"
+   ],
+   "answer": 0,
+   "explain": "They were not impressed."
+  },
+  {
+   "q": "What was wrong with his orders?",
+   "options": [
+    "They were in French",
+    "They were too short",
+    "Nobody could understand them"
+   ],
+   "answer": 2,
+   "explain": "He used his own made-up code."
+  },
+  {
+   "q": "Who took over from him?",
+   "options": [
+    "George Patton",
+    "Rommel",
+    "The cook"
+   ],
+   "answer": 0,
+   "explain": "He was very strict about helmets."
+  },
+  {
+   "q": "What did the US Army do afterwards?",
+   "options": [
+    "Gave up",
+    "Learned from its mistakes",
+    "Moved to Norway"
+   ],
+   "answer": 1,
+   "explain": "Quickly."
+  }
+ ]
+}

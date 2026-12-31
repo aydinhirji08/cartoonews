@@ -1,0 +1,106 @@
+{
+ "title": "The Hill",
+ "background": "#efe0c8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE HILL. Tunisia, March 1943. The enemy is dug in along the Mareth Line, a wall of forts by the sea. Head-on attacks have failed. “We go round it.” “Through the desert?”",
+  "French experts had said that no army could cross the hills inland. A patrol had found a gap. So the New Zealanders drove around, about 200 miles. “The map says it is impossible.” “The map has never met us.”",
+  "The 28th Māori Battalion was given a steep, stony hill to take. Many of these men were cousins and neighbours. They named it Hikurangi, after a sacred mountain at home. “It is not much like ours.” “It is tonight.” Name tag: Moana-nui-a-Kiwa Ngārimu (Second lieutenant, 23).",
+  "Ngārimu led his men to the top. All night the Germans tried to take the hill back. He was wounded twice and would not leave. By morning only he and two unhurt men were left. He was killed as the sun came up.",
+  "Later that day the Germans on the hill gave up. More than 200 were taken prisoner. Twenty-two men of the battalion were dead. “You held it all night.” “He held it.”",
+  "He was the first Māori soldier in New Zealand's army to win the Victoria Cross. In October 1943 thousands of people came to see it given to his parents, near the real Hikurangi. “This is for all of them.” “For all of them.”",
+  "About 3,600 men served in the Māori Battalion, and around 650 died. They had volunteered. Many came home to a country that still treated them unfairly. “Why is there a hill in Africa with our name?” “Sit down. I will tell you.”"
+ ],
+ "sources": "NZ History, 28th Māori Battalion website, Wikipedia",
+ "links": [
+  {
+   "label": "Tunisia, NZ History",
+   "url": "https://nzhistory.govt.nz/war/the-north-african-campaign/tunisia"
+  },
+  {
+   "label": "Desert Fighters, 28th Māori Battalion",
+   "url": "https://28maoribattalion.org.nz/index.php/story-of-the-28th/desert-fighters"
+  },
+  {
+   "label": "Battle of the Mareth Line, Wikipedia",
+   "url": "https://wikipedia.com/wiki/Battle_of_Mareth"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The wall of forts is too strong. What do they do?",
+  "options": [
+   "Go round it",
+   "Dig under it",
+   "Give up"
+  ],
+  "answer": 0,
+  "explain": "Through hills that experts called impassable."
+ },
+ "recap": [
+  "Going round a strong position instead of straight at it is called a flanking move.",
+  "The Mareth Line was built by France to keep Italy out. By 1943 the Italians and Germans were hiding behind it.",
+  "Every year the Ngarimu scholarships are still given to young Māori in his memory."
+ ],
+ "note": "The events are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the Mareth Line?",
+   "options": [
+    "A railway",
+    "A chain of forts",
+    "A river"
+   ],
+   "answer": 1,
+   "explain": "France built it before the war."
+  },
+  {
+   "q": "How did the New Zealanders get past it?",
+   "options": [
+    "They drove round through the desert",
+    "They flew",
+    "They dug"
+   ],
+   "answer": 0,
+   "explain": "About 200 miles."
+  },
+  {
+   "q": "What did the soldiers name the hill?",
+   "options": [
+    "Big Ben",
+    "Kiwi",
+    "Hikurangi"
+   ],
+   "answer": 2,
+   "explain": "After a sacred mountain at home."
+  },
+  {
+   "q": "Who was given the Victoria Cross?",
+   "options": [
+    "Moana-nui-a-Kiwa Ngārimu",
+    "Rommel",
+    "Montgomery"
+   ],
+   "answer": 0,
+   "explain": "It was given to his parents."
+  },
+  {
+   "q": "Who joined the Māori Battalion?",
+   "options": [
+    "Prisoners",
+    "Volunteers",
+    "Robots"
+   ],
+   "answer": 1,
+   "explain": "About 3,600 of them."
+  }
+ ]
+}

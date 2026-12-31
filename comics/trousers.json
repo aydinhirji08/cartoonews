@@ -1,0 +1,106 @@
+{
+ "title": "Trousers",
+ "background": "#d3def2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: TROUSERS. October 1942. The Allies are about to invade North Africa. General Mark Clark goes ahead, by submarine, for a secret chat. “Your boat, sir.” “That is a KAYAK.”",
+  "In a beach house in Algeria he met French officers. If they helped, their soldiers might not shoot at the Americans. “When do you invade?” “Er. Soon-ish.” Name tag: Mark Clark (US general).",
+  "Then the phone rang. The police were on their way. Someone had seen footprints on the beach. “HIDE!” “I'm two metres tall!”",
+  "They hid in the wine cellar. Clark had a gun in one hand and 15,000 francs in the other. He had not decided which one to use. “Shoot them, or bribe them?” “Depends how they knock.”",
+  "A British commando started to cough. Clark passed him his chewing gum. It had already been used. “This has no FLAVOUR.” “I had it for two hours.”",
+  "The police left. Now they had to get back out through big waves. The kayak flipped. The general had taken his trousers off to keep them dry. “Save the paddles!” “To hell with the paddles! MY TROUSERS!”",
+  "On 8 November 1942 about 100,000 Allied troops landed. Some French soldiers still fought back, but within days they changed sides. “It nearly worked, sir.” “Any news of my trousers?”"
+ ],
+ "sources": "Warfare History Network, US Naval Institute, Wikipedia",
+ "links": [
+  {
+   "label": "General Mark Clark's Daring Operation Flagpole, Warfare History Network",
+   "url": "https://warfarehistorynetwork.com/article/top-secret-gen-mark-clarks-daring-operation-flagpole/"
+  },
+  {
+   "label": "The Story of HMS Seraph, US Naval Institute",
+   "url": "https://www.usni.org/magazines/proceedings/2026/november/story-hms-uss-seraph"
+  },
+  {
+   "label": "Operation Flagpole, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Flagpole_(World_War_II)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The police are coming. Where does the general hide?",
+  "options": [
+   "Up a tree",
+   "In the wine cellar",
+   "Under a rug"
+  ],
+  "answer": 1,
+  "explain": "With a gun and a lot of cash."
+ },
+ "recap": [
+  "Operation Torch was the first big American landing of the war against Germany and Italy.",
+  "France had surrendered in 1940, so French troops in Africa were not sure whose side they were on.",
+  "The same submarine, HMS Seraph, later dropped the fake dead officer in Operation Mincemeat."
+ ],
+ "note": "The cellar, the cash, the gum and the lost trousers are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How did the general reach the beach?",
+   "options": [
+    "By kayak",
+    "By parachute",
+    "By bus"
+   ],
+   "answer": 0,
+   "explain": "From a submarine."
+  },
+  {
+   "q": "Why did he go?",
+   "options": [
+    "For a swim",
+    "To ask French officers for help",
+    "To buy wine"
+   ],
+   "answer": 1,
+   "explain": "So fewer soldiers would be killed."
+  },
+  {
+   "q": "What did he hold in the cellar?",
+   "options": [
+    "A sandwich and a map",
+    "Two cats",
+    "A gun and a pile of cash"
+   ],
+   "answer": 2,
+   "explain": "To shoot them or bribe them."
+  },
+  {
+   "q": "What did he lose in the waves?",
+   "options": [
+    "His trousers",
+    "His hat",
+    "His passport"
+   ],
+   "answer": 0,
+   "explain": "And some gold."
+  },
+  {
+   "q": "What was Operation Torch?",
+   "options": [
+    "A power cut",
+    "The Allied landings in North Africa",
+    "A parade"
+   ],
+   "answer": 1,
+   "explain": "8 November 1942."
+  }
+ ]
+}
