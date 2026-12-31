@@ -1,11 +1,15 @@
-// Friends, comparing and challenges. Two people are friends only while each is on the other's list,
+// Usernames, friends, comparing and challenges. Two people are friends only while each is on the other's list,
 // so either one can end it. Time spent and emails are never included.
 import { createHash, randomInt } from 'node:crypto';
-import { signedIn, json, body, change, store, cleanName, tidy } from '../lib.mjs';
+import { signedIn, json, body, change, store, cleanName, tidy, okName, NAME_RULE } from '../lib.mjs';
 
 const ABC = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789', MAX = 100;
+// Everyone starts out friends with the host. This is a fingerprint of the host's email, so the address is not in a public repo.
+const HOST = 'ef03eac519815bde7ae78efaa53fb024233c32d1afe94d38b1e6185bdb25ea2c';
+const isHost = u => !!u.email && createHash('sha256').update('cartoonews-host:' + u.email.toLowerCase()).digest('hex') === HOST;
 const pub = id => createHash('sha256').update('friend:' + id).digest('hex').slice(0, 16);
-const blank = () => ({ name: '', code: '', friends: [], inbox: [] });
+const blank = () => ({ username: '', code: '', friends: [], inbox: [], requests: [], sent: [], no: [], met: false, hidden: false });
+const without = (a, x) => a.filter(i => i !== x), plus = (a, x) => a.includes(x) ? a : [...a, x];
 const db = () => store('friends'), load = id => db().get('u/' + id, { type: 'json' });
 const edit = (id, fn) => change('friends', 'u/' + id, old => fn({ ...blank(), ...old }));
 const tidyCode = c => String(c ?? '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8);
@@ -16,33 +20,66 @@ async function newCode(id) {
     if ((await db().setJSON('c/' + code, id, { onlyIfNew: true })).modified) return code;
   }
 }
+// A username belongs to one person. Capital letters do not make it a different one.
+const claim = async (name, id) => (await db().setJSON('n/' + name.toLowerCase(), id, { onlyIfNew: true })).modified || await db().get('n/' + name.toLowerCase(), { type: 'json' }) === id;
+// The name picked at sign-up, or that name with a number if someone got there first.
+async function firstName(user) {
+  let base = cleanName(user.name).normalize('NFD').replace(/[^A-Za-z0-9_]/g, '').slice(0, 20);
+  if (!okName(base)) base = 'reader';
+  if (base !== 'reader' && await claim(base, user.id)) return base;
+  for (;;) { const n = base.slice(0, 16) + randomInt(100, 10000); if (await claim(n, user.id)) return n; }
+}
 // My own record, made the first time I ask for it.
 async function mine(user) {
-  const name = cleanName(user.name), me = await load(user.id);
-  if (me?.code && me.name === name) return me;
-  const code = me?.code || await newCode(user.id);
-  return edit(user.id, d => ({ ...d, name, code: d.code || code }));
+  const me = await load(user.id);
+  if (me?.code && me.username) return { ...blank(), ...me };
+  const code = me?.code || await newCode(user.id), username = me?.username || await firstName(user);
+  const d = await edit(user.id, d => ({ ...d, username: d.username || username, code: d.code || code }));
+  if (d.username !== username) await db().delete('n/' + username.toLowerCase());
+  return d;
 }
 async function owner(code) {
   const id = code.length === 8 ? await db().get('c/' + code, { type: 'json' }) : null, d = id && await load(id);
-  return d?.code === code ? { id, name: d.name } : null;
+  return d?.code === code ? { id, name: d.username || d.name } : null;
+}
+// Friends of friends, most shared friends first. The host knows everyone, so the host never counts as a shared friend.
+async function suggest(user, me, list) {
+  const skip = new Set([user.id, ...me.friends, ...me.sent, ...me.requests, ...me.no]), via = new Map();
+  for (const f of list) if (!f.doc.host) for (const id of f.doc.friends) if (!skip.has(id)) via.set(id, [...via.get(id) || [], f]);
+  const top = [...via].sort((a, b) => b[1].length - a[1].length).slice(0, 12);
+  const out = await Promise.all(top.map(async ([id, fs]) => {
+    const d = await load(id), shared = fs.filter(f => d?.friends.includes(f.real));
+    return d && !d.host && !d.hidden && !d.no?.includes(user.id) && shared.length ? { username: d.username || '', shared: shared.map(f => f.name).slice(0, 3), more: Math.max(0, shared.length - 3), n: shared.length } : null;
+  }));
+  return out.filter(s => s?.username).sort((a, b) => b.n - a.n).slice(0, 6);
 }
 async function view(user, me) {
   const all = await Promise.all(me.friends.map(async id => {
     const [d, p] = await Promise.all([load(id), store('progress').get(id, { type: 'json' })]);
     if (!d?.friends?.includes(user.id)) return null;
     const { pts, streak, last, done, ch } = tidy(p);
-    return { real: id, id: pub(id), name: d.name, pts, streak, last, done, ch };
+    return { real: id, doc: d, id: pub(id), name: d.username || d.name, pts, streak, last, done, ch };
   }));
   const list = all.filter(Boolean), dares = me.inbox.flatMap(c => { const f = list.find(x => x.real === c.from); return f ? [{ from: f.id, name: f.name, k: c.k, score: f.done[c.k] ?? null }] : []; });
-  return { code: me.code, friends: list.map(({ real, ...f }) => f), dares };
+  const names = async ids => (await Promise.all(ids.map(async id => { const d = await load(id); return d ? { id: pub(id), name: d.username || d.name } : null; }))).filter(Boolean);
+  return { username: me.username, requests: await names(me.requests), waiting: (await names(me.sent.filter(i => !me.friends.includes(i)))).map(x => x.name), code: me.code, friends: list.map(({ real, doc, ...f }) => f), suggest: await suggest(user, me, list), hidden: me.hidden, dares };
 }
 
 export default signedIn(async (req, user) => {
   let me = await mine(user);
-  if (req.method === 'GET') return json(await view(user, me));
+  const byPub = (p, list = me.friends) => list.find(id => pub(id) === p);
+  // Once per person, so removing the host later sticks. The host cannot turn up in this step before having an account.
+  let met = null;
+  if (isHost(user)) { if (!me.host) { me = await edit(user.id, d => ({ ...d, host: true, met: true })); await db().setJSON('host', user.id); } }
+  else if (!me.met) {
+    const id = await db().get('host', { type: 'json' }), h = id && await load(id);
+    if (h) { const join = x => d => ({ ...d, met: true, friends: plus(d.friends, x), requests: without(d.requests, x), sent: without(d.sent, x) }); await edit(id, d => ({ ...join(user.id)(d) })); me = await edit(user.id, join(id)); met = h.username; }
+  }
+  const befriend = async id => { const join = x => d => ({ ...d, friends: plus(d.friends, x), requests: without(d.requests, x), sent: without(d.sent, x), no: without(d.no, x) }); await edit(id, join(user.id)); me = await edit(user.id, join(id)); };
+  const full = d => d.friends.length >= MAX && !d.host;
+  if (req.method === 'GET') return json({ ...await view(user, me), met });
   if (req.method !== 'POST') return json({ error: 'Not allowed' }, 405);
-  const b = await body(req, 4000), byPub = p => me.friends.find(id => pub(id) === p);
+  const b = await body(req, 4000);
   switch (b?.action) {
     case 'peek': case 'add': {
       const o = await owner(tidyCode(b.code));
@@ -50,14 +87,42 @@ export default signedIn(async (req, user) => {
       if (o.id === user.id) return json({ problem: 'That is your own code. Send it to someone else.' });
       if (b.action === 'peek') return json({ name: o.name });
       const theirs = await load(o.id);
-      if (me.friends.length >= MAX || theirs.friends.length >= MAX && !theirs.friends.includes(user.id)) return json({ problem: `You can have up to ${MAX} friends each.` });
-      const plus = id => d => ({ ...d, friends: d.friends.includes(id) ? d.friends : [...d.friends, id] });
-      await edit(o.id, plus(user.id)); me = await edit(user.id, plus(o.id));
+      if (full(me) || full(theirs)) return json({ problem: `You can have up to ${MAX} friends each.` });
+      await befriend(o.id);
+      break;
+    }
+    // Typing a username only asks. They decide, unless they already asked you.
+    case 'ask': {
+      const name = String(b.username ?? '').trim().replace(/^@/, ''), id = okName(name) ? await db().get('n/' + name.toLowerCase(), { type: 'json' }) : null, t = id && await load(id);
+      if (!t) return json({ problem: `Nobody is called ${cleanName(name)}. Check the spelling.` });
+      if (id === user.id) return json({ problem: 'That is you.' });
+      if (me.friends.includes(id) && t.friends.includes(user.id)) return json({ problem: `You and ${t.username} are already friends.` });
+      if (full(me) || full(t)) return json({ problem: `You can have up to ${MAX} friends each.` });
+      if (me.requests.includes(id)) { await befriend(id); return json({ ...await view(user, me), added: t.username }); }
+      if (me.sent.length >= 50 && !me.sent.includes(id)) return json({ problem: 'You have a lot of requests waiting. Give people time to answer.' });
+      await edit(id, d => d.no.includes(user.id) ? d : { ...d, requests: plus(d.requests, user.id).slice(-MAX) });
+      me = await edit(user.id, d => ({ ...d, sent: plus(d.sent, id), no: without(d.no, id) }));
+      return json({ ...await view(user, me), asked: t.username });
+    }
+    case 'accept': {
+      const id = byPub(b.id, me.requests), t = id && await load(id);
+      if (t) { if (full(me) || full(t)) return json({ problem: `You can have up to ${MAX} friends each.` }); await befriend(id); }
+      break;
+    }
+    // They are not told, and asking again does nothing.
+    case 'decline': { const id = byPub(b.id, me.requests); if (id) me = await edit(user.id, d => ({ ...d, requests: without(d.requests, id), no: plus(d.no, id).slice(-500) })); break; }
+    case 'hide': me = await edit(user.id, d => ({ ...d, hidden: !!b.on })); break;
+    case 'username': {
+      const name = String(b.username ?? '').trim();
+      if (!okName(name)) return json({ problem: NAME_RULE });
+      if (!await claim(name, user.id)) return json({ problem: `${name} is taken. Try another.` });
+      const old = me.username; me = await edit(user.id, d => ({ ...d, username: name }));
+      if (old.toLowerCase() !== name.toLowerCase()) await db().delete('n/' + old.toLowerCase());
       break;
     }
     case 'remove': {
       const id = byPub(b.id);
-      if (id) { const minus = x => d => ({ ...d, friends: d.friends.filter(f => f !== x), inbox: d.inbox.filter(c => c.from !== x) }); me = await edit(user.id, minus(id)); if (await load(id)) await edit(id, minus(user.id)); }
+      if (id) { const minus = x => d => ({ ...d, friends: without(d.friends, x), sent: without(d.sent, x), requests: without(d.requests, x), inbox: d.inbox.filter(c => c.from !== x) }); me = await edit(user.id, minus(id)); if (await load(id)) await edit(id, minus(user.id)); }
       break;
     }
     case 'code': {
@@ -81,4 +146,4 @@ export default signedIn(async (req, user) => {
 export const config = { path: '/api/friends' };
 
 // Used when someone deletes their account.
-export async function forget(id) { const d = await load(id); if (d?.code) await db().delete('c/' + d.code); await db().delete('u/' + id); }
+export async function forget(id) { const d = await load(id); if (d?.code) await db().delete('c/' + d.code); if (d?.username) await db().delete('n/' + d.username.toLowerCase()); await db().delete('u/' + id); }

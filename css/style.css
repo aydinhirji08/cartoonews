@@ -103,3 +103,8 @@ button.row{width:100%;text-align:left;font:inherit}button.row:hover{background:#
 .dr{background:var(--y);border:3px solid var(--k);border-radius:10px;padding:7px 10px;margin-top:8px}
 nav [data-n]:not([data-n=""]){position:relative}nav [data-n]:not([data-n=""])::after{content:attr(data-n);position:absolute;top:2px;left:calc(50% + 7px);min-width:18px;height:18px;border-radius:9px;background:var(--r);color:#fff;font-size:12px;line-height:18px;padding:0 4px;text-align:center}
 @media(min-width:900px){nav [data-n]:not([data-n=""])::after{top:2px;left:24px}}
+
+.ask{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;background:var(--y);border:3px solid var(--k);border-radius:12px;padding:8px 10px;margin-bottom:10px;line-height:1.25}.ask .btn,#board .ask .btn{font-size:17px;padding:6px 10px;margin:0;box-shadow:none;width:auto}.ask b{overflow-wrap:anywhere}
+.au>.fa{margin-top:4px!important}.au .ok{background:#8fd18a;border:3px solid var(--k);border-radius:10px;padding:7px 10px;margin-top:10px;font-size:15px}.au .ok:empty{display:none}.wt{font-size:14px;text-align:center}.cd b{letter-spacing:.03em}
+
+.kn{grid-template-columns:1fr auto;background:#fff}.kn small{display:block;font-size:13px}#board .sub{margin-top:20px}

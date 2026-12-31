@@ -63,4 +63,4 @@ Add `--split` if each page holds several panels. Then:
 
 ## Friends
 
-`netlify/functions/friends.mjs` keeps each person's friends, code and challenges. Opening `/#add-CODE` asks before adding. Friends see points, streaks, comics, quiz scores and medals, never emails or time spent. Until someone has a friend, the battle on the home page is against a pretend ship.
+`netlify/functions/friends.mjs` keeps each person's username, friends, requests and challenges. Usernames are unique. Typing one sends a request that the other person accepts. Opening an invite link, `/#add-CODE`, asks once and then adds both people. Everyone becomes friends with the host once, the first time they log in (`HOST` in that file is a fingerprint of the host's email). "People you may know" is friends of friends, not counting the host. Friends see points, streaks, comics, quiz scores and medals, never emails or time spent. Until someone has a friend, the battle on the home page is against a pretend ship.
