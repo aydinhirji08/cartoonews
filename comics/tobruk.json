@@ -1,0 +1,110 @@
+{
+ "title": "Rats",
+ "background": "#ecd2a0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: RATS. Tobruk, Libya. April 1941. Rommel has the port surrounded. Inside: about 14,000 Australians, plus British and Indian troops. “We're trapped.” “No, mate. They're locked OUT.”",
+  "Their general was Leslie Morshead. His men called him Ming the Merciless, after the comic-strip villain. “There is to be no surrender and no retreat.” “And lunch?” Name tag: Leslie Morshead (Really said that).",
+  "Easter. German tanks broke through. The infantry stayed in their holes, held on, and left the tanks to the big guns. “Shouldn't we stop that?” “That's Dave's job.”",
+  "Cooks and clerks learned to fire captured Italian guns on top of their day jobs. They called it the bush artillery. “Where does it land?” “Over there. Roughly.”",
+  "Nazi radio's Lord Haw-Haw called them rats in holes. They loved it so much they made their own medals out of scrap metal. “...living like RATS...” “Best thing the bastard ever said.”",
+  "Everything came by sea, mostly at night. Between April and December 34 ships were lost bringing it in. “Food, bullets, mail.” “Beer?”",
+  "Title: 242 days. By December 1941 most of the Australians had been replaced by British, Polish and Czech troops. One battalion stayed to the end. “Told you. Locked OUT.” More than 830 of the 9th Division and its supporting troops were killed there."
+ ],
+ "sources": "Australian War Memorial, Anzac Portal, Imperial War Museums",
+ "links": [
+  {
+   "label": "The great siege, Australian War Memorial",
+   "url": "https://www.awm.gov.au/wartime/54/james-great-siege"
+  },
+  {
+   "label": "Siege of Tobruk, Anzac Portal",
+   "url": "https://anzacportal.dva.gov.au/wars-and-missions/ww2/where/mmea/tobruk-1941"
+  },
+  {
+   "label": "A home-made rat medal, Australian War Memorial",
+   "url": "https://www.awm.gov.au/collection/C1262014"
+  },
+  {
+   "label": "Siege of Tobruk, Imperial War Museums",
+   "url": "https://www.iwm.org.uk/history/second-world-war/north-africa-campaign/siege-of-tobruk"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Nazi radio called them \"rats\". What did they do?",
+  "options": [
+   "Wrote a complaint",
+   "Made themselves rat medals",
+   "Gave up"
+  ],
+  "answer": 1,
+  "explain": "Then they wore them."
+ },
+ "recap": [
+  "Tobruk had a port. Without it, Rommel had to haul supplies much farther by road.",
+  "The defenders held for 242 days because the navy kept bringing food and ammunition.",
+  "An insult only works if you let it. \"Rats of Tobruk\" became a badge of honour."
+ ],
+ "note": "Morshead's order is a real quote. The rats and the rest of the dialogue are invented.",
+ "quiz": [
+  {
+   "q": "Who made up most of the garrison at first?",
+   "options": [
+    "Americans",
+    "Australians",
+    "Italians"
+   ],
+   "answer": 1,
+   "explain": "About 14,000 of them, with British and Indian troops."
+  },
+  {
+   "q": "What was Morshead's order?",
+   "options": [
+    "No surrender and no retreat",
+    "Hide and wait",
+    "Dig a tunnel home"
+   ],
+   "answer": 0,
+   "explain": "He meant it."
+  },
+  {
+   "q": "What was the bush artillery?",
+   "options": [
+    "Guns hidden in trees",
+    "A band",
+    "Captured guns fired by cooks and clerks"
+   ],
+   "answer": 2,
+   "explain": "They did it on top of their normal jobs."
+  },
+  {
+   "q": "How did supplies reach Tobruk?",
+   "options": [
+    "By sea",
+    "By parachute",
+    "By camel"
+   ],
+   "answer": 0,
+   "explain": "34 ships were lost doing it."
+  },
+  {
+   "q": "How long did the siege last?",
+   "options": [
+    "24 days",
+    "242 days",
+    "2 years"
+   ],
+   "answer": 1,
+   "explain": "Nearly eight months."
+  }
+ ]
+}

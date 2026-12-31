@@ -1,0 +1,110 @@
+{
+ "title": "Why a Desert?",
+ "background": "#f3dcae",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WHY A DESERT?. “What's out here?” “Sand.”",
+  "Look next door. Egypt's Suez Canal was Britain's shortcut to its empire, and the Middle East had the oil. “So this is about a ditch?” “A very fucking important ditch.”",
+  "June 1940. Italy's dictator, Benito Mussolini, joined the war on Hitler's side. He wanted Egypt. “Attack!” “Sir, we're not ready.” Name tag: Benito Mussolini (Not listening). Name tag: Marshal Graziani (Runs the army in Libya).",
+  "13 September 1940. They marched about 60 miles into Egypt in three days. Then they stopped. “Is this Suez?” “Does it LOOK like Suez?”",
+  "They built camps and waited. Italy had about 250,000 men in Libya. Britain had about 36,000 in the desert. “That's seven each.” “I vote you go first.”",
+  "December 1940. General Richard O'Connor slipped his force between the camps and attacked from BEHIND. “Not before COFFEE!”",
+  "By February 1941 they had taken more than 130,000 prisoners. British and Commonwealth losses were under 2,000. So Hitler sent help: a general called Rommel. “So we won?” “Oh, shit.”"
+ ],
+ "sources": "Imperial War Museums, National Army Museum, World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Desert war, Imperial War Museums",
+   "url": "https://www.iwm.org.uk/history/second-world-war/north-africa-campaign/how-the-british-secured-a-victory-in-the-desert"
+  },
+  {
+   "label": "North Africa 1940-43, National Army Museum",
+   "url": "https://www.nam.ac.uk/explore/struggle-north-africa-1940-43"
+  },
+  {
+   "label": "Operation Compass, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Operation_Compass/"
+  },
+  {
+   "label": "Invasion of Egypt, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Italian_invasion_of_Egypt"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "How far did Italy's army get?",
+  "options": [
+   "All the way to Suez",
+   "About 60 miles, then it stopped",
+   "It never left Libya"
+  ],
+  "answer": 1,
+  "explain": "Sixty miles, then tents."
+ },
+ "recap": [
+  "Nobody wanted the sand. They wanted the Suez Canal and the oil beyond it.",
+  "Italy had far more men, but its army was badly equipped and spread across separate camps.",
+  "Italy's defeat is what brought Rommel and the Germans to Africa."
+ ],
+ "note": "The soldiers and all dialogue are invented. Mussolini, Graziani and O'Connor were real.",
+ "quiz": [
+  {
+   "q": "Why did both sides care about Egypt?",
+   "options": [
+    "The pyramids",
+    "The Suez Canal",
+    "Its beaches"
+   ],
+   "answer": 1,
+   "explain": "It linked Britain to its empire, and the oilfields were beyond it."
+  },
+  {
+   "q": "Which country ran Libya in 1940?",
+   "options": [
+    "Italy",
+    "Germany",
+    "France"
+   ],
+   "answer": 0,
+   "explain": "That put an Italian army right next door to Egypt."
+  },
+  {
+   "q": "Where did the Italian advance stop?",
+   "options": [
+    "Cairo",
+    "Around Sidi Barrani",
+    "Alexandria"
+   ],
+   "answer": 1,
+   "explain": "About 60 miles into Egypt."
+  },
+  {
+   "q": "How did O'Connor attack the camps?",
+   "options": [
+    "Head on, at noon",
+    "From the sea",
+    "From behind"
+   ],
+   "answer": 2,
+   "explain": "His force slipped between them first."
+  },
+  {
+   "q": "What did Hitler do after Italy lost?",
+   "options": [
+    "Sent Rommel",
+    "Made peace",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "The Afrika Korps started arriving in February 1941."
+  }
+ ]
+}

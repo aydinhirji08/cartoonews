@@ -1,0 +1,110 @@
+{
+ "title": "Desert Taxis",
+ "background": "#fbe6a8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: DESERT TAXIS. Egypt, 1940. Major Ralph Bagnold studies sand for fun. He is about to get an army for it. “Isn't it beautiful?” “It's in my fucking sandwich.”",
+  "June 1940. He pitched General Wavell a team to spy deep in the enemy desert. Wavell asked: what if nothing is happening out there? “Some piracy, sir?” “...Six weeks. Go.” Name tag: Ralph Bagnold (Really did suggest piracy).",
+  "He filled it with New Zealanders, many of them farmers. They could fix a truck with whatever was lying around. “It's just a bloody big paddock.” “Where are the sheep?”",
+  "A magnetic compass goes wrong next to a metal truck. Bagnold's compass used the sun's shadow, so they could steer without stopping. “And at night?” At night they stopped and fixed their position by the stars.",
+  "January 1941. With Free French raiders from Chad, they hit the Italian airfield at Murzuk, wrecked three planes and vanished. “Where did they COME from?”",
+  "They gave lifts, too. A new raiding unit called the SAS nicknamed them the Long Range Taxi Service. “Airfield, please. The one with the planes.” “Meter's running.”",
+  "Their best trick was boring. They lay beside the main road and counted every enemy truck. In late 1942 the count jumped from 100 a day to 3,500. The enemy was retreating. “...3,498, 3,499, 3,5... ACHOO!” “Start again.”"
+ ],
+ "sources": "National Army Museum, HistoryNet, NZ Herald, Wikipedia",
+ "links": [
+  {
+   "label": "Bagnold's sun compass, National Army Museum",
+   "url": "https://nam.ac.uk/explore/sun-compass"
+  },
+  {
+   "label": "Pirates of the sand seas, HistoryNet",
+   "url": "https://historynet.com/pirates-sand-seas/"
+  },
+  {
+   "label": "Long Range Desert Group, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Long_Range_Desert_Group"
+  },
+  {
+   "label": "The New Zealanders, NZ Herald",
+   "url": "https://nzherald.co.nz/nz/the-little-known-story-of-a-crack-kiwi-world-war-ii-unit-the-long-range-desert-group/CW4354UEZM26BOQT7FPO5DFIFY"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "A normal compass goes wrong beside a metal truck. What did Bagnold use?",
+  "options": [
+   "A camel",
+   "The sun's shadow",
+   "A guess"
+  ],
+  "answer": 1,
+  "explain": "He worked it out years earlier, exploring the desert by car."
+ },
+ "recap": [
+  "The Long Range Desert Group spied and raided hundreds of miles behind enemy lines.",
+  "Knowing the desert was a weapon. Bagnold's hobby made the whole thing possible.",
+  "Counting trucks told the generals what the enemy was doing. Quiet work can matter more than explosions."
+ ],
+ "note": "Bagnold and Wavell were real, and so was the piracy pitch. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Ralph Bagnold study?",
+   "options": [
+    "Sand and deserts",
+    "Camels",
+    "Submarines"
+   ],
+   "answer": 0,
+   "explain": "He explored the desert by car before the war."
+  },
+  {
+   "q": "Who did he recruit first?",
+   "options": [
+    "Taxi drivers",
+    "New Zealanders",
+    "Sailors"
+   ],
+   "answer": 1,
+   "explain": "Many were farmers who could fix a truck."
+  },
+  {
+   "q": "Why not use a magnetic compass?",
+   "options": [
+    "Too expensive",
+    "They melted",
+    "Metal trucks throw it off"
+   ],
+   "answer": 2,
+   "explain": "So he used the sun's shadow."
+  },
+  {
+   "q": "Which unit called them a taxi service?",
+   "options": [
+    "The SAS",
+    "The Rats of Tobruk",
+    "The navy"
+   ],
+   "answer": 0,
+   "explain": "The SAS needed a lift to enemy airfields."
+  },
+  {
+   "q": "What did counting trucks reveal in late 1942?",
+   "options": [
+    "A parade",
+    "The enemy was retreating",
+    "A traffic jam"
+   ],
+   "answer": 1,
+   "explain": "From about 100 a day to 3,500, heading west."
+  }
+ ]
+}

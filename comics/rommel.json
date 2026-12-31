@@ -1,0 +1,106 @@
+{
+ "title": "Smoke and Sand",
+ "background": "#e9c9a0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SMOKE & SAND. Tripoli, February 1941. Erwin Rommel has come to rescue the Italian army. His orders: defend. Name tag: Erwin Rommel (Bad at orders).",
+  "On 15 February he paraded his tanks through Tripoli. Then they drove round the block and did it again. “Didn't that one just go past?” “Shut up and wave.”",
+  "He also had fake tanks built out of wood and canvas. Underneath were little staff cars. “Does it shoot?” “It goes \"beep\".”",
+  "March 1941. Berlin told him to wait for more tanks. He attacked days later. “What about your orders?” “What orders?”",
+  "The British were spread thin. On 6 April two of their generals, Neame and O'Connor, took a wrong turn in the dark and drove straight into the Germans. “I said LEFT!” “Guten Abend.” Name tag: Richard O'Connor (Won the last round).",
+  "He went so fast that his tanks broke down and ran out of fuel in the middle of nowhere. “We're out of petrol, sir.” “Then PUSH, damn it!”",
+  "In about two weeks he took back nearly everything Italy had lost. Except one port, held mostly by Australians. “Surrender!” “Nah.”"
+ ],
+ "sources": "Imperial War Museums, Warfare History Network, History of War, HistoryNet",
+ "links": [
+  {
+   "label": "How Rommel became the Desert Fox, Imperial War Museums",
+   "url": "https://www.iwm.org.uk/history/second-world-war/north-africa-campaign/how-erwin-rommel-became-the-desert-fox"
+  },
+  {
+   "label": "Rommel in the desert, Warfare History Network",
+   "url": "https://warfarehistorynetwork.com/article/rommel-in-the-desert/"
+  },
+  {
+   "label": "Rommel's first offensive, History of War",
+   "url": "https://www.historyofwar.org/articles/battles_rommels_first_offensive.html"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Berlin told Rommel to wait for more tanks. What did he do?",
+  "options": [
+   "He waited",
+   "He attacked anyway",
+   "He went home"
+  ],
+  "answer": 1,
+  "explain": "Orders were more of a suggestion."
+ },
+ "recap": [
+  "Rommel used bluff to look stronger than he was: repeat parades and fake tanks.",
+  "He attacked against orders, and it worked because the British were stretched thin.",
+  "He was a skilled general serving a Nazi war. Both of those things are true."
+ ],
+ "note": "Rommel, Neame and O'Connor were real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What were Rommel's orders when he arrived?",
+   "options": [
+    "Take Cairo",
+    "Defend",
+    "Go home"
+   ],
+   "answer": 1,
+   "explain": "He was sent to stop the British advance."
+  },
+  {
+   "q": "How did he make his force look bigger?",
+   "options": [
+    "He paraded the same tanks more than once",
+    "He painted extra soldiers on walls",
+    "He borrowed British tanks"
+   ],
+   "answer": 0,
+   "explain": "Round the block, then past the crowd again."
+  },
+  {
+   "q": "What was under the fake tanks?",
+   "options": [
+    "Camels",
+    "Bicycles",
+    "Small staff cars"
+   ],
+   "answer": 2,
+   "explain": "Wood and canvas on top, a car underneath."
+  },
+  {
+   "q": "How was General O'Connor captured?",
+   "options": [
+    "His car took a wrong turn at night",
+    "He fell asleep",
+    "His plane crashed"
+   ],
+   "answer": 0,
+   "explain": "He and General Neame were both taken."
+  },
+  {
+   "q": "Which port held out?",
+   "options": [
+    "Tripoli",
+    "Tobruk",
+    "Benghazi"
+   ],
+   "answer": 1,
+   "explain": "It held for 242 days."
+  }
+ ]
+}

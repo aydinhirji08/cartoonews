@@ -1,0 +1,110 @@
+{
+ "title": "Who Dares",
+ "background": "#cfc6a4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WHO DARES. Cairo, July 1941. Lieutenant David Stirling has a wrecked back, two crutches and an idea. “Pass, sir?” “In my other trousers.”",
+  "THE LEGEND: he climbed the fence at army HQ, dodged the guards and fell into a general's office. (He also knew people. That helped.) “I have a plan.” “I have a DOOR.”",
+  "THE PLAN: tiny teams sneak in at night and blow up planes on the ground. He called it the Special Air Service BRIGADE, to sound huge. It had 67 men. “Where's the brigade?” “You're looking at it.”",
+  "16 November 1941. The first mission. They parachuted into a violent storm. 55 men jumped. Only about 21 came back. No planes were destroyed.",
+  "So Stirling dropped the parachutes. The Long Range Desert Group would drive them to work instead. “No jumping out of anything?” “Just get in.”",
+  "December 1941. An Irish rugby star called Paddy Mayne led a raid on Tamet airfield. 24 aircraft, gone in one night. “How many was that?” “All of the bastards.” Name tag: Blair \"Paddy\" Mayne (Once punched his own CO).",
+  "In about a year they wrecked hundreds of aircraft. In January 1943 Stirling was caught. After several escape attempts he landed in Colditz Castle. “Your pass?” “Still in the other trousers.”"
+ ],
+ "sources": "National Army Museum, Warfare History Network, HistoryNet, Defense Media Network",
+ "links": [
+  {
+   "label": "David Stirling, National Army Museum",
+   "url": "https://www.nam.ac.uk/explore/David-Stirling"
+  },
+  {
+   "label": "The SAS in the desert, Warfare History Network",
+   "url": "https://warfarehistorynetwork.com/article/sas-owning-the-desert/"
+  },
+  {
+   "label": "The desert group that drove them, HistoryNet",
+   "url": "https://historynet.com/pirates-sand-seas/"
+  },
+  {
+   "label": "The SAS originals, Defense Media Network",
+   "url": "https://www.defensemedianetwork.com/stories/the-sas-originals-daring-to-win/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Parachuting was a disaster. How did they get to the next raid?",
+  "options": [
+   "By submarine",
+   "They got a lift",
+   "They walked"
+  ],
+  "answer": 1,
+  "explain": "Best taxi service in Libya."
+ },
+ "recap": [
+  "The first SAS mission failed badly. They changed the plan instead of repeating it.",
+  "Planes are easiest to destroy when they are parked. Small teams could do what bombers could not.",
+  "The motto \"Who Dares Wins\" is still used by the SAS today."
+ ],
+ "note": "Stirling and Mayne were real. The fence story is part legend, and the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Stirling's idea?",
+   "options": [
+    "Bigger tanks",
+    "Small teams raiding airfields at night",
+    "A longer fence"
+   ],
+   "answer": 1,
+   "explain": "Hit the planes while they were parked."
+  },
+  {
+   "q": "Why call 67 men a \"brigade\"?",
+   "options": [
+    "To seem bigger than they were",
+    "A typing error",
+    "They hoped to grow"
+   ],
+   "answer": 0,
+   "explain": "It was a bluff to confuse the enemy."
+  },
+  {
+   "q": "What went wrong on the first mission?",
+   "options": [
+    "They got lost in Cairo",
+    "The planes had left",
+    "They parachuted into a storm"
+   ],
+   "answer": 2,
+   "explain": "Only about 21 of 55 men came back."
+  },
+  {
+   "q": "Who drove them after that?",
+   "options": [
+    "The Long Range Desert Group",
+    "The navy",
+    "Italian prisoners"
+   ],
+   "answer": 0,
+   "explain": "No more parachutes for a while."
+  },
+  {
+   "q": "How many aircraft did the raid on Tamet destroy?",
+   "options": [
+    "4",
+    "24",
+    "240"
+   ],
+   "answer": 1,
+   "explain": "Led by Paddy Mayne, in one night."
+  }
+ ]
+}
