@@ -1,0 +1,110 @@
+{
+ "title": "Chocolate Soldiers",
+ "background": "#efdcb8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: CHOCOLATE SOLDIERS. Papua, July 1942. Young, half-trained Australians must stop an army. “You'll melt.” “In THIS rain?”",
+  "Japan was coming over the mountains on the Kokoda Track. It is 96 kilometres of mud, cliffs and rain. There was no other way across. “How much of it is uphill?” “Yes.”",
+  "Nearly everyone got dysentery, which is diarrhoea that can kill you. Some men were so ill that they gave up on trousers. “Where are your trousers?” “Don't stand behind me.”",
+  "Papuan men carried food and bullets up the track and wounded men back down. Many had been made to do it, far from home. “Sorry, mate. Am I heavy?” “Lighter than the rice.”",
+  "At Isurava they were badly outnumbered and held on until help came. Their average age was about 18. “We're here to help. Where's the rest of you?” “This is the rest.”",
+  "The Japanese got close enough to see the lights near Port Moresby. But they were starving, and in September they were ordered back. “I can see the lights!” “Can you see any FOOD?”",
+  "By November the Australians had Kokoda back. More than 600 of them had died. The chocolate soldiers were heroes. “You didn't bloody melt.” “Bits of me did.”"
+ ],
+ "sources": "Anzac Portal, Australian War Memorial, National Museum of Australia, Canberra Times",
+ "links": [
+  {
+   "label": "Conditions for soldiers at Kokoda, Anzac Portal",
+   "url": "https://anzacportal.dva.gov.au/wars-and-missions/ww2/where/swpa/png/soldiers-conditions"
+  },
+  {
+   "label": "The greyhounds of Kokoda, Australian War Memorial",
+   "url": "https://awm.gov.au/articles/blog/greyhounds-of-kokoda"
+  },
+  {
+   "label": "Battle of Isurava, Australian War Memorial",
+   "url": "https://www.awm.gov.au/collection/E84324"
+  },
+  {
+   "label": "The soldiers' experience of Kokoda, National Museum of Australia",
+   "url": "https://digital-classroom.nma.gov.au/learning-modules/second-world-war-defining-moments-1939-1945/24-what-was-soldiers-experience-kokoda-trail"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "What did some of the sick soldiers stop wearing?",
+  "options": [
+   "Hats",
+   "Trousers",
+   "Socks"
+  ],
+  "answer": 1,
+  "explain": "It saved time."
+ },
+ "recap": [
+  "Many of these soldiers were part-timers who were never meant for the front line.",
+  "The Papuan carriers saved many lives. For decades they got very little thanks and very little pay.",
+  "Hunger and disease took out more men on both sides than bullets did."
+ ],
+ "note": "The nickname and the missing trousers are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why were they called chocolate soldiers?",
+   "options": [
+    "They ate sweets",
+    "People thought they would melt in battle",
+    "They wore brown"
+   ],
+   "answer": 1,
+   "explain": "People were wrong."
+  },
+  {
+   "q": "What is the Kokoda Track?",
+   "options": [
+    "A path over jungle mountains",
+    "A railway",
+    "A race track"
+   ],
+   "answer": 0,
+   "explain": "About 96 kilometres long."
+  },
+  {
+   "q": "What illness spread along the track?",
+   "options": [
+    "The flu",
+    "Hay fever",
+    "Dysentery"
+   ],
+   "answer": 2,
+   "explain": "It sent thousands of men back."
+  },
+  {
+   "q": "Who carried the wounded down?",
+   "options": [
+    "Papuan men",
+    "Horses only",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "Teams of them, for days at a time."
+  },
+  {
+   "q": "Why did the Japanese turn back?",
+   "options": [
+    "They got lost",
+    "They were starving and ordered to",
+    "They got bored"
+   ],
+   "answer": 1,
+   "explain": "So close they could see the lights."
+  }
+ ]
+}

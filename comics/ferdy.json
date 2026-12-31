@@ -1,0 +1,110 @@
+{
+ "title": "Ferdinand",
+ "background": "#e6dcf4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: FERDINAND. Eric Feldt runs a secret Australian spy network. It is named after a storybook bull who will not fight. “Our code name is a children's book?” “He sits. He smells flowers.”",
+  "His spies, the coastwatchers, stayed on islands that Japan had taken. Each had a radio. It took 12 to 16 people to carry one. “It's a portable radio.” “Portable for WHO?”",
+  "7 August 1942. Paul Mason was hiding on a hill when planes flew over, on their way to bomb the Marines. His message is real. “That's a lot of planes.” “\"Twenty-four bombers headed yours.\"”",
+  "It was 350 miles away. Warnings like that gave the Americans about two hours to get their fighters up and waiting. “How did we know they were coming?” “Some guy in a bush.”",
+  "Once a plane dropped him supplies and missed by about 70 miles. Mason went 220 kilometres, on foot and by bicycle, to look for them. “Did you find the parcel?” “No. Fuck this bicycle.”",
+  "Islanders kept them alive. One of them, Jacob Vouza, was caught and stabbed and told the Japanese nothing. He chewed through his ropes and crawled for miles. “Get him a DOCTOR!” “First, listen. They are coming.” Name tag: Jacob Vouza (Would not talk).",
+  "38 coastwatchers died. Admiral Halsey said this about the rest. It is a real quote. “\"The coastwatchers saved Guadalcanal, and Guadalcanal saved the South Pacific.\"” “And smelled some flowers.” Name tag: William Halsey (Nickname: Bull. Really.)."
+ ],
+ "sources": "Anzac Portal, Royal Australian Navy, Warfare History Network, US National Park Service",
+ "links": [
+  {
+   "label": "Coastwatchers in the Pacific, Anzac Portal",
+   "url": "https://anzacportal.dva.gov.au/wars-and-missions/ww2/military/navy/coastwatchers"
+  },
+  {
+   "label": "The Coastwatchers and Ferdinand the Bull, Royal Australian Navy",
+   "url": "https://seapower.navy.gov.au/media-room/publications/semaphore-04-14"
+  },
+  {
+   "label": "Coast Watchers in the Solomons, Warfare History Network",
+   "url": "https://warfarehistorynetwork.com/article/coast-watchers-in-the-solomons/"
+  },
+  {
+   "label": "The Marine Campaign for Guadalcanal: Jacob Vouza, US National Park Service",
+   "url": "https://www.nps.gov/parkhistory/online_books/wapa/extContent/usmc/pcn-190-003117-00/sec3.htm"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "How much warning could a coastwatcher give?",
+  "options": [
+   "Two minutes",
+   "About two hours",
+   "Two weeks"
+  ],
+  "answer": 1,
+  "explain": "Enough to get every fighter into the air."
+ },
+ "recap": [
+  "Their orders were to watch and report, not to fight.",
+  "The Japanese killed islanders for helping them. Many helped anyway.",
+  "Jacob Vouza got better, went back to scouting and was knighted in 1979."
+ ],
+ "note": "Paul Mason's radio message and Admiral Halsey's line are real. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who was Ferdinand?",
+   "options": [
+    "An admiral",
+    "A storybook bull who will not fight",
+    "A parrot"
+   ],
+   "answer": 1,
+   "explain": "He would rather smell the flowers."
+  },
+  {
+   "q": "What did coastwatchers do?",
+   "options": [
+    "Watched ships and planes, and radioed warnings",
+    "Taught surfing",
+    "Built lighthouses"
+   ],
+   "answer": 0,
+   "explain": "From behind enemy lines."
+  },
+  {
+   "q": "How many people did it take to move a radio?",
+   "options": [
+    "One",
+    "Two",
+    "12 to 16"
+   ],
+   "answer": 2,
+   "explain": "Batteries, engine and all."
+  },
+  {
+   "q": "How did Jacob Vouza escape?",
+   "options": [
+    "He chewed through his ropes",
+    "By bus",
+    "He dug a tunnel"
+   ],
+   "answer": 0,
+   "explain": "Then he crawled for miles to warn the Marines."
+  },
+  {
+   "q": "What did Admiral Halsey say they saved?",
+   "options": [
+    "Christmas",
+    "Guadalcanal",
+    "The bull"
+   ],
+   "answer": 1,
+   "explain": "And Guadalcanal saved the South Pacific."
+  }
+ ]
+}

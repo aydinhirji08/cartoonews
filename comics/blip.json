@@ -1,0 +1,110 @@
+{
+ "title": "The Big Blip",
+ "background": "#d5efd8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BIG BLIP. Hawaii, 7 December 1941, 7:02 am. Two US soldiers are testing a new gadget called radar. “Is it broken?” “It's never been THAT big.”",
+  "It showed a huge group of planes, more than 130 miles out and coming closer. Private Elliott wanted to phone someone. “We should report it.” “It's SUNDAY.”",
+  "The call reached Lieutenant Kermit Tyler. It was only his second day in the job, and nearly everyone else had gone to breakfast. “It's a LOT of planes, sir.” “Is that... good?”",
+  "Twelve American bombers were due that morning. So he said this. The phone operator never forgot the words. “\"Don't worry about it.\"” “Yes, sir. Not worrying, sir.”",
+  "They watched the blip until 7:40, when the hills hid it. Then they went to get breakfast too. “I can smell bacon.” “That's not bacon.”",
+  "At 7:55 the planes hit Pearl Harbor. They were Japanese, more than 350 of them. About 2,400 Americans died that morning. “That was our blip.” “Yeah.”",
+  "America joined the war the next day. An inquiry did not punish Tyler. Nobody had ever trained him to use radar. “Why the HELL did you ignore the radar?” “Sir, what does radar DO?”"
+ ],
+ "sources": "US National Park Service, National WWII Museum, Military Times, Wikipedia",
+ "links": [
+  {
+   "label": "Pearl Harbor: Minute by Minute, US National Park Service",
+   "url": "https://www.nps.gov/perl/learn/historyculture/timeline.htm"
+  },
+  {
+   "label": "Opana Mobile Radar Site, US National Park Service",
+   "url": "https://www.nps.gov/perl/learn/historyculture/opana-mobile-radar-site.htm"
+  },
+  {
+   "label": "Kermit Tyler: A Call That Would Live in Infamy, National WWII Museum",
+   "url": "https://www.nationalww2museum.org/war/articles/kermit-tyler-pearl-harbor"
+  },
+  {
+   "label": "Radar warning of Pearl Harbor attack, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Radar_warning_of_Pearl_Harbor_attack"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "A huge group of planes is on the radar. What does the officer say?",
+  "options": [
+   "Sound the alarm!",
+   "Don't worry about it",
+   "Shoot them down"
+  ],
+  "answer": 1,
+  "explain": "He thought they were American."
+ },
+ "recap": [
+  "The radar crew did not say how many planes the blip meant. The officer did not ask. That gap cost nearly an hour of warning.",
+  "Japan wanted to knock out the US Pacific Fleet so it could take over South East Asia.",
+  "The US aircraft carriers were out at sea that day. Six months later they mattered a lot."
+ ],
+ "note": "\"Don't worry about it\" is how a witness remembered the call. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What picked up the planes first?",
+   "options": [
+    "A dog",
+    "A radar set",
+    "A submarine"
+   ],
+   "answer": 1,
+   "explain": "Radar was so new that few people trusted it."
+  },
+  {
+   "q": "How long had Lieutenant Tyler been in the job?",
+   "options": [
+    "It was his second day",
+    "Ten years",
+    "A month"
+   ],
+   "answer": 0,
+   "explain": "And nobody had trained him."
+  },
+  {
+   "q": "What did he think the planes were?",
+   "options": [
+    "Birds",
+    "Japanese planes",
+    "American bombers"
+   ],
+   "answer": 2,
+   "explain": "Twelve really were due that morning."
+  },
+  {
+   "q": "When did the attack start?",
+   "options": [
+    "7:55 am",
+    "Noon",
+    "Midnight"
+   ],
+   "answer": 0,
+   "explain": "Almost an hour after the first blip."
+  },
+  {
+   "q": "What did America do next?",
+   "options": [
+    "Nothing",
+    "Joined the war",
+    "Banned radar"
+   ],
+   "answer": 1,
+   "explain": "The very next day."
+  }
+ ]
+}

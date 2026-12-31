@@ -1,0 +1,110 @@
+{
+ "title": "Wrong Ship",
+ "background": "#ffd9cf",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WRONG SHIP. May 1942, near Australia. The first sea battle where the ships never saw each other. This causes problems. “Where is the enemy?” “Somewhere wet.”",
+  "A Japanese scout reported an American aircraft carrier. Dozens of planes went to sink it. “We got the carrier!” “That was a petrol station.”",
+  "The same day an American scout mixed up his code words. He reported two enemy carriers. There were none. 93 planes took off. “TWO carriers?” “I may have mixed up my list.”",
+  "Then they got lucky and found a real one, the Shoho. They sank it. The radio message is a real quote. “\"Scratch one flat top!\"” “Was that the RIGHT ship?”",
+  "That night some lost Japanese pilots finally saw their ship. They put their lights on and lined up to land. “Home at last!” “Why is that man shouting in English?”",
+  "The next day USS Lexington was hit and burned. The crew stayed so calm that some went back for ice cream. They ate it out of their helmets. “The ship is on FIRE!” “So it'll melt. Grab a spoon.”",
+  "America lost more ships. But the Japanese invasion fleet turned round and went home. That had not happened before in this war. “So who the hell won?” “Whoever got lost LESS.”"
+ ],
+ "sources": "Pearl Harbor Aviation Museum, US Navy, Anzac Portal, US Naval Institute",
+ "links": [
+  {
+   "label": "Battle of the Coral Sea, Pearl Harbor Aviation Museum",
+   "url": "https://www.pearlharboraviationmuseum.org/blog/battle-of-the-coral-sea"
+  },
+  {
+   "label": "Battle of the Coral Sea, US Navy",
+   "url": "https://history.navy.mil/browse-by-topic/wars-conflicts-and-operations/world-war-ii/1942/battle-of-coral-sea.html"
+  },
+  {
+   "label": "The carrier battle, Anzac Portal",
+   "url": "https://anzacportal.dva.gov.au/node/1084"
+  },
+  {
+   "label": "It Was Pure Hell, US Naval Institute",
+   "url": "https://www.usni.org/magazines/naval-history/2002/june/it-was-pure-hell"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "Their ship is burning. What do some of the sailors go back for?",
+  "options": [
+   "Ice cream",
+   "Their hats",
+   "The piano"
+  ],
+  "answer": 0,
+  "explain": "You cannot let it melt."
+ },
+ "recap": [
+  "The \"carrier\" the Japanese hit was the oil ship Neosho, with the destroyer Sims beside it. Both were lost, with hundreds of men.",
+  "Japan had wanted to take Port Moresby, in New Guinea, right next to Australia.",
+  "Two big Japanese carriers were too battered to fight at Midway a month later."
+ ],
+ "note": "\"Scratch one flat top\" and the ice cream are real. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was new about this battle?",
+   "options": [
+    "The ships never saw each other",
+    "It had no ships",
+    "It was fought on ice"
+   ],
+   "answer": 0,
+   "explain": "Planes did all the fighting."
+  },
+  {
+   "q": "What did Japan mistake for a carrier?",
+   "options": [
+    "An island",
+    "An oil ship",
+    "A whale"
+   ],
+   "answer": 1,
+   "explain": "USS Neosho."
+  },
+  {
+   "q": "What did \"Scratch one flat top\" mean?",
+   "options": [
+    "A bad haircut",
+    "A lost hat",
+    "One enemy carrier sunk"
+   ],
+   "answer": 2,
+   "explain": "Carriers have flat tops."
+  },
+  {
+   "q": "Where did some lost Japanese pilots try to land?",
+   "options": [
+    "On an American carrier",
+    "In Sydney",
+    "On a beach"
+   ],
+   "answer": 0,
+   "explain": "USS Yorktown. It did not go well."
+  },
+  {
+   "q": "Why did it matter in the end?",
+   "options": [
+    "Everyone got ice cream",
+    "The invasion fleet turned back",
+    "The war ended"
+   ],
+   "answer": 1,
+   "explain": "Port Moresby was safe from the sea."
+  }
+ ]
+}

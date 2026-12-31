@@ -1,0 +1,110 @@
+{
+ "title": "Shangri-La",
+ "background": "#fbe3b0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SHANGRI-LA. April 1942. America wants to hit back at Japan. The plan: take off in big army bombers from the deck of a ship. “Done this before?” “No! You'll be great.”",
+  "To save weight they pulled out most of the guns. In the tail they put fake ones, made of painted wood. “Is that a BROOMSTICK?” “Only up close.” Name tag: Jimmy Doolittle (In charge. Allegedly.).",
+  "A Japanese patrol boat spotted them. They had to take off right away, about 150 miles too early. “Have we got enough fuel?” “To get THERE? Sure.”",
+  "All 16 planes made it to Japan. They hit Tokyo and other cities, and about 87 people died. No plane was shot down. “We did it! Where do we land?” “Great question.”",
+  "They ran out of fuel at night, in a storm, over China. Doolittle jumped with a parachute and landed in a heap of dung. “Sir! Are you hurt?” “No. I landed in shit.”",
+  "Everyone wanted to know where the bombers had come from. President Roosevelt named a magic place from a novel. “WHERE did they take off, sir?” “Shangri-La.” Name tag: Franklin D. Roosevelt (Enjoying himself).",
+  "Chinese villagers hid the crews and got most of them home. Japan's army took revenge and killed tens of thousands of people, maybe 250,000. “You are safe here.” “What happens to YOU?”"
+ ],
+ "sources": "US Navy, US Army, Air & Space Forces Magazine, Wikipedia",
+ "links": [
+  {
+   "label": "H-Gram: The Doolittle Raid, Shangri-La, US Navy",
+   "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-004/h-004-4.html"
+  },
+  {
+   "label": "Doolittle and His Raiders, US Navy",
+   "url": "https://allhands.navy.mil/Stories/Display-Story/Article/1840344/doolittle-and-his-raiders-pt-2"
+  },
+  {
+   "label": "From Shangri-La to Tokyo, US Army",
+   "url": "https://www.army.mil/article/36934/from_shangri_la_to_tokyo_the_doolittle_raid_april_18_1942"
+  },
+  {
+   "label": "The Doolittle Raid, Air & Space Forces Magazine",
+   "url": "https://www.airandspaceforces.com/article/The-Doolittle-Raid"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Doolittle jumps out over China in the dark. What does he land in?",
+  "options": [
+   "A swimming pool",
+   "A heap of dung",
+   "A tree"
+  ],
+  "answer": 1,
+  "explain": "It may have saved his ankle."
+ },
+ "recap": [
+  "The bombs did little damage. The shock was the point: Japan had thought it could not be reached.",
+  "Japan captured eight of the airmen and executed three. One crew landed in the Soviet Union and was held for more than a year.",
+  "The raid pushed Japan to attack Midway, which went very badly for Japan."
+ ],
+ "note": "Roosevelt's Shangri-La joke is real. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the bombers take off from?",
+   "options": [
+    "A ship",
+    "A mountain",
+    "Shangri-La"
+   ],
+   "answer": 0,
+   "explain": "The aircraft carrier USS Hornet."
+  },
+  {
+   "q": "What was in the tail of the planes?",
+   "options": [
+    "A cannon",
+    "Fake wooden guns",
+    "A chef"
+   ],
+   "answer": 1,
+   "explain": "To scare off fighters."
+  },
+  {
+   "q": "Why did they leave early?",
+   "options": [
+    "They were bored",
+    "It was a holiday",
+    "A patrol boat saw them"
+   ],
+   "answer": 2,
+   "explain": "So they had less fuel for the trip."
+  },
+  {
+   "q": "Who hid the crews?",
+   "options": [
+    "Chinese villagers",
+    "Japanese soldiers",
+    "Pirates"
+   ],
+   "answer": 0,
+   "explain": "And they paid a terrible price."
+  },
+  {
+   "q": "Where did Roosevelt say the planes came from?",
+   "options": [
+    "Texas",
+    "Shangri-La",
+    "The moon"
+   ],
+   "answer": 1,
+   "explain": "A made-up place from a novel."
+  }
+ ]
+}

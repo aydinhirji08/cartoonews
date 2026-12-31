@@ -1,0 +1,110 @@
+{
+ "title": "The Bathrobe",
+ "background": "#f1d9c4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BATHROBE. Pearl Harbor, 1942. In a basement, Joe Rochefort and his team break Japanese codes. He often works in slippers and a bathrobe. “Sir, the admiral is here.” “Tell him I'm dressed.”",
+  "They read enough to know a huge attack was coming, at a place Japan called \"AF\". But where was AF? “It's Midway Island.” “Washington says no.”",
+  "So they set a trap. Midway was told to radio, in plain English, that its fresh water machine had broken. “But our water is fine.” “Then ACT thirsty.”",
+  "Japan was listening. Soon a coded message went out: AF is short of water. AF was Midway. “AF has run out of water!” “We'd better pack some.”",
+  "Admiral Nimitz needed every ship. USS Yorktown was badly hurt from the Coral Sea. About 1,400 workers started on her. “You have three days.” “There's a fucking HOLE in it.” Name tag: Chester Nimitz (Not joking).",
+  "On 4 June the American carriers were waiting. Japan lost four carriers in the battle and America lost one, the Yorktown. Over 3,000 men died. “How did they KNOW?” “...The water thing.”",
+  "Nimitz asked for a medal for Rochefort. The head of the navy said no. It came in 1986, ten years after he died. “He won us the battle!” “He wore SLIPPERS.”"
+ ],
+ "sources": "NSA, US Navy, History.com, FDR Library, Wikipedia",
+ "links": [
+  {
+   "label": "Water Shortage, US National Security Agency",
+   "url": "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/2644092/water-shortage"
+  },
+  {
+   "label": "How Codebreakers Helped Secure Victory at Midway, History.com",
+   "url": "https://www.history.com/articles/battle-midway-codebreakers-allies-pacific-theater"
+  },
+  {
+   "label": "Winning the Battle of Midway, US Navy",
+   "url": "https://www.navy.mil/Press-Office/News-Stories/display-news/Article/2249643/gumption-cunning-and-spirit-winning-the-battle-of-midway/"
+  },
+  {
+   "label": "Joseph Rochefort, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Rochefort"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "How did they prove AF was Midway?",
+  "options": [
+   "They asked nicely",
+   "A fake message about water",
+   "They guessed"
+  ],
+  "answer": 1,
+  "explain": "Japan repeated it in code."
+ },
+ "recap": [
+  "The four carriers Japan lost had all taken part in the attack on Pearl Harbor.",
+  "Japan was still strong after Midway, but it never got back the same lead at sea.",
+  "Good information let a smaller force choose where and when to fight."
+ ],
+ "note": "The water trick, the bathrobe and the medal row are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Joe Rochefort often wear to work?",
+   "options": [
+    "A crown",
+    "A bathrobe and slippers",
+    "Armour"
+   ],
+   "answer": 1,
+   "explain": "Over his uniform."
+  },
+  {
+   "q": "What was \"AF\"?",
+   "options": [
+    "Midway Island",
+    "A plane",
+    "A password"
+   ],
+   "answer": 0,
+   "explain": "Japan's code for the target."
+  },
+  {
+   "q": "What did Midway pretend had broken?",
+   "options": [
+    "Its radio",
+    "Its flag",
+    "Its fresh water machine"
+   ],
+   "answer": 2,
+   "explain": "Japan fell for it."
+  },
+  {
+   "q": "How long did it take to patch up USS Yorktown?",
+   "options": [
+    "About three days",
+    "Three years",
+    "Three hours"
+   ],
+   "answer": 0,
+   "explain": "With about 1,400 people working round the clock."
+  },
+  {
+   "q": "How many carriers did Japan lose?",
+   "options": [
+    "None",
+    "Four",
+    "Twenty"
+   ],
+   "answer": 1,
+   "explain": "It changed the war in the Pacific."
+  }
+ ]
+}

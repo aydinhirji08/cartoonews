@@ -1,0 +1,110 @@
+{
+ "title": "Worm Rice",
+ "background": "#e6f0b0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WORM RICE. August 1942. US Marines land on the island of Guadalcanal and grab a half-built Japanese airfield. “Where is everybody?” “They left their breakfast.”",
+  "The next night the navy lost four big ships close by. It sailed away, with most of the Marines' food still on board. “HEY! That's our LUNCH!” “Wave. Maybe they'll come back.”",
+  "So they lived on rice the Japanese had left behind. It was full of worms and maggots. It was the main meal until November. “There's a worm in my rice.” “Shh. They'll all want meat.”",
+  "They had also captured a machine for making ice. Tojo was the Japanese prime minister. The sign is real. “It works! We've got ICE!” “Great. Cold worms.”",
+  "At night Japanese ships came to shell them. One night in October two battleships fired more than 900 giant shells in 83 minutes. “IS IT OVER?” “I CAN'T FUCKING HEAR YOU!”",
+  "Malaria did more damage than the enemy. Over 8,000 men in the first division to land caught it, from mosquitoes. “Bullet or bomb?” “Mosquito.”",
+  "The Japanese were starving too. They called it the Island of Death. In February 1943 their last men slipped away at night. “Where is everybody?” “Check for breakfast.”"
+ ],
+ "sources": "National WWII Museum, US National Park Service, US Navy, WW2 Online",
+ "links": [
+  {
+   "label": "Life on Guadalcanal, National WWII Museum",
+   "url": "https://www.nationalww2museum.org/war/articles/life-guadalcanal"
+  },
+  {
+   "label": "The Marine Campaign for Guadalcanal, US National Park Service",
+   "url": "https://www.nps.gov/parkhistory/online_books/wapa/extContent/usmc/pcn-190-003117-00/sec2d.htm"
+  },
+  {
+   "label": "Captured Japanese ice plant, WW2 Online",
+   "url": "https://www.ww2online.org/node/119757"
+  },
+  {
+   "label": "Reduced to Starvation, US Navy",
+   "url": "https://usnhistory.navylive.dodlive.mil/Recent/Article-View/Article/3278421/reduced-to-starvation-the-japanese-evacuation-of-guadalcanal-january-february-1"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "What useful thing had the Japanese left behind?",
+  "options": [
+   "A cinema",
+   "An ice machine",
+   "A swimming pool"
+  ],
+  "answer": 1,
+  "explain": "The new owners put up a sign."
+ },
+ "recap": [
+  "Whoever held the airfield controlled the sky. That is why both sides fought six months for one runway.",
+  "Japan lost far more men here, and most of them died of hunger and disease.",
+  "After Guadalcanal Japan was mostly defending, not attacking."
+ ],
+ "note": "The rice, the ice machine and its sign are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the Marines want on Guadalcanal?",
+   "options": [
+    "The airfield",
+    "The beach",
+    "The ice"
+   ],
+   "answer": 0,
+   "explain": "It controlled the sky for miles."
+  },
+  {
+   "q": "What was in the rice?",
+   "options": [
+    "Raisins",
+    "Worms and maggots",
+    "Gold"
+   ],
+   "answer": 1,
+   "explain": "And it was still dinner."
+  },
+  {
+   "q": "What did the sign on the ice machine say?",
+   "options": [
+    "Keep out",
+    "Closed on Sundays",
+    "Under new management"
+   ],
+   "answer": 2,
+   "explain": "Tojo Ice Co."
+  },
+  {
+   "q": "What made the most Marines ill?",
+   "options": [
+    "Malaria",
+    "Sunburn",
+    "The ice"
+   ],
+   "answer": 0,
+   "explain": "Carried by mosquitoes."
+  },
+  {
+   "q": "How did the battle end?",
+   "options": [
+    "A football match",
+    "The Japanese slipped away at night",
+    "A volcano"
+   ],
+   "answer": 1,
+   "explain": "In February 1943."
+  }
+ ]
+}

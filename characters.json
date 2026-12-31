@@ -94,6 +94,21 @@
    "name": "The Iron Fish",
    "line": "Besh-lo",
    "fact": "The Navajo code word for a submarine. Japan never cracked the code."
+  },
+  "doolittle": {
+   "name": "The Broomstick",
+   "line": "Looks scary from far away",
+   "fact": "Doolittle's bombers had fake wooden guns in the tail to scare off fighters."
+  },
+  "midway": {
+   "name": "The Slipper",
+   "line": "Helped win the Battle of Midway",
+   "fact": "Codebreaker Joe Rochefort often worked in slippers and a bathrobe over his uniform."
+  },
+  "guadal": {
+   "name": "The Rice Worm",
+   "line": "High in protein",
+   "fact": "Marines on Guadalcanal lived for weeks on captured rice full of worms."
   }
  },
  "crew": {
