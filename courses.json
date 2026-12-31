@@ -146,8 +146,8 @@
      "Kokoda Track",
      "Guadalcanal",
      "Coastwatchers",
-     "Code talkers",
-     "PT-109",
+     "@navajo",
+     "@coco",
      "@treats"
     ]
    },
@@ -159,12 +159,12 @@
      "Marauders",
      "Leyte Gulf",
      "Philippines",
-     "Bat bombs",
+     "@bats",
      "Iwo Jima",
      "Okinawa",
      "Atomic bomb",
      "VJ Day",
-     "Last holdout"
+     "@onoda"
     ]
    }
   ]

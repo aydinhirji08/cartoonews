@@ -1,0 +1,110 @@
+{
+ "title": "Not a Nut",
+ "background": "#ead8ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: NOT A NUT. December 1941. Dr Lytle Adams visits a cave full of bats. Then he hears about Pearl Harbor. “What if we gave them BOMBS?” “Lytle, you're a dentist.”",
+  "He knew the First Lady, so his letter reached President Roosevelt. Roosevelt's answer is real. “He wants to bomb Japan. With BATS.” “\"This man is not a nut.\"” Name tag: Franklin D. Roosevelt (Having a long week).",
+  "Each bat would carry a tiny firebomb and roost in a roof. To load them, the team chilled the bats in ice cube trays so they fell asleep. “Are they asleep?” “Like babies. Do not poke them.”",
+  "May 1943, New Mexico. They set up a test at a brand new airfield. Some of the armed bats woke up early. “Doctor, where did the bats go?” “Under the fuel tank.”",
+  "The hangar, the tower and the barracks all burned down. No bat could be reached for comment. “So it WORKS.” “THAT WAS OUR FUCKING AIRFIELD.”",
+  "The Navy took over and called it Project X-Ray. The tests kept going well. The bats kept not listening. “Dozens of fires in one go!” “Can you aim them?”",
+  "In 1944 the Navy gave up. It had taken 27 months and two million dollars. No bat ever flew to Japan. “Two MILLION dollars.” “I also do fillings.”"
+ ],
+ "sources": "US Army, Air & Space Forces Magazine, American Heritage, Wikipedia",
+ "links": [
+  {
+   "label": "Bats over Tokyo, US Army",
+   "url": "https://www.army.mil/article/6993/bats_over_tokyo"
+  },
+  {
+   "label": "The Bat Bombers, Air & Space Forces Magazine",
+   "url": "https://www.airandspaceforces.com/article/1090bats/"
+  },
+  {
+   "label": "Bats Away!, American Heritage",
+   "url": "https://www.americanheritage.com/ii-bats-away"
+  },
+  {
+   "label": "Bat bomb, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bat_bomb"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Armed bats are asleep under a fuel tank. What burned down?",
+  "options": [
+   "A Japanese city",
+   "Their own airfield",
+   "A dentist"
+  ],
+  "answer": 1,
+  "explain": "Technically a successful test."
+ },
+ "recap": [
+  "The idea was cruel to the bats and to the people it was aimed at, whose houses were mostly wood and paper.",
+  "American bombers later burned many Japanese cities with ordinary firebombs, killing hundreds of thousands of people.",
+  "Governments at war will listen to almost anything."
+ ],
+ "note": "Roosevelt's \"This man is not a nut\" is a real quote. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Dr Adams's normal job?",
+   "options": [
+    "Zookeeper",
+    "Dentist",
+    "Pilot"
+   ],
+   "answer": 1,
+   "explain": "He also had a lot of confidence."
+  },
+  {
+   "q": "What did the bats carry?",
+   "options": [
+    "Tiny firebombs",
+    "Letters",
+    "Cameras"
+   ],
+   "answer": 0,
+   "explain": "On a timer."
+  },
+  {
+   "q": "How did they make the bats sleep?",
+   "options": [
+    "Lullabies",
+    "By chilling them",
+    "Warm milk"
+   ],
+   "answer": 1,
+   "explain": "In ice cube trays."
+  },
+  {
+   "q": "What did escaped bats set on fire?",
+   "options": [
+    "The White House",
+    "A cinema",
+    "An American airfield"
+   ],
+   "answer": 2,
+   "explain": "They roosted under a fuel tank."
+  },
+  {
+   "q": "What happened to the project?",
+   "options": [
+    "It was cancelled in 1944",
+    "It ended the war",
+    "It became a zoo"
+   ],
+   "answer": 0,
+   "explain": "After about two million dollars."
+  }
+ ]
+}

@@ -79,6 +79,21 @@
    "name": "Officer Carrot",
    "line": "Tired of taking the credit",
    "fact": "Britain said carrots helped its night pilots see in the dark. It was radar. People still believe the carrot story."
+  },
+  "bats": {
+   "name": "The Firebat",
+   "line": "Not great at following orders",
+   "fact": "The US spent about two million dollars trying to turn bats into bombs. They burned down an American airfield instead."
+  },
+  "coco": {
+   "name": "The Coconut",
+   "line": "Went from beach to White House",
+   "fact": "It carried the message that saved John F. Kennedy and his crew. He kept it on his desk as president."
+  },
+  "navajo": {
+   "name": "The Iron Fish",
+   "line": "Besh-lo",
+   "fact": "The Navajo code word for a submarine. Japan never cracked the code."
   }
  },
  "crew": {

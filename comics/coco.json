@@ -1,0 +1,110 @@
+{
+ "title": "Coconut",
+ "background": "#d3efec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: COCONUT. August 1943, Solomon Islands. A Japanese destroyer slices a small patrol boat in half. Its captain is John F. Kennedy. “Is that one of ours?” “WHY IS IT SO TALL?”",
+  "Eleven men survived. Kennedy towed a badly burned sailor more than three miles, holding his life jacket strap in his teeth. “You all right up there, sir?” “MMF.”",
+  "They swam to a tiny island with hardly any food or water. The crew named it after what was all over the bushes. “At least it snowed.” “That is bird shit.”",
+  "Days later two men found them: Biuku Gasa and Eroni Kumana, Solomon Islanders who scouted for the Allies. “You look terrible.” “Best news all week.” Name tag: Biuku Gasa (The one with the plan).",
+  "They needed to send a message through enemy waters. Gasa had an idea: scratch it on something nobody would look at twice. “Write on this.” “On a COCONUT?”",
+  "The two of them paddled it through Japanese waters to a coastwatcher, an Allied spy hiding on another island. “And if they stop us?” “We sell coconuts.”",
+  "All eleven were rescued. In 1961 Kennedy became president. He kept the coconut on his desk in the White House. “Sir, there's a coconut on your desk.” “I'm at this desk because of the coconut.”"
+ ],
+ "sources": "US National Archives, JFK Library, Australian War Memorial, US Navy",
+ "links": [
+  {
+   "label": "John F. Kennedy, Naval History and Heritage Command",
+   "url": "https://history.navy.mil/browse-by-topic/people/presidents/kennedy.html"
+  },
+  {
+   "label": "The Coconut Shell Bearing Rescue Message",
+   "url": "https://jfk.artifacts.archives.gov/objects/14084/coconut-shell-bearing-rescue-message"
+  },
+  {
+   "label": "Prologue Magazine: PT-109, US National Archives",
+   "url": "https://www.archives.gov/publications/prologue/2003/summer/pt109.html"
+  },
+  {
+   "label": "Coastwatcher Arthur Reginald Evans, Australian War Memorial",
+   "url": "https://www.awm.gov.au/articles/blog/coastwatcher-arthur-reginald-evans-and-the-rescue-of-john-f-kennedy-and-pt-109"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "They had to send a secret message. What did they write it on?",
+  "options": [
+   "A turtle",
+   "A coconut",
+   "A seagull"
+  ],
+  "answer": 1,
+  "explain": "It carried the news that eleven were alive."
+ },
+ "recap": [
+  "Two of the thirteen men on the boat died in the crash.",
+  "Coastwatchers and islander scouts spied on Japanese ships and saved many stranded crews.",
+  "Kennedy never met Gasa and Kumana again. Without them there may have been no President Kennedy."
+ ],
+ "note": "The people and the coconut are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What hit PT-109?",
+   "options": [
+    "A whale",
+    "A Japanese destroyer",
+    "A reef"
+   ],
+   "answer": 1,
+   "explain": "It cut the boat in half at night."
+  },
+  {
+   "q": "How did Kennedy tow the injured man?",
+   "options": [
+    "By a strap in his teeth",
+    "On a raft",
+    "By his hair"
+   ],
+   "answer": 0,
+   "explain": "For more than three miles."
+  },
+  {
+   "q": "Who found the crew?",
+   "options": [
+    "A cruise ship",
+    "A submarine",
+    "Two Solomon Islander scouts"
+   ],
+   "answer": 2,
+   "explain": "Biuku Gasa and Eroni Kumana."
+  },
+  {
+   "q": "Whose idea was the coconut?",
+   "options": [
+    "Gasa's",
+    "Kennedy's",
+    "The Navy's"
+   ],
+   "answer": 0,
+   "explain": "He showed Kennedy how to scratch it."
+  },
+  {
+   "q": "Where did the coconut end up?",
+   "options": [
+    "In a curry",
+    "On the President's desk",
+    "On the moon"
+   ],
+   "answer": 1,
+   "explain": "It is in his presidential library now."
+  }
+ ]
+}

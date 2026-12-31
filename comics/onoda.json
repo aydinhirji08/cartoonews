@@ -1,0 +1,110 @@
+{
+ "title": "The Last Order",
+ "background": "#dbe8c4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE LAST ORDER. December 1944. Lieutenant Hiroo Onoda, 22, is sent to Lubang island in the Philippines. “Never surrender. We'll be back.” “How long will you be?”",
+  "In 1945 Japan surrendered. Planes dropped leaflets to tell the soldiers still hiding in the jungle. “\"The war is over.\"” “Nice try, America.”",
+  "He and three others hid for years, taking food and shooting at villagers. They killed about thirty people who thought the war was over. It was. “The war ended YEARS ago!” “That's what an enemy would say.”",
+  "By 1974 he was alone. A young traveller called Norio Suzuki told his friends he was off to find three things. This is the real list. “In THAT order?” “Obviously.” Name tag: Norio Suzuki (Dropped out of university).",
+  "He put up a tent and waited. Within days Onoda walked out of the trees. He still would not stop. He needed an order from his own officer. “Lieutenant Onoda! Everyone is worried about you.” “Then where's my officer?”",
+  "His old commander, Major Taniguchi, had given up the army long ago. He was selling books. “You've got one man left.” “I work in a BOOKSHOP.”",
+  "On 9 March 1974 he read the order aloud in the jungle: all fighting is to stop. Onoda put down his rifle. It had been 29 years. “I said we would be back.” “You took your fucking time.”"
+ ],
+ "sources": "Nippon.com, History Hit, Wikipedia",
+ "links": [
+  {
+   "label": "Hiroo Onoda returns to Japan, Nippon.com",
+   "url": "https://www.nippon.com/en/japan-topics/today03120/"
+  },
+  {
+   "label": "The Japanese Soldier Who Refused to Surrender, History Hit",
+   "url": "https://www.historyhit.com/hiroo-onoda-the-japanese-soldier-who-refused-to-surrender/"
+  },
+  {
+   "label": "Hiroo Onoda, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hiroo_Onoda"
+  },
+  {
+   "label": "Norio Suzuki, Wikiwand",
+   "url": "https://wikiwand.com/en/articles/Norio_Suzuki_(explorer)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "Where was his old commanding officer in 1974?",
+  "options": [
+   "Still in the army",
+   "In a bookshop",
+   "On the moon"
+  ],
+  "answer": 1,
+  "explain": "He had moved on. Most people had."
+ },
+ "recap": [
+  "The people of Lubang lost relatives to a war that had already ended. The Philippine president pardoned Onoda, and many islanders were angry about it.",
+  "One of his group surrendered in 1950. The other two were shot dead, in 1954 and 1972.",
+  "Suzuki died in 1986, still looking for the yeti."
+ ],
+ "note": "Suzuki's list and Taniguchi's old promise are real. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Onoda ordered to do?",
+   "options": [
+    "Never surrender",
+    "Learn to cook",
+    "Come home by Christmas"
+   ],
+   "answer": 0,
+   "explain": "He took it very seriously."
+  },
+  {
+   "q": "What did he think of the leaflets?",
+   "options": [
+    "He believed them",
+    "He thought they were fake",
+    "He never saw one"
+   ],
+   "answer": 1,
+   "explain": "So the war went on for him."
+  },
+  {
+   "q": "What was second on Suzuki's list?",
+   "options": [
+    "A tiger",
+    "A dragon",
+    "A panda"
+   ],
+   "answer": 2,
+   "explain": "After Onoda, before the yeti."
+  },
+  {
+   "q": "What finally made Onoda stop?",
+   "options": [
+    "Hunger",
+    "An order from his old officer",
+    "A film"
+   ],
+   "answer": 1,
+   "explain": "Read out in person."
+  },
+  {
+   "q": "How long after the war did he surrender?",
+   "options": [
+    "About 29 years",
+    "2 years",
+    "100 days"
+   ],
+   "answer": 0,
+   "explain": "In March 1974."
+  }
+ ]
+}

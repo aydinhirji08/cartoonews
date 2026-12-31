@@ -1,0 +1,110 @@
+{
+ "title": "Iron Fish",
+ "background": "#f8e0b8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: IRON FISH. 1942. US government schools had punished Navajo children for speaking Navajo, even with soap in the mouth. Now the Marines want a code. “We need your language.” “You used to punish us for speaking it.”",
+  "29 young Navajo men joined up and built one. Lots of army words did not exist in Navajo, so they made up new ones. “What do we call a submarine?” “Besh-lo. Iron fish.”",
+  "Tanks were tortoises. Fighter planes were hummingbirds. Grenades were potatoes. “Six hummingbirds and ALL the potatoes.” “Is lunch ready?”",
+  "Japan was good at breaking American codes. It listened to this one for the whole war and never cracked it. “What did he say?” “Something. Something. Coughing?”",
+  "Iwo Jima, 1945. In the first two days, six code talkers worked round the clock and handled more than 800 messages. “How many mistakes?” “None. Got any coffee?”",
+  "Their signals officer, Major Howard Connor, said this about them. It is a real quote. “\"Were it not for the Navajos, the Marines would never have taken Iwo Jima.\"” “He bought the coffee too.” Name tag: Major Howard Connor (Knows who did the work).",
+  "The code stayed secret until 1968, so they could not tell anyone what they had done. The medals came in 2001. “Grandpa, what did you do in the war?” “I said \"potatoes\". A lot.”"
+ ],
+ "sources": "CIA, Intel.gov, National WWII Museum, Christian Science Monitor",
+ "links": [
+  {
+   "label": "Navajo Code Talkers and the Unbreakable Code, CIA",
+   "url": "https://cia.gov/stories/story/navajo-code-talkers-and-the-unbreakable-code"
+  },
+  {
+   "label": "Inventors of the Unbreakable Code, Intel.gov",
+   "url": "https://www.intelligence.gov/publics-daily-brief/publics-daily-brief-articles/navajo-nation-inventors-of-the-unbreakable-code"
+  },
+  {
+   "label": "The Radio Code The Japanese Couldn't Crack, Christian Science Monitor",
+   "url": "https://csmonitor.com/1997/0107/010797.home.home.2.html"
+  },
+  {
+   "label": "American Indian Code Talkers, National WWII Museum",
+   "url": "https://www.nationalww2museum.org/node/1234"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "What was the code word for grenades?",
+  "options": [
+   "Onions",
+   "Potatoes",
+   "Angry birds"
+  ],
+  "answer": 1,
+  "explain": "Ni-ma-si. They do look a bit alike."
+ },
+ "recap": [
+  "Other nations served as code talkers too, including the Choctaw in the First World War and the Comanche in Europe.",
+  "When the code talkers went home, some states still did not let them vote.",
+  "The language the schools tried to erase helped win the war."
+ ],
+ "note": "Major Connor's words are real. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did \"besh-lo\", iron fish, mean?",
+   "options": [
+    "Anchor",
+    "Submarine",
+    "Lunch"
+   ],
+   "answer": 1,
+   "explain": "Navajo had no word for it, so they made one."
+  },
+  {
+   "q": "How many men made the first version of the code?",
+   "options": [
+    "29",
+    "2",
+    "2,900"
+   ],
+   "answer": 0,
+   "explain": "They are called the original 29."
+  },
+  {
+   "q": "What was a hummingbird?",
+   "options": [
+    "A bomber",
+    "A radio",
+    "A fighter plane"
+   ],
+   "answer": 2,
+   "explain": "Small, fast and loud."
+  },
+  {
+   "q": "How many mistakes in 800 messages at Iwo Jima?",
+   "options": [
+    "None",
+    "About 80",
+    "Nobody counted"
+   ],
+   "answer": 0,
+   "explain": "In the first two days of battle."
+  },
+  {
+   "q": "How had many schools treated the Navajo language?",
+   "options": [
+    "They taught it",
+    "They punished children for using it",
+    "They had never heard of it"
+   ],
+   "answer": 1,
+   "explain": "Then the same government asked for its help."
+  }
+ ]
+}
