@@ -1,0 +1,110 @@
+{
+ "title": "The End (Twice)",
+ "background": "#fbe2b8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE END (TWICE). France, 7 May 1945, 2:41 in the morning. In a school in Reims, Germany gives up. “Sign here.” “Is that it?”",
+  "A group of reporters watched. Then they were told to keep it secret for a day and a half. “The war's over. Don't tell anyone.” “ARE YOU FUCKING KIDDING?”",
+  "It was for Stalin, the Soviet leader. His army had taken Berlin, at a terrible cost. He wanted the surrender done there, with him in charge. “Do it AGAIN. In BERLIN.” “We just DID it.” Name tag: Joseph Stalin (Hates sharing).",
+  "Reporter Ed Kennedy heard German radio say it out loud. So he picked up a phone and told the world. His bosses got rid of him. “I just ended the war!” “You're fired.” Name tag: Ed Kennedy (Got an apology in 2012).",
+  "London went wild on 8 May. Princess Elizabeth, 19, slipped out of the palace and joined the crowd with her hat pulled down. “You look just like the princess!” “I get that a lot.”",
+  "That night they did it all again in Berlin. It was past midnight in Moscow. That is why Russia still celebrates on 9 May. “Sign here.” “This is so embarrassing.”",
+  "Tens of millions of people were dead, including six million murdered Jews. In the Pacific the war went on until August. “Is it really over?” “Here, it is.”"
+ ],
+ "sources": "National Geographic, History.com, Associated Press, Quartz",
+ "links": [
+  {
+   "label": "Why Germany surrendered twice, National Geographic",
+   "url": "https://www.nationalgeographic.com/history/article/germany-surrendered-twice-world-war-ii"
+  },
+  {
+   "label": "V-E Day around the world, History.com",
+   "url": "https://www.history.com/articles/v-e-day-around-the-world"
+  },
+  {
+   "label": "AP Was There: Nazis surrender",
+   "url": "https://news.yahoo.com/ap-nazis-surrender-ending-world-064925949.html"
+  },
+  {
+   "label": "The Allies embargoed Germany's surrender, Quartz",
+   "url": "https://qz.com/411672/the-allies-embargoed-germanys-surrender-in-world-war-ii-until-an-ap-reporter-defied-them"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Germany has surrendered. Why is it a secret?",
+  "options": [
+   "Nobody can spell it",
+   "Stalin wants to do it again",
+   "They want to surprise people"
+  ],
+  "answer": 1,
+  "explain": "In Berlin this time."
+ },
+ "recap": [
+  "Hitler had killed himself on 30 April, with Soviet troops a few streets away.",
+  "Millions of people had no home to go back to. Many never found their families.",
+  "The winners soon split Germany and Europe between them. That split lasted more than 40 years."
+ ],
+ "note": "The two surrenders, the reporter and the princess in the crowd are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How many times did Germany surrender?",
+   "options": [
+    "Once",
+    "Twice",
+    "Ten times"
+   ],
+   "answer": 1,
+   "explain": "In Reims, then in Berlin."
+  },
+  {
+   "q": "What does VE Day stand for?",
+   "options": [
+    "Victory in Europe",
+    "Very Early",
+    "Vote Elizabeth"
+   ],
+   "answer": 0,
+   "explain": "8 May 1945."
+  },
+  {
+   "q": "What did Ed Kennedy do?",
+   "options": [
+    "Signed the surrender",
+    "Hid in a cupboard",
+    "Told the world before he was allowed to"
+   ],
+   "answer": 2,
+   "explain": "It cost him his job."
+  },
+  {
+   "q": "Who secretly joined the London crowds?",
+   "options": [
+    "Princess Elizabeth",
+    "Stalin",
+    "Churchill's cat"
+   ],
+   "answer": 0,
+   "explain": "With her sister Margaret."
+  },
+  {
+   "q": "Why does Russia celebrate on 9 May?",
+   "options": [
+    "It is warmer",
+    "It was already 9 May in Moscow",
+    "They lost a bet"
+   ],
+   "answer": 1,
+   "explain": "The second signing was very late at night."
+  }
+ ]
+}

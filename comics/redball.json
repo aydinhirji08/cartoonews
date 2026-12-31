@@ -1,0 +1,110 @@
+{
+ "title": "Red Ball",
+ "background": "#fbd9c0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: RED BALL. August 1944. General Patton's tanks race across France so fast that they leave their fuel behind. “WHY have we stopped?” “No petrol, sir.”",
+  "The answer was the Red Ball Express: about 6,000 trucks, day and night. Many of the drivers had hardly driven before. “Can you drive a truck?” “By Tuesday, sure.”",
+  "Three in four drivers were Black. The US Army kept Black and white soldiers apart, and its leaders said Black men could not fight. “They say we can't fight.” “They can't MOVE without us.”",
+  "The limit was 25 miles an hour. Each truck had a gadget to stop it going too fast. The drivers took them off. “What does this bit do?” “Nothing. Chuck it.”",
+  "One trip took about 54 hours, at night with almost no lights. Some drivers learned to swap seats without stopping. “Don't stop. Climb over me.” “ON A FUCKING BEND?”",
+  "In 82 days they moved more than 400,000 tons. Patton's tanks rolled again. “Who got all this here?” “The guys asleep under the trucks.”",
+  "They helped win the war. Then they went home to a country where many Black people were not allowed to vote. “We beat the Nazis.” “Now for Alabama.”"
+ ],
+ "sources": "National WWII Museum, US Department of Defense, HistoryNet, Truckers News",
+ "links": [
+  {
+   "label": "82 Days on the Red Ball Express, National WWII Museum",
+   "url": "https://www.nationalww2museum.org/war/articles/red-ball-express"
+  },
+  {
+   "label": "Red Ball Express Supplied Patton's Drive, US Department of Defense",
+   "url": "https://www.dvidshub.net/news/540305/red-ball-express-supplied-pattons-drive-toward-germany"
+  },
+  {
+   "label": "African Americans Gain Fame as Red Ball Express Drivers, DVIDS",
+   "url": "https://www.dvidshub.net/news/printable/527361"
+  },
+  {
+   "label": "On the Road to Victory: The Red Ball Express, HistoryNet",
+   "url": "https://historynet.com/red-ball-express/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Their trucks have a gadget that stops them speeding. What do the drivers do?",
+  "options": [
+   "Take it off",
+   "Polish it",
+   "Ask for two"
+  ],
+  "answer": 0,
+  "explain": "They put it back for inspections."
+ },
+ "recap": [
+  "Armies run on supplies. The best tank in the world is a big metal box without fuel.",
+  "The US Army began to end segregation in 1948.",
+  "Many people who fought for freedom abroad came home and fought for it again in the civil rights movement."
+ ],
+ "note": "The trucks, the drivers and the missing speed limiters are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Patton's tanks stop?",
+   "options": [
+    "They ran out of fuel",
+    "They were lost",
+    "It was lunch"
+   ],
+   "answer": 0,
+   "explain": "They had gone too fast for their supplies."
+  },
+  {
+   "q": "What was the Red Ball Express?",
+   "options": [
+    "A train",
+    "A huge truck convoy",
+    "A dance"
+   ],
+   "answer": 1,
+   "explain": "About 6,000 trucks."
+  },
+  {
+   "q": "Who were most of the drivers?",
+   "options": [
+    "French farmers",
+    "Generals",
+    "Black American soldiers"
+   ],
+   "answer": 2,
+   "explain": "Three out of four."
+  },
+  {
+   "q": "What was the official speed limit?",
+   "options": [
+    "25 miles an hour",
+    "200 miles an hour",
+    "There was none"
+   ],
+   "answer": 0,
+   "explain": "It was more of a suggestion."
+  },
+  {
+   "q": "How long did it run?",
+   "options": [
+    "A weekend",
+    "82 days",
+    "Ten years"
+   ],
+   "answer": 1,
+   "explain": "Until trains and a big port were working again."
+  }
+ ]
+}

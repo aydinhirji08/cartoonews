@@ -109,6 +109,26 @@
    "name": "The Rice Worm",
    "line": "High in protein",
    "fact": "Marines on Guadalcanal lived for weeks on captured rice full of worms."
+  },
+  "piper": {
+   "name": "The Bagpipes",
+   "line": "Louder than the guns",
+   "fact": "Bill Millin played these on the beach on D-Day. The Germans thought he was mad."
+  },
+  "digby": {
+   "name": "The Umbrella",
+   "line": "Bad in the rain, good in a fight",
+   "fact": "Major Digby Tatham-Warter used his umbrella to stop a German armoured car."
+  },
+  "nuts": {
+   "name": "The Nut",
+   "line": "A nut of few words",
+   "fact": "General McAuliffe's whole answer when the Germans told him to surrender."
+  },
+  "elbe": {
+   "name": "The Bedsheet",
+   "line": "Technically a flag",
+   "fact": "Painted into an American flag so the Soviets would stop shooting."
   }
  },
  "crew": {

@@ -1,0 +1,110 @@
+{
+ "title": "Nuts!",
+ "background": "#f3dcc0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: NUTS!. Bastogne, Belgium, December 1944. German troops have circled the town. The Americans inside are cold and low on everything. “They've got us surrounded.” “Poor bastards.”",
+  "Then four Germans walked up with a white flag and a typed letter. “Are they giving up?” “They think WE are.”",
+  "Surrender in two hours, it said, or be destroyed. General McAuliffe had just woken up. He really did say this. “\"Aw, nuts.\"” “Is that a yes, sir?” Name tag: Anthony McAuliffe (Not a morning person).",
+  "The Germans were waiting for a proper written answer. He could not think of one. His officers said the first one was hard to beat. “What do I write back?” “What you just said.”",
+  "So it was typed up and sent. The Germans had no idea what it meant. This question is real. “\"Is that reply negative or affirmative?\"” “Guess.”",
+  "Colonel Harper told the medic to explain it in German. That is his real first try. They settled on \"You can go to hell.\" “\"Tell them to take a flying shit!\"” “I'll tidy that up, sir.” Name tag: Joseph Harper (Diplomat).",
+  "The Germans attacked and the town held. On 26 December General Patton's tanks broke through to them. “We've come to rescue you!” “Who asked?”"
+ ],
+ "sources": "US Army, Task & Purpose, Big Think, Wikipedia",
+ "links": [
+  {
+   "label": "The Story of the NUTS! Reply, US Army",
+   "url": "https://www.army.mil/article/92856/the_story_of_the_nuts_reply"
+  },
+  {
+   "label": "He replied: Nuts!, Task & Purpose",
+   "url": "https://taskandpurpose.com/history/us-army-nuts-bastogne-surrender/"
+  },
+  {
+   "label": "Nuts: Battle of the Bulge, Big Think",
+   "url": "https://bigthink.com/books/nuts-battle-of-the-bulge/"
+  },
+  {
+   "label": "Anthony McAuliffe, Wikiquote",
+   "url": "https://en.wikiquote.org/wiki/Anthony_McAuliffe"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The Germans demand surrender. What does the general say?",
+  "options": [
+   "We give up",
+   "Nuts!",
+   "Who is this?"
+  ],
+  "answer": 1,
+  "explain": "It is short for no."
+ },
+ "recap": [
+  "All the main roads in the area met at Bastogne. Whoever held the town could move their army.",
+  "The people of Bastogne were trapped too. Many hid in cellars, and some were killed in the bombing.",
+  "The German attack was already running out of fuel and time. Holding the town made it worse."
+ ],
+ "note": "The lines in quote marks were remembered by people who were there. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the Germans want?",
+   "options": [
+    "Breakfast",
+    "The Americans to surrender",
+    "Directions"
+   ],
+   "answer": 1,
+   "explain": "Within two hours."
+  },
+  {
+   "q": "What did the official reply say?",
+   "options": [
+    "NUTS!",
+    "No, thank you",
+    "Maybe later"
+   ],
+   "answer": 0,
+   "explain": "Typed out, very politely."
+  },
+  {
+   "q": "What did the German officer ask?",
+   "options": [
+    "Which nuts?",
+    "Where is the toilet?",
+    "Is that a yes or a no?"
+   ],
+   "answer": 2,
+   "explain": "A fair question."
+  },
+  {
+   "q": "What did \"Nuts!\" mean here?",
+   "options": [
+    "Go to hell",
+    "We are hungry",
+    "Happy Christmas"
+   ],
+   "answer": 0,
+   "explain": "A medic explained it in German."
+  },
+  {
+   "q": "Who broke through on 26 December?",
+   "options": [
+    "Father Christmas",
+    "Patton's tanks",
+    "The navy"
+   ],
+   "answer": 1,
+   "explain": "The defenders said they were fine, thanks."
+  }
+ ]
+}

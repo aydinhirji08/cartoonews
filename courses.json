@@ -121,16 +121,16 @@
     "name": "Road to Berlin",
     "map": "map-europe3",
     "cartoons": [
-     "D-Day",
-     "Fake harbours",
-     "Red Ball",
-     "Market Garden",
-     "The Bulge",
-     "\"Nuts!\"",
-     "Monuments Men",
-     "Remagen",
-     "Elbe meeting",
-     "VE Day"
+     "@piper",
+     "@mulberry",
+     "@redball",
+     "@digby",
+     "@bulge",
+     "@nuts",
+     "@art",
+     "@remagen",
+     "@elbe",
+     "@veday"
     ]
    }
   ],

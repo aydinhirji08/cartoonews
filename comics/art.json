@@ -1,0 +1,110 @@
+{
+ "title": "Do Not Drop",
+ "background": "#dcebe6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: DO NOT DROP. The Nazis stole art from all over Europe. So the Allies sent in artists, builders and museum staff to find it: the Monuments Men. “What weapon did they give you?” “A notebook.”",
+  "Germany, March 1945. Captain Robert Posey got terrible toothache. The nearest army dentist was miles away, so he saw a local one. “Open wide. What do you do?” “I hihe ahhk.” Name tag: Robert Posey (\"I find art.\").",
+  "The dentist said they must meet his son-in-law, an art expert. The man had worked for top Nazis. He knew where the stolen art was. “He just LOVES paintings.” “Other people's?”",
+  "It was in a salt mine in Austria. As the Allies got close, a local Nazi boss sent crates into the mine. The label is real. “It says marble.” “Marble doesn't need a fuse.”",
+  "They were bombs, to blow up everything inside. The miners sneaked them out. Then they blasted the way in shut, so no Nazi could get back. “Don't drop it.” “I FUCKING KNOW.”",
+  "In May 1945 Posey and his helper squeezed in with lamps. The mine held about 6,500 paintings, and a statue by Michelangelo. “Is that a MICHELANGELO?” “Don't lean on it.”",
+  "Trucks took the art home. But many of the owners were Jewish families who had been murdered. People are still looking for their paintings today. “Who does this one belong to?” “We're still asking.”"
+ ],
+ "sources": "National WWII Museum, Smithsonian, Encyclopedia of Alabama, Atlas Obscura",
+ "links": [
+  {
+   "label": "Monuments Men, National WWII Museum",
+   "url": "https://www.nationalww2museum.org/war/articles/monuments-men"
+  },
+  {
+   "label": "The True Story of the Monuments Men, Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/true-story-monuments-men-180949569/"
+  },
+  {
+   "label": "Robert Posey, Encyclopedia of Alabama",
+   "url": "https://encyclopediaofalabama.org/article/robert-posey/"
+  },
+  {
+   "label": "Altaussee Salt Mine, Atlas Obscura",
+   "url": "https://assets.atlasobscura.com/places/altaussee-salt-mine"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "What is really in the crates marked \"Marble, do not drop\"?",
+  "options": [
+   "Statues",
+   "Bombs",
+   "Cheese"
+  ],
+  "answer": 1,
+  "explain": "Not dropping them was still good advice."
+ },
+ "recap": [
+  "Hitler had failed as an artist. He wanted a giant museum full of the best art in Europe, mostly stolen.",
+  "Rose Valland, a French museum worker, secretly wrote down where the Nazis sent the stolen paintings. Her lists helped find thousands of them.",
+  "Stealing a people's art is a way of trying to erase them."
+ ],
+ "note": "The toothache, the dentist and the labels on the crates are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who were the Monuments Men?",
+   "options": [
+    "Statue makers",
+    "People who saved stolen art",
+    "A pop group"
+   ],
+   "answer": 1,
+   "explain": "Women did the job too."
+  },
+  {
+   "q": "What led Robert Posey to the art?",
+   "options": [
+    "Toothache",
+    "A treasure map",
+    "A dog"
+   ],
+   "answer": 0,
+   "explain": "The dentist knew somebody."
+  },
+  {
+   "q": "Where was the art hidden?",
+   "options": [
+    "A castle",
+    "A lake",
+    "A salt mine"
+   ],
+   "answer": 2,
+   "explain": "In Altaussee, Austria."
+  },
+  {
+   "q": "Who got the bombs out?",
+   "options": [
+    "The miners",
+    "The Monuments Men",
+    "Hitler"
+   ],
+   "answer": 0,
+   "explain": "Quietly, right under the Nazis' noses."
+  },
+  {
+   "q": "Has everything been given back?",
+   "options": [
+    "Yes",
+    "No, people are still searching",
+    "It was all fake"
+   ],
+   "answer": 1,
+   "explain": "Families still go to court over it."
+  }
+ ]
+}

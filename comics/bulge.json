@@ -1,0 +1,106 @@
+{
+ "title": "Pop Quiz",
+ "background": "#d3e6f5",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: POP QUIZ. Belgium, December 1944. Out of the snow and fog comes Hitler's last big attack. Nobody expected it. “They said it was QUIET here.” “Is that a TANK?”",
+  "Some Germans who spoke English slipped behind the lines. They wore American uniforms and drove American jeeps. “Hello, fellow Americans!” “...Hi.”",
+  "So American guards quizzed everyone. They asked things that only a real American would know. Mostly baseball. “Who plays center field for the Yankees?” “I'm a hockey guy!”",
+  "General Bruce Clarke put the Chicago Cubs in the wrong league. They arrested him. “The Cubs? American League.” “HANDS UP, FRITZ!” Name tag: Bruce C. Clarke (A real general).",
+  "They asked General Omar Bradley for the capital of Illinois. He got it right. The guard thought it was Chicago. “Springfield.” “WRONG! It's Chicago!” Name tag: Omar Bradley (In charge of a million men).",
+  "It was one of the biggest battles America ever fought. There were about 81,000 American casualties and 100,000 German. The cold hurt tens of thousands more. “I can't feel my feet.” “Keep moving them.”",
+  "By the end of January the Germans were back where they had started. They never made another big attack in the west. “I checked, sir. It IS Springfield.” “No shit.”"
+ ],
+ "sources": "Mental Floss, History.com, US National Archives",
+ "links": [
+  {
+   "label": "Facts About the Battle of the Bulge, Mental Floss",
+   "url": "https://www.mentalfloss.com/history/world-war-ii/facts-about-battle-of-the-bulge"
+  },
+  {
+   "label": "8 Things You May Not Know About the Battle of the Bulge, History.com",
+   "url": "https://www.history.com/articles/8-things-you-may-not-know-about-the-battle-of-the-bulge"
+  },
+  {
+   "label": "Battle of the Bulge, US National Archives",
+   "url": "https://www.archives.gov/publications/prologue/2014/winter/bulge-final.pdf"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Some Germans are dressed as Americans. How do the guards find them?",
+  "options": [
+   "They smell them",
+   "They ask baseball questions",
+   "They check their socks"
+  ],
+  "answer": 1,
+  "explain": "Get it wrong and you were in trouble."
+ },
+ "recap": [
+  "It is called the Battle of the Bulge because the German attack made a big bulge in the front line on the map.",
+  "A handful of fake Americans caused chaos for weeks. Fear did more damage than they did.",
+  "Hitler used up men and tanks here that he could not replace."
+ ],
+ "note": "Both generals really were stopped over those answers. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did some Germans dress up as?",
+   "options": [
+    "Trees",
+    "American soldiers",
+    "Nuns"
+   ],
+   "answer": 1,
+   "explain": "With real American jeeps."
+  },
+  {
+   "q": "What did guards ask about a lot?",
+   "options": [
+    "Baseball",
+    "Opera",
+    "Cheese"
+   ],
+   "answer": 0,
+   "explain": "Bad news for hockey fans."
+  },
+  {
+   "q": "Why was General Clarke arrested?",
+   "options": [
+    "Speeding",
+    "He snored",
+    "He got a baseball question wrong"
+   ],
+   "answer": 2,
+   "explain": "He put the Cubs in the wrong league."
+  },
+  {
+   "q": "What is the capital of Illinois?",
+   "options": [
+    "Springfield",
+    "Chicago",
+    "New York"
+   ],
+   "answer": 0,
+   "explain": "General Bradley was right."
+  },
+  {
+   "q": "How did the battle end?",
+   "options": [
+    "A tie",
+    "The Germans were pushed back",
+    "It snowed too much"
+   ],
+   "answer": 1,
+   "explain": "By the end of January 1945."
+  }
+ ]
+}

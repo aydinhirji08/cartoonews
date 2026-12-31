@@ -1,0 +1,110 @@
+{
+ "title": "BYO Harbour",
+ "background": "#f0dce6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: BYO HARBOUR. 1942. To invade France, the Allies will need a harbour for all their ships. There is a problem. “The Germans have every harbour.” “Then we'll bring one.”",
+  "Churchill wrote a memo: build piers that float up and down with the tide. The last line of it is real. “But sir, it's CONCRETE.” “\"Don't argue the matter.\"” Name tag: Winston Churchill (Not an engineer).",
+  "About 45,000 people built two giant harbours in pieces. Some blocks were as big as a six-storey building. Many were never told what they were for. “What are we building?” “No idea. Keep pouring.”",
+  "In June 1944, 132 tugboats pulled the whole lot across the English Channel. “What are we towing?” “I think it's Portsmouth.”",
+  "Two weeks after D-Day a huge storm hit. It smashed the American harbour, off Omaha Beach, to bits. “WHERE THE HELL IS THE HARBOUR?” “Which bit?”",
+  "The British one, at Arromanches, held. In ten months 2.5 million people and 4 million tons of supplies came through. “Four MILLION tons? Of what?” “Tea, mostly.”",
+  "You can still see pieces of it in the sea off Arromanches today. “What's that in the sea?” “A harbour. We brought it with us.”"
+ ],
+ "sources": "Imperial War Museums, Forces News, Time, Warfare History Network",
+ "links": [
+  {
+   "label": "How the Mulberry Harbours Kept D-Day Afloat, Imperial War Museums",
+   "url": "https://www.iwm.org.uk/history/how-the-mulberry-harbours-kept-d-day-afloat"
+  },
+  {
+   "label": "How The Allies Floated Concrete, Forces News",
+   "url": "https://www.forcesnews.com/d-day/mulberry-harbours-how-allies-floated-concrete-win-d-day"
+  },
+  {
+   "label": "D-Day's Concrete Fleet, Warfare History Network",
+   "url": "https://warfarehistorynetwork.com/daily/d-days-concrete-fleet/"
+  },
+  {
+   "label": "Mulberry harbours, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mulberry_harbours"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "How did they get two harbours to France?",
+  "options": [
+   "By plane",
+   "They towed them across the sea",
+   "They built them there"
+  ],
+  "answer": 1,
+  "explain": "In giant pieces."
+ },
+ "recap": [
+  "An army needs food, fuel and bullets every day. Without a port, an invasion runs out of all three.",
+  "The Germans expected the Allies to attack a port town. They landed on open beaches instead.",
+  "The Americans landed plenty of supplies straight onto the sand after the storm. Not every clever idea turns out to be essential."
+ ],
+ "note": "Churchill's \"Don't argue the matter\" is from his real memo of May 1942. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the problem with French harbours?",
+   "options": [
+    "They were too small",
+    "The Germans held them",
+    "They smelled"
+   ],
+   "answer": 1,
+   "explain": "So the Allies brought their own."
+  },
+  {
+   "q": "What were the big blocks made of?",
+   "options": [
+    "Concrete",
+    "Ice",
+    "Wood"
+   ],
+   "answer": 0,
+   "explain": "Hollow, so they could float."
+  },
+  {
+   "q": "What pulled them across the sea?",
+   "options": [
+    "Whales",
+    "Submarines",
+    "132 tugboats"
+   ],
+   "answer": 2,
+   "explain": "Slowly."
+  },
+  {
+   "q": "What wrecked the American harbour?",
+   "options": [
+    "A storm",
+    "A bomb",
+    "A tax"
+   ],
+   "answer": 0,
+   "explain": "Two weeks after D-Day."
+  },
+  {
+   "q": "How many people landed through the British one?",
+   "options": [
+    "250",
+    "2.5 million",
+    "None"
+   ],
+   "answer": 1,
+   "explain": "In about ten months."
+  }
+ ]
+}

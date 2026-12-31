@@ -1,0 +1,110 @@
+{
+ "title": "Mad Piper",
+ "background": "#e6d8ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: MAD PIPER. D-Day, 6 June 1944. More than 130,000 soldiers land in France. Bill Millin, 21, has brought his bagpipes. “Where's your gun?” “I've got these.”",
+  "The army had banned pipers from the front line, because so many were killed in the last war. His boss, Lord Lovat, did not care. His answer is real. “It's against the rules, sir.” “\"Ah, but that's the English War Office.\"” Name tag: Lord Lovat (Very Scottish).",
+  "He jumped into freezing water up to his waist. He wore his dad's old kilt, the traditional way, with nothing under it. It floated. “How's the water?” “PERSONAL.”",
+  "Men were being shot all around him. Lovat still wanted music. Millin said they had this chat. “Shall I walk up and down, sir?” “\"That would be lovely.\"”",
+  "German snipers had a clear shot at him the whole time. Later, two of them were caught and asked why they never fired. “Do I shoot him?” “No. He's clearly not well.”",
+  "He played the commandos over a bridge while snipers shot at them. Twelve men were killed crossing it. “Keep playing, piper.” “Aye, sir.”",
+  "Bill Millin lived to be 88. He thought the pipes had probably saved his life. “The Germans thought you were mad.” “So did our lot.”"
+ ],
+ "sources": "Sky History, Wikipedia, NPR, War History Online",
+ "links": [
+  {
+   "label": "The Bagpiper of D-Day, Sky History",
+   "url": "https://www.history.co.uk/article/the-bagpiper-of-d-day"
+  },
+  {
+   "label": "Bill Millin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bill_Millin"
+  },
+  {
+   "label": "Scotland's Bill Millin Honored, NPR",
+   "url": "https://www.npr.org/2004/06/04/1923053/scotlands-bill-millin-81-honored-in-normandy-and-on-stamp"
+  },
+  {
+   "label": "Bill Millin tribute, The Spectator",
+   "url": "https://spectator.co.uk/?p=133145"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Why did the German snipers not shoot the piper?",
+  "options": [
+   "They liked the tune",
+   "They thought he was mad",
+   "They ran out of bullets"
+  ],
+  "answer": 1,
+  "explain": "Two of them said so later."
+ },
+ "recap": [
+  "D-Day opened a new front in France. Germany now had to fight on both sides of Europe.",
+  "About 4,400 Allied soldiers died on the first day.",
+  "Getting ashore was only the start. Paris was not free until late August."
+ ],
+ "note": "Lord Lovat's two lines are as Bill Millin remembered them. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was D-Day?",
+   "options": [
+    "The landing in northern France",
+    "The end of the war",
+    "A Scottish festival"
+   ],
+   "answer": 0,
+   "explain": "6 June 1944."
+  },
+  {
+   "q": "What weapon did Bill Millin carry?",
+   "options": [
+    "A machine gun",
+    "A small ceremonial knife",
+    "A cannon"
+   ],
+   "answer": 1,
+   "explain": "And his bagpipes."
+  },
+  {
+   "q": "Why were pipers banned from the front?",
+   "options": [
+    "Too loud",
+    "Bad music",
+    "Too many were killed in the First World War"
+   ],
+   "answer": 2,
+   "explain": "They were very easy to spot."
+  },
+  {
+   "q": "What did he wear?",
+   "options": [
+    "His father's kilt",
+    "A wetsuit",
+    "A suit of armour"
+   ],
+   "answer": 0,
+   "explain": "It floated."
+  },
+  {
+   "q": "What did the snipers think of him?",
+   "options": [
+    "He was a general",
+    "He was mad",
+    "He was lost"
+   ],
+   "answer": 1,
+   "explain": "So they left him alone."
+  }
+ ]
+}

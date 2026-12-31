@@ -1,0 +1,110 @@
+{
+ "title": "Umbrella",
+ "background": "#fbdcc0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: UMBRELLA. September 1944. British troops drop into the Netherlands to grab a bridge. Major Digby Tatham-Warter has packed oddly. “Is that an umbrella, sir?” “I forget passwords.”",
+  "He could never remember the password. So he carried an umbrella, because only an English fool would bring one to a battle. That was his real reason. “Halt! Password?” “Do I LOOK German?” Name tag: Digby Tatham-Warter (English).",
+  "They landed miles from the bridge at Arnhem, and the radios failed. He had expected that. He had taught his men old bugle calls. “The radios are dead!” “Pass me the trumpet.”",
+  "About 700 men held one end of the bridge against tanks. He walked about under fire. An officer said an umbrella would not help much. “That thing is USELESS!” “\"What if it rains?\"”",
+  "A German armoured car got too close. He stuck his umbrella through the slot in the front and poked the driver. “MY FUCKING EYE!” “Was that an UMBRELLA?”",
+  "He was caught, but climbed out of a hospital window. Dutch people hid him. He pretended he was deaf and could not speak. Once he helped push a German car out of a ditch. “Thank you! What is your name?” “...”",
+  "The bridge was lost and the war went on through the winter. But one night in October he led about 130 hidden men back across the Rhine. “Halt! Password?” “Oh, for God's sake.”"
+ ],
+ "sources": "Pegasus Archive, Sky History, Wikipedia, Coffee or Die",
+ "links": [
+  {
+   "label": "Major Digby Tatham-Warter, Pegasus Archive",
+   "url": "https://pegasusarchive.org/arnhem/tatham_warter.htm"
+  },
+  {
+   "label": "WW2 Heroes: Digby Tatham-Warter, Sky History",
+   "url": "https://www.history.co.uk/article/ww2-heroes-the-story-of-major-digby-tatham-warter"
+  },
+  {
+   "label": "Digby Tatham-Warter, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Digby_Tatham-Warter"
+  },
+  {
+   "label": "Disabled an Armored Vehicle With An Umbrella, Coffee or Die",
+   "url": "https://www.coffeeordie.com/digby-tatham-warter-umbrella"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "A German armoured car drives up. What does he stop it with?",
+  "options": [
+   "A cannon",
+   "His umbrella",
+   "A polite letter"
+  ],
+  "answer": 1,
+  "explain": "Pointy end first."
+ },
+ "recap": [
+  "Operation Market Garden was meant to end the war by Christmas. It needed every bridge, and it lost the last one.",
+  "Many Dutch families risked death to hide soldiers. That winter about 20,000 people starved in the Netherlands.",
+  "Bad radios and bad planning cost thousands of lives. Bravery could not fix that."
+ ],
+ "note": "The umbrella, the password reason and \"What if it rains?\" are all real. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did he carry an umbrella?",
+   "options": [
+    "He hated rain",
+    "He forgot passwords",
+    "It was a gun"
+   ],
+   "answer": 1,
+   "explain": "It proved that he was English."
+  },
+  {
+   "q": "What did they use when the radios failed?",
+   "options": [
+    "Bugle calls",
+    "Pigeons",
+    "Shouting"
+   ],
+   "answer": 0,
+   "explain": "From the time of Napoleon."
+  },
+  {
+   "q": "Which bridge were they after?",
+   "options": [
+    "Tower Bridge",
+    "A drawbridge",
+    "The bridge at Arnhem"
+   ],
+   "answer": 2,
+   "explain": "In the Netherlands."
+  },
+  {
+   "q": "How did he hide from the Germans?",
+   "options": [
+    "He pretended he could not hear or speak",
+    "He lived in a tree",
+    "He dyed his hair green"
+   ],
+   "answer": 0,
+   "explain": "With a fake identity card."
+  },
+  {
+   "q": "How did the battle for Arnhem end?",
+   "options": [
+    "A big win",
+    "The Allies lost the bridge",
+    "It was called off for rain"
+   ],
+   "answer": 1,
+   "explain": "It was a bridge too far."
+  }
+ ]
+}

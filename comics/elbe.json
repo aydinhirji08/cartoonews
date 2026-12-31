@@ -1,0 +1,110 @@
+{
+ "title": "Bedsheet",
+ "background": "#fbdcd2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: BEDSHEET. Germany, April 1945. The Americans are coming from the west and the Soviets from the east. They are about to meet. “What do Russians look like?” “Like us, but colder.”",
+  "Lieutenant William Robertson was only meant to scout a few miles ahead. He kept driving until he reached the River Elbe. “Are we allowed this far?” “We are LOST, if anyone asks.” Name tag: William Robertson (Not lost).",
+  "There were Soviet soldiers across the river. He needed to prove he was not German. He did not have a flag. “What HAVE we got?” “A bedsheet.”",
+  "He broke into a chemist's shop, took some colours and painted the sheet into an American flag. Sort of. “How many stars are there?” “As many as fit.”",
+  "He waved it from a castle tower. The Soviets sent up a red flare and waited for a green one back. He had no green flare. They started shooting. “What the fuck is THAT?” “Too ugly to be a trick.”",
+  "In the end both sides crawled out along the wrecked bridge. They met in the middle and hugged. Hardly anyone shared a language. “Hello! We made a flag!” “You are LATE.” Name tag: A Soviet soldier (Fighting since 1941).",
+  "Another patrol had met the Soviets hours before. They swore an oath to stop any more wars. One of them, Joe Polowsky, spent his life trying. He is buried in Torgau, near the river. “So we stay friends?” “I hope so.”"
+ ],
+ "sources": "Saxon Memorials Foundation, Time, Christian Science Monitor, We're History",
+ "links": [
+  {
+   "label": "The Meeting on the Elbe, Saxon Memorials Foundation",
+   "url": "https://en.stsg.de/cms/node/893"
+  },
+  {
+   "label": "V-E Day: There Was Such a Feeling of Joy, Time",
+   "url": "https://content.time.com/time/subscriber/article/0,33009,1048307-3,00.html"
+  },
+  {
+   "label": "American and Russian recall Elbe meeting, Christian Science Monitor",
+   "url": "https://csmonitor.com/1985/0426/oelbe.html"
+  },
+  {
+   "label": "The Handshake that Ended the War, We're History",
+   "url": "https://werehistory.org/the-handshake-that-ended-the-war/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "They need an American flag, fast. What do they make it from?",
+  "options": [
+   "A cow",
+   "A bedsheet",
+   "A tablecloth"
+  ],
+  "answer": 1,
+  "explain": "With paint from a chemist."
+ },
+ "recap": [
+  "When the armies met, Germany was cut in half. The war in Europe ended less than two weeks later.",
+  "The Soviet Union lost about 27 million people in the war, more than any other country.",
+  "Within a few years America and the Soviet Union were enemies in the Cold War. The old soldiers kept meeting anyway."
+ ],
+ "note": "The bedsheet, the flares and the hug are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who met at the River Elbe?",
+   "options": [
+    "Americans and Soviets",
+    "British and French",
+    "Two fishermen"
+   ],
+   "answer": 0,
+   "explain": "25 April 1945."
+  },
+  {
+   "q": "What was the flag made of?",
+   "options": [
+    "Paper",
+    "A bedsheet",
+    "A shirt"
+   ],
+   "answer": 1,
+   "explain": "Painted in a hurry."
+  },
+  {
+   "q": "Why did the Soviets start shooting?",
+   "options": [
+    "They hated flags",
+    "It was a party",
+    "They did not get a green flare back"
+   ],
+   "answer": 2,
+   "explain": "Nobody had told Robertson."
+  },
+  {
+   "q": "Where did they meet?",
+   "options": [
+    "In the middle of a broken bridge",
+    "In a cafe",
+    "On a boat"
+   ],
+   "answer": 0,
+   "explain": "Crawling."
+  },
+  {
+   "q": "What did the other patrol swear?",
+   "options": [
+    "To swap hats",
+    "To try to stop any more wars",
+    "To never swim again"
+   ],
+   "answer": 1,
+   "explain": "Joe Polowsky meant it."
+  }
+ ]
+}

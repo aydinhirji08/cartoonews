@@ -1,0 +1,110 @@
+{
+ "title": "Dry Feet",
+ "background": "#fbdfca",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: DRY FEET. 7 March 1945. Germany is hiding behind the River Rhine. American troops reach a hill above the town of Remagen. “They blew up every bridge.” “Every bridge but THAT.”",
+  "The Germans had packed the bridge with explosives. But their own soldiers were still running home across it. “Blow it up!” “Hans isn't back yet!”",
+  "It was Lieutenant Karl Timmermann's first day in charge of his company. He got quite an order. “Get across that bridge.” “The one with BOMBS on it?” Name tag: Karl Timmermann (First day).",
+  "The Germans set off the charges. There was a huge bang. The bridge jumped into the air, and then it sat back down. “It went UP!” “It came DOWN again.”",
+  "The Americans ran across, cutting wires as they went. They were the first enemy army over the Rhine since Napoleon. “We've got a bridge, sir!” “A WHOLE one?”",
+  "Hitler threw planes, floating mines and rockets at it. After ten days of that it fell into the river. 28 American engineers died. “It just gave up.” “It held long enough.”",
+  "By then thousands of men were across. They put up this sign. It is real. “My socks are soaked.” “Don't tell the sign.”"
+ ],
+ "sources": "National WWII Museum, US Holocaust Memorial Museum, US National Park Service, War History Online",
+ "links": [
+  {
+   "label": "Crossing the Rhine at Remagen, National WWII Museum",
+   "url": "https://www.nationalww2museum.org/war/articles/crossing-rhine-remagen"
+  },
+  {
+   "label": "Capture of the Bridge at Remagen, US Holocaust Memorial Museum",
+   "url": "https://encyclopedia.ushmm.org/content/en/article/remagen"
+  },
+  {
+   "label": "Remagen Bridge, US National Park Service",
+   "url": "https://www.nps.gov/places/remagen-bridge.htm"
+  },
+  {
+   "label": "What finished the bridge at Remagen, Stars and Stripes",
+   "url": "https://www.stripes.com/news/1962-03-17/what-finished-the-bridge-at-remagen"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The Germans set off the explosives. What happens?",
+  "options": [
+   "The bridge falls",
+   "It jumps up and lands again",
+   "It turns into a boat"
+  ],
+  "answer": 1,
+  "explain": "Not what they were hoping for."
+ },
+ "recap": [
+  "The Rhine was the last big natural wall protecting Germany. A bridge saved weeks.",
+  "Hitler had officers shot for losing it. He blamed them, not the broken charges.",
+  "Karl Timmermann was born in Germany. He led the first American company across the Rhine."
+ ],
+ "note": "The bridge that hopped and the sign are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Which river did they need to cross?",
+   "options": [
+    "The Rhine",
+    "The Thames",
+    "The Nile"
+   ],
+   "answer": 0,
+   "explain": "The last big barrier into Germany."
+  },
+  {
+   "q": "Why had the Germans waited to blow up the bridge?",
+   "options": [
+    "They forgot",
+    "Their own men were still crossing",
+    "It was lunchtime"
+   ],
+   "answer": 1,
+   "explain": "They left it very late."
+  },
+  {
+   "q": "What did the bridge do when the charges went off?",
+   "options": [
+    "Vanished",
+    "Caught fire",
+    "Lifted up and settled back down"
+   ],
+   "answer": 2,
+   "explain": "Still standing."
+  },
+  {
+   "q": "How long did it last after that?",
+   "options": [
+    "About ten days",
+    "A hundred years",
+    "One hour"
+   ],
+   "answer": 0,
+   "explain": "Then it fell."
+  },
+  {
+   "q": "What did the sign promise?",
+   "options": [
+    "Free lunch",
+    "Dry feet",
+    "No fishing"
+   ],
+   "answer": 1,
+   "explain": "Courtesy of the 9th Armored Division."
+  }
+ ]
+}
