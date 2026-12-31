@@ -1,0 +1,106 @@
+{
+ "title": "The Most Expensive Dinner",
+ "background": "#f4ecdc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MOST EXPENSIVE DINNER. About 40 BC. Cleopatra is now with the Roman general Mark Antony. They have started a private drinking club. It is called the Inimitable Livers. “More wine?” “Is that a question?”",
+  "Their cook kept eight wild boars roasting at the same time, all started at different moments. That way, dinner would be perfect whenever they finally felt like eating it. “I could eat.” “Boar number six it is.”",
+  "One night Cleopatra made a bet. She could spend ten million sesterces on a single dinner. That was thousands of times what a soldier earned in a year. “You CANNOT eat that much money!” “Watch me.”",
+  "The next night was a normal dinner. Antony laughed at her. Then she asked for the second course. The servants brought her one cup of strong vinegar. “That is not even a pudding.” “Wait.”",
+  "She was wearing the two biggest pearls in the world. She took one off, dropped it in the vinegar, waited until it had dissolved, and drank it. “Mmm. Salty.” “THAT WAS A HOUSE!”",
+  "She was reaching for the second one when the referee grabbed it, and declared that she had won. “STOP! She wins! She WINS!” “I was still hungry.”",
+  "For centuries people said that this was impossible. Then scientists tried it. Vinegar does dissolve a pearl. It just takes a day or more, unless you crush it first. “So she cheated?” “She was a QUEEN.”"
+ ],
+ "sources": "Pliny the Elder (Natural History), Plutarch (Life of Antony), Wikipedia",
+ "links": [
+  {
+   "label": "Cleopatra, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cleopatra"
+  },
+  {
+   "label": "Mark Antony, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mark_Antony"
+  },
+  {
+   "label": "Lucius Munatius Plancus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lucius_Munatius_Plancus"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "How does she spend ten million on one dinner?",
+  "options": [
+   "She buys the restaurant",
+   "She drinks a pearl",
+   "She eats gold soup"
+  ],
+  "answer": 1,
+  "explain": "With vinegar."
+ },
+ "recap": [
+  "The other pearl was said to have been cut in half, to make earrings for a statue of Venus in Rome.",
+  "The referee, Plancus, later changed sides and went over to Antony's enemies.",
+  "The boar story came from the grandfather of the writer Plutarch, who had a friend in the kitchen."
+ ],
+ "note": "The pearl story was written down by Pliny about 100 years later, so it may have grown a bit. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was their drinking club called?",
+   "options": [
+    "The Inimitable Livers",
+    "The Drunk Pharaohs",
+    "Team Nile"
+   ],
+   "answer": 0,
+   "explain": "As in living, not the organ."
+  },
+  {
+   "q": "What did Cleopatra drop in the vinegar?",
+   "options": [
+    "A ring",
+    "A pearl",
+    "An onion"
+   ],
+   "answer": 1,
+   "explain": "The biggest in the world."
+  },
+  {
+   "q": "Why did the cook roast eight boars?",
+   "options": [
+    "It was a big party",
+    "He was bad at maths",
+    "So that one would always be ready"
+   ],
+   "answer": 2,
+   "explain": "They never knew when dinner was."
+  },
+  {
+   "q": "What did the referee do?",
+   "options": [
+    "He stopped her using the second pearl",
+    "He fainted",
+    "He drank it"
+   ],
+   "answer": 0,
+   "explain": "She had already won."
+  },
+  {
+   "q": "What do scientists say?",
+   "options": [
+    "It is impossible",
+    "It works, but slowly",
+    "Pearls explode"
+   ],
+   "answer": 1,
+   "explain": "Unless you crush it."
+  }
+ ]
+}

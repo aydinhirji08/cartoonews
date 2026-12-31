@@ -1,0 +1,106 @@
+{
+ "title": "The Worst Party Ever",
+ "background": "#fbe8d8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WORST PARTY EVER. Persepolis, 330 BC. Alexander has captured the most magnificent palace in the world. It is full of silver and gold. It took thousands of mules and camels to carry it all away. “We are so RICH!” “Drinks!”",
+  "So they had a party. It went on, and on. Everybody was extremely drunk. Then an Athenian woman called Thais, who was with one of the generals, stood up to make a speech. “I have an IDEA!” “She has an idea!”",
+  "Persians had burned down Athens, 150 years before. Would it not be funny, she said, if a woman from Athens burned down their palace? “Who has a TORCH?” “I have a TORCH!”",
+  "They put flowers in their hair, and danced through the halls behind a band of flute players. Alexander threw the first torch. She threw the second. “WOOOOO!” “THIS IS FOR ATHENS!”",
+  "The roofs were made of cedar wood. It went up like a bonfire. The soldiers outside saw the flames, and ran over with buckets to help. Then they saw who had started it. “FIRE! ...Sir?” “Ah. Hm. Yes.”",
+  "He was sorry almost straight away. It was his palace by then. He ordered them to put it out, but it was much too late. “My HEAD.” “Your palace, sir.”",
+  "Some say that it was not the wine at all, but a plan, to show that the Persian Empire was over. One good thing came of it. Thousands of clay notes in the office were baked hard, and we can still read them. “It is the wages bill!” “They burned a palace and saved the RECEIPTS?”"
+ ],
+ "sources": "Plutarch, Diodorus, Wikipedia",
+ "links": [
+  {
+   "label": "Persepolis, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Persepolis"
+  },
+  {
+   "label": "Ptolemy I, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ptolemy_I_Soter"
+  },
+  {
+   "label": "The Persepolis archives, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "It is late, and everyone is drunk. What does Thais suggest?",
+  "options": [
+   "Going to bed",
+   "Burning down the palace",
+   "Karaoke"
+  ],
+  "answer": 1,
+  "explain": "It sounded funny at the time."
+ },
+ "recap": [
+  "Thais later had three children with the general, Ptolemy. He became king of Egypt, and an ancestor of Cleopatra.",
+  "The clay notes list food for workers. They show that women there were paid too, sometimes more than men.",
+  "You can still walk around the ruins today, in Iran."
+ ],
+ "note": "The party, Thais and the regret come from ancient writers. Arrian, who is usually more careful, says that Alexander did it on purpose. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Whose palace was it?",
+   "options": [
+    "The Persian kings'",
+    "Cleopatra's",
+    "Plato's"
+   ],
+   "answer": 0,
+   "explain": "Alexander had just captured it."
+  },
+  {
+   "q": "Why did Thais want to burn it?",
+   "options": [
+    "She was cold",
+    "Persians had once burned Athens",
+    "She hated the curtains"
+   ],
+   "answer": 1,
+   "explain": "150 years before."
+  },
+  {
+   "q": "What did the soldiers do when they saw the fire?",
+   "options": [
+    "They cheered",
+    "They ran away",
+    "They came with buckets"
+   ],
+   "answer": 2,
+   "explain": "Then they saw who had started it."
+  },
+  {
+   "q": "How did Alexander feel afterwards?",
+   "options": [
+    "Sorry",
+    "Hungry",
+    "Proud"
+   ],
+   "answer": 0,
+   "explain": "It was his palace, after all."
+  },
+  {
+   "q": "What did the fire save?",
+   "options": [
+    "The wine",
+    "Clay records, by baking them hard",
+    "The band"
+   ],
+   "answer": 1,
+   "explain": "We can still read them."
+  }
+ ]
+}

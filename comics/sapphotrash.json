@@ -1,0 +1,106 @@
+{
+ "title": "The Poet in the Rubbish",
+ "background": "#f0e8f6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE POET IN THE RUBBISH. The island of Lesbos, about 600 BC. Sappho writes songs about love. Not wars, not gods. Just what it feels like. Nobody has really done that before. “How would you say that your heart is racing?” “Give me a minute.”",
+  "She wrote about loving women, and about men too. She described going hot and cold, and not being able to speak, when somebody you want is laughing with someone else. “That has happened to me.” “It has happened to everyone.”",
+  "The Greeks were crazy about her. They put her on coins. They called Homer \"the Poet\", and they called her \"the Poetess\". Plato is said to have called her the tenth Muse, which is a kind of goddess. “Sing it again.” “I am not crying. YOU are crying.”",
+  "Her poems filled nine books. Then, slowly, they were lost. People stopped copying them. By the Middle Ages all nine had gone. Only the lines that other writers had quoted were left. “Somebody will remember us.”",
+  "In the 1890s two young Englishmen dug up an ancient rubbish tip at Oxyrhynchus, in Egypt. The sand had kept it dry for 2,000 years. It was full of torn-up paper. “Shopping list. Tax bill. Shopping list.” “Wait. This one is a POEM.”",
+  "It was Sappho. More and more bits have turned up since. Some of her poems had been used to wrap up mummies. In 2004 a nearly complete one was found, about getting old. “They used her as a BANDAGE?” “And it saved her.”",
+  "We have about 650 lines, out of perhaps 10,000. It is enough. The word \"lesbian\" comes from her island. And in one of the scraps she says that someone, in another time, will remember her. “We do.” “I know.”"
+ ],
+ "sources": "Wikipedia, World History Encyclopedia",
+ "links": [
+  {
+   "label": "Sappho, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sappho"
+  },
+  {
+   "label": "Oxyrhynchus Papyri, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri"
+  },
+  {
+   "label": "The Tithonus poem, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tithonus_poem"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Her nine books were all lost. Where did some of her poems turn up?",
+  "options": [
+   "In a bank",
+   "In an ancient rubbish tip",
+   "On the Moon"
+  ],
+  "answer": 1,
+  "explain": "In Egypt."
+ },
+ "recap": [
+  "Only one of her poems is complete. It is a prayer to Aphrodite, asking for help with a crush.",
+  "The rubbish tip also had lost plays, school homework and the oldest known bits of some gospels. Experts are still reading it.",
+  "Almost everything else that is told about her life was made up later."
+ ],
+ "note": "Apart from one short line about being remembered, her poems are described here in our own words. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Sappho write about?",
+   "options": [
+    "Feelings, mostly love",
+    "Taxes",
+    "Battles"
+   ],
+   "answer": 0,
+   "explain": "That was new."
+  },
+  {
+   "q": "How many books did her poems fill?",
+   "options": [
+    "One",
+    "Nine",
+    "A hundred"
+   ],
+   "answer": 1,
+   "explain": "All of them were lost."
+  },
+  {
+   "q": "Where were some of them found?",
+   "options": [
+    "In a palace",
+    "In a cave",
+    "In a rubbish tip in Egypt"
+   ],
+   "answer": 2,
+   "explain": "Dry sand is good for paper."
+  },
+  {
+   "q": "What else had her poems been used for?",
+   "options": [
+    "Wrapping mummies",
+    "Lighting fires",
+    "Hats"
+   ],
+   "answer": 0,
+   "explain": "It saved them."
+  },
+  {
+   "q": "What was her nickname?",
+   "options": [
+    "The Whisper",
+    "The Tenth Muse",
+    "Beta"
+   ],
+   "answer": 1,
+   "explain": "A very big compliment."
+  }
+ ]
+}

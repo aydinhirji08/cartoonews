@@ -1,0 +1,106 @@
+{
+ "title": "The Pharaoh Flies to Paris",
+ "background": "#e8f0f4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE PHARAOH FLIES TO PARIS. Cairo, 1970s. Ramesses II has been dead for about 3,200 years, and he is not feeling well. He smells. Something is growing on him. “Is it serious?” “You are MOULDY, sire.”",
+  "French scientists offered to treat him in Paris. In September 1976 he was put on a military plane. He may be the only king who has ever taken a flight that late. “Window seat, please.” “He has paid for his bag.”",
+  "At the airport he was met by soldiers of the Republican Guard and a government minister, with the honours of a visiting head of state. “Welcome to France, Your Majesty!” “Finally. Some RESPECT.”",
+  "The internet says that Egypt gave him a passport, with his job written down as \"King (deceased)\". Sadly there is no proof. The picture you may have seen was made by an artist, in 2020. “So no passport?” “I liked that one.”",
+  "They found about 90 kinds of fungus. They also found that he had been about 1.7 metres tall, with red hair, a bad back, terrible teeth and, up his nose, some peppercorns. “Why PEPPER?” “It kept his nose in shape.”",
+  "In the end they killed the fungus with radiation, inside a sterile glass case. He had been in Paris for about eight months. “Say hello, please.” “It tickles.”",
+  "In 1977 he went home. He is in a museum in Cairo now, with the lights down low, and visitors are asked to be quiet. He was a man once. He still has his hair. “Good night, sire.”"
+ ],
+ "sources": "AFP, UNED, Ancient Origins, Wikipedia",
+ "links": [
+  {
+   "label": "1976: when Ramses came to Paris for a mummy makeover, AFP via Malay Mail",
+   "url": "https://www.malaymail.com/news/life/2023/04/08/1976-when-ramses-came-to-paris-for-a-mummy-makeover/63853"
+  },
+  {
+   "label": "Did the Mummy of Ramesses II Really Get a Passport?, Ancient Origins",
+   "url": "https://www.ancient-origins.net/history-famous-people/mummy-passport-0010944"
+  },
+  {
+   "label": "Ramesses II, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ramesses_II"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Ramesses II lands in Paris. Who is waiting for him?",
+  "options": [
+   "Nobody",
+   "A guard of honour",
+   "A dentist"
+  ],
+  "answer": 1,
+  "explain": "He was still a king."
+ },
+ "recap": [
+  "Red hair was rare in Egypt, and was linked with Set, the god of storms. His father was named after that god.",
+  "He was about 90 when he died. Most Egyptians did not reach 40.",
+  "On the way into the city, his car was driven past the obelisk that he had put up himself, 3,200 years before."
+ ],
+ "note": "The flight, the guard of honour, the fungus and the pepper are real. The passport is a myth. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Ramesses go to Paris?",
+   "options": [
+    "He had a fungus",
+    "For a holiday",
+    "To see the Eiffel Tower"
+   ],
+   "answer": 0,
+   "explain": "About 90 kinds of it."
+  },
+  {
+   "q": "How was he welcomed?",
+   "options": [
+    "With a parade of cats",
+    "Like a head of state",
+    "With a parking ticket"
+   ],
+   "answer": 1,
+   "explain": "By the Republican Guard."
+  },
+  {
+   "q": "What is true about his passport?",
+   "options": [
+    "It was blue",
+    "It ran out",
+    "There is no proof that he had one"
+   ],
+   "answer": 2,
+   "explain": "The famous picture was made in 2020."
+  },
+  {
+   "q": "What was up his nose?",
+   "options": [
+    "Peppercorns",
+    "A coin",
+    "A scarab"
+   ],
+   "answer": 0,
+   "explain": "To keep its shape."
+  },
+  {
+   "q": "How did they kill the fungus?",
+   "options": [
+    "With soap",
+    "With radiation",
+    "With honey"
+   ],
+   "answer": 1,
+   "explain": "It worked."
+  }
+ ]
+}

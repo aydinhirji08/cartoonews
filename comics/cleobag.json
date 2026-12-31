@@ -1,0 +1,106 @@
+{
+ "title": "Cleopatra in a Bag",
+ "background": "#f4e8f4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: CLEOPATRA IN A BAG. 48 BC. Cleopatra is 21. She should be ruling Egypt with her brother, who is about 13. Instead, his advisers have thrown her out, and his army is guarding the palace. “Little brothers.”",
+  "Julius Caesar, the most powerful man in Rome, has just moved into that palace. Cleopatra needs to talk to him tonight. If the guards see her, she is dead. “How do we get past them?” “How do you feel about luggage?”",
+  "After dark her friend Apollodorus rowed her up to the palace in a little boat. Then he wrapped her up in a big sack for bedding, tied it shut, and picked it up. “Mmmf! Mind my HEAD!” “You weigh a lot for a pillow.”",
+  "He walked straight in past the guards. In films she is always rolled up in a carpet. The writer who told the story, Plutarch, says it was a bed sack. “What is in the bag?” “Laundry.”",
+  "Caesar was 52. He opened the bag, and a queen got out of it. She was clever, funny and spoke about nine languages. By the morning they were allies, and more than that. “Evening.” “...Hello.”",
+  "Her brother came in the next day and saw them together. He ran out into the street, pulled off his crown and burst into tears in front of a crowd. “It is NOT FAIR!” “Bless him.”",
+  "War followed, and Cleopatra won. She was the last pharaoh. Her family was Greek, and had ruled Egypt for almost 300 years. She was said to be the first of them who bothered to learn Egyptian. “You speak EGYPTIAN?” “I live here.”"
+ ],
+ "sources": "Plutarch (Life of Caesar), Wikipedia",
+ "links": [
+  {
+   "label": "Cleopatra, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cleopatra"
+  },
+  {
+   "label": "Ptolemy XIII, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ptolemy_XIII_Theos_Philopator"
+  },
+  {
+   "label": "Alexandrine war, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alexandrine_war"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Guards everywhere. How does Cleopatra get into the palace?",
+  "options": [
+   "Dressed as a cat",
+   "Inside a sack",
+   "She pays them"
+  ],
+  "answer": 1,
+  "explain": "Not a carpet. Sorry, films."
+ },
+ "recap": [
+  "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+  "Ancient writers said that it was her voice and her conversation that people fell for, not her looks.",
+  "Her brother died in the war. She then ruled alongside another brother, who was about 12."
+ ],
+ "note": "The sack, the tears and the languages come from Plutarch and other ancient writers, who wrote much later. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Cleopatra really hidden in?",
+   "options": [
+    "A bed sack",
+    "A carpet",
+    "A vase"
+   ],
+   "answer": 0,
+   "explain": "Tied up with a strap."
+  },
+  {
+   "q": "Who carried her in?",
+   "options": [
+    "Caesar",
+    "Apollodorus",
+    "Her brother"
+   ],
+   "answer": 1,
+   "explain": "Right past the guards."
+  },
+  {
+   "q": "What did her brother do when he found out?",
+   "options": [
+    "He laughed",
+    "He went to bed",
+    "He threw down his crown and cried"
+   ],
+   "answer": 2,
+   "explain": "He was about 13."
+  },
+  {
+   "q": "What was unusual about her in her family?",
+   "options": [
+    "She learned Egyptian",
+    "She was tall",
+    "She hated cats"
+   ],
+   "answer": 0,
+   "explain": "They were Greek."
+  },
+  {
+   "q": "What is she closer to in time?",
+   "options": [
+    "The Great Pyramid",
+    "The Moon landing",
+    "The dinosaurs"
+   ],
+   "answer": 1,
+   "explain": "By about 500 years."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "The Stupid Road",
+ "background": "#fbeacb",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE STUPID ROAD. 1457 BC. Hatshepsut is dead, and her stepson Thutmose III is finally in charge. Hundreds of enemy princes have gathered at the city of Megiddo. There are three roads to it. “Two are wide and safe, sire.” “And the third?”",
+  "The third was a narrow mountain pass. His generals begged him not to use it. The army would have to go through in one long line, horse behind horse. “They could kill us one at a TIME!” “So nobody would be stupid enough.”",
+  "\"Exactly,\" was his thinking. If his own generals thought that it was insane, then the enemy would too. He went first, in front of his men. “Keep up.” “We are all going to die.”",
+  "The enemy were guarding the two sensible roads. The Egyptians came out behind them, right outside the city. It had taken about twelve hours to get everybody through. “Where the hell did THEY come from?” “The stupid road.”",
+  "The enemy ran for the city, but the gates were already shut. People on the walls let down their clothes, and pulled the princes up by them. “PULL! Mind my beard!” “You need to eat LESS!”",
+  "The Egyptians could have walked straight in. But they had stopped to loot the enemy camp instead. The gates stayed shut, and the siege took another seven months. “The CITY! Get the CITY!” “Look, sire! CHAIRS!”",
+  "His scribe Tjaneni wrote it all down on a roll of leather, and it was carved in a temple at Karnak. It is the first battle in history that we have a detailed account of. “Shall I put in the bit about the chairs?” “Put it in.”"
+ ],
+ "sources": "Wikipedia, World History Encyclopedia",
+ "links": [
+  {
+   "label": "Battle of Megiddo, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)"
+  },
+  {
+   "label": "Thutmose III, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thutmose_III"
+  },
+  {
+   "label": "Annals of Thutmose III, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Annals_of_Thutmose_III"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Two safe roads, or one narrow death trap. Which does the king choose?",
+  "options": [
+   "A safe road",
+   "The death trap",
+   "He goes home"
+  ],
+  "answer": 1,
+  "explain": "Because nobody would expect it."
+ },
+ "recap": [
+  "The booty list includes 340 prisoners, 2,041 horses and one chariot covered in gold.",
+  "Thutmose III won campaign after campaign, and never seems to have lost a battle.",
+  "Megiddo saw so many battles that it gave us the word Armageddon."
+ ],
+ "note": "The three roads, the argument, the clothes and the looting all come from the temple walls. They are the king's own version. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Thutmose pick the narrow road?",
+   "options": [
+    "The enemy would never expect it",
+    "It was pretty",
+    "He was lost"
+   ],
+   "answer": 0,
+   "explain": "His own generals thought it was mad."
+  },
+  {
+   "q": "How did the enemy princes get into the city?",
+   "options": [
+    "Through a tunnel",
+    "They were pulled up by clothes",
+    "They knocked"
+   ],
+   "answer": 1,
+   "explain": "The gates were shut."
+  },
+  {
+   "q": "Why did the Egyptians not take the city that day?",
+   "options": [
+    "It rained",
+    "They were asleep",
+    "They stopped to loot the camp"
+   ],
+   "answer": 2,
+   "explain": "It cost them seven months."
+  },
+  {
+   "q": "What did the generals want?",
+   "options": [
+    "To use a safe road",
+    "To go swimming",
+    "A pay rise"
+   ],
+   "answer": 0,
+   "explain": "They begged."
+  },
+  {
+   "q": "Which word comes from Megiddo?",
+   "options": [
+    "Magazine",
+    "Armageddon",
+    "Mega"
+   ],
+   "answer": 1,
+   "explain": "There were a lot of battles there."
+  }
+ ]
+}

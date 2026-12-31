@@ -1,0 +1,106 @@
+{
+ "title": "The Teacher",
+ "background": "#e8e8f0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE TEACHER. Alexandria, about AD 400. Hypatia is the best mathematician in the city. Her father taught her. Now she is better at it than he is. “So where is the centre?” “Everywhere?”",
+  "Students came from all over to learn from her. They were Christians, pagans and people who had not decided. She did not mind. She only minded if you did not think. “But my teacher said...” “And what do YOU say?”",
+  "One of her students became a bishop. He never stopped writing to her. In his last letters he called her his mother, his sister and his teacher. “\"You always have the power to do good.\"” “Write again soon.”",
+  "But the city was tearing itself apart. The bishop, Cyril, and the governor, Orestes, were fighting over who was in charge. Orestes often asked Hypatia for advice. “Half the city hates me.” “Then talk to the other half.”",
+  "A rumour went round. People said that she was a witch, and that she was the reason the two men could not make peace. “Everyone is saying it.” “That does not make it true.”",
+  "In March 415 a mob of Christian men stopped her on her way home, dragged her into a church and killed her. Many Christians were horrified. Nobody was ever punished.",
+  "She had taught there for decades. Her students carried on her work in other cities. We still teach the kind of geometry that she explained: circles, cones and curves. “And what do YOU say?”"
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Hypatia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hypatia"
+  },
+  {
+   "label": "Synesius, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Synesius"
+  },
+  {
+   "label": "Orestes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Orestes_(prefect_of_Egypt)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Hypatia's students believed very different things. How did she choose who could come?",
+  "options": [
+   "Only pagans",
+   "It did not matter to her",
+   "Only the rich"
+  ],
+  "answer": 1,
+  "explain": "She wanted them to think."
+ },
+ "recap": [
+  "She did not discover something new that we can name. She was famous for teaching and for making hard books clear.",
+  "People later said that science died with her. It did not. Alexandria had good scholars for another 200 years.",
+  "She is one of the first women in maths whose life we know well."
+ ],
+ "note": "This is a serious one. The letter in quote marks is from her student Synesius, shortened. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Hypatia teach?",
+   "options": [
+    "Maths and philosophy",
+    "Cooking",
+    "Sword fighting"
+   ],
+   "answer": 0,
+   "explain": "In Alexandria."
+  },
+  {
+   "q": "Who taught her first?",
+   "options": [
+    "Cleopatra",
+    "Her father",
+    "Nobody"
+   ],
+   "answer": 1,
+   "explain": "He was a mathematician too."
+  },
+  {
+   "q": "What was the city fighting about?",
+   "options": [
+    "Food",
+    "A race",
+    "Who was in charge, the bishop or the governor"
+   ],
+   "answer": 2,
+   "explain": "She was caught in the middle."
+  },
+  {
+   "q": "What did the rumours say about her?",
+   "options": [
+    "That she was a witch",
+    "That she was a spy",
+    "That she could fly"
+   ],
+   "answer": 0,
+   "explain": "They were not true."
+  },
+  {
+   "q": "What do we still use?",
+   "options": [
+    "Her house",
+    "The kind of geometry she explained",
+    "Her pen"
+   ],
+   "answer": 1,
+   "explain": "Circles, cones and curves."
+  }
+ ]
+}

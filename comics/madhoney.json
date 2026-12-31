@@ -1,0 +1,110 @@
+{
+ "title": "Ten Thousand Men and Some Honey",
+ "background": "#fbf0cc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: TEN THOUSAND MEN AND SOME HONEY. 401 BC. About 10,000 Greek soldiers have been hired to help a Persian prince to steal the throne from his brother. They win their part of the battle. Then they find out that their prince has lost. “We WON!” “Who is paying us?”",
+  "The prince was dead. They were 2,500 kilometres from home, in an enemy empire. The Persians invited all of their generals to a friendly meeting, and killed them. “They are not coming back.”",
+  "A young man called Xenophon had only come along to watch. That night he stood up, and told everybody to choose new leaders. They chose him. “Me?” “You were the one talking.”",
+  "They walked north for months, through snow and mountains, with people attacking them the whole way. Then one day Xenophon heard shouting from the front. He thought that it was an ambush. “What are they SHOUTING?” “I cannot tell. My ears are frozen.”",
+  "It was one word, over and over again: \"Thalatta! Thalatta!\" It means \"The sea! The sea!\" Greeks knew how to get home from the sea. Hard men hugged each other and cried. “The SEA!” “The bloody SEA!”",
+  "In the next villages they found hundreds of beehives, and ate the honey. It was made from rhododendron flowers. Soon thousands of men were being sick, and could not stand up. They looked drunk. “The TREES are talking!” “Mine is saying it is SORRY.”",
+  "Nobody died of it. They were fine in three or four days. In the end most of them got home. Xenophon wrote it all down. Three hundred years later, a local king used the same honey on a Roman army. “Do not eat the honey.” “You could have said.”"
+ ],
+ "sources": "Xenophon (Anabasis), Wikipedia",
+ "links": [
+  {
+   "label": "Anabasis, by Xenophon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Anabasis_(Xenophon)"
+  },
+  {
+   "label": "Ten Thousand, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ten_Thousand"
+  },
+  {
+   "label": "Mad honey, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mad_honey"
+  },
+  {
+   "label": "Xenophon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Xenophon"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "After months of walking, what do the men at the front see?",
+  "options": [
+   "The Persian army",
+   "The sea",
+   "A shop"
+  ],
+  "answer": 1,
+  "explain": "Thalatta!"
+ },
+ "recap": [
+  "You can still buy mad honey from that part of Turkey today. A spoonful too much can put you in hospital.",
+  "The march took over a year. About three quarters of them survived.",
+  "Xenophon had been a student of Socrates. He writes about himself in his book as \"he\"."
+ ],
+ "note": "The killing of the generals, the shout and the honey come from Xenophon, who was there. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why were the Greeks stuck in Persia?",
+   "options": [
+    "The prince who had hired them was dead",
+    "They missed the boat",
+    "They liked it"
+   ],
+   "answer": 0,
+   "explain": "So nobody was paying them."
+  },
+  {
+   "q": "What does \"Thalatta\" mean?",
+   "options": [
+    "Help",
+    "The sea",
+    "Honey"
+   ],
+   "answer": 1,
+   "explain": "It meant that they could get home."
+  },
+  {
+   "q": "Who became one of the new leaders?",
+   "options": [
+    "A Persian",
+    "Socrates",
+    "Xenophon, who had only come to watch"
+   ],
+   "answer": 2,
+   "explain": "Then he wrote the book."
+  },
+  {
+   "q": "What was wrong with the honey?",
+   "options": [
+    "It came from poisonous flowers",
+    "It was old",
+    "It had bees in it"
+   ],
+   "answer": 0,
+   "explain": "Rhododendrons."
+  },
+  {
+   "q": "What happened to the men who ate it?",
+   "options": [
+    "They turned yellow",
+    "They were sick for a few days, then got better",
+    "They could fly"
+   ],
+   "answer": 1,
+   "explain": "Nobody died."
+  }
+ ]
+}

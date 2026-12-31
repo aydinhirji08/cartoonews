@@ -1,0 +1,106 @@
+{
+ "title": "The Year Athens Got Sick",
+ "background": "#ececee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE YEAR ATHENS GOT SICK. Athens, 430 BC. The city is at war with Sparta. Everyone from the countryside has moved inside the walls to be safe. People are living in huts, temples and doorways. “How long will we be here?” “Not long. We hope.”",
+  "That summer an illness came in through the port. It began with a burning head and red eyes. Most people who got it were dead in about a week. “Write down what you see.”",
+  "Doctors did not know what it was. They died first, because they were closest. So did anyone who went to look after their friends. “I am not leaving her.”",
+  "It killed about one in four people. The leader of Athens, Pericles, lost both of his sons, and then he died too. There were so many dead that the proper funerals stopped.",
+  "One man, Thucydides, caught it and lived. He wrote down every symptom, so that people would recognise it if it ever came back. He would not guess at the cause. He only wrote what he had seen. “They will need to know.”",
+  "He noticed something else. People who had been sick once did not get it badly again. So they were the ones who looked after everybody else, without being afraid. “I have had it. Let me sit with him.” “Thank you.”",
+  "In the 1990s, workers building a metro station found a grave from that time. It held about 150 people. One was a girl of eleven. Scientists rebuilt her face, and named her Myrtis. “Hello.”"
+ ],
+ "sources": "Thucydides (Book 2), Wikipedia",
+ "links": [
+  {
+   "label": "Plague of Athens, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Plague_of_Athens"
+  },
+  {
+   "label": "Thucydides, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thucydides"
+  },
+  {
+   "label": "Myrtis, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Myrtis"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Thucydides noticed that some people could nurse the sick safely. Who?",
+  "options": [
+   "Doctors",
+   "People who had already had it",
+   "Children"
+  ],
+  "answer": 1,
+  "explain": "It is one of the first descriptions of immunity."
+ },
+ "recap": [
+  "We still do not know for sure what the disease was. It may have been typhoid, typhus or something that no longer exists.",
+  "It came back twice more. Athens lost the war with Sparta in 404 BC.",
+  "Myrtis's face has been used by the United Nations to stand for children who die of illnesses that can be prevented."
+ ],
+ "note": "This is a serious one. The facts come from Thucydides, who was there. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was the city so crowded?",
+   "options": [
+    "There was a war, and people had come inside the walls",
+    "There was a festival",
+    "It was market day"
+   ],
+   "answer": 0,
+   "explain": "That made it spread faster."
+  },
+  {
+   "q": "Why did so many doctors die?",
+   "options": [
+    "They were old",
+    "They were closest to the sick",
+    "They ran away"
+   ],
+   "answer": 1,
+   "explain": "So did people who nursed their friends."
+  },
+  {
+   "q": "What did Thucydides do after he got better?",
+   "options": [
+    "He left",
+    "He became a doctor",
+    "He wrote down everything he had seen"
+   ],
+   "answer": 2,
+   "explain": "So that others would know it."
+  },
+  {
+   "q": "What did people notice about those who had survived?",
+   "options": [
+    "They did not get it badly again",
+    "They could fly",
+    "They were taller"
+   ],
+   "answer": 0,
+   "explain": "We call it immunity."
+  },
+  {
+   "q": "Who was Myrtis?",
+   "options": [
+    "A queen",
+    "An eleven-year-old girl whose face was rebuilt",
+    "A goddess"
+   ],
+   "answer": 1,
+   "explain": "She was found in the 1990s."
+  }
+ ]
+}

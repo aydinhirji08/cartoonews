@@ -1,0 +1,106 @@
+{
+ "title": "The Mummy Eaters",
+ "background": "#f4f0d8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MUMMY EATERS. London, about 1600. You have a headache. The chemist has the very best medicine for you. It is expensive, brown and powdered. “What is in it?” “A person.”",
+  "For hundreds of years, people in Europe ate ground-up Egyptian mummies. They took them for headaches, coughs, bruises and bad stomachs. “You are telling me this is a DEAD MAN?” “Twice a day, with food.”",
+  "It began with a mistake. Arab doctors used a black tar called \"mumia\". Europeans thought that mummies were covered in it. So they ate the mummies. “They are eating WHAT?” “Is that wrong?”",
+  "Even kings joined in. Charles II of England took drops made from powdered human skulls. The French king Francis I is said to have carried mummy with him wherever he went. “One spoon of grandad, please.” “Somebody's grandad, sire.”",
+  "There were not enough mummies. So sellers began making fakes, from the bodies of poor people and criminals who had just died. Some doctors were disgusted, and said that it did not even work. “They were people.”",
+  "Artists used it as well. \"Mummy brown\" was a paint made of real mummy. When the painter Edward Burne-Jones found out in 1881, he ran and got his tube, and buried it in the garden. “It has PEOPLE in it?” “The name was a bit of a clue.”",
+  "His family stood around and gave it a funeral. A niece planted a daisy on the spot. One paint company finally ran out of mummies in the 1960s. “Goodbye, whoever you were.” “Sorry about the trees.”"
+ ],
+ "sources": "Smithsonian Magazine, Wikipedia",
+ "links": [
+  {
+   "label": "Mummy brown, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mummy_brown"
+  },
+  {
+   "label": "Mummia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mummia"
+  },
+  {
+   "label": "Edward Burne-Jones, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edward_Burne-Jones"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "What is in this very expensive medicine?",
+  "options": [
+   "Sugar",
+   "Powdered mummy",
+   "Chocolate"
+  ],
+  "answer": 1,
+  "explain": "With food, twice a day."
+ },
+ "recap": [
+  "\"Mumia\" is where the word \"mummy\" comes from.",
+  "A French doctor called Ambroise Pare wrote in the 1500s that mummy did nothing except make people sick.",
+  "The nephew who saw the paint funeral was Rudyard Kipling, who wrote The Jungle Book."
+ ],
+ "note": "The medicine, the paint and the garden funeral are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Europeans start eating mummies?",
+   "options": [
+    "A mix-up over the word mumia",
+    "A dare",
+    "They were hungry"
+   ],
+   "answer": 0,
+   "explain": "It meant a kind of tar."
+  },
+  {
+   "q": "What did Charles II take?",
+   "options": [
+    "Vitamins",
+    "Drops made from human skulls",
+    "Honey"
+   ],
+   "answer": 1,
+   "explain": "It did not help."
+  },
+  {
+   "q": "What did sellers do when they ran out?",
+   "options": [
+    "They closed",
+    "They used cats",
+    "They made fakes from people who had just died"
+   ],
+   "answer": 2,
+   "explain": "Horrible, and common."
+  },
+  {
+   "q": "What was mummy brown?",
+   "options": [
+    "A paint",
+    "A biscuit",
+    "A dance"
+   ],
+   "answer": 0,
+   "explain": "Made of mummy."
+  },
+  {
+   "q": "What did Burne-Jones do with his tube of it?",
+   "options": [
+    "He sold it",
+    "He buried it in the garden",
+    "He ate it"
+   ],
+   "answer": 1,
+   "explain": "With a proper funeral."
+  }
+ ]
+}

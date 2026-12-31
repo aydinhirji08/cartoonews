@@ -1,0 +1,102 @@
+{
+ "title": "We Are Not Telling You His Name",
+ "background": "#fae8dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WE ARE NOT TELLING YOU HIS NAME. Ephesus, 356 BC. This is the temple of Artemis. It is twice as long as the Parthenon. It took over 100 years to build, and it is one of the Seven Wonders of the World. “It is BEAUTIFUL.” “Hmm. Yes. Very... wooden.”",
+  "One night in July, a man climbed up inside, and set fire to the roof. “NOW they will know my name.”",
+  "They caught him. They asked him why he had done it. He was not angry with anybody. He did not want money. He just wanted to be famous. “You burned it down to be FAMOUS?” “Is it working?”",
+  "The city thought about how to punish him. They executed him. Then they thought of something that he would have hated far more. “Nobody will ever know who he was.”",
+  "They made it a crime to say his name. Anybody who even mentioned it could be put to death. “What was he called again? Her-” “SHUT UP!”",
+  "It nearly worked. But a historian called Theopompus wrote it down anyway. So now everybody knows it. There is even a word for people who do terrible things to get attention. “It is my JOB.” “You have RUINED it, you arse.”",
+  "The people of Ephesus built the temple again, even bigger. They paid for it themselves, and women gave their jewellery. We could tell you the man's name. But they did ask us not to. “So what WAS he called?” “Who?”"
+ ],
+ "sources": "Wikipedia, World History Encyclopedia",
+ "links": [
+  {
+   "label": "Temple of Artemis, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Artemis"
+  },
+  {
+   "label": "Seven Wonders of the Ancient World, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Seven_Wonders_of_the_Ancient_World"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "He burned it down to be famous. What did the city do about that?",
+  "options": [
+   "Put up his statue",
+   "Made it a crime to say his name",
+   "Wrote a song"
+  ],
+  "answer": 1,
+  "explain": "It nearly worked."
+ },
+ "recap": [
+  "People later said that it happened on the very same night that Alexander the Great was born. The goddess had been away, helping with the birth.",
+  "Alexander offered to pay for the new temple, if his name was on it. They said, politely, that it was not right for one god to build a temple for another.",
+  "Today one column is still standing, in a swamp. Storks nest on it."
+ ],
+ "note": "The fire, the reason and the ban are from ancient writers. Yes, we know his name. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did he burn the temple down?",
+   "options": [
+    "To be famous",
+    "By accident",
+    "For the insurance"
+   ],
+   "answer": 0,
+   "explain": "He said so."
+  },
+  {
+   "q": "What did the city ban?",
+   "options": [
+    "Candles",
+    "Saying his name",
+    "Temples"
+   ],
+   "answer": 1,
+   "explain": "So that he would be forgotten."
+  },
+  {
+   "q": "Who spoiled the plan?",
+   "options": [
+    "A goat",
+    "The king",
+    "A historian who wrote it down"
+   ],
+   "answer": 2,
+   "explain": "It was his job."
+  },
+  {
+   "q": "Who paid for the new temple?",
+   "options": [
+    "The people of Ephesus",
+    "Alexander",
+    "The Romans"
+   ],
+   "answer": 0,
+   "explain": "Women gave their jewellery."
+  },
+  {
+   "q": "What was his name?",
+   "options": [
+    "Steve",
+    "We are not telling you",
+    "Bob"
+   ],
+   "answer": 1,
+   "explain": "Correct."
+  }
+ ]
+}

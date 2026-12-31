@@ -1,0 +1,106 @@
+{
+ "title": "No Peace, No Sex",
+ "background": "#fbe6e8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: NO PEACE, NO SEX. Athens, 411 BC. The war with Sparta has been going on for 20 years, and everybody is sick of it. At the theatre there is a new comedy, by Aristophanes. It is extremely rude. “What is it about?” “Women.”",
+  "In the play a woman called Lysistrata has had enough. She calls a meeting of the wives of Greece, from both sides, and tells them how they can stop the war. “We stop having SEX with them.” “...Is there another way?”",
+  "The women swear an oath over a giant bowl of wine. Then they march up to the Acropolis and lock themselves in, with all of the city's money. “That is the WAR money!” “Not any more.”",
+  "It nearly fails. The women keep trying to sneak home. One says that she has to check on her wool. One pretends to be pregnant, with a helmet up her dress. “The baby is coming!” “That baby has a CREST on it.”",
+  "The men are in agony. In the real play, they came on stage wearing enormous leather... you know. The whole audience knew. It was a religious festival. “I cannot even sit DOWN.” “We surrender. To anyone.”",
+  "So Athens and Sparta make peace, and everybody goes to a party. The men take their wives home. The end. “I love you, you Spartan bastard.” “Same.”",
+  "It was only a play. The real war went on for seven more years, and Athens lost. And all of the women in it were played by men, because women were not allowed on the stage. “Even that bit was us?” “That was Nikias.”"
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Lysistrata, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lysistrata"
+  },
+  {
+   "label": "Aristophanes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aristophanes"
+  },
+  {
+   "label": "Peloponnesian War, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Peloponnesian_War"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "How does Lysistrata plan to end the war?",
+  "options": [
+   "With a giant horse",
+   "The wives refuse to sleep with their husbands",
+   "By singing"
+  ],
+  "answer": 1,
+  "explain": "On both sides at once."
+ },
+ "recap": [
+  "Aristophanes made fun of everyone: generals, poets, gods and the audience. He was once taken to court for it.",
+  "People still use the idea. In 2003 women in Liberia, led by Leymah Gbowee, threatened a sex strike as part of the protests that helped to end a civil war.",
+  "The play is still put on all over the world, usually when there is a war."
+ ],
+ "note": "This is the real plot of the play, squashed. The lines are our own version, not a translation.",
+ "quiz": [
+  {
+   "q": "What was Lysistrata?",
+   "options": [
+    "A character in a comedy",
+    "A real queen",
+    "A ship"
+   ],
+   "answer": 0,
+   "explain": "By Aristophanes."
+  },
+  {
+   "q": "What did the women lock up?",
+   "options": [
+    "The men",
+    "The city's money",
+    "The wine"
+   ],
+   "answer": 1,
+   "explain": "You cannot have a war without it."
+  },
+  {
+   "q": "How did one woman try to get out?",
+   "options": [
+    "She dug a tunnel",
+    "She flew",
+    "She put a helmet up her dress and said she was pregnant"
+   ],
+   "answer": 2,
+   "explain": "It did not work."
+  },
+  {
+   "q": "Who played the women on stage?",
+   "options": [
+    "Men",
+    "Puppets",
+    "Queens"
+   ],
+   "answer": 0,
+   "explain": "Women were not allowed."
+  },
+  {
+   "q": "What happened in the real war?",
+   "options": [
+    "It ended that night",
+    "Athens lost, seven years later",
+    "Everybody won"
+   ],
+   "answer": 1,
+   "explain": "It was only a play."
+  }
+ ]
+}

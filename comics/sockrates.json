@@ -1,0 +1,110 @@
+{
+ "title": "The Man Who Asked Why",
+ "background": "#f0ecf2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MAN WHO ASKED WHY. Athens, about 420 BC. Socrates walks round barefoot, and asks people simple questions. That is all he does. It drives everybody mad. “What is courage?” “Easy. Not running away.”",
+  "He would keep asking until the other person got tangled up, and noticed that they did not know what they were talking about. He did this to generals, poets and politicians. “And is it brave to stay if it is stupid?” “...I hate you.”",
+  "The oracle had said that nobody was wiser than Socrates. He was puzzled. In the end he decided that it must be because he, at least, knew that he did not know. “That is a very annoying answer.” “Thank you.”",
+  "In 399 BC Athens had just lost a war, and was looking for somebody to blame. They put him on trial for not respecting the gods, and for ruining the young. “He makes them ask QUESTIONS!” “Yes. Why is that bad?”",
+  "There were 501 people on the jury. They found him guilty, by about 60 votes. He was asked what his punishment should be. He suggested free dinners for life. “I have been very useful.” “Socrates, please, for once. SHUT UP.”",
+  "They sentenced him to death. His friends arranged for him to escape. He would not go. He said that he had lived by the laws of the city, and could not run from them now. “I would only be asking questions somewhere else.”",
+  "He died in prison, talking with his friends. He never wrote a word. We know him because one of the young men he had \"ruined\" wrote it all down. His name was Plato. “\"An unexamined life is not worth living.\"”"
+ ],
+ "sources": "Plato (Apology, Crito), World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Socrates, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Socrates"
+  },
+  {
+   "label": "Trial of Socrates, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Trial_of_Socrates"
+  },
+  {
+   "label": "Plato's Apology, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Apology_(Plato)"
+  },
+  {
+   "label": "Socratic method, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Socratic_method"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "He has been found guilty. What punishment does he suggest for himself?",
+  "options": [
+   "A small fine",
+   "Free dinners for life",
+   "Exile"
+  ],
+  "answer": 1,
+  "explain": "It did not help."
+ },
+ "recap": [
+  "Teaching by asking questions is still called the Socratic method. Law schools use it to frighten students.",
+  "More people voted for the death sentence than had voted that he was guilty. He really had annoyed them.",
+  "Two of his old students had turned against Athens in the war. That was probably the real reason for the trial."
+ ],
+ "note": "The trial, the votes and the free dinners come from Plato, who was there. The last line is from him too. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Socrates do all day?",
+   "options": [
+    "Ask people questions",
+    "Sell shoes",
+    "Fight"
+   ],
+   "answer": 0,
+   "explain": "It drove them mad."
+  },
+  {
+   "q": "Why did he think that he was wise?",
+   "options": [
+    "He had read every book",
+    "He knew that he did not know",
+    "A bird told him"
+   ],
+   "answer": 1,
+   "explain": "Most people do not notice."
+  },
+  {
+   "q": "What was he accused of?",
+   "options": [
+    "Stealing",
+    "Being late",
+    "Ruining the young"
+   ],
+   "answer": 2,
+   "explain": "By making them think."
+  },
+  {
+   "q": "Why did he not escape?",
+   "options": [
+    "He would not break the city's laws",
+    "The door was locked",
+    "He overslept"
+   ],
+   "answer": 0,
+   "explain": "His friends had it all arranged."
+  },
+  {
+   "q": "How do we know what he said?",
+   "options": [
+    "He wrote a book",
+    "Plato wrote it down",
+    "It is on a pot"
+   ],
+   "answer": 1,
+   "explain": "Socrates never wrote anything."
+  }
+ ]
+}

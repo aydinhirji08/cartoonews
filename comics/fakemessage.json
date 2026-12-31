@@ -1,0 +1,110 @@
+{
+ "title": "A Message From a Friend",
+ "background": "#e4eef0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: A MESSAGE FROM A FRIEND. 480 BC. The Persians have broken through. Athens has been emptied and burned. The Greek ships are hiding near an island called Salamis, and everybody is arguing. “We should LEAVE!” “We should FIGHT!”",
+  "The Persians had about twice as many ships. But an Athenian called Themistocles had a plan. In a narrow channel, big numbers would just get in each other's way. “We only need them to come IN.” “And why would they do that?”",
+  "That night he sent his own servant, Sicinnus, across to the Persian king with a secret message. It said: I am on your side. The Greeks are about to run away. Hurry and trap them. “From a friend.” “How KIND.”",
+  "Xerxes sent his ships to block every way out, all through the night. By morning his rowers were exhausted, and the Greeks had no choice. They had to stay and fight. “We are SURROUNDED!” “Oh no. What a shame.”",
+  "The Persian ships crowded into the channel and crashed into each other. One of their captains was a queen, Artemisia. To get away, she rammed a ship on her own side. “MOVE!” “We are on YOUR TEAM!”",
+  "Xerxes had put his throne on a hill to watch. He thought that Artemisia had sunk a Greek. \"My men have become women,\" he said, \"and my women have become men.\" “She was one of ours, sire.” “Nobody tell her.”",
+  "By evening about 200 Persian ships were gone. Tens of thousands of men died in the water, many of them because they could not swim. Xerxes went home. The next year the Greeks beat his army on land as well."
+ ],
+ "sources": "Herodotus (Histories, Book 8), World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Battle of Salamis, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Salamis"
+  },
+  {
+   "label": "Themistocles, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Themistocles"
+  },
+  {
+   "label": "Artemisia I of Caria, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Artemisia_I_of_Caria"
+  },
+  {
+   "label": "Sicinnus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sicinnus"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "How did Themistocles get the Persians into the trap?",
+  "options": [
+   "He dug a canal",
+   "He sent the king a fake message",
+   "He painted his ships"
+  ],
+  "answer": 1,
+  "explain": "From a friend."
+ },
+ "recap": [
+  "Sicinnus was a slave who taught Themistocles' children. He was given his freedom, a city to live in and a lot of money.",
+  "Later, Athens threw Themistocles out. He ended up working for the king of Persia.",
+  "Artemisia had told Xerxes not to fight at sea. She was the only one who dared to."
+ ],
+ "note": "The message, the ramming and the remark about men and women come from Herodotus. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Themistocles want to fight in a narrow channel?",
+   "options": [
+    "Big numbers would not help",
+    "It was warmer",
+    "He could not swim"
+   ],
+   "answer": 0,
+   "explain": "The ships got in each other's way."
+  },
+  {
+   "q": "Who carried the message?",
+   "options": [
+    "A pigeon",
+    "His servant, Sicinnus",
+    "Xerxes"
+   ],
+   "answer": 1,
+   "explain": "He was very convincing."
+  },
+  {
+   "q": "What did the message say?",
+   "options": [
+    "Happy birthday",
+    "We surrender",
+    "The Greeks are about to run away"
+   ],
+   "answer": 2,
+   "explain": "It was a trick."
+  },
+  {
+   "q": "What did Queen Artemisia do?",
+   "options": [
+    "She rammed a ship on her own side",
+    "She fell asleep",
+    "She changed sides"
+   ],
+   "answer": 0,
+   "explain": "And got away with it."
+  },
+  {
+   "q": "Where was Xerxes during the battle?",
+   "options": [
+    "Under the bed",
+    "Sitting on a throne on a hill",
+    "At home"
+   ],
+   "answer": 1,
+   "explain": "He saw it all."
+  }
+ ]
+}

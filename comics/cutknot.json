@@ -1,0 +1,106 @@
+{
+ "title": "The Knot",
+ "background": "#f8ecd8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE KNOT. Gordium, in what is now Turkey, 333 BC. In the temple there is an old farm cart, tied up with the most complicated knot in the world. “What is that?” “Oh, everyone asks that.”",
+  "There was a prophecy. Whoever untied the knot would rule all of Asia. People had been trying for hundreds of years. You could not even see where it began. “Is there an END?” “I have been here since TUESDAY.”",
+  "Alexander was 23. He was planning to rule all of Asia, so he had to have a go. A crowd came to watch. He pulled at it. He poked it. Nothing happened. “I have nearly got it.” “You have not.”",
+  "His men began to worry. If he failed, it would be a terrible sign. And everybody was looking. “He is going red.” “I am NOT.”",
+  "So he took out his sword, and cut it in half. “Done.” “You can NOT do that!”",
+  "\"It makes no difference how it is undone,\" he said. That night there was thunder and lightning. He told everyone that it meant the gods agreed with him. “That is CHEATING!” “Show me the rule.”",
+  "Another man who was there said that he just pulled out the pin that held it. Nobody will ever know. But within ten years he did rule most of Asia. We still say \"cutting the Gordian knot\". “I had almost FINISHED.” “Of course you had.”"
+ ],
+ "sources": "Plutarch, Arrian, Wikipedia",
+ "links": [
+  {
+   "label": "Gordian Knot, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gordian_Knot"
+  },
+  {
+   "label": "Alexander the Great, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  },
+  {
+   "label": "Gordium, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gordium"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "He cannot untie it, and everybody is watching. What does he do?",
+  "options": [
+   "Goes home",
+   "Cuts it with his sword",
+   "Calls for his mum"
+  ],
+  "answer": 1,
+  "explain": "It makes no difference how."
+ },
+ "recap": [
+  "The cart was said to have belonged to Gordias, a farmer who became king because he turned up at the right moment. His son was called Midas.",
+  "Cutting the Gordian knot means solving an impossible problem in a bold and simple way.",
+  "Some mathematicians have tried to work out what sort of knot has no ends. It can be done, by joining the rope into a loop."
+ ],
+ "note": "The knot, the prophecy and the storm are in the ancient books. Alexander's line is from one of them. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What would happen to the person who undid the knot?",
+   "options": [
+    "They would rule Asia",
+    "They would get a goat",
+    "They would turn to stone"
+   ],
+   "answer": 0,
+   "explain": "So people said."
+  },
+  {
+   "q": "What did Alexander do?",
+   "options": [
+    "He untied it",
+    "He cut it",
+    "He burned it"
+   ],
+   "answer": 1,
+   "explain": "Probably."
+  },
+  {
+   "q": "What is the other version of the story?",
+   "options": [
+    "A dog ate it",
+    "It fell apart",
+    "He pulled out a pin"
+   ],
+   "answer": 2,
+   "explain": "Less exciting, but clever."
+  },
+  {
+   "q": "How did he explain the thunder?",
+   "options": [
+    "The gods agreed with him",
+    "It was the weather",
+    "He was sorry"
+   ],
+   "answer": 0,
+   "explain": "Of course he did."
+  },
+  {
+   "q": "What does \"cutting the Gordian knot\" mean today?",
+   "options": [
+    "Getting a haircut",
+    "Solving a hard problem in a bold, simple way",
+    "Cheating at cards"
+   ],
+   "answer": 1,
+   "explain": "People still say it."
+  }
+ ]
+}

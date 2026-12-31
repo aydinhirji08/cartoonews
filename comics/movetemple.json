@@ -1,0 +1,106 @@
+{
+ "title": "How to Move a Mountain",
+ "background": "#fdf0d0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HOW TO MOVE A MOUNTAIN. Abu Simbel, 1960. Ramesses II had this temple cut into a cliff, with four statues of himself, each 20 metres high. In a few years it will be at the bottom of a lake. “WHY are there four of you?” “They only had room for four.”",
+  "Egypt was building a giant dam at Aswan, to stop the floods and make electricity. It badly needed one. But the lake behind it would drown dozens of temples. “We need the dam.” “And we need the temples.”",
+  "It drowned homes as well. More than 100,000 Nubian people lived in that valley, in Egypt and Sudan. They were moved away, and most of them have never been able to go back. “I took some of the soil with me.”",
+  "Fifty countries paid to save the temples. One plan was to leave this one underwater and build a glass wall round it, so that visitors could walk down and look. They chose something even madder. “We cut it up and move it.” “The TEMPLE?”",
+  "Between 1964 and 1968 they sawed the whole temple, and the cliff around it, into about a thousand blocks. The biggest weighed 30 tons. They numbered every single one. “MIND HIS FACE!” “Yes. Do.”",
+  "They put it back together 65 metres higher up, inside an artificial hill, with gaps between the blocks that you can hardly see. The hill is hollow. It has a concrete dome inside. “Are there any bits left over?” “Do not ask me that.”",
+  "Twice a year the rising sun shines right through the temple, onto the statues at the very back. It used to happen a day earlier. After 3,200 years, they were only one day out. “You are LATE.” “By one DAY!”"
+ ],
+ "sources": "UNESCO World Heritage Centre, Wikipedia",
+ "links": [
+  {
+   "label": "Abu Simbel, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Abu_Simbel"
+  },
+  {
+   "label": "The campaign to save Nubia's monuments, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/International_Campaign_to_Save_the_Monuments_of_Nubia"
+  },
+  {
+   "label": "Aswan Dam, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aswan_Dam"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "A lake is coming. How did they save the temple?",
+  "options": [
+   "A glass wall",
+   "They cut it into blocks and moved it",
+   "They stopped the dam"
+  ],
+  "answer": 1,
+  "explain": "About a thousand of them."
+ },
+ "recap": [
+  "The rescue was so popular that UNESCO started the World Heritage list because of it.",
+  "Egypt gave whole temples as thank-you presents. One is in New York, and one is in Madrid.",
+  "One of the four statues had lost its head in an earthquake long ago. They put it back exactly as they found it: broken."
+ ],
+ "note": "The plan, the blocks and the sun are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was the temple in danger?",
+   "options": [
+    "A new dam was making a lake",
+    "Robbers",
+    "Moss"
+   ],
+   "answer": 0,
+   "explain": "At Aswan."
+  },
+  {
+   "q": "How did they move it?",
+   "options": [
+    "They dragged it",
+    "They cut it into numbered blocks",
+    "They floated it"
+   ],
+   "answer": 1,
+   "explain": "About a thousand of them."
+  },
+  {
+   "q": "Who had to leave the valley?",
+   "options": [
+    "The pharaohs",
+    "Nobody",
+    "More than 100,000 Nubian people"
+   ],
+   "answer": 2,
+   "explain": "Most never got to go back."
+  },
+  {
+   "q": "What is inside the new hill?",
+   "options": [
+    "A hollow concrete dome",
+    "Gold",
+    "A car park"
+   ],
+   "answer": 0,
+   "explain": "The hill is fake."
+  },
+  {
+   "q": "What happens twice a year?",
+   "options": [
+    "It rains",
+    "The sun lights up the back of the temple",
+    "The statues wave"
+   ],
+   "answer": 1,
+   "explain": "Now one day later than before."
+  }
+ ]
+}

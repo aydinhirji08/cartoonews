@@ -1,0 +1,110 @@
+{
+ "title": "The Other King's Bath",
+ "background": "#f8e6e2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE OTHER KING'S BATH. Issus, 333 BC. King Darius of Persia has brought the biggest army in the world, and his whole family, to watch him beat Alexander. It is not going well. “This will be QUICK.” “He is coming straight AT us, sire.”",
+  "Alexander charged right at him. Darius jumped off his chariot, onto a horse, and left. He left his cloak, his shield, his army, his mother, his wife and his children. “I forgot SOMETHING.” “COME BACK HERE!”",
+  "That evening Alexander walked into the royal tent. There were gold jugs, gold bowls, perfume, soft carpets, and a table laid for dinner. He was used to sleeping on the ground. “He brings this to a WAR?” “There is a gold TOILET.”",
+  "And a bath, still warm. \"Let us wash off the sweat of battle in Darius's bath,\" he said. \"No,\" said one of his friends. \"In Alexander's.\" “I like that.” “You are dripping on the rug.”",
+  "He looked round at all of it. \"So this,\" he said, \"is what it is like to be a king.\" “Do I press this?” “Please stop touching things.”",
+  "Next door, the women were crying. They thought that Darius was dead, and they would be next. Alexander sent word that he was alive, and that they would be treated as queens. They were. “Thank you.”",
+  "In the morning he visited, with his best friend. Darius's mother bowed down to the taller, better-looking one. It was the friend. She was horrified. \"Never mind,\" said Alexander. \"He is Alexander too.\" “I am SO sorry.” “It happens a lot.” Name tag: Hephaestion (Taller)."
+ ],
+ "sources": "Plutarch (Life of Alexander), Arrian, Wikipedia",
+ "links": [
+  {
+   "label": "Battle of Issus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Issus"
+  },
+  {
+   "label": "Darius III, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Darius_III"
+  },
+  {
+   "label": "Sisygambis, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sisygambis"
+  },
+  {
+   "label": "Hephaestion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hephaestion"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Darius has run away. What does he leave behind?",
+  "options": [
+   "A note",
+   "His mother, his wife and his children",
+   "Nothing"
+  ],
+  "answer": 1,
+  "explain": "And a warm bath."
+ },
+ "recap": [
+  "Darius's mother, Sisygambis, came to love Alexander like a son. When he died, she was heartbroken.",
+  "Darius offered him half of the empire to stop. A general said that he would take it if he were Alexander. \"So would I,\" said Alexander, \"if I were you.\"",
+  "The most famous picture of the battle is a mosaic in Pompeii, made of over a million tiny stones."
+ ],
+ "note": "The bath, the mother and the lines in quote marks come from Plutarch and other ancient writers. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Darius do when Alexander charged?",
+   "options": [
+    "He ran away",
+    "He fell asleep",
+    "He surrendered"
+   ],
+   "answer": 0,
+   "explain": "Very fast."
+  },
+  {
+   "q": "What did Alexander find in the tent?",
+   "options": [
+    "A lion",
+    "A gold bath, still warm",
+    "A map"
+   ],
+   "answer": 1,
+   "explain": "He got straight in."
+  },
+  {
+   "q": "What did he say about it all?",
+   "options": [
+    "It is too shiny",
+    "I want my mum",
+    "So this is what it is like to be a king"
+   ],
+   "answer": 2,
+   "explain": "He was impressed."
+  },
+  {
+   "q": "How did he treat Darius's family?",
+   "options": [
+    "As queens and princes",
+    "As slaves",
+    "He forgot them"
+   ],
+   "answer": 0,
+   "explain": "They were very surprised."
+  },
+  {
+   "q": "What mistake did the king's mother make?",
+   "options": [
+    "She sat on him",
+    "She bowed to the wrong man",
+    "She called him Darius"
+   ],
+   "answer": 1,
+   "explain": "His friend was taller."
+  }
+ ]
+}

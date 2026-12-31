@@ -1,0 +1,110 @@
+{
+ "title": "Do Not Eat the Beans",
+ "background": "#eef4dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: DO NOT EAT THE BEANS. Croton, a Greek city in southern Italy, about 520 BC. A brilliant and very strange man has started a secret club. His name is Pythagoras. Yes, the triangle one. “Can I join?” “There are some rules.”",
+  "Rule one: do not eat beans. Do not even touch a bean. Nobody is sure why. Perhaps he thought that they had human souls in them. Perhaps it was the farting. “Is that the main one?” “It is the MAIN one.”",
+  "New members had to be silent for up to five years. They shared all of their money. They did not eat meat, because an animal might be a friend who had died and come back. “STOP! I know that dog's VOICE!” “He is only kicking it... sorry. Sorry.”",
+  "He believed that the whole universe was made of numbers. That sounds mad. But he, or somebody in the club, worked out that musical notes follow simple fractions. “Half the string is the same note, higher.” “Whoa.”",
+  "As for the famous triangle rule: people in Babylon knew it more than 1,000 years before he was born. We have their homework, on clay. He may have been the first to prove it, or not. “We did this in PRIMARY SCHOOL.” “Put my name on it.”",
+  "His people said that he had a thigh made of gold, and that a river once said hello to him. He never wrote anything down. So everything we know came from fans, or from enemies. “Good morning, river.” “It did not say anything.”",
+  "In the end the city turned on the club, and drove it out. One legend says that Pythagoras was running away when he came to a field of beans. He stopped. He would not go through it. “He did mean it, then.”"
+ ],
+ "sources": "Wikipedia, Diogenes Laertius",
+ "links": [
+  {
+   "label": "Pythagoras, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pythagoras"
+  },
+  {
+   "label": "Pythagoreanism, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pythagoreanism"
+  },
+  {
+   "label": "The Pythagorean theorem, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pythagorean_theorem"
+  },
+  {
+   "label": "Plimpton 322, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Plimpton_322"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Pythagoras runs a secret club. What is one of the most important rules?",
+  "options": [
+   "No triangles",
+   "No beans",
+   "No singing"
+  ],
+  "answer": 1,
+  "explain": "Not even one."
+ },
+ "recap": [
+  "Women could join. One of the best known was Theano, who may have been his wife.",
+  "A legend says that a member called Hippasus was drowned for finding a number that could not be written as a fraction.",
+  "For about 2,000 years, not eating meat was called the \"Pythagorean diet\"."
+ ],
+ "note": "The beans and the silence come from ancient writers, but nobody wrote about him in detail until long after he died. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did his followers have to avoid?",
+   "options": [
+    "Beans",
+    "Water",
+    "Hats"
+   ],
+   "answer": 0,
+   "explain": "Nobody is sure why."
+  },
+  {
+   "q": "How long did new members have to keep quiet?",
+   "options": [
+    "One hour",
+    "Up to five years",
+    "For ever"
+   ],
+   "answer": 1,
+   "explain": "It sounds peaceful."
+  },
+  {
+   "q": "What did the club think that everything was made of?",
+   "options": [
+    "Cheese",
+    "Fire",
+    "Numbers"
+   ],
+   "answer": 2,
+   "explain": "It works for music."
+  },
+  {
+   "q": "Who knew the triangle rule before him?",
+   "options": [
+    "The Babylonians",
+    "The Vikings",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "By over 1,000 years."
+  },
+  {
+   "q": "Where does the legend say that he stopped running?",
+   "options": [
+    "In a bath",
+    "At the edge of a bean field",
+    "On a boat"
+   ],
+   "answer": 1,
+   "explain": "He would not cross it."
+  }
+ ]
+}

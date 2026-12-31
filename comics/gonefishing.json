@@ -1,0 +1,110 @@
+{
+ "title": "Gone Fishing",
+ "background": "#e4f4f0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: GONE FISHING. Egypt, about 40 BC. Mark Antony is on a fishing trip with Cleopatra, and he is not catching anything. This is embarrassing, because she is watching. “They are not biting.” “Clearly.”",
+  "So he had a word with some divers. They swam under the boat in secret, and put fish that had already been caught onto his hook. “ANOTHER one! I am a GOD!” “Amazing.”",
+  "Cleopatra noticed. She said nothing. The next day she invited everybody to watch, and sent her own diver down first. “Psst. Put THIS on his hook.” “Oh, that is EVIL.”",
+  "Antony felt a tug, and pulled. Up came a dried, salted fish, imported from the Black Sea. It had been dead for months. Everybody roared with laughter. “This one is... cooked.” “You have a gift.”",
+  "\"Leave the fishing rod to us, General,\" she told him. \"Your prey is cities, kingdoms and continents.\" He was in love. They had three children. “She is right, you know.” “She is always right, sir.”",
+  "But Rome was afraid of them. In 31 BC their ships lost a great battle at Actium, against a young Roman called Octavian. The next summer he marched on Alexandria.",
+  "Antony and Cleopatra both died that August. She was 39. Three thousand years of pharaohs ended with her. Her daughter was brought up in Rome, by Antony's ex-wife, who was kind to her. “She made everyone laugh.”"
+ ],
+ "sources": "Plutarch (Life of Antony), Wikipedia",
+ "links": [
+  {
+   "label": "Mark Antony, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mark_Antony"
+  },
+  {
+   "label": "Battle of Actium, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Actium"
+  },
+  {
+   "label": "Cleopatra Selene II, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cleopatra_Selene_II"
+  },
+  {
+   "label": "Octavia the Younger, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Octavia_the_Younger"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Antony is cheating at fishing. What does Cleopatra have put on his hook?",
+  "options": [
+   "A crocodile",
+   "A dried, salted fish",
+   "A love letter"
+  ],
+  "answer": 1,
+  "explain": "It had come from the Black Sea."
+ },
+ "recap": [
+  "Octavian became Augustus, the first Roman emperor. Egypt became a part of Rome.",
+  "Her daughter, Cleopatra Selene, grew up to be a queen in North Africa.",
+  "Most of what we know about Cleopatra was written by her enemies, or long after she died."
+ ],
+ "note": "The fishing trick and Cleopatra's answer come from Plutarch. Her words are shortened. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How did Antony cheat?",
+   "options": [
+    "Divers put fish on his hook",
+    "He used a net",
+    "He bought a shark"
+   ],
+   "answer": 0,
+   "explain": "Under the boat."
+  },
+  {
+   "q": "What did Cleopatra's diver put on the hook?",
+   "options": [
+    "A shoe",
+    "A salted fish",
+    "A pearl"
+   ],
+   "answer": 1,
+   "explain": "Everybody laughed."
+  },
+  {
+   "q": "What did she say that Antony should be catching?",
+   "options": [
+    "Crabs",
+    "A cold",
+    "Cities and kingdoms"
+   ],
+   "answer": 2,
+   "explain": "It was a compliment, sort of."
+  },
+  {
+   "q": "What happened at Actium?",
+   "options": [
+    "Their fleet was beaten",
+    "They caught a whale",
+    "They got married"
+   ],
+   "answer": 0,
+   "explain": "By Octavian."
+  },
+  {
+   "q": "What ended with Cleopatra?",
+   "options": [
+    "Fishing",
+    "The time of the pharaohs",
+    "Rome"
+   ],
+   "answer": 1,
+   "explain": "After about 3,000 years."
+  }
+ ]
+}

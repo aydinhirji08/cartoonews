@@ -1,0 +1,106 @@
+{
+ "title": "The Cat Shield",
+ "background": "#fbe8cc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE CAT SHIELD. 525 BC. The Persian Empire is invading Egypt. King Cambyses has a huge army, but he is stuck outside the fortress of Pelusium. The Egyptians are shooting back. “I need an idea.” “A bigger army?”",
+  "Then he remembered what Egyptians loved the most. So, one writer says, he gathered up cats, dogs, sheep and ibises, and put them in front of his army. “Bring me every cat you can find.” “...Sir?”",
+  "The Egyptians stopped shooting straight away. Nobody wanted to be the one who hit a holy cat. “HOLD YOUR FIRE! It is MITTENS!” “Oh, you absolute BASTARDS.”",
+  "Pelusium fell. That is the story, anyway. But the man who wrote it down lived almost 700 years later. Nobody closer to the time mentions any cats. “Can we prove it?” “It is too good to check.”",
+  "What we do know is that the battle was real, and terrible. The Greek writer Herodotus visited about 75 years later, and said that the bones were still lying in the sand. “All of them had mothers.”",
+  "Egypt became part of the Persian Empire. Cambyses called himself pharaoh. Later he sent an army into the western desert, and it is said to have vanished in a sandstorm. “All 50,000? Where?” “Er. Down.”",
+  "People have been looking for the lost army ever since. Most historians doubt the number, and some doubt the whole story. Nobody has ever found them. “Has anyone asked the cats?” “They will not say.”"
+ ],
+ "sources": "Wikipedia, World History Encyclopedia",
+ "links": [
+  {
+   "label": "Battle of Pelusium, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Pelusium"
+  },
+  {
+   "label": "Cambyses II, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cambyses_II"
+  },
+  {
+   "label": "Lost Army of Cambyses, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lost_Army_of_Cambyses"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The Persians are stuck. According to the legend, what did they use as a shield?",
+  "options": [
+   "A wooden horse",
+   "Cats and other animals",
+   "A giant mirror"
+  ],
+  "answer": 1,
+  "explain": "Egyptians would not shoot at them."
+ },
+ "recap": [
+  "The cat story comes from Polyaenus, who wrote a book of clever war tricks.",
+  "He says that they put animals in front of the army. The famous version, with cats painted on the shields, is even newer.",
+  "A good story is not the same as a true one. This one is probably just a good one."
+ ],
+ "note": "The war, the battle and the bones are from ancient writers. The cats are most likely a legend. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who was invading Egypt?",
+   "options": [
+    "The Persians",
+    "The Vikings",
+    "The cats"
+   ],
+   "answer": 0,
+   "explain": "Led by Cambyses."
+  },
+  {
+   "q": "Why does the story say that the Egyptians stopped shooting?",
+   "options": [
+    "They were hungry",
+    "They did not want to hit cats",
+    "They ran out of arrows"
+   ],
+   "answer": 1,
+   "explain": "Cats were holy."
+  },
+  {
+   "q": "Why should we doubt it?",
+   "options": [
+    "Cats hate shields",
+    "It is boring",
+    "It was written almost 700 years later"
+   ],
+   "answer": 2,
+   "explain": "And nobody else mentions it."
+  },
+  {
+   "q": "What did Herodotus say he saw?",
+   "options": [
+    "Bones still in the sand",
+    "A cat",
+    "A parade"
+   ],
+   "answer": 0,
+   "explain": "About 75 years later."
+  },
+  {
+   "q": "What is said to have happened to the lost army?",
+   "options": [
+    "It joined the circus",
+    "It was buried by a sandstorm",
+    "It got a bus"
+   ],
+   "answer": 1,
+   "explain": "It has never been found."
+  }
+ ]
+}

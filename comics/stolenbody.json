@@ -1,0 +1,110 @@
+{
+ "title": "Somebody Stole Alexander",
+ "background": "#e8f0ec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SOMEBODY STOLE ALEXANDER. Babylon, June 323 BC. Alexander is 32, and he is dying of a fever. He owns most of the known world. His generals ask him who should have it. He is said to have whispered: \"The strongest.\" “Sir? Which of us?”",
+  "It was the worst answer in history. They began to fight about it straight away, with his body still in the room. The wars went on for about forty years. “I am the strongest.” “No, I am the strongest.”",
+  "It took two years to build a cart to take him home. It was a golden temple on wheels, pulled by 64 mules, each wearing a gold crown and a bell. People came for miles to see it. “It is so SHINY!” “It goes to Macedon.”",
+  "Whoever buried the old king would be the new king. So when it got to Syria, General Ptolemy turned up with an army, and took it. “I will take it from here.” “You can NOT steal ALEXANDER!”",
+  "He took him to Egypt. General Perdiccas was furious, and marched after him with his own army. He could not even get across the Nile. His own officers murdered him. “I would like to talk to his men.”",
+  "Ptolemy became king of Egypt, and his family ruled it for almost 300 years. The body was put on show in Alexandria. One of his relatives sold the gold coffin, and swapped it for a see-through one. “You can see him better.” “You needed the MONEY.”",
+  "Julius Caesar went to see him. So did Augustus, who is said to have knocked a bit off his nose by accident. Then, in about AD 400, he just disappeared from history. Nobody knows where he is. “They LOST him?” “Have you looked under the car park?”"
+ ],
+ "sources": "Diodorus, Suetonius, Wikipedia",
+ "links": [
+  {
+   "label": "Death of Alexander the Great, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Death_of_Alexander_the_Great"
+  },
+  {
+   "label": "Tomb of Alexander the Great, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tomb_of_Alexander_the_Great"
+  },
+  {
+   "label": "Ptolemy I, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ptolemy_I_Soter"
+  },
+  {
+   "label": "Wars of the Diadochi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wars_of_the_Diadochi"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The golden cart is on its way home to Macedon. What happens?",
+  "options": [
+   "It breaks down",
+   "A general steals the body",
+   "It gets there safely"
+  ],
+  "answer": 1,
+  "explain": "He took it to Egypt."
+ },
+ "recap": [
+  "Nobody knows what killed him. It may have been typhoid or malaria. People have suspected poison ever since.",
+  "People have looked for the tomb more than 140 times.",
+  "His empire broke into pieces, but the Greek language and ideas that he had spread lasted for centuries."
+ ],
+ "note": "The last words, the cart, the theft and the nose are all from ancient writers. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who did Alexander say should have his empire?",
+   "options": [
+    "The strongest",
+    "His horse",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "It caused forty years of war."
+  },
+  {
+   "q": "Why did Ptolemy steal the body?",
+   "options": [
+    "For the gold",
+    "The man who buried the king could be the next king",
+    "For a joke"
+   ],
+   "answer": 1,
+   "explain": "It worked, in Egypt."
+  },
+  {
+   "q": "What pulled the golden cart?",
+   "options": [
+    "Elephants",
+    "Horses",
+    "64 mules with crowns on"
+   ],
+   "answer": 2,
+   "explain": "And bells."
+  },
+  {
+   "q": "What did Augustus do to him?",
+   "options": [
+    "He broke his nose by accident",
+    "He woke him up",
+    "He took him home"
+   ],
+   "answer": 0,
+   "explain": "So they say."
+  },
+  {
+   "q": "Where is Alexander now?",
+   "options": [
+    "In Paris",
+    "Nobody knows",
+    "In Macedon"
+   ],
+   "answer": 1,
+   "explain": "He has been missing for about 1,600 years."
+  }
+ ]
+}

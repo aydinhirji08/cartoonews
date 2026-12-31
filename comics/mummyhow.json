@@ -1,0 +1,110 @@
+{
+ "title": "How to Make a Mummy",
+ "background": "#f4ecd8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HOW TO MAKE A MUMMY. Egypt, about 1300 BC. Today is your first day in the mummy workshop. The dead need their bodies in the next life, so please do not lose any bits. “Any questions?” “What is that SMELL?”",
+  "Step one is the brain. Push a long bronze hook up the nose, and stir. The brain runs out. Throw it away. Egyptians thought that it did nothing important. “Up the NOSE?” “Best way. It leaves the face nice.”",
+  "Step two. One man makes a cut in the side of the body. Then everyone throws stones at him and chases him out, because it is wrong to harm the dead. He was paid for this. “Same time TOMORROW?” “GET OUT! Yes!”",
+  "Take out the lungs, liver, stomach and guts, and put them in jars. Leave the heart where it is. That is where a person does their thinking. “And the brain is for...?” “Snot.”",
+  "Step three. Cover the body in natron, a kind of natural salt, for about 40 days. It dries out completely. The whole job takes 70 days. “What do we do for 40 days?” “Paperwork.”",
+  "Step four is wrapping, with hundreds of metres of linen. Rich families used the best cloth. Poor families used old clothes and bedsheets. Everybody was hoping for the same thing. “Gently. She was somebody's mum.”",
+  "It worked better than they could have dreamed. More than 3,000 years later we can still see their faces, their hairstyles and their bad teeth. “He looks amazing for his AGE!” “It is the salt.”"
+ ],
+ "sources": "Smithsonian Institution, Wikipedia",
+ "links": [
+  {
+   "label": "Mummy, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mummy"
+  },
+  {
+   "label": "Embalming, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Embalming"
+  },
+  {
+   "label": "Canopic jar, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Canopic_jar"
+  },
+  {
+   "label": "Natron, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Natron"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "They keep the heart in the body. What do they do with the brain?",
+  "options": [
+   "Put it in a golden box",
+   "Throw it away",
+   "Feed it to a cat"
+  ],
+  "answer": 1,
+  "explain": "They thought it was useless."
+ },
+ "recap": [
+  "The job of the man who made the cut comes from a Greek writer, Diodorus. We cannot be sure it always happened.",
+  "In 2023, archaeologists worked out what was in the pots of one workshop. Some of the oils had come all the way from Asia.",
+  "The first Egyptian mummies were made by accident, when bodies dried out in hot sand."
+ ],
+ "note": "The steps are real. The method changed over 3,000 years, and cheap versions skipped most of it. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How did they get the brain out?",
+   "options": [
+    "Through the nose, with a hook",
+    "Through the ear",
+    "They asked nicely"
+   ],
+   "answer": 0,
+   "explain": "Then they threw it away."
+  },
+  {
+   "q": "What happened to the man who made the cut?",
+   "options": [
+    "He got a medal",
+    "He was chased away with stones",
+    "He became king"
+   ],
+   "answer": 1,
+   "explain": "It was a ritual."
+  },
+  {
+   "q": "What did they dry the body with?",
+   "options": [
+    "A towel",
+    "Fire",
+    "Natron, a kind of salt"
+   ],
+   "answer": 2,
+   "explain": "For about 40 days."
+  },
+  {
+   "q": "Which part was left in the body?",
+   "options": [
+    "The heart",
+    "The brain",
+    "The lungs"
+   ],
+   "answer": 0,
+   "explain": "It was for thinking."
+  },
+  {
+   "q": "How long did the whole thing take?",
+   "options": [
+    "An hour",
+    "70 days",
+    "70 years"
+   ],
+   "answer": 1,
+   "explain": "And hundreds of metres of cloth."
+  }
+ ]
+}

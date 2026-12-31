@@ -1,0 +1,106 @@
+{
+ "title": "The Strongman",
+ "background": "#fbeacf",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE STRONGMAN. London, 1803. The star of the theatre is two metres tall. He walks round the stage with eleven people sitting on him. His name is Giovanni Belzoni, and he will become a famous explorer. “WHO IS NEXT?” “Me! Me!”",
+  "In 1815 he went to Egypt, to sell the ruler a water pump that he had invented. On the big day it spun out of control and broke a servant boy's leg. No sale. “Do you have any other skills?” “I can lift things.”",
+  "As it happened, the British wanted something lifted. It was the stone head of Ramesses II. It weighed seven tons and was lying in the sand, a long way from the river. “Good morning, handsome.” “You want to move THAT?”",
+  "He had no machines. He used four rollers, some ropes and about 130 local men, who dragged it for more than two weeks in the summer heat. It is in the British Museum now. “He gets the fame. I get the rope.” “PULL!”",
+  "He was not careful. He opened tombs with a battering ram. He wrote about crawling through tunnels packed with the dead, and crushing them as he went. It makes archaeologists feel sick. “Those were people's families.”",
+  "But he was good at finding things. In 1817 he discovered the tomb of Seti I, the most beautiful in the Valley of the Kings, and he found the way into the second pyramid at Giza. “LOOK at it!” “Wipe your feet.”",
+  "In the pyramid he wrote his name and the date on the wall, in letters bigger than a man. It is still there. He died in Africa in 1823, looking for Timbuktu. “That is vandalism.” “It is very NEAT vandalism.”"
+ ],
+ "sources": "British Museum, Wikipedia",
+ "links": [
+  {
+   "label": "Giovanni Battista Belzoni, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Belzoni"
+  },
+  {
+   "label": "Younger Memnon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Younger_Memnon"
+  },
+  {
+   "label": "The tomb of Seti I, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/KV17"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "What was Belzoni's job before he became an Egypt explorer?",
+  "options": [
+   "Teacher",
+   "Circus strongman",
+   "Dentist"
+  ],
+  "answer": 1,
+  "explain": "He could carry eleven people."
+ },
+ "recap": [
+  "The poem \"Ozymandias\" was written in 1817, when London was waiting for that stone head to arrive.",
+  "He had trained as an engineer, and knew all about levers, pulleys and water.",
+  "Egyptians did most of the hard work on digs like these. Their names were almost never written down."
+ ],
+ "note": "The act, the pump, the head and the name on the wall are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Belzoni famous for on stage?",
+   "options": [
+    "Carrying eleven people",
+    "Singing",
+    "Magic tricks"
+   ],
+   "answer": 0,
+   "explain": "In London."
+  },
+  {
+   "q": "Why did he go to Egypt?",
+   "options": [
+    "For a holiday",
+    "To sell a water pump",
+    "To find Cleopatra"
+   ],
+   "answer": 1,
+   "explain": "It went badly."
+  },
+  {
+   "q": "What did he move for the British?",
+   "options": [
+    "A pyramid",
+    "The Sphinx",
+    "A seven-ton stone head"
+   ],
+   "answer": 2,
+   "explain": "Of Ramesses II."
+  },
+  {
+   "q": "How did they move it?",
+   "options": [
+    "With rollers, ropes and 130 men",
+    "With a train",
+    "With camels"
+   ],
+   "answer": 0,
+   "explain": "In the summer heat."
+  },
+  {
+   "q": "What did he leave in the pyramid?",
+   "options": [
+    "His lunch",
+    "His name in huge letters",
+    "A pump"
+   ],
+   "answer": 1,
+   "explain": "It is still there."
+  }
+ ]
+}

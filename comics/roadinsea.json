@@ -1,0 +1,102 @@
+{
+ "title": "The Road in the Sea",
+ "background": "#e4ecf0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE ROAD IN THE SEA. 332 BC. The city of Tyre is on an island, almost a kilometre from the shore. It has walls 45 metres high. It has never been taken by force. Alexander would like to come in. “Hello! Can I come IN?” “No.”",
+  "They laughed at him from the walls. He had hardly any ships. He could not swim an army across. So he decided that Tyre would not be an island any more. “We are building a road.” “In the SEA?”",
+  "They tore down the old town on the shore, and threw it into the water, stone by stone, along with whole forests of trees. The road was 60 metres wide. “My hands are bleeding, sir.” “So are mine. Pass me that one.”",
+  "When it got close, the people of Tyre filled an old ship with tar and sulphur, set it on fire, and crashed it into the towers on the end of the road. It all burned down. “Lovely road you HAD.” “Build it AGAIN. Wider.”",
+  "They built it again. He borrowed over 200 ships from cities that had changed sides. After seven months, his men broke through the wall. “We are IN!”",
+  "Then they took their revenge. About 8,000 people of Tyre were killed. Some 30,000 more, mostly women and children, were sold as slaves. It is one of the worst things that Alexander ever did.",
+  "Sand has been piling up against his road ever since. It is about 500 metres wide now, with streets and houses on it. Tyre, in Lebanon, has not been an island for more than 2,300 years. “We are standing on it?” “Every day.”"
+ ],
+ "sources": "Arrian, World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "The siege of Tyre, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)"
+  },
+  {
+   "label": "Tyre, Lebanon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tyre,_Lebanon"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The city is on an island, and he has no ships. How does he get there?",
+  "options": [
+   "He waits for ice",
+   "He builds a road through the sea",
+   "He digs a tunnel"
+  ],
+  "answer": 1,
+  "explain": "Nearly a kilometre long."
+ },
+ "recap": [
+  "Tyre was famous for purple dye, made from thousands of sea snails. It stank, and it cost more than gold.",
+  "The people of Tyre sent many of their families to Carthage, a city that Tyre had founded, before the end.",
+  "If a city surrendered, Alexander was usually kind to it. If it resisted, he could be terrible."
+ ],
+ "note": "The road, the fire ship and the numbers come from ancient writers, who may have rounded them up. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was Tyre so hard to attack?",
+   "options": [
+    "It was on an island",
+    "It was invisible",
+    "It was on a mountain"
+   ],
+   "answer": 0,
+   "explain": "With very high walls."
+  },
+  {
+   "q": "What did Alexander build?",
+   "options": [
+    "A catapult",
+    "A road through the sea",
+    "A wooden horse"
+   ],
+   "answer": 1,
+   "explain": "60 metres wide."
+  },
+  {
+   "q": "How did Tyre fight back?",
+   "options": [
+    "With sharks",
+    "With songs",
+    "With a burning ship"
+   ],
+   "answer": 2,
+   "explain": "It destroyed the towers."
+  },
+  {
+   "q": "What happened after the city fell?",
+   "options": [
+    "Thousands of people were killed or sold",
+    "Everybody had a party",
+    "It was given back"
+   ],
+   "answer": 0,
+   "explain": "It was a terrible revenge."
+  },
+  {
+   "q": "What is his road today?",
+   "options": [
+    "Under water",
+    "Part of a city",
+    "A bridge"
+   ],
+   "answer": 1,
+   "explain": "Sand has built up around it."
+  }
+ ]
+}

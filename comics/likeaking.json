@@ -1,0 +1,106 @@
+{
+ "title": "Like a King",
+ "background": "#ecf0dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: LIKE A KING. The River Jhelum, in what is now Pakistan, 326 BC. Alexander has met somebody who is not afraid of him. King Porus is about two metres tall, and he has elephants. “What are THOSE?” “My friends.”",
+  "The river was wide and deep. So every night Alexander had his men ride up and down the bank, shouting. After a few weeks Porus stopped getting up to look. “AAAAARGH! ...Again tomorrow?” “Again tomorrow.”",
+  "Then one night, in the middle of a thunderstorm, he really did cross, 27 kilometres upstream. “NOW!” “I am so WET.”",
+  "The horses were terrified of the elephants. The elephants were hurt, and panicked, and trampled both sides. Thousands of Porus's men died that day, and two of his sons.",
+  "Porus did not run away. He fought on from the top of his elephant, wounded, until he almost fainted. The story goes that the elephant knelt down gently, and pulled the spears out of him with its trunk. “Good boy.”",
+  "He was brought to Alexander, who asked him how he wanted to be treated. \"Like a king,\" said Porus. \"And is there anything else?\" \"Like a king covers everything.\" “...Oh, I LIKE you.” “I am busy bleeding.”",
+  "He gave Porus his kingdom back, and more land on top. Bucephalus, his old horse, died at about this time, at the age of around 30. Alexander named a city after him. “He was afraid of his shadow.”"
+ ],
+ "sources": "Arrian, Plutarch, Wikipedia",
+ "links": [
+  {
+   "label": "Battle of the Hydaspes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes"
+  },
+  {
+   "label": "Porus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Porus"
+  },
+  {
+   "label": "Bucephalus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bucephalus"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "Porus has lost. Alexander asks how he wants to be treated. What does he say?",
+  "options": [
+   "Kindly, please",
+   "Like a king",
+   "With a sandwich"
+  ],
+  "answer": 1,
+  "explain": "It covers everything."
+ },
+ "recap": [
+  "Alexander is said to have named a city after his dog as well. The dog was called Peritas.",
+  "It was his last great battle.",
+  "After it, armies in Europe wanted elephants too. Hannibal took his over the Alps, about 100 years later."
+ ],
+ "note": "The shouting, the storm, the elephant and \"Like a king\" come from ancient writers. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How did Alexander trick Porus?",
+   "options": [
+    "With fake attacks every night",
+    "With a wooden elephant",
+    "With a letter"
+   ],
+   "answer": 0,
+   "explain": "Until Porus stopped looking."
+  },
+  {
+   "q": "When did he really cross the river?",
+   "options": [
+    "At lunch",
+    "In a thunderstorm at night",
+    "In winter, on ice"
+   ],
+   "answer": 1,
+   "explain": "27 kilometres away."
+  },
+  {
+   "q": "What did the elephant do for Porus?",
+   "options": [
+    "It ran off",
+    "It sat on him",
+    "It pulled the spears out"
+   ],
+   "answer": 2,
+   "explain": "So the story goes."
+  },
+  {
+   "q": "What did Alexander do with him?",
+   "options": [
+    "He gave him his kingdom back",
+    "He sent him to Greece",
+    "He forgot him"
+   ],
+   "answer": 0,
+   "explain": "And some extra land."
+  },
+  {
+   "q": "Who was Bucephala named after?",
+   "options": [
+    "His mother",
+    "His horse",
+    "His hat"
+   ],
+   "answer": 1,
+   "explain": "A whole city."
+  }
+ ]
+}

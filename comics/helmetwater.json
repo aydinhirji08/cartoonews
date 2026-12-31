@@ -1,0 +1,106 @@
+{
+ "title": "A Helmet Full of Water",
+ "background": "#f8ead0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: A HELMET FULL OF WATER. The Gedrosian desert, in what is now Pakistan and Iran, 325 BC. There were easier ways home. Alexander chose this one. Some said it was because no army had ever got through it. “There is no water, sir.” “There will be.”",
+  "The sand was so hot that they marched at night. They ate the baggage animals. Those who fell asleep beside the road woke up alone, and tried to follow the footprints. “Keep walking. Do not sit down.”",
+  "One night they camped in a dry stream bed. It rained in the hills, far away. A flood came down in the dark, and drowned most of the women and children who were travelling with them.",
+  "Some days later a few soldiers found a tiny bit of water in a ditch. They poured it into a helmet, and carried it to the king as if it were treasure. He was as thirsty as anyone. “For you, sir.” “Is there enough for everybody?”",
+  "He thanked them. Then, with the whole army watching, he poured it out onto the sand. “If they do not drink, I do not drink.” “...”",
+  "It was as if every man there had drunk that water, one writer said. They got up, and walked on. “Up you get.” “I am up.”",
+  "It took sixty days. We do not know how many died. It may have been most of them: thousands, or tens of thousands. The water was a noble thing to do. The desert had been his idea. “I remember both.”"
+ ],
+ "sources": "Arrian (Anabasis, Book 6), Plutarch, Wikipedia",
+ "links": [
+  {
+   "label": "Gedrosia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gedrosia"
+  },
+  {
+   "label": "Alexander the Great, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  },
+  {
+   "label": "Nearchus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nearchus"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "His men bring him the only water that they could find. What does he do with it?",
+  "options": [
+   "Drinks it all",
+   "Pours it on the ground",
+   "Gives it to his horse"
+  ],
+  "answer": 1,
+  "explain": "In front of everybody."
+ },
+ "recap": [
+  "His fleet was meant to meet them with food along the coast. The winds were wrong, and they missed each other.",
+  "Ancient writers disagree on where the helmet of water happened. Arrian puts it here.",
+  "A king called Cyrus was said to have crossed the same desert, and come out with seven men."
+ ],
+ "note": "This is a serious one. The flood and the helmet come from Arrian. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did they march at night?",
+   "options": [
+    "The sand was too hot by day",
+    "They were hiding",
+    "They liked the stars"
+   ],
+   "answer": 0,
+   "explain": "And there was no shade."
+  },
+  {
+   "q": "What happened in the dry stream bed?",
+   "options": [
+    "They found gold",
+    "A flash flood came down",
+    "They found a village"
+   ],
+   "answer": 1,
+   "explain": "It had rained in the hills."
+  },
+  {
+   "q": "What did the soldiers bring to Alexander?",
+   "options": [
+    "A map",
+    "A goat",
+    "A helmet with a little water"
+   ],
+   "answer": 2,
+   "explain": "It was all that they could find."
+  },
+  {
+   "q": "Why did he pour it away?",
+   "options": [
+    "There was not enough for everyone",
+    "It was dirty",
+    "He was not thirsty"
+   ],
+   "answer": 0,
+   "explain": "It gave them the strength to go on."
+  },
+  {
+   "q": "Whose decision was it to cross the desert?",
+   "options": [
+    "The army's",
+    "Alexander's",
+    "Nobody's"
+   ],
+   "answer": 1,
+   "explain": "He could have gone another way."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "Who Starved the Horses?",
+ "background": "#fbe6c4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WHO STARVED THE HORSES?. About 727 BC. For centuries Egypt had ruled its southern neighbour, Kush, in what is now Sudan. Now Egypt was a mess, with four or five kings at once. So Kush came north. “Let me fix that.” “Yes, King Piye.”",
+  "Piye was very religious. He told his soldiers to have a bath in the river and put on clean clothes before they attacked anyone. “A bath? Now?” “Behind the EARS.”",
+  "King Nimlot of Hermopolis had promised to be loyal, and then switched sides. Piye surrounded his city for so long that it began to stink. Nimlot gave up. “Take my crown! Take the gold!” “In a minute.”",
+  "He gave Piye his treasure. He showed him round the palace. He even lined up the royal wives. Piye would not look at any of them. “And this is my harem!” “Where are the stables?”",
+  "Then he saw the horses. They had gone hungry in the siege. This, he said, was worse than everything else that Nimlot had done. “\"That my horses were starved!\"” “THAT is what you are angry about?”",
+  "The other kings came to surrender. He refused to let most of them into the palace, because they ate fish, which he thought was unclean. “It was only a small one.” “I can SMELL it.”",
+  "Then he went home. He, and the kings after him, ruled Egypt for almost a hundred years. When he died he was buried in a pyramid, near his own team of horses, who were buried standing up. “He really loved them.” “Better than people.”"
+ ],
+ "sources": "Attalus (translation of the stela), Wikipedia",
+ "links": [
+  {
+   "label": "The Victory Stela of Piye, translated, Attalus",
+   "url": "https://www.attalus.org/egypt/piye.html"
+  },
+  {
+   "label": "Piye, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Piye"
+  },
+  {
+   "label": "Nimlot of Hermopolis, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nimlot_of_Hermopolis"
+  },
+  {
+   "label": "The 25th Dynasty, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Piye inspects the beaten king's palace. What makes him furious?",
+  "options": [
+   "The ugly curtains",
+   "The hungry horses",
+   "The lack of gold"
+  ],
+  "answer": 1,
+  "explain": "Priorities."
+ },
+ "recap": [
+  "Kush built its own pyramids. Sudan has more pyramids than Egypt does.",
+  "The kings from Kush are often called the Black Pharaohs. For a long time, many European historians played down how powerful they were.",
+  "One of them, Taharqa, is mentioned in the Bible."
+ ],
+ "note": "The bath, the horses, the wives and the fish are all on Piye's own victory stone. The line in quote marks is translated from it and shortened. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where did Piye come from?",
+   "options": [
+    "Kush, in modern Sudan",
+    "Rome",
+    "Greece"
+   ],
+   "answer": 0,
+   "explain": "Egypt's southern neighbour."
+  },
+  {
+   "q": "What did he tell his soldiers to do before fighting?",
+   "options": [
+    "Sing",
+    "Have a bath",
+    "Eat fish"
+   ],
+   "answer": 1,
+   "explain": "In the river."
+  },
+  {
+   "q": "What upset him in the palace?",
+   "options": [
+    "The wives",
+    "The gold",
+    "The starving horses"
+   ],
+   "answer": 2,
+   "explain": "More than anything else."
+  },
+  {
+   "q": "Why did he keep the other kings out?",
+   "options": [
+    "They ate fish",
+    "They were too tall",
+    "They were late"
+   ],
+   "answer": 0,
+   "explain": "He thought it was unclean."
+  },
+  {
+   "q": "Which country has the most pyramids?",
+   "options": [
+    "Egypt",
+    "Sudan",
+    "France"
+   ],
+   "answer": 1,
+   "explain": "Kush built a lot of them."
+  }
+ ]
+}

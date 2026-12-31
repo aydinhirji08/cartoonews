@@ -1,0 +1,110 @@
+{
+ "title": "Fighting in the Shade",
+ "background": "#f0e4d8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: FIGHTING IN THE SHADE. 480 BC. The Persian army has to go through a narrow pass between the mountain and the sea, called Thermopylae. The Spartans have sent 300 men to stop it. “THREE hundred?” “How many do you want?”",
+  "They were not alone. About 7,000 Greeks from many cities stood with them. In a gap that narrow, it did not matter how many men the Persians had. “What does your city do?” “I am a potter, mate.”",
+  "Xerxes sent a message: hand over your weapons. The Spartan king, Leonidas, is said to have answered in two words of Greek. “GIVE US YOUR WEAPONS!” “\"Come and take them.\"” Name tag: Leonidas (King of Sparta).",
+  "Someone warned them that the Persians had so many archers that their arrows would hide the sun. A Spartan called Dienekes thought about it. “They will block out the SUN!” “Good. We can fight in the shade.”",
+  "They held the pass for two days. Then a local man, Ephialtes, showed the Persians a path round the back. Leonidas sent most of the army away to safety, and stayed. “We are staying too.” “You do not have to.”",
+  "The 300 Spartans died there. So did 700 men from the little town of Thespiae, who had chosen to stay. That was nearly every soldier their town had. Hardly anyone remembers them.",
+  "They had bought Greece time, and shown that Persia could be stopped. A stone was put up for the Spartans. In 1997 the Thespians finally got their own monument, right next to it. “Seven hundred. I will remember.”"
+ ],
+ "sources": "Herodotus (Histories, Book 7), Wikipedia",
+ "links": [
+  {
+   "label": "Battle of Thermopylae, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae"
+  },
+  {
+   "label": "Leonidas I, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Leonidas_I"
+  },
+  {
+   "label": "Dienekes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dienekes"
+  },
+  {
+   "label": "Thespiae, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thespiae"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "\"Their arrows will block out the sun!\" What does the Spartan say?",
+  "options": [
+   "Run!",
+   "Then we will fight in the shade",
+   "Bring a hat"
+  ],
+  "answer": 1,
+  "explain": "He was called Dienekes."
+ },
+ "recap": [
+  "The Persian army was probably between 100,000 and 300,000 men.",
+  "The Spartans also had slaves with them, called helots. Many of them died too. Nobody counted them.",
+  "\"Come and take them\" was written down hundreds of years later. The line about the shade is from Herodotus, about 50 years after the battle."
+ ],
+ "note": "The lines in quote marks are from ancient writers. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How many Greeks were in the pass at the start?",
+   "options": [
+    "About 7,000",
+    "Only 300",
+    "A million"
+   ],
+   "answer": 0,
+   "explain": "The 300 were just the Spartans."
+  },
+  {
+   "q": "Why was it a good place to fight?",
+   "options": [
+    "It had a nice view",
+    "It was very narrow",
+    "It was sunny"
+   ],
+   "answer": 1,
+   "explain": "Numbers did not count."
+  },
+  {
+   "q": "What did Leonidas say about handing over the weapons?",
+   "options": [
+    "Sorry",
+    "Tomorrow",
+    "Come and take them"
+   ],
+   "answer": 2,
+   "explain": "Two words in Greek."
+  },
+  {
+   "q": "Who else stayed to the end?",
+   "options": [
+    "700 men from Thespiae",
+    "The Persians",
+    "The Romans"
+   ],
+   "answer": 0,
+   "explain": "Almost their whole army."
+  },
+  {
+   "q": "How did the Persians win?",
+   "options": [
+    "They swam",
+    "They were shown a path round the back",
+    "They waited for winter"
+   ],
+   "answer": 1,
+   "explain": "By a man called Ephialtes."
+  }
+ ]
+}

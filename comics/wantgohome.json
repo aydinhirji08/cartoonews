@@ -1,0 +1,106 @@
+{
+ "title": "We Want to Go Home",
+ "background": "#e4ecec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WE WANT TO GO HOME. India, 326 BC. It has been raining for seventy days. The soldiers have walked more than 17,000 kilometres in eight years. Alexander has found another river, and he wants to cross it. “Just one more!” “You said that in PERSIA.”",
+  "On the other side, people said, there were five times as many elephants. He made a big, exciting speech. When it was finished there was a very long silence. “WHO IS WITH ME?” “...”",
+  "At last an old general called Coenus stood up. He said that everybody missed their parents, their wives and their children. Those who were still alive wanted to see them. “Sir. Look at our SHOES.” “I have a daughter. She is nine now.”",
+  "The men cried. Alexander stormed off to his tent, and sulked in there for three days. He was waiting for them to say sorry. Nobody did. “I am NOT coming out!” “All right.”",
+  "On the third day he came out. He said that he had checked with the gods, and the signs were bad. So they were going home. Grown men wept, and prayed for him. It was the only time he ever lost. “It was MY idea.” “Of course it was, sir!”",
+  "Before he left he had one last trick. He told them to leave behind giant beds, giant helmets and giant horse bits, so that people would think that his army had been giants. “Who is this bed FOR?” “Me, obviously.”",
+  "Coenus never got home. He became ill, and died a few days later. The others had a long, hard road in front of them. But they had turned round. “Thank you, old man.”"
+ ],
+ "sources": "Arrian, Plutarch, Wikipedia",
+ "links": [
+  {
+   "label": "Coenus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coenus_(general)"
+  },
+  {
+   "label": "Beas River, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Beas_River"
+  },
+  {
+   "label": "Alexander's Indian campaign, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Indian_campaign_of_Alexander_the_Great"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "His whole army refuses to go on. What does the ruler of the world do?",
+  "options": [
+   "Sends them home at once",
+   "Sulks in his tent for three days",
+   "Goes on by himself"
+  ],
+  "answer": 1,
+  "explain": "It did not work."
+ },
+ "recap": [
+  "He also put up twelve giant altars beside the river. Nobody has ever found them.",
+  "He did not take them back by the easy way. That is the next comic.",
+  "He was thirty years old."
+ ],
+ "note": "Coenus's speech, the sulking and the giant beds come from Arrian and Plutarch. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did the men refuse to go on?",
+   "options": [
+    "They were exhausted and missed home",
+    "They did not like the food",
+    "They were lost"
+   ],
+   "answer": 0,
+   "explain": "Eight years is a long time."
+  },
+  {
+   "q": "Who spoke up for them?",
+   "options": [
+    "A horse",
+    "An old general called Coenus",
+    "Nobody"
+   ],
+   "answer": 1,
+   "explain": "It was a brave thing to do."
+  },
+  {
+   "q": "How long did Alexander sulk?",
+   "options": [
+    "An hour",
+    "A year",
+    "Three days"
+   ],
+   "answer": 2,
+   "explain": "In his tent."
+  },
+  {
+   "q": "Why did he leave giant beds behind?",
+   "options": [
+    "So that people would think they had been giants",
+    "He was very tall",
+    "They were too heavy"
+   ],
+   "answer": 0,
+   "explain": "It is a good trick."
+  },
+  {
+   "q": "What excuse did he give for turning back?",
+   "options": [
+    "He had a cold",
+    "The signs from the gods were bad",
+    "It was too wet"
+   ],
+   "answer": 1,
+   "explain": "It was his idea, obviously."
+  }
+ ]
+}

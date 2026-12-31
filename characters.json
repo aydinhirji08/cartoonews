@@ -214,6 +214,101 @@
    "name": "The Eternal Underpants",
    "line": "One of 145 pairs",
    "fact": "Tutankhamun was buried with about 145 linen loincloths, so that he would never run out."
+  },
+  "sphinxdream": {
+   "name": "The Sphinx's Nose",
+   "line": "It was not Napoleon",
+   "fact": "A drawing made in 1737, before Napoleon was born, already shows the Sphinx without its nose."
+  },
+  "bottomdoc": {
+   "name": "The Honey Pot",
+   "line": "Is that my lunch?",
+   "fact": "Egyptian doctors put honey on wounds. It works, because germs cannot live in it."
+  },
+  "catworship": {
+   "name": "Miu",
+   "line": "Ignoring you since 2000 BC",
+   "fact": "The Egyptian word for cat was \"miu\". Families are said to have shaved off their eyebrows when their cat died."
+  },
+  "bookthieves": {
+   "name": "The Stolen Scroll",
+   "line": "From the ships",
+   "fact": "The Library of Alexandria took the books off every ship, and gave the owners copies."
+  },
+  "cleobag": {
+   "name": "The Royal Laundry",
+   "line": "Mind my head",
+   "fact": "Cleopatra was smuggled in to meet Caesar inside a bed sack. The carpet was made up later."
+  },
+  "gonefishing": {
+   "name": "Salty Steve",
+   "line": "Caught by a cheat",
+   "fact": "Mark Antony cheated at fishing, so Cleopatra had a salted fish put on his hook."
+  },
+  "goatfind": {
+   "name": "The Goat Who Found Them",
+   "line": "Good goat",
+   "fact": "The story goes that a lost goat led to a hidden tomb with more than 50 royal mummies."
+  },
+  "mummyflight": {
+   "name": "Peppercorn the Great",
+   "line": "From the royal nose",
+   "fact": "Ramesses the Great was mummified with peppercorns up his nose."
+  },
+  "marathonrun": {
+   "name": "The Tired Sandal",
+   "line": "240 kilometres. Each way.",
+   "fact": "Pheidippides ran from Athens to Sparta for help, and all the way back again."
+  },
+  "wordif": {
+   "name": "The Shield of If",
+   "line": "One word is enough",
+   "fact": "King Philip threatened to destroy Sparta if he invaded. Sparta answered: \"If.\""
+  },
+  "votehimout": {
+   "name": "The Vote",
+   "line": "It has your name on it",
+   "fact": "Athenians could throw a person out of the city by scratching his name on a bit of pot."
+  },
+  "madhoney": {
+   "name": "The Mad Beehive",
+   "line": "The trees are talking",
+   "fact": "Greek soldiers ate honey made from poisonous flowers, and could not stand up for days."
+  },
+  "manjar": {
+   "name": "The Philosopher's Jar",
+   "line": "One bedroom, sea view",
+   "fact": "Diogenes lived in a big jar, and told Alexander the Great to get out of his light."
+  },
+  "plucked": {
+   "name": "Plato's Man",
+   "line": "Two feet. No feathers.",
+   "fact": "Plato said a human was a featherless biped, so Diogenes brought him a plucked chicken."
+  },
+  "nobeans": {
+   "name": "The Forbidden Bean",
+   "line": "Do not even touch it",
+   "fact": "Pythagoras would not let his followers eat beans. Nobody is sure why."
+  },
+  "oldcomputer": {
+   "name": "Cog",
+   "line": "2,000 years old, no charger",
+   "fact": "The Antikythera mechanism used at least 30 gears to predict eclipses."
+  },
+  "shadowhorse": {
+   "name": "Bucephalus",
+   "line": "Scared of his shadow",
+   "fact": "Alexander saw that the wild horse was only afraid of its own shadow, and rode it for twenty years."
+  },
+  "cutknot": {
+   "name": "The Knot",
+   "line": "Do not pull",
+   "fact": "Nobody could untie the Gordian knot. Alexander cut it, or so they say."
+  },
+  "likeaking": {
+   "name": "The King's Elephant",
+   "line": "Never forgets",
+   "fact": "King Porus fought Alexander from the top of an elephant, and got his kingdom back."
   }
  },
  "crew": {
@@ -464,6 +559,38 @@
    "lines": {
     "soon": [
      "I've been standing here for 2,400 years. You can wait a bit longer."
+    ],
+    "start": [
+     "Finally! I have been staring at a wall since 400 BC. Start with {next}."
+    ],
+    "going": [
+     "{left} to go. I would point, but I have no arms.",
+     "Next is {next}. I was there. I was a lot taller."
+    ],
+    "test": [
+     "You have read them all. Take the test. Get 7 and I will try to smile."
+    ],
+    "waiting": [
+     "That is everything we have carved so far. Marble takes ages."
+    ],
+    "passed": [
+     "Superb! Carry me round the city on your shoulders. I am only a head."
+    ],
+    "locked": [
+     "Not yet. Pass the test before this one. Even Socrates had to wait."
+    ],
+    "win": [
+     "Eureka! And you have clothes on.",
+     "A crown of olive leaves for you. And one for me."
+    ],
+    "lose": [
+     "I know that I know nothing. Now you do too. Try again.",
+     "Ask Socrates. He will ask you right back."
+    ],
+    "tap": [
+     "Mind the nose. It is my last one.",
+     "I used to have legs.",
+     "Is that a pigeon?"
     ]
    }
   },

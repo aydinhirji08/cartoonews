@@ -1,0 +1,106 @@
+{
+ "title": "Behold, A Man",
+ "background": "#ecf4e4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: BEHOLD, A MAN. Athens, about 360 BC. The famous Plato runs a school in a garden. It is called the Academy. Today they are working on a big question: what is a human being? “Do we get marks for this?” “Think.”",
+  "Plato had an answer. A human is an animal with two feet and no feathers. \"A featherless biped.\" Everybody clapped. It was so neat. “Two feet. No feathers.” “GENIUS!”",
+  "Diogenes, the man who lived in a jar, heard about it. He went to the market and bought a chicken. “Shall I wrap it?” “No. Just the feathers off, please.”",
+  "He marched into Plato's class, and held it up in front of everyone. “BEHOLD! Plato's MAN!” “Oh, for fuck's sake.”",
+  "So the Academy changed the definition. They added: \"with broad, flat nails.\" “Has it got nails?” “NOT the point.”",
+  "The two of them could not stand each other. Plato had been asked once what he thought of Diogenes. He said: \"Socrates, gone mad.\" “He walks on my CARPETS.” “With my muddy feet.”",
+  "It is still a good lesson. A definition can sound perfect and be wrong. One bald chicken is enough to prove it. Plato's school stayed open for about 300 years. “Can we keep him?” “He is the best student here.”"
+ ],
+ "sources": "Diogenes Laertius (Lives of the Philosophers), Wikipedia",
+ "links": [
+  {
+   "label": "Plato, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Plato"
+  },
+  {
+   "label": "Platonic Academy, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Platonic_Academy"
+  },
+  {
+   "label": "Diogenes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diogenes"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Plato says that a human is \"a featherless biped\". What does Diogenes bring to class?",
+  "options": [
+   "A monkey",
+   "A plucked chicken",
+   "A mirror"
+  ],
+  "answer": 1,
+  "explain": "Two feet. No feathers."
+ },
+ "recap": [
+  "Plato's best student was Aristotle. Aristotle's best-known student was Alexander the Great.",
+  "The word \"academic\" comes from the name of Plato's garden.",
+  "Finding one example that breaks a rule is called a counterexample. Scientists do it every day, usually without chickens."
+ ],
+ "note": "The chicken, the nails and \"Socrates gone mad\" come from Diogenes Laertius, who wrote more than 500 years later. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Plato's school called?",
+   "options": [
+    "The Academy",
+    "The Chicken Run",
+    "The Forum"
+   ],
+   "answer": 0,
+   "explain": "It was in a garden."
+  },
+  {
+   "q": "How did Plato define a human?",
+   "options": [
+    "A talking animal",
+    "An animal with two feet and no feathers",
+    "A clever monkey"
+   ],
+   "answer": 1,
+   "explain": "Everybody clapped."
+  },
+  {
+   "q": "What did Diogenes do to the chicken?",
+   "options": [
+    "He ate it",
+    "He taught it to talk",
+    "He took its feathers off"
+   ],
+   "answer": 2,
+   "explain": "Then he took it to class."
+  },
+  {
+   "q": "What did they add to the definition?",
+   "options": [
+    "Broad, flat nails",
+    "A hat",
+    "Good manners"
+   ],
+   "answer": 0,
+   "explain": "So that chickens did not count."
+  },
+  {
+   "q": "What do we call one example that proves a rule wrong?",
+   "options": [
+    "A disaster",
+    "A counterexample",
+    "A joke"
+   ],
+   "answer": 1,
+   "explain": "Behold."
+  }
+ ]
+}

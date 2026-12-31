@@ -1,0 +1,106 @@
+{
+ "title": "The Horse Nobody Could Ride",
+ "background": "#f0e8f0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE HORSE NOBODY COULD RIDE. Macedon, about 344 BC. A man has brought King Philip a huge black horse. It costs 13 talents, which is a fortune. And it is trying to kill everyone. “He is just shy.” “He bit my GENERAL.”",
+  "It kicked. It bucked. Nobody could get on. Philip told the man to take it away. Then his son, who was about 12, spoke up. “You are wasting a great horse.” “Oh, am I?”",
+  "They made a bet. If the boy could ride it, Philip would buy it for him. If he could not, he had to pay for it himself. Everybody laughed. “Mind your teeth.” “Mind your money.”",
+  "The boy had been watching. He had noticed what nobody else had. The horse was terrified of its own shadow. So he turned it round, to face the sun. “There. All gone.”",
+  "He stroked it, talked to it, dropped his cloak, and jumped on. Then he let it run. “He is DOING it!” “He is going to DIE!”",
+  "He came back riding it. Philip cried, and kissed him on the head. \"My boy,\" he said, \"look for a kingdom big enough for you. Macedon is too small.\" “I owe you a horse.” “I heard the other bit too.”",
+  "He called the horse Bucephalus, \"Ox-head\". They were together for about twenty years, all the way to India. The boy was Alexander the Great. He took the advice. “Shall we?”"
+ ],
+ "sources": "Plutarch (Life of Alexander), Wikipedia",
+ "links": [
+  {
+   "label": "Bucephalus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bucephalus"
+  },
+  {
+   "label": "Alexander the Great, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  },
+  {
+   "label": "Philip II of Macedon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Philip_II_of_Macedon"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Everybody thinks that the horse is wild. What has the boy noticed?",
+  "options": [
+   "It is hungry",
+   "It is afraid of its own shadow",
+   "It hates hats"
+  ],
+  "answer": 1,
+  "explain": "So he turned it to face the sun."
+ },
+ "recap": [
+  "Philip had lost an eye in battle. He kept on fighting for another 18 years.",
+  "To teach his son, Philip hired the best brain in Greece: Aristotle.",
+  "Alexander slept with a copy of the Iliad under his pillow, next to a dagger."
+ ],
+ "note": "The bet, the shadow and Philip's words come from Plutarch, who wrote about 400 years later. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was wrong with the horse?",
+   "options": [
+    "It was afraid of its shadow",
+    "It was blind",
+    "It was a cow"
+   ],
+   "answer": 0,
+   "explain": "Only one person noticed."
+  },
+  {
+   "q": "What did the boy do?",
+   "options": [
+    "He shouted at it",
+    "He turned it to face the sun",
+    "He fed it honey"
+   ],
+   "answer": 1,
+   "explain": "Then the shadow was behind it."
+  },
+  {
+   "q": "What does Bucephalus mean?",
+   "options": [
+    "Fast one",
+    "Sweetie",
+    "Ox-head"
+   ],
+   "answer": 2,
+   "explain": "Maybe because of a mark on it."
+  },
+  {
+   "q": "What did Philip tell his son?",
+   "options": [
+    "To find a bigger kingdom",
+    "To go to bed",
+    "To sell the horse"
+   ],
+   "answer": 0,
+   "explain": "He did."
+  },
+  {
+   "q": "Who was Alexander's teacher?",
+   "options": [
+    "Socrates",
+    "Aristotle",
+    "The horse"
+   ],
+   "answer": 1,
+   "explain": "His dad could afford the best."
+  }
+ ]
+}

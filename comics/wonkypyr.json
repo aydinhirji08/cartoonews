@@ -1,0 +1,110 @@
+{
+ "title": "The Wonky Pyramid",
+ "background": "#fdecc4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WONKY PYRAMID. Egypt, about 2600 BC. King Sneferu wants a perfect pyramid with smooth sides. Nobody has ever built one. “How hard can it be, sire?” “Exactly!”",
+  "Attempt one was at Meidum. They took a pyramid with steps and filled in the sides to make it smooth. The outside later slid off, and it looks like a tower standing in a pile of rubble. “It has a rustic charm.” “NEXT.”",
+  "Attempt two was at Dahshur. It was very steep, and the ground was soft. About halfway up, the walls inside started to crack. “Did you hear that?” “I heard NOTHING.”",
+  "It was too late to start again. So they made the top half much less steep, to save weight, and hoped for the best. That is why it has a bend in it. “It is BENT.” “It is a FEATURE, sire.”",
+  "Attempt three was a mile away. This time they started with the gentle angle from the very bottom. It worked. The Red Pyramid is the first true smooth pyramid in the world. “STRAIGHT! It is STRAIGHT!” “Nobody touch it.”",
+  "He had now used more stone than any other king of Egypt, including the one who built the Great Pyramid. It had taken most of his life. “My back is bent as well.” “Call it a feature.”",
+  "His son watched it all go wrong, and learned. Then he built his own, bigger and steeper, on solid rock. His name was Khufu. It is still standing at Giza. “Mine will be BIGGER, Dad.” “Check the ground first.”"
+ ],
+ "sources": "Wikipedia, World History Encyclopedia",
+ "links": [
+  {
+   "label": "Sneferu, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sneferu"
+  },
+  {
+   "label": "Bent Pyramid, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+  },
+  {
+   "label": "Meidum, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Meidum"
+  },
+  {
+   "label": "Red Pyramid, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The pyramid is cracking when it is half built. What do they do?",
+  "options": [
+   "Knock it down",
+   "Change the angle and carry on",
+   "Blame a cat"
+  ],
+  "answer": 1,
+  "explain": "And hope nobody notices."
+ },
+ "recap": [
+  "The first pyramid of all was built by Imhotep for King Djoser, about 60 years earlier. It had steps.",
+  "The Bent Pyramid still has more of its smooth white outer stone than any other. You can go inside.",
+  "Failing twice is how Egypt learned to build the Great Pyramid."
+ ],
+ "note": "The three pyramids and their problems are real. Nobody is sure exactly when the first one collapsed. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why does the Bent Pyramid have a bend?",
+   "options": [
+    "They changed the angle halfway up",
+    "An earthquake",
+    "It was a joke"
+   ],
+   "answer": 0,
+   "explain": "It had started to crack."
+  },
+  {
+   "q": "What went wrong with the first one?",
+   "options": [
+    "It sank into the sea",
+    "The outside slid off",
+    "It was too small"
+   ],
+   "answer": 1,
+   "explain": "It now looks like a tower."
+  },
+  {
+   "q": "What is special about the Red Pyramid?",
+   "options": [
+    "It is made of brick",
+    "It is upside down",
+    "It was the first true smooth pyramid"
+   ],
+   "answer": 2,
+   "explain": "Third time lucky."
+  },
+  {
+   "q": "Who built the Great Pyramid?",
+   "options": [
+    "Sneferu's son, Khufu",
+    "Cleopatra",
+    "Napoleon"
+   ],
+   "answer": 0,
+   "explain": "He had watched his dad."
+  },
+  {
+   "q": "How many big pyramids did Sneferu build?",
+   "options": [
+    "None",
+    "Three",
+    "Ninety"
+   ],
+   "answer": 1,
+   "explain": "He really wanted a good one."
+  }
+ ]
+}

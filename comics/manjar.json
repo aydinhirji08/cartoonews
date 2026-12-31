@@ -1,0 +1,106 @@
+{
+ "title": "The Man in the Jar",
+ "background": "#f8ecd8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MAN IN THE JAR. Athens, about 350 BC. The philosopher Diogenes thinks that people own too much stuff. So he owns almost nothing. He lives in a big jar, in the middle of the market. “Do you LIVE here?” “Mind the carpet.”",
+  "He walked round in broad daylight, holding up a lit lamp to people's faces. “What are you looking for?” “An honest man.”",
+  "He ate, slept, burped and did everything else in public. Yes, everything. When people were disgusted, he said that he wished he could cure hunger just by rubbing his belly. “That is my SHOP!” “Lovely spot.”",
+  "He did own a cup. Then he saw a boy drinking water out of his hands. Diogenes threw his cup away. “Beaten by a CHILD!” “Are you all right?”",
+  "One day Alexander the Great, the most powerful man in the world, came to see him in Corinth. Diogenes was lying in the sun. Alexander said: ask me for anything you want. “ANYTHING. Name it.” “Hmm.”",
+  "\"Stand out of my light.\" “...What?” “You are blocking the sun.”",
+  "Alexander's friends laughed at the old man. Alexander did not. \"If I were not Alexander,\" he said, \"I would like to be Diogenes.\" “He smells, sir.” “He is free, though.”"
+ ],
+ "sources": "Diogenes Laertius, Plutarch (Life of Alexander), Wikipedia",
+ "links": [
+  {
+   "label": "Diogenes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diogenes"
+  },
+  {
+   "label": "Diogenes and Alexander, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diogenes_and_Alexander"
+  },
+  {
+   "label": "Cynicism, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cynicism_(philosophy)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Alexander the Great offers him anything in the world. What does he ask for?",
+  "options": [
+   "Gold",
+   "For Alexander to move",
+   "A bigger jar"
+  ],
+  "answer": 1,
+  "explain": "He was in his light."
+ },
+ "recap": [
+  "His followers were called Cynics, which means \"dog-like\". He liked that. He said that he was nice to people who fed him, and bit the rest.",
+  "He was once captured by pirates and sold as a slave. When they asked what he was good at, he said: \"Ruling people.\"",
+  "When he was asked where he was from, he said that he was a citizen of the world. It may be the first time anyone said it."
+ ],
+ "note": "These stories were collected hundreds of years after he died, and some must be made up. The lines in quote marks are from the ancient versions. The rest is invented.",
+ "quiz": [
+  {
+   "q": "Where did Diogenes live?",
+   "options": [
+    "In a big jar",
+    "In a palace",
+    "On a boat"
+   ],
+   "answer": 0,
+   "explain": "In the market."
+  },
+  {
+   "q": "What was he looking for with his lamp?",
+   "options": [
+    "His keys",
+    "An honest man",
+    "A cat"
+   ],
+   "answer": 1,
+   "explain": "In daylight."
+  },
+  {
+   "q": "Why did he throw his cup away?",
+   "options": [
+    "It broke",
+    "It was dirty",
+    "He saw a boy drink from his hands"
+   ],
+   "answer": 2,
+   "explain": "So he did not need it."
+  },
+  {
+   "q": "What did he say to Alexander?",
+   "options": [
+    "Stand out of my light",
+    "Give me gold",
+    "Hello, sir"
+   ],
+   "answer": 0,
+   "explain": "He was sunbathing."
+  },
+  {
+   "q": "What does \"Cynic\" mean?",
+   "options": [
+    "Clever",
+    "Like a dog",
+    "Lazy"
+   ],
+   "answer": 1,
+   "explain": "He took it as a compliment."
+  }
+ ]
+}

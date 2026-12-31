@@ -1,0 +1,106 @@
+{
+ "title": "Eureka!",
+ "background": "#e4f4f4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: EUREKA!. Syracuse, a Greek city in Sicily, about 250 BC. King Hiero has bought a new gold crown. He thinks that the goldsmith cheated him, and mixed in some cheap silver. “I have been ROBBED.” “Allegedly.”",
+  "It weighed exactly what it should. The king asked Archimedes to find out the truth, without scratching it or melting it. He had no idea how. “Can I bend it a bit?” “NO.”",
+  "He was still thinking about it when he got into the bath. The water rose, and went over the side. The more of him that went in, the more water came out. “...Oh.”",
+  "He jumped out, and ran home through the streets shouting \"Eureka! Eureka!\" It means \"I have found it\". He had forgotten his clothes. “I HAVE FOUND IT!” “I can SEE that!”",
+  "Silver is lighter than gold. So a crown with silver in it has to be bigger to weigh the same, and it pushes out more water. He tested it, next to a lump of pure gold. “More water. It is a FAKE.” “You are a genius. Get dressed.”",
+  "The goldsmith was in a lot of trouble. And Archimedes had found one of the great rules of physics: things in water are pushed up by the weight of the water that they push away. “I can explain.” “So can I.”",
+  "It is the reason why ships float. The bath story was written down about 200 years later, so it may not be true. The rule is. Try it the next time you have a bath. Keep the door shut. “Eureka!” “Towel.”"
+ ],
+ "sources": "Vitruvius (On Architecture), Wikipedia",
+ "links": [
+  {
+   "label": "Archimedes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Archimedes"
+  },
+  {
+   "label": "Archimedes' principle, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Archimedes%27_principle"
+  },
+  {
+   "label": "Eureka, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eureka_(word)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Archimedes gets in the bath and the water overflows. What does he do next?",
+  "options": [
+   "Mops it up",
+   "Runs down the street naked",
+   "Falls asleep"
+  ],
+  "answer": 1,
+  "explain": "Shouting."
+ },
+ "recap": [
+  "\"Eureka\" is still the motto of California, because of the gold rush.",
+  "He worked out a very good value for pi, by drawing shapes with 96 sides.",
+  "His pump for lifting water, the Archimedes screw, is still used on farms and in sewage works."
+ ],
+ "note": "The story comes from a Roman called Vitruvius. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the king want to know?",
+   "options": [
+    "If his crown was real gold",
+    "The time",
+    "How to swim"
+   ],
+   "answer": 0,
+   "explain": "He did not trust the goldsmith."
+  },
+  {
+   "q": "What does \"Eureka\" mean?",
+   "options": [
+    "Help",
+    "I have found it",
+    "It is cold"
+   ],
+   "answer": 1,
+   "explain": "He shouted it all the way home."
+  },
+  {
+   "q": "What had he forgotten?",
+   "options": [
+    "The answer",
+    "His soap",
+    "His clothes"
+   ],
+   "answer": 2,
+   "explain": "He was very excited."
+  },
+  {
+   "q": "Why did the fake crown push out more water?",
+   "options": [
+    "It was bigger, because silver is lighter",
+    "It was dirty",
+    "It was magic"
+   ],
+   "answer": 0,
+   "explain": "For the same weight."
+  },
+  {
+   "q": "What does his rule explain?",
+   "options": [
+    "Why the sky is blue",
+    "Why ships float",
+    "Why cats purr"
+   ],
+   "answer": 1,
+   "explain": "Water pushes back."
+  }
+ ]
+}

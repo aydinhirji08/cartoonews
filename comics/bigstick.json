@@ -1,0 +1,102 @@
+{
+ "title": "How Big Is the World?",
+ "background": "#eef4dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HOW BIG IS THE WORLD?. Alexandria, about 240 BC. The head librarian is called Eratosthenes. His friends call him \"Beta\", which means B, because he is only second best at everything. “Morning, Number Two.” “Stop that.”",
+  "He read about a well in the south, at Syene. At noon on the longest day of the year, the sun shone right down to the bottom. So it was exactly overhead. “I can see the sun in it!” “That is your face.”",
+  "But in Alexandria, on the same day at the same time, a stick had a shadow. If the world were flat, that could not happen. Both sticks would match. “It has a SHADOW!” “He is shouting at a stick.”",
+  "He measured the angle: about 7 degrees, which is one fiftieth of a circle. So the distance between the two towns was one fiftieth of the way round the Earth. “How far is it to Syene?” “Bloody miles.”",
+  "There were professional walkers, who measured distances by counting their own steps. The answer was 5,000 stadia, around 800 kilometres. “Four hundred and six thousand and TWO...” “Did you see that camel?”",
+  "Times fifty. He got something close to 40,000 kilometres, which is right. He had measured the whole planet with a stick, a well and some sore feet. “B, am I?” “...B plus.”",
+  "About 1,700 years later, Columbus used a much smaller number for the size of the world. He thought that Asia was close. He was very wrong, and very lucky that America was in the way. “Nearly there!” “He has said that every day.”"
+ ],
+ "sources": "NOAA, Wikipedia",
+ "links": [
+  {
+   "label": "Eratosthenes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eratosthenes"
+  },
+  {
+   "label": "Earth's circumference, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Earth%27s_circumference"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "He has a stick, a well and an angle. What is he about to measure?",
+  "options": [
+   "A pyramid",
+   "The whole planet",
+   "The sun"
+  ],
+  "answer": 1,
+  "explain": "And he got it nearly right."
+ },
+ "recap": [
+  "We do not know exactly how long his \"stadion\" was. So he was somewhere between very close and about 16% out.",
+  "He also made one of the first maps with lines on it, and invented the word \"geography\".",
+  "Educated people have known that the world is round for well over 2,000 years."
+ ],
+ "note": "The nickname, the well and the stick are from ancient writers. Some experts doubt that anyone really walked the whole way. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was his nickname?",
+   "options": [
+    "Beta",
+    "Sticky",
+    "The Professor"
+   ],
+   "answer": 0,
+   "explain": "Second best."
+  },
+  {
+   "q": "What did the stick in Alexandria have that the well did not?",
+   "options": [
+    "A bird",
+    "A shadow",
+    "A name"
+   ],
+   "answer": 1,
+   "explain": "So the ground must be curved."
+  },
+  {
+   "q": "What part of a circle was the angle?",
+   "options": [
+    "A half",
+    "A quarter",
+    "One fiftieth"
+   ],
+   "answer": 2,
+   "explain": "About 7 degrees."
+  },
+  {
+   "q": "How did they know how far it was?",
+   "options": [
+    "Walkers counted their steps",
+    "A satellite",
+    "They guessed"
+   ],
+   "answer": 0,
+   "explain": "5,000 stadia."
+  },
+  {
+   "q": "What did Columbus get wrong?",
+   "options": [
+    "His hat",
+    "He thought the world was much smaller",
+    "He thought it was flat"
+   ],
+   "answer": 1,
+   "explain": "America was in the way."
+  }
+ ]
+}

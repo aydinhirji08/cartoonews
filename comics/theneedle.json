@@ -1,0 +1,106 @@
+{
+ "title": "The Needle",
+ "background": "#e8ecec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE NEEDLE. London, 1870s. Egypt gave Britain a giant stone needle back in 1819. It has never arrived. It weighs over 200 tons, and the government does not want to pay the postage. “It is a lovely present.” “It has been sixty YEARS.”",
+  "In 1877 an engineer sealed it inside an iron tube, with a mast, a rudder and a little cabin on top. They named it the Cleopatra, and towed it out to sea behind a steamship. “We are sailing a PIPE?” “A very GOOD pipe.”",
+  "In October a storm hit them in the Bay of Biscay, and the Cleopatra began to roll over. Six men rowed out from the steamship to save her crew. All six drowned.",
+  "The crew of the Cleopatra were rescued in the end. The rope was cut, and the needle was left to sink. The names of the six are on a plaque: William Askin, James Gardiner, Joseph Benton, Michael Burns, William Donald, William Patan.",
+  "But it did not sink. Days later some Spanish fishing boats found it, floating along happily by itself. A Scottish steamer towed it in, and asked for a huge reward. “What is it?” “Whatever it is, it is ours.”",
+  "It finally went up beside the Thames in September 1878. Under it they buried a box for the future. It has a railway guide, some hairpins, a razor and 12 photos of the prettiest women in England. “They will thank us.” “They will be EMBARRASSED.”",
+  "It has nothing to do with Cleopatra. It was already 1,400 years old when she was born. And the two bronze sphinxes that are meant to be guarding it are facing the wrong way. “Should we tell someone?” “It is a bit late now.”"
+ ],
+ "sources": "London Museum, Royal Museums Greenwich, The Engineer, Wikipedia",
+ "links": [
+  {
+   "label": "How Cleopatra's Needle came to London, London Museum",
+   "url": "https://www.londonmuseum.org.uk/collections/london-stories/how-cleopatras-needle-came-london/"
+  },
+  {
+   "label": "Cleopatra's Needle, Royal Museums Greenwich",
+   "url": "https://www.rmg.co.uk/stories/maritime-history/cleopatras-needle"
+  },
+  {
+   "label": "Cleopatra's Needle comes to London, The Engineer",
+   "url": "https://theengineer.co.uk/march-1878-cleopatras-needle-obelisk-comes-to-london"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "How do you get a 200-ton stone from Egypt to London?",
+  "options": [
+   "By train",
+   "Turn it into a boat",
+   "Cut it up"
+  ],
+  "answer": 1,
+  "explain": "It even had a cabin."
+ },
+ "recap": [
+  "Its twin is in Central Park, in New York.",
+  "They were made for King Thutmose III, about 3,500 years ago. He is the one who took the stupid road.",
+  "It still has holes in it from a bomb that was dropped in 1917."
+ ],
+ "note": "The tube, the storm, the box and the sphinxes are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did it take so long to reach London?",
+   "options": [
+    "Nobody wanted to pay to move it",
+    "It was lost in the post",
+    "It was too hot"
+   ],
+   "answer": 0,
+   "explain": "For almost sixty years."
+  },
+  {
+   "q": "What did they put the needle in?",
+   "options": [
+    "A crate",
+    "An iron tube that could float",
+    "A whale"
+   ],
+   "answer": 1,
+   "explain": "It was called the Cleopatra."
+  },
+  {
+   "q": "What happened in the Bay of Biscay?",
+   "options": [
+    "A party",
+    "Pirates came",
+    "A storm, and six men died"
+   ],
+   "answer": 2,
+   "explain": "They were trying to save others."
+  },
+  {
+   "q": "What is buried under it?",
+   "options": [
+    "A box with photos and hairpins",
+    "A mummy",
+    "Gold"
+   ],
+   "answer": 0,
+   "explain": "For people in the future."
+  },
+  {
+   "q": "What is wrong with the sphinxes?",
+   "options": [
+    "They have no noses",
+    "They face the wrong way",
+    "They are cats"
+   ],
+   "answer": 1,
+   "explain": "Nobody has fixed it."
+  }
+ ]
+}

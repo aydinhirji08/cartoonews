@@ -1,0 +1,110 @@
+{
+ "title": "The Boss Is a Cat",
+ "background": "#fdeac8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BOSS IS A CAT. Ancient Egyptians loved cats. Cats killed the mice that ate the grain, and the snakes that bit the children. And they knew it. “Who is a good boy?” “He is ignoring you.”",
+  "There was even a cat goddess, called Bastet. A Greek visitor said that 700,000 people came to her festival every year, and drank more wine than in the whole of the rest of the year. “For the CAT!” “FOR THE CAT!”",
+  "The same visitor, Herodotus, said that when a family's cat died, everybody in the house shaved off their eyebrows. “He was a good cat.” “My face is COLD.”",
+  "Pharaohs' sons had favourites too. Prince Thutmose gave his cat its own carved stone coffin. Her name was Ta-miu. It means \"She-Cat\". “I thought about it for WEEKS.” “It shows, my prince.”",
+  "It had a dark side. Later on, people bought cat mummies as gifts for the goddess. There was such demand that temples bred kittens just to kill them. “That is not love.”",
+  "In 1890, about 180,000 cat mummies were shipped to Liverpool, in England, and sold by the ton. Farmers ground them up for fertiliser. “Any offers for this fine tom?” “Nineteen TONS of cat?”",
+  "The newspapers said that the auctioneer used one of the heads as his hammer. The cats have not forgotten. Neither has yours. “Mine wants an apology.” “Mine wants tuna.”"
+ ],
+ "sources": "National Museums Liverpool, Mental Floss, Wikipedia",
+ "links": [
+  {
+   "label": "Mummified cat, National Museums Liverpool",
+   "url": "https://www.liverpoolmuseums.org.uk/artifact/cat-mummy-part-5"
+  },
+  {
+   "label": "5 of the Most Bizarre Auctions in History, Mental Floss",
+   "url": "https://www.mentalfloss.com/article/13084/5-most-bizarre-auctions-history"
+  },
+  {
+   "label": "Cats in ancient Egypt, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cats_in_ancient_Egypt"
+  },
+  {
+   "label": "Bastet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bastet"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "According to Herodotus, what did a family do when its cat died?",
+  "options": [
+   "Bought a dog",
+   "Shaved off their eyebrows",
+   "Moved house"
+  ],
+  "answer": 1,
+  "explain": "All of them."
+ },
+ "recap": [
+  "The Egyptian word for cat was \"miu\". Say it out loud.",
+  "Cats probably moved in with people by themselves, because farms had mice. Nobody is sure who tamed who.",
+  "Herodotus loved a good story, so be careful with his numbers."
+ ],
+ "note": "The festival, the eyebrows, the coffin and the auction are all recorded. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why were cats useful in Egypt?",
+   "options": [
+    "They killed mice and snakes",
+    "They pulled carts",
+    "They could count"
+   ],
+   "answer": 0,
+   "explain": "They guarded the grain."
+  },
+  {
+   "q": "What was the name of the cat goddess?",
+   "options": [
+    "Tiddles",
+    "Bastet",
+    "Cleopatra"
+   ],
+   "answer": 1,
+   "explain": "Her party was huge."
+  },
+  {
+   "q": "What did families shave off when a cat died?",
+   "options": [
+    "Their hair",
+    "The cat",
+    "Their eyebrows"
+   ],
+   "answer": 2,
+   "explain": "According to Herodotus."
+  },
+  {
+   "q": "What was the Egyptian word for cat?",
+   "options": [
+    "Miu",
+    "Woof",
+    "Bast"
+   ],
+   "answer": 0,
+   "explain": "Perfect."
+  },
+  {
+   "q": "What happened to 180,000 cat mummies in 1890?",
+   "options": [
+    "They went on tour",
+    "They were sold as fertiliser",
+    "They woke up"
+   ],
+   "answer": 1,
+   "explain": "In Liverpool."
+  }
+ ]
+}

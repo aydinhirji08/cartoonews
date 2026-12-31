@@ -1,0 +1,106 @@
+{
+ "title": "The King vs the Sea",
+ "background": "#ece8f2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE KING VS THE SEA. 480 BC. King Xerxes of Persia is on his way to conquer Greece, with the biggest army anyone has ever seen. First it has to cross the sea. So he has a bridge built. “Lovely bridge.” “Thank you, sire.”",
+  "As soon as it was finished, a storm came and smashed it to bits. “WHERE is my BRIDGE?” “All over the place, sire.”",
+  "Xerxes was furious with the sea. He ordered his men to give the water 300 lashes with a whip. “Two hundred and six... two hundred and seven...” “Is it sorry yet?”",
+  "He also threw in a pair of chains, to arrest it. The men had to shout at it as well: \"You salty, bitter stream! Your master punishes you!\" “You are a very BAD SEA!” “I trained for ten years for this.”",
+  "Then he had the engineers' heads cut off. That was not a joke to anyone. It was the reason why nobody ever told Xerxes that something was a bad idea. “Do not say anything.”",
+  "The next engineers were extremely careful. They tied 674 ships together, side by side, and built a road on top with walls, so that the horses would not see the water. “It is VERY strong, sire. Please.” “It had better be.”",
+  "It is said that the army took seven days and seven nights to cross. Xerxes sat on a white throne and watched. Then he started to cry. In 100 years, he said, they would all be dead. “Shall we turn back, sire?” “No, no. Carry on.”"
+ ],
+ "sources": "Herodotus (Histories, Book 7), Wikipedia",
+ "links": [
+  {
+   "label": "Xerxes I, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Xerxes_I"
+  },
+  {
+   "label": "Xerxes' pontoon bridges, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Xerxes%27_pontoon_bridges"
+  },
+  {
+   "label": "Second Persian invasion of Greece, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_Persian_invasion_of_Greece"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "A storm has broken his bridge. What does the king do?",
+  "options": [
+   "Builds a boat",
+   "Has the sea whipped",
+   "Goes home"
+  ],
+  "answer": 1,
+  "explain": "300 lashes."
+ },
+ "recap": [
+  "Herodotus said that the army had more than two million men. Modern historians say between 100,000 and 300,000, which is still enormous.",
+  "Our story comes from the Greeks, who loved to make Xerxes look silly. The bridge is real. The whipping may be exaggerated.",
+  "The strait is called the Dardanelles today. A real bridge has crossed it since 2022."
+ ],
+ "note": "The whips, the chains and the insult come from Herodotus. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was Xerxes angry with the sea?",
+   "options": [
+    "A storm broke his bridge",
+    "It was too salty",
+    "It splashed him"
+   ],
+   "answer": 0,
+   "explain": "On the first try."
+  },
+  {
+   "q": "How was the sea punished?",
+   "options": [
+    "It was drained",
+    "It got 300 lashes",
+    "It was ignored"
+   ],
+   "answer": 1,
+   "explain": "With a whip."
+  },
+  {
+   "q": "What did he throw into the water?",
+   "options": [
+    "A fish",
+    "His crown",
+    "Chains"
+   ],
+   "answer": 2,
+   "explain": "To arrest it."
+  },
+  {
+   "q": "How was the second bridge made?",
+   "options": [
+    "From 674 ships tied together",
+    "From stone",
+    "From ice"
+   ],
+   "answer": 0,
+   "explain": "With a road on top."
+  },
+  {
+   "q": "Why should we be a bit careful with this story?",
+   "options": [
+    "It was told by his enemies",
+    "It was told by a fish",
+    "It is too short"
+   ],
+   "answer": 0,
+   "explain": "The Greeks loved making fun of him."
+  }
+ ]
+}

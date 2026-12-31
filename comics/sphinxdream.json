@@ -1,0 +1,106 @@
+{
+ "title": "The Sphinx Has a Request",
+ "background": "#fdf0d0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE SPHINX HAS A REQUEST. Egypt, about 1400 BC. The Sphinx is already more than 1,000 years old, and buried in sand up to its neck. A young prince called Thutmose lies down in its shade for a nap. “Just five minutes.”",
+  "He said that the Sphinx spoke to him in a dream. It was not happy. “Zzz.” “\"The sand of the desert is upon me!\"”",
+  "Then it offered him a deal. Dig me out, and I will make you king. That was interesting, because Thutmose had older brothers who were ahead of him. “King? Me? Instead of them?” “And bring a broom.”",
+  "He had it dug out. He became king. Then he put up a huge stone between the Sphinx's paws to tell everyone about the dream. “So we are digging because of a NAP?” “Dig.”",
+  "Many historians think he made it up. If you were not supposed to be king, it was very useful to have a giant stone lion say that you were. “What happened to your brothers?” “What brothers?”",
+  "And the nose? People say that Napoleon's soldiers shot it off. They did not. A drawing made before he was born already shows it missing. Chisel marks suggest somebody did it on purpose. “It was like that when I GOT here!” “He is right, for once.”",
+  "As for the sand, it came back. It always does. The Sphinx has been buried and dug out again and again, for more than 3,000 years. “Finished. Finally.” “Achoo.”"
+ ],
+ "sources": "Wikipedia, World History Encyclopedia",
+ "links": [
+  {
+   "label": "Great Sphinx of Giza, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
+  },
+  {
+   "label": "Dream Stele, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dream_Stele"
+  },
+  {
+   "label": "Thutmose IV, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thutmose_IV"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The Sphinx makes the prince an offer. What does it want in return for making him king?",
+  "options": [
+   "A new nose",
+   "To be dug out of the sand",
+   "A cat"
+  ],
+  "answer": 1,
+  "explain": "The sand was up to its neck."
+ },
+ "recap": [
+  "The stone is called the Dream Stela. It is still standing between the paws.",
+  "A Danish traveller called Norden drew the Sphinx with no nose in 1737. Napoleon was born in 1769.",
+  "An Arab historian blamed a man in 1378, who was said to be angry that farmers were making offerings to it."
+ ],
+ "note": "The stone and its story are real. The words in quote marks are translated from it. We do not know what happened to the older brothers. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Thutmose doing when the Sphinx spoke to him?",
+   "options": [
+    "Having a nap",
+    "Building a pyramid",
+    "Swimming"
+   ],
+   "answer": 0,
+   "explain": "In its shade."
+  },
+  {
+   "q": "What was the deal?",
+   "options": [
+    "A nose for a camel",
+    "Dig me out and be king",
+    "Three wishes"
+   ],
+   "answer": 1,
+   "explain": "So he dug."
+  },
+  {
+   "q": "Why do many historians not believe him?",
+   "options": [
+    "Lions cannot talk",
+    "He was asleep",
+    "He needed an excuse to be king"
+   ],
+   "answer": 2,
+   "explain": "He was not first in line."
+  },
+  {
+   "q": "Who did NOT shoot off the nose?",
+   "options": [
+    "Napoleon",
+    "Anybody else",
+    "A pigeon"
+   ],
+   "answer": 0,
+   "explain": "It was gone before he was born."
+  },
+  {
+   "q": "What keeps happening to the Sphinx?",
+   "options": [
+    "It moves",
+    "It gets buried in sand",
+    "It barks"
+   ],
+   "answer": 1,
+   "explain": "Again and again."
+  }
+ ]
+}

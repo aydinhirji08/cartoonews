@@ -1,0 +1,106 @@
+{
+ "title": "The Book Thieves",
+ "background": "#f4ecd4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BOOK THIEVES. Alexandria, about 245 BC. A Greek family rules Egypt now. They are building a library, and they want every book in the world. All of them. “How many do we have?” “Some.”",
+  "So they made a rule. Every ship that came into the harbour was searched. Not for weapons. For books. “Any books on board?” “I have a small one about FISH.”",
+  "They took the books away and copied them. Then they kept the original, and gave the owner the copy. They labelled the stolen ones \"from the ships\". “This is not my book.” “It has all the same words.”",
+  "The king also wanted the official plays of Athens, by its greatest writers. Athens did not trust him. They made him leave 15 talents of silver as a deposit. That was a fortune. “You WILL bring them back.” “Of course I will.”",
+  "He had beautiful copies made on the best paper. He sent Athens the copies, kept the originals, and told them that they could keep the money. “You THIEVING little SHIT!” “Worth it.”",
+  "It worked. The library may have had hundreds of thousands of scrolls. One man, Callimachus, had to write the catalogue. The catalogue alone was 120 scrolls long. “I have reached B.” “Lovely. More came today.”",
+  "It did not vanish in one famous fire. There was a fire, in 48 BC. But mostly it died slowly, as kings stopped paying for it. Nearly all of those books are gone. “So it was budget cuts.” “And we never got our plays back.”"
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Library of Alexandria, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+  },
+  {
+   "label": "Ptolemy III Euergetes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ptolemy_III_Euergetes"
+  },
+  {
+   "label": "Callimachus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Callimachus"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "They take your book off your ship and copy it. What do they give you back?",
+  "options": [
+   "Your book",
+   "The copy",
+   "A sandwich"
+  ],
+  "answer": 1,
+  "explain": "They kept the real one."
+ },
+ "recap": [
+  "The scholars lived there for free, with free food and no taxes. A rival called them birds in a cage, always arguing.",
+  "Of the hundred or so plays that Sophocles wrote, only seven survive in full.",
+  "The stories about the ships and the deposit come from Galen, a doctor who wrote about 400 years later."
+ ],
+ "note": "The dialogue is invented. How many books the library really had is still argued about.",
+ "quiz": [
+  {
+   "q": "What did they search ships for?",
+   "options": [
+    "Books",
+    "Rats",
+    "Gold"
+   ],
+   "answer": 0,
+   "explain": "Every ship."
+  },
+  {
+   "q": "What did the owners get back?",
+   "options": [
+    "Nothing",
+    "A copy",
+    "A receipt"
+   ],
+   "answer": 1,
+   "explain": "The library kept the original."
+  },
+  {
+   "q": "How did the king keep the plays of Athens?",
+   "options": [
+    "He learned them",
+    "He won them at cards",
+    "He gave up a huge deposit"
+   ],
+   "answer": 2,
+   "explain": "15 talents of silver."
+  },
+  {
+   "q": "How long was the catalogue?",
+   "options": [
+    "120 scrolls",
+    "One page",
+    "It was never started"
+   ],
+   "answer": 0,
+   "explain": "Just the list."
+  },
+  {
+   "q": "How did the library really end?",
+   "options": [
+    "Aliens",
+    "Slowly, when the money stopped",
+    "In one big fire"
+   ],
+   "answer": 1,
+   "explain": "It is less exciting, but true."
+  }
+ ]
+}

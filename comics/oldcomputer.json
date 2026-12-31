@@ -1,0 +1,110 @@
+{
+ "title": "The 2,000-Year-Old Computer",
+ "background": "#e0f0ec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE 2,000-YEAR-OLD COMPUTER. Near the Greek island of Antikythera, 1900. Some sponge divers are waiting for a storm to pass. One of them, Elias Stadiatis, goes down to look for sponges. “Back in a minute.” “Bring lunch.”",
+  "He came up shaking. He said that the sea bed was covered in rotting bodies, of people and horses. The captain thought that he was drunk, and went to look for himself. “DEAD people! EVERYWHERE!” “Have you been at the wine?”",
+  "They were statues. It was a ship full of treasure that had sunk about 2,000 years before. The captain came back up with a bronze arm. “They are STATUES, you idiot!” “That is SO much better.”",
+  "The water was very deep, and nobody understood how dangerous it was to come up too fast. One diver died, and two were paralysed. They were bringing up the greatest find in Greece.",
+  "Among the statues was a green lump, about as big as a book. It sat in the museum for months. Then it cracked open, and in 1902 a man called Valerios Stais saw that it had a gear wheel in it. “That is a GEAR.” “Greeks did not have gears.”",
+  "They did. It had at least 30. X-rays showed what it was for. You turned a handle, and it told you where the sun and moon would be, and when there would be an eclipse. It even gave the date of the Olympics. “It is a COMPUTER!” “With no charger.”",
+  "Nothing as clever is known for the next 1,000 years or more. We do not know who made it. There must have been others, but bronze gets melted down. This one was saved, because it sank. “So we lost all of that?” “For a thousand years. Yes.”"
+ ],
+ "sources": "National Geographic, Woods Hole Oceanographic Institution, Wikipedia",
+ "links": [
+  {
+   "label": "Ancient shipwreck: the Antikythera \"Dial of Destiny\", National Geographic",
+   "url": "https://www.nationalgeographic.com/premium/article/ancient-shipwreck-antikythera-dial-destainy"
+  },
+  {
+   "label": "Antikythera shipwreck, Woods Hole Oceanographic Institution",
+   "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/ocean-human-lives/underwater-archaeology/antikythera-shipwreck"
+  },
+  {
+   "label": "Antikythera mechanism, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+  },
+  {
+   "label": "Antikythera wreck, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Antikythera_wreck"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The diver says that the sea bed is covered in bodies. What are they really?",
+  "options": [
+   "Seals",
+   "Statues",
+   "Mannequins"
+  ],
+  "answer": 1,
+  "explain": "About 2,000 years old."
+ },
+ "recap": [
+  "The device was made some time between about 200 and 60 BC.",
+  "Only about a third of it is left, in 82 pieces. Scientists are still arguing about the front.",
+  "Divers went back in the 2010s, and found more statues, and a skeleton."
+ ],
+ "note": "The diver, the \"bodies\" and the lump are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What were the divers looking for?",
+   "options": [
+    "Sponges",
+    "Treasure",
+    "A whale"
+   ],
+   "answer": 0,
+   "explain": "They got a bit more."
+  },
+  {
+   "q": "What did the \"bodies\" turn out to be?",
+   "options": [
+    "Fish",
+    "Statues",
+    "Rocks"
+   ],
+   "answer": 1,
+   "explain": "It was a sunken ship."
+  },
+  {
+   "q": "What did Valerios Stais see in the green lump?",
+   "options": [
+    "A coin",
+    "A crab",
+    "A gear wheel"
+   ],
+   "answer": 2,
+   "explain": "Nobody expected it."
+  },
+  {
+   "q": "What could the machine do?",
+   "options": [
+    "Predict eclipses",
+    "Play music",
+    "Make coffee"
+   ],
+   "answer": 0,
+   "explain": "You turned a handle."
+  },
+  {
+   "q": "Why did this one survive?",
+   "options": [
+    "It was hidden",
+    "It sank",
+    "It was made of gold"
+   ],
+   "answer": 1,
+   "explain": "The others were probably melted down."
+  }
+ ]
+}

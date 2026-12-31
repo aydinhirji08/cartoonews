@@ -1,0 +1,106 @@
+{
+ "title": "The Goat Found It",
+ "background": "#fdeccc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE GOAT FOUND IT. Egypt, about 1871. Ahmed Abd el-Rassul is looking for his goat in the cliffs near Luxor. He can hear it. It is under the ground. “Not again.” “Baaa.”",
+  "It had fallen down a deep shaft. He climbed down to get it, lit a candle, and saw a corridor. It was full of coffins, all the way to the back. “Good GOAT.”",
+  "These were not just any coffins. Three thousand years earlier, priests had hidden more than 50 mummies here to save them from robbers. Among them was Ramesses the Great. “How many are there?” “ALL of them.”",
+  "So the family kept quiet. For ten years they sold a few treasures at a time, whenever they needed money. It was the best secret in Egypt. “Where did you GET this?” “My grandmother.”",
+  "In 1881 the police caught on. Ahmed was arrested and beaten, and said nothing. Then the brothers fell out over the money, and the oldest one told. “You TOLD them?” “You wanted half.”",
+  "The mummies were rushed onto a boat to Cairo in two days. As it went by, villagers came down to the river. The women cried and pulled at their hair, the way people do at a funeral. The kings were leaving. “Go in peace.”",
+  "At the gates of Cairo a customs man had to charge tax on everything. There was no price for a pharaoh on his list. So he put them down as dried fish. “Fifty... dried... fish.” “I had SIXTY-SIX YEARS on the throne.”"
+ ],
+ "sources": "The Past (Ancient Egypt magazine), New Lines Magazine, Wikipedia",
+ "links": [
+  {
+   "label": "The Royal Cache at Deir el-Bahri, 1881, The Past",
+   "url": "https://the-past.com/shorts/the-picture-desk/the-royal-cache-at-deir-el-bahri-1881/"
+  },
+  {
+   "label": "How a Goat Discovered Luxor's Ancient Egyptian Treasures, New Lines Magazine",
+   "url": "https://newlinesmag.com/essays/how-a-goat-discovered-luxors-ancient-egyptian-treasures/"
+  },
+  {
+   "label": "The Royal Cache, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Royal_Cache"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The goat has fallen down a hole. What else is down there?",
+  "options": [
+   "Another goat",
+   "More than 50 royal mummies",
+   "Water"
+  ],
+  "answer": 1,
+  "explain": "Including Ramesses the Great."
+ },
+ "recap": [
+  "The priests moved the mummies in secret, more than once, and wrote notes on the bandages to say who was who.",
+  "The brother who told was given a reward, and a job guarding the tombs.",
+  "In 2021 the same kings were driven through Cairo to a new museum, in a huge televised parade."
+ ],
+ "note": "The goat, the ten years of secret selling and the dried fish are how the story has always been told. The goat may have been added later. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Ahmed looking for?",
+   "options": [
+    "His goat",
+    "A tomb",
+    "His brother"
+   ],
+   "answer": 0,
+   "explain": "So the story goes."
+  },
+  {
+   "q": "Who had hidden the mummies there?",
+   "options": [
+    "The British",
+    "Ancient priests",
+    "The goat"
+   ],
+   "answer": 1,
+   "explain": "To save them from robbers."
+  },
+  {
+   "q": "How long did the family keep the secret?",
+   "options": [
+    "One day",
+    "A hundred years",
+    "Ten years"
+   ],
+   "answer": 2,
+   "explain": "And sold a bit at a time."
+  },
+  {
+   "q": "How did the villagers say goodbye?",
+   "options": [
+    "They mourned, as if at a funeral",
+    "They threw fish",
+    "They did not notice"
+   ],
+   "answer": 0,
+   "explain": "The kings were leaving."
+  },
+  {
+   "q": "What were the kings listed as at customs?",
+   "options": [
+    "Furniture",
+    "Dried fish",
+    "Tourists"
+   ],
+   "answer": 1,
+   "explain": "There was no box for pharaohs."
+  }
+ ]
+}

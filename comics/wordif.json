@@ -1,0 +1,114 @@
+{
+ "title": "If",
+ "background": "#f2e8dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: IF. Sparta, about 400 BC. Spartans do not like talking. Their part of Greece is called Laconia. That is where we get the word \"laconic\", which means using very few words. “Tell me EVERYTHING about Sparta!” “No.”",
+  "Philip of Macedon, the father of Alexander the Great, sent them a threat. It said: if I bring my army into your land, I will destroy your farms, kill your people and flatten your city. “What do you SAY to that?” “\"If.\"”",
+  "A Spartan mother was giving her son his shield before a battle. She told him to come back with it, or on it. You could run faster without a shield. “What about \"good luck\"?” “That WAS good luck.”",
+  "The Spartan national dish was a black soup, made of pork, vinegar and blood. A king from abroad hired a Spartan cook to try it. He spat it out. “It is HORRIBLE.” “You have to be tired first.”",
+  "Boys were taken from home at seven. They slept outdoors and were kept hungry, so that they would learn to steal food. If they got caught they were beaten. For getting caught. “I am seven.” “So was I.”",
+  "They could spend all their time on war because other people did the work. Most people in Sparta were helots: slaves, who farmed the land. Every year Sparta declared war on them, so that killing them was legal. “They do not mention us much.”",
+  "In 371 BC the city of Thebes beat them, and then set the helots free. Sparta never got over it. In the end it became a place where Roman tourists went to watch the locals being tough. “Say something Spartan!” “Pay.”"
+ ],
+ "sources": "Plutarch (Sayings of the Spartans), World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Laconic phrase, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Laconic_phrase"
+  },
+  {
+   "label": "Agoge, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Agoge"
+  },
+  {
+   "label": "Helots, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Helots"
+  },
+  {
+   "label": "Battle of Leuctra, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Leuctra"
+  },
+  {
+   "label": "Black soup, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Black_soup"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "King Philip sends a long and terrible threat. What does Sparta answer?",
+  "options": [
+   "Please, no",
+   "If",
+   "We are sorry"
+  ],
+  "answer": 1,
+  "explain": "One word."
+ },
+ "recap": [
+  "Philip did invade in the end, and took some land. He left the city alone.",
+  "Spartan women could own land and train for sport. In Athens they could do neither.",
+  "Sparta had no city wall for centuries. \"Our men are our walls,\" they said."
+ ],
+ "note": "\"If\" and the other sayings were collected by Plutarch, hundreds of years later. They may have been polished. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What does \"laconic\" mean?",
+   "options": [
+    "Using very few words",
+    "Very angry",
+    "Very hungry"
+   ],
+   "answer": 0,
+   "explain": "From Laconia, where Sparta was."
+  },
+  {
+   "q": "What did Sparta reply to Philip?",
+   "options": [
+    "Maybe",
+    "If",
+    "Go away"
+   ],
+   "answer": 1,
+   "explain": "It is hard to beat."
+  },
+  {
+   "q": "What was in their black soup?",
+   "options": [
+    "Beetles",
+    "Chocolate",
+    "Pork, vinegar and blood"
+   ],
+   "answer": 2,
+   "explain": "You have to be tired first."
+  },
+  {
+   "q": "Who did the farm work?",
+   "options": [
+    "Slaves called helots",
+    "The army",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "They were most of the people."
+  },
+  {
+   "q": "What did Sparta do to the helots every year?",
+   "options": [
+    "Paid them",
+    "Declared war on them",
+    "Threw a party for them"
+   ],
+   "answer": 1,
+   "explain": "To make killing them legal."
+  }
+ ]
+}

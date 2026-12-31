@@ -1,0 +1,110 @@
+{
+ "title": "The Naked Olympics",
+ "background": "#eef2e4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE NAKED OLYMPICS. Olympia, Greece, 776 BC. It is the very first Olympic Games that we have a record of. There is one race. It is about 190 metres long. The winner is a cook. “GO!” “I left the oven on!”",
+  "Everybody competed naked. Nobody is sure why. One story says that a runner's loincloth fell off in the middle of a race, and he won. “Do you feel a breeze?” “You get used to it.”",
+  "They rubbed themselves with olive oil and sand first. Afterwards they scraped it all off. The scrapings of a famous champion could be sold in jars, as medicine. “What does it cure?” “Being poor. If you are me.”",
+  "Boxing had no rounds and no weight classes. You went on until somebody gave up. In the all-in fighting, the only rules were no biting and no poking out eyes. “He BIT me!” “I saw nothing.”",
+  "In 388 BC a boxer called Eupolus was caught paying three men to lose. The fines paid for statues of Zeus on the path to the stadium, with the cheats' names on them. “That one has my NAME on it.” “I can read it from HERE!”",
+  "Married women were not even allowed to watch. A mother called Kallipateira dressed up as a trainer to see her son fight. When he won, she jumped over the fence, and her clothes slipped. “THAT IS MY BOY! Oh, shit.” “That is not a TRAINER!”",
+  "They let her off, because her father, brothers and son were all champions. But they made a new rule. From then on, all of the trainers had to be naked as well. “Thanks very much, Kallipateira.” “Do not look down.”"
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Ancient Olympic Games, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games"
+  },
+  {
+   "label": "Kallipateira, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kallipateira"
+  },
+  {
+   "label": "Zanes of Olympia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zanes_of_Olympia"
+  },
+  {
+   "label": "Strigil, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Strigil"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "A boxer is caught cheating at the Olympics. What did they do?",
+  "options": [
+   "Sent him to prison",
+   "Put up a statue with his name on it",
+   "Gave him bronze"
+  ],
+  "answer": 1,
+  "explain": "So that everyone would remember."
+ },
+ "recap": [
+  "There was no second place and no medal. The winner got a crown of olive leaves, and often free meals for life back home.",
+  "A Spartan princess called Kyniska found a way in: the prize for chariots went to the owner of the horses, not the driver. She won twice.",
+  "The Games went on for more than 1,000 years."
+ ],
+ "note": "The stories of the loincloth and of Kallipateira were written down much later, so they may be legends. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the first Olympic champion's job?",
+   "options": [
+    "He was a cook",
+    "He was a king",
+    "He was a runner"
+   ],
+   "answer": 0,
+   "explain": "His name was Koroibos."
+  },
+  {
+   "q": "What did athletes wear?",
+   "options": [
+    "Shorts",
+    "Nothing",
+    "Armour"
+   ],
+   "answer": 1,
+   "explain": "And a lot of oil."
+  },
+  {
+   "q": "How did you win at boxing?",
+   "options": [
+    "On points",
+    "After three rounds",
+    "When the other man gave up"
+   ],
+   "answer": 2,
+   "explain": "It could take hours."
+  },
+  {
+   "q": "What happened to cheats?",
+   "options": [
+    "Their fines paid for statues with their names on",
+    "They were eaten",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "On the way into the stadium."
+  },
+  {
+   "q": "What was the new rule for trainers?",
+   "options": [
+    "They had to sing",
+    "They had to be naked",
+    "They had to be tall"
+   ],
+   "answer": 1,
+   "explain": "So nobody could hide."
+  }
+ ]
+}

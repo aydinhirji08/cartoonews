@@ -1,0 +1,106 @@
+{
+ "title": "The Man Who Fell in a Well",
+ "background": "#e8ecf6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MAN WHO FELL IN A WELL. Miletus, about 600 BC. Thales is often called the first scientist. He asked what the world was made of, and did not just say \"gods\". One night he was walking along, looking up at the stars. “Beautiful...”",
+  "He fell in a well. A servant girl heard him shouting, and laughed until she cried. He wanted to know all about the sky, she said, and could not see what was at his feet. “How are the stars DOWN THERE?”",
+  "People teased him. If you are so clever, why are you so poor? This annoyed him. So he worked out, from the weather, that there was going to be a huge olive harvest. “Clever people are RICH, Thales.” “Right.”",
+  "It was winter. Nobody needed an olive press. He went round and put a small deposit on every single press in the area. It cost him almost nothing. “You want it in WINTER?” “And all of the others.”",
+  "Then the olives came. Everybody needed a press at the same time, and there was only one man to rent them from. He charged whatever he liked. “HOW much?” “I am so sorry. Clever people are RICH.”",
+  "He is also said to have predicted an eclipse, in 585 BC. It got dark in the middle of a battle. Both armies were so scared that they put down their weapons, and made peace. “Who turned off the SUN?” “I am SORRY! For everything!”",
+  "He gave up on the olive business. He had only wanted to show that philosophers could be rich if they felt like it. They just had better things to think about. “But you were GOOD at it!” “Look, a cloud.”"
+ ],
+ "sources": "Aristotle (Politics), Plato (Theaetetus), Wikipedia",
+ "links": [
+  {
+   "label": "Thales of Miletus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thales_of_Miletus"
+  },
+  {
+   "label": "Eclipse of Thales, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eclipse_of_Thales"
+  },
+  {
+   "label": "Options, in finance, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Option_(finance)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Thales knows that a giant olive harvest is coming. What does he do?",
+  "options": [
+   "Plants more trees",
+   "Rents every olive press",
+   "Tells everybody"
+  ],
+  "answer": 1,
+  "explain": "In winter, when it was cheap."
+ },
+ "recap": [
+  "What he did with the presses is now called buying options. People on Wall Street do it all day long.",
+  "He thought that everything was made of water. He was wrong, but it was an answer that you could test. That was new.",
+  "He measured a pyramid by waiting until his own shadow was as long as he was, and then measuring the pyramid's shadow."
+ ],
+ "note": "The well comes from Plato and the olives from Aristotle. Experts are not sure that he could really have predicted the eclipse. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Thales fall in a well?",
+   "options": [
+    "He was looking at the stars",
+    "He was pushed",
+    "He was thirsty"
+   ],
+   "answer": 0,
+   "explain": "It could happen to anyone."
+  },
+  {
+   "q": "What did he rent in winter?",
+   "options": [
+    "Boats",
+    "All of the olive presses",
+    "Coats"
+   ],
+   "answer": 1,
+   "explain": "For almost nothing."
+  },
+  {
+   "q": "Why did he do it?",
+   "options": [
+    "He loved olives",
+    "He was bored",
+    "To prove that clever people could be rich"
+   ],
+   "answer": 2,
+   "explain": "Then he stopped."
+  },
+  {
+   "q": "What stopped the battle in 585 BC?",
+   "options": [
+    "An eclipse",
+    "Rain",
+    "Lunch"
+   ],
+   "answer": 0,
+   "explain": "Both sides were terrified."
+  },
+  {
+   "q": "What was new about the way he thought?",
+   "options": [
+    "He used magic",
+    "He looked for answers that were not just \"the gods did it\"",
+    "He never slept"
+   ],
+   "answer": 1,
+   "explain": "It was the start of science."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "The Bottom Doctor",
+ "background": "#eef4dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BOTTOM DOCTOR. Egypt, about 2200 BC. The king's doctor is called Irenakhty. He is an important man with important titles. One of them is carved on his tomb. “And what do you do?”",
+  "It says: \"Shepherd of the Anus\". That was a real job, for a real specialist. Egypt had eye doctors, tooth doctors, belly doctors and him. “Shepherd of the WHAT?” “Somebody has to be.”",
+  "Egyptian doctors were famous all over the ancient world. One of their books lists 48 injuries, from the head down, and what to do about each one. It hardly uses any magic. “A broken arm. \"I will treat it.\"” “Oh, good.”",
+  "For the very worst injuries the book was honest: \"An ailment not to be treated.\" Then it told the doctor to make the patient comfortable. “Sit with him. Give him water.”",
+  "They put honey on wounds. It works, because germs cannot live in it. Hospitals still use special honey dressings today. “Is that my LUNCH?” “It is your knee now.”",
+  "Other ideas were less good. One cure for going bald was to rub your head with the fat of a lion, a hippo, a crocodile, a cat, a snake and a goat. “Does it work?” “Nobody has ever got the lion.”",
+  "We only know his name because somebody reused the door of his tomb to cover a hole. It has been about 4,200 years. Nobody has had a better job title since. “I want to be a shepherd!” “Ask me which KIND first.”"
+ ],
+ "sources": "Hektoen International, Wikipedia",
+ "links": [
+  {
+   "label": "Pharaoh's proctologist: The Shepherd of the Rectum, Hektoen International",
+   "url": "https://hekint.org/2023/09/28/pharaohs-proctologist-the-shepherd-of-the-rectum/"
+  },
+  {
+   "label": "Irynachet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Irynachet"
+  },
+  {
+   "label": "Edwin Smith Papyrus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus"
+  },
+  {
+   "label": "Ebers Papyrus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ebers_Papyrus"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "What was one of this doctor's real job titles?",
+  "options": [
+   "Lord of the Feet",
+   "Shepherd of the Anus",
+   "King of Sneezing"
+  ],
+  "answer": 1,
+  "explain": "It was a great honour."
+ },
+ "recap": [
+  "The honest book is called the Edwin Smith Papyrus. It is about 3,600 years old and copied from something even older.",
+  "Egyptian doctors swore by the enema. They thought most illness came from rotting food inside you.",
+  "Bodies show that some patients really did heal, even after skull injuries."
+ ],
+ "note": "The title, the honey, the 48 cases and the bald cure are real. The lines in quote marks are translated from the papyrus. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Irenakhty's title?",
+   "options": [
+    "Shepherd of the Anus",
+    "Captain of Noses",
+    "Duke of Elbows"
+   ],
+   "answer": 0,
+   "explain": "It is on his tomb."
+  },
+  {
+   "q": "What did doctors put on wounds?",
+   "options": [
+    "Sand",
+    "Honey",
+    "Beer"
+   ],
+   "answer": 1,
+   "explain": "It kills germs."
+  },
+  {
+   "q": "What did the book say about hopeless cases?",
+   "options": [
+    "Run away",
+    "Blame the patient",
+    "It could not be treated, so make them comfortable"
+   ],
+   "answer": 2,
+   "explain": "Honest and kind."
+  },
+  {
+   "q": "What was in the cure for baldness?",
+   "options": [
+    "Fat from a lion and a hippo",
+    "Shampoo",
+    "Glue"
+   ],
+   "answer": 0,
+   "explain": "And a snake."
+  },
+  {
+   "q": "Why were there so many kinds of doctor?",
+   "options": [
+    "They were specialists",
+    "They were bored",
+    "They could not count"
+   ],
+   "answer": 0,
+   "explain": "One for every part."
+  }
+ ]
+}

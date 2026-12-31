@@ -1,0 +1,110 @@
+{
+ "title": "Vote Him Out",
+ "background": "#f4ecdc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: VOTE HIM OUT. Athens, about 482 BC. This city has just invented something new. It is called democracy. Ordinary men can vote, speak and even be picked to run things, by lottery. “Me? In charge of ATHENS?” “Just for today.”",
+  "Not everyone turned up. So slaves walked through the market holding a long rope covered in red paint. If you got paint on your clothes and were not at the meeting, you paid a fine. “I just wanted some FISH!” “Tell them that.”",
+  "They had one more idea. Once a year they could throw somebody out. Everybody scratched a name on a bit of broken pot. If there were 6,000 votes, the top name had to leave for ten years. “What did he do wrong?” “Nothing. He is annoying.”",
+  "A man who could not write went up to a stranger, and asked for some help with his bit of pot. He wanted to vote out Aristides, who was so honest that people called him \"the Just\". “Can you put \"Aristides\" for me?” “What has he done to you?”",
+  "\"Nothing,\" said the man. \"I am just sick of hearing everybody call him the Just.\" The stranger said nothing. He wrote the name, and gave it back. He was Aristides. “There you go.” “You are a good man. What is your name?”",
+  "Aristides was thrown out. Two years later, when the Persians attacked, they asked him to come back. He came, and he helped them to win. “We may have been a bit hasty.” “You think?”",
+  "Women, slaves and foreigners could not vote at all. That was most of the people in the city. And diggers found 190 pots with one man's name on, all in the handwriting of about 14 people. “So we get no say?” “Free pots! Already filled in!”"
+ ],
+ "sources": "Plutarch (Life of Aristides), World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Ostracism, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ostracism"
+  },
+  {
+   "label": "Aristides, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aristides"
+  },
+  {
+   "label": "Athenian democracy, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Athenian_democracy"
+  },
+  {
+   "label": "Ostracon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ostracon"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Why does the man want to throw Aristides out?",
+  "options": [
+   "He stole a goat",
+   "He is sick of hearing how good he is",
+   "He is a spy"
+  ],
+  "answer": 1,
+  "explain": "Fair enough."
+ },
+ "recap": [
+  "The bits of pot were called ostraka. That is where we get the word \"ostracise\".",
+  "The man on the 190 pots was Themistocles, who tricked the Persians at Salamis.",
+  "You kept your house and your money while you were away. After ten years you could come home."
+ ],
+ "note": "The rope, the pots and the story of Aristides are from ancient writers. His conversation is shortened. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did they vote with?",
+   "options": [
+    "Broken bits of pot",
+    "Fish",
+    "Raised swords"
+   ],
+   "answer": 0,
+   "explain": "They were called ostraka."
+  },
+  {
+   "q": "How long did you have to stay away?",
+   "options": [
+    "One week",
+    "Ten years",
+    "For ever"
+   ],
+   "answer": 1,
+   "explain": "Then you could come home."
+  },
+  {
+   "q": "Why was there red paint on the rope?",
+   "options": [
+    "It was pretty",
+    "To scare bulls",
+    "To mark the people who were late for the meeting"
+   ],
+   "answer": 2,
+   "explain": "You got a fine."
+  },
+  {
+   "q": "Who wrote \"Aristides\" on the man's pot?",
+   "options": [
+    "Aristides himself",
+    "A slave",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "He was very honest."
+  },
+  {
+   "q": "Who could vote in Athens?",
+   "options": [
+    "Everyone",
+    "Only free men from Athens",
+    "Only kings"
+   ],
+   "answer": 1,
+   "explain": "Most people could not."
+  }
+ ]
+}

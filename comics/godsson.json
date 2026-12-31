@@ -1,0 +1,106 @@
+{
+ "title": "Who Is Your Daddy?",
+ "background": "#fdf0cc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WHO IS YOUR DADDY?. Egypt, 331 BC. Alexander has just been made pharaoh. But there is something that he wants to know. So he marches 500 kilometres across the desert, to ask an oracle. “Could we not write a LETTER?” “No.”",
+  "They ran out of water. Then a sandstorm wiped out the path. He said that two ravens came and showed them the way. One of his generals said that it was two talking snakes. “Did that snake say \"LEFT\"?” “What a good snake.”",
+  "The oasis at Siwa had a temple of Amun, the king of the gods. The old priest came out to say hello in Greek. He was not very good at Greek. “Welcome, son of Zeus!” “What did you SAY?”",
+  "One story says that he was trying to say \"my son\", and got one letter wrong. \"O paidion\" came out as \"O pai Dios\": son of Zeus. Alexander was delighted. He did not correct him. “Did I say something wrong?” “No. No. Perfect.”",
+  "He went in, alone, and asked his question. When he came out, he said that he had heard what his heart wanted. He never told anybody what it was. “WELL?” “It is private.”",
+  "After that he began to call himself the son of Zeus. His mother, Olympias, heard about it. She is said to have written back: \"Will he please stop getting me into trouble with Hera.\" “I have to LIVE here.” “Yes, my queen.”",
+  "He did have a sense of humour about it. Once he was hit by an arrow, and it hurt a lot. \"This, my friends, is blood,\" he said. \"It is not what gods have.\" “Ow. Ow. OW.” “There, there, son of Zeus.”"
+ ],
+ "sources": "Plutarch (Life of Alexander), Arrian, Wikipedia",
+ "links": [
+  {
+   "label": "Siwa Oasis, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siwa_Oasis"
+  },
+  {
+   "label": "Alexander the Great, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  },
+  {
+   "label": "Olympias, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Olympias"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The priest gets one letter wrong, and calls Alexander \"son of Zeus\". What does Alexander do?",
+  "options": [
+   "Corrects his Greek",
+   "Keeps quiet and enjoys it",
+   "Leaves"
+  ],
+  "answer": 1,
+  "explain": "Best mistake ever."
+ },
+ "recap": [
+  "On the same trip he founded a city on the coast. It is called Alexandria. He founded about 20 of them, nearly all with the same name.",
+  "They had no chalk to mark out the streets, so they used flour. Then birds came and ate the plan.",
+  "On coins made after he died, he has ram's horns, the sign of the god Amun."
+ ],
+ "note": "The birds, the snakes, the slip of the tongue and the letter are all in ancient books. That does not make them true. The lines in quote marks come from Plutarch. The rest is invented.",
+ "quiz": [
+  {
+   "q": "Where did Alexander go to ask his question?",
+   "options": [
+    "An oasis in the desert",
+    "Rome",
+    "The bottom of the sea"
+   ],
+   "answer": 0,
+   "explain": "Siwa, in Egypt."
+  },
+  {
+   "q": "Who is said to have shown him the way?",
+   "options": [
+    "A camel",
+    "Ravens, or talking snakes",
+    "A map"
+   ],
+   "answer": 1,
+   "explain": "It depends who you ask."
+  },
+  {
+   "q": "What mistake did the priest make?",
+   "options": [
+    "He called him Philip",
+    "He gave him the wrong key",
+    "He said \"son of Zeus\" by accident"
+   ],
+   "answer": 2,
+   "explain": "So one story goes."
+  },
+  {
+   "q": "What did he ask the oracle?",
+   "options": [
+    "Nobody knows",
+    "What was for dinner",
+    "How to get home"
+   ],
+   "answer": 0,
+   "explain": "He never told."
+  },
+  {
+   "q": "Who was not happy about it?",
+   "options": [
+    "His horse",
+    "His mother",
+    "The snakes"
+   ],
+   "answer": 1,
+   "explain": "She did not want trouble with Hera."
+  }
+ ]
+}

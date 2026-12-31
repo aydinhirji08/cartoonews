@@ -1,0 +1,106 @@
+{
+ "title": "One Old Man vs the Roman Navy",
+ "background": "#ecece8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ONE OLD MAN VS THE ROMAN NAVY. Syracuse, 213 BC. The Roman navy has come to take the city. They have sixty warships. The city has walls, and a man in his seventies who likes maths. “This will take five days.” “Hmm.”",
+  "Archimedes had been building machines. Catapults threw rocks as heavy as a man. If you got too close for the big ones, there were smaller ones, set up for exactly that distance. “Back! BACK! No! FORWARD!” “Yes. There, please.”",
+  "Then came the claw. A giant arm swung out over the wall, dropped a hook onto a ship, lifted the front right out of the water, and let go. “It has got the BOAT! It has GOT THE BOAT!”",
+  "After a while the Romans were so frightened that if they saw even a bit of rope or wood poke out over the wall, they screamed that Archimedes was at it again, and ran away. “It is a ROPE! RUN!” “It is the washing!”",
+  "The Roman general, Marcellus, gave up attacking, and joked about it. He said that Archimedes was using his ships as cups to scoop up sea water. The siege took two more years. “We are fighting a GEOMETRY TEACHER.” “And losing, sir.”",
+  "In 212 BC, during a festival, the Romans got over the wall. Marcellus had ordered that Archimedes must not be hurt. A soldier killed him anyway. He is said to have been working on a drawing in the sand.",
+  "Marcellus was ashamed. He buried him properly. On the grave there was a carving of a ball inside a cylinder, because that was the piece of maths that he had been most proud of. “It is what he asked for.”"
+ ],
+ "sources": "Polybius, Plutarch (Life of Marcellus), Wikipedia",
+ "links": [
+  {
+   "label": "Archimedes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Archimedes"
+  },
+  {
+   "label": "Claw of Archimedes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Claw_of_Archimedes"
+  },
+  {
+   "label": "The siege of Syracuse, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Syracuse_(213%E2%80%93212_BC)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "What did Archimedes build to deal with the ships?",
+  "options": [
+   "A giant fan",
+   "A giant claw",
+   "A giant cork"
+  ],
+  "answer": 1,
+  "explain": "It picked them up."
+ },
+ "recap": [
+  "People also say that he set ships on fire with mirrors. No writer from the time mentions it, and when it has been tried it hardly works.",
+  "In 1999 engineers built a model claw for a TV programme. It tipped a ship over.",
+  "A ball takes up exactly two thirds of the space of a cylinder that it just fits into. That was his favourite discovery."
+ ],
+ "note": "The machines, the panic and the general's joke are from Polybius and Plutarch. His last moments are told in several different ways. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who was attacking Syracuse?",
+   "options": [
+    "The Romans",
+    "The Persians",
+    "The Spartans"
+   ],
+   "answer": 0,
+   "explain": "With sixty ships."
+  },
+  {
+   "q": "What did the claw do?",
+   "options": [
+    "Scratched people",
+    "Lifted ships out of the water and dropped them",
+    "Caught fish"
+   ],
+   "answer": 1,
+   "explain": "Terrifying."
+  },
+  {
+   "q": "What scared the Romans in the end?",
+   "options": [
+    "Mice",
+    "Thunder",
+    "Any bit of rope on the wall"
+   ],
+   "answer": 2,
+   "explain": "It might be a machine."
+  },
+  {
+   "q": "What had Marcellus ordered?",
+   "options": [
+    "That Archimedes should not be hurt",
+    "That he should be arrested",
+    "A new boat"
+   ],
+   "answer": 0,
+   "explain": "It was ignored."
+  },
+  {
+   "q": "What was on his grave?",
+   "options": [
+    "A ship",
+    "A ball in a cylinder",
+    "A claw"
+   ],
+   "answer": 1,
+   "explain": "His favourite piece of maths."
+  }
+ ]
+}

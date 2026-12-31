@@ -1,0 +1,106 @@
+{
+ "title": "The Run Nobody Talks About",
+ "background": "#fbead4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE RUN NOBODY TALKS ABOUT. 490 BC. The huge Persian Empire has landed an army at Marathon, a day's walk from Athens. Athens needs help from Sparta. Sparta is 240 kilometres away. “Do you like running?” “How far?”",
+  "A messenger called Pheidippides ran there in less than two days, over mountains. That is six marathons in a row. He was a professional, and this was his job. “Left. Right. Left. Right.” “Are you being chased?”",
+  "He gasped out the message. The Spartans listened. They said that they would love to help, but it was a religious festival, and they could not march until the full moon. “That is SIX DAYS from now!” “It is a very important festival.”",
+  "So he ran all the way back with the bad news. On a mountain, he said, he met the god Pan, who has the legs of a goat. Pan asked why Athens never said thank you to him. “Not even a CARD.” “I need to lie down.”",
+  "Athens fought without them, and won. The Greeks said that they had lost 192 men and killed 6,400. The 192 were buried together, under a mound. It is still there.",
+  "And the famous run, 40 kilometres back to Athens to say \"We have won!\", and then dropping dead? No writer from the time mentions it. It turned up about 600 years later. “So I did not die?” “It made a better ending.”",
+  "The Spartans came after the full moon. They looked round the battlefield, said \"Well done\", and went home. Today people race his real route every year. It is 246 kilometres. “Well done.” “You are LATE, you bastards!”"
+ ],
+ "sources": "Herodotus (Histories), World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Pheidippides, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pheidippides"
+  },
+  {
+   "label": "Battle of Marathon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Marathon"
+  },
+  {
+   "label": "Spartathlon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spartathlon"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "He has run 240 kilometres to ask Sparta for help. What do they say?",
+  "options": [
+   "Yes, at once",
+   "Not until the full moon",
+   "Who are you?"
+  ],
+  "answer": 1,
+  "explain": "It was a festival."
+ },
+ "recap": [
+  "The modern marathon was invented for the 1896 Olympics, because of the legend.",
+  "The extra bit, making it 42.195 km, comes from the London Olympics of 1908.",
+  "Athens built a shrine to Pan after the battle. He got his thank you."
+ ],
+ "note": "The run to Sparta, the festival, Pan and \"Well done\" come from Herodotus. All of the other dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where did Pheidippides really run?",
+   "options": [
+    "To Sparta and back",
+    "To Rome",
+    "Round the block"
+   ],
+   "answer": 0,
+   "explain": "About 240 km each way."
+  },
+  {
+   "q": "Why did Sparta not come straight away?",
+   "options": [
+    "They were scared",
+    "It was a festival",
+    "They were asleep"
+   ],
+   "answer": 1,
+   "explain": "They had to wait for the full moon."
+  },
+  {
+   "q": "Who did he say that he met on the mountain?",
+   "options": [
+    "Zeus",
+    "A bear",
+    "The god Pan"
+   ],
+   "answer": 2,
+   "explain": "He was a bit offended."
+  },
+  {
+   "q": "What is wrong with the story of him dying in Athens?",
+   "options": [
+    "It was written about 600 years later",
+    "He was too fat",
+    "It was raining"
+   ],
+   "answer": 0,
+   "explain": "Nobody mentioned it at the time."
+  },
+  {
+   "q": "What did the Spartans say when they finally came?",
+   "options": [
+    "Sorry",
+    "Well done",
+    "Who won?"
+   ],
+   "answer": 1,
+   "explain": "Then they went home."
+  }
+ ]
+}
