@@ -1,0 +1,106 @@
+{
+ "title": "I Can't Come In Today",
+ "background": "#eef4dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: I CAN'T COME IN TODAY. Egypt, about 1250 BC. Forty men are supposed to be building a tomb for the king. The scribe is counting them. There are not forty men. “Where is everybody?” “There are... reasons.”",
+  "He wrote every absence down on a big piece of limestone, with the excuse in red ink. It is in the British Museum today. These are all real entries. “Huynefer?” “His eye hurts.”",
+  "\"The scorpion bit him.\" That was a man called Seba. “It was THIS big!” “Is it still in here?”",
+  "\"Brewing beer.\" That one comes up again and again. Beer went off quickly, so you had to make it often. It was a perfectly good excuse. “You brewed beer last week.” “And it was VERY good, thank you.”",
+  "\"Wrapping his mother.\" His mother had died, and he was helping to turn her into a mummy. The scribe gave him the day off without any argument. “I will be back tomorrow.” “Take your time.”",
+  "Some were off \"with the boss\". That meant the boss had them building something for him, at his own house, on the king's time. “Doing what for the boss?” “Nice wall. Do not write \"wall\".”",
+  "The stone covers 280 days. Only two men out of the forty never missed one. “Nobody likes those two.” “I am writing that down as well.”"
+ ],
+ "sources": "University of Hamburg, TheCollector, My Modern Met, British Museum (EA5634)",
+ "links": [
+  {
+   "label": "\"Stung by a scorpion\", University of Hamburg",
+   "url": "https://www.csmc.uni-hamburg.de/publications/aom/mom/54-en.html"
+  },
+  {
+   "label": "What Excuses Did Ancient Egyptian Tomb Builders Use?, TheCollector",
+   "url": "https://www.thecollector.com/ancient-egyptian-builders-excuses-skip-work/"
+  },
+  {
+   "label": "Ancient Egyptian attendance record, My Modern Met",
+   "url": "https://mymodernmet.com/ancient-egyptians-attendance-record"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Which of these was a real excuse for missing work?",
+  "options": [
+   "Brewing beer",
+   "My camel ate it",
+   "I was mummified"
+  ],
+  "answer": 0,
+  "explain": "And nobody minded."
+ },
+ "recap": [
+  "The men lived in a village called Deir el-Medina, near the Valley of the Kings. They were skilled, well paid and good at reading and writing.",
+  "They threw notes, shopping lists and love poems into a giant pit. Archaeologists found thousands of them.",
+  "Egyptian weeks were ten days long, with one or two days off at the end."
+ ],
+ "note": "The excuses in quote marks are translated from the stone. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What is the stone?",
+   "options": [
+    "A register of who missed work",
+    "A recipe",
+    "A treasure map"
+   ],
+   "answer": 0,
+   "explain": "With the reasons."
+  },
+  {
+   "q": "What happened to Seba?",
+   "options": [
+    "He won a prize",
+    "A scorpion bit him",
+    "He got lost"
+   ],
+   "answer": 1,
+   "explain": "It is a very good excuse."
+  },
+  {
+   "q": "Which excuse came up again and again?",
+   "options": [
+    "Snow",
+    "Homework",
+    "Brewing beer"
+   ],
+   "answer": 2,
+   "explain": "It had to be made often."
+  },
+  {
+   "q": "Why did one man need a day off for his mother?",
+   "options": [
+    "To help make her a mummy",
+    "To take her shopping",
+    "To cook"
+   ],
+   "answer": 0,
+   "explain": "It was an important duty."
+  },
+  {
+   "q": "How many of the 40 men never missed a day?",
+   "options": [
+    "All of them",
+    "Two",
+    "None"
+   ],
+   "answer": 1,
+   "explain": "Show-offs."
+  }
+ ]
+}

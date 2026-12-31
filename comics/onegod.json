@@ -1,0 +1,106 @@
+{
+ "title": "One Sun Only",
+ "background": "#fdeac0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ONE SUN ONLY. Egypt, about 1350 BC. Egyptians have hundreds of gods. There are gods for love, for beetles and for the smell of flowers. The new king likes only one. “I have been thinking.” “Oh no.”",
+  "He worshipped the Aten, the disc of the sun. He changed his own name to Akhenaten. Then he closed the temples of the other gods. “Just the sun, from now on.” “I am a priest of the OTHER ones.”",
+  "He sent men all over Egypt with chisels to scratch out the name of the old chief god, Amun. They climbed to the top of the tallest monuments to do it. “Who will even see it up here?” “The sun.”",
+  "He built a brand new city in the desert, in a few years, with open-air temples. There was no roof, so that the sun could get in. It was about 40 degrees. “Could we have ONE roof, dear?” “And block GOD?” Name tag: Nefertiti (Queen).",
+  "Visitors had to stand outside as well. The king of Assyria wrote him a furious letter about it, and it has survived. “\"Why should my messengers be left standing in the sun to die?\"” “It is good for them.”",
+  "Akhenaten had pictures made of himself kissing his daughters, which no king had ever done. When one of them died, he had himself carved weeping beside her bed. “She was my little girl.”",
+  "When he died, everything went back to how it was. The city was left empty, and he was cut out of the list of kings. The old gods came back. So did roofs. “We shall never speak of him again.” “Who?”"
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Akhenaten, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Akhenaten"
+  },
+  {
+   "label": "Amarna, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Amarna"
+  },
+  {
+   "label": "Amarna letters, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Amarna_letters"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Egypt has hundreds of gods. What does the new king do?",
+  "options": [
+   "Adds a hundred more",
+   "Allows only one",
+   "Stops believing"
+  ],
+  "answer": 1,
+  "explain": "The sun."
+ },
+ "recap": [
+  "Some people call it the first religion with only one god. Others say that it was mostly about the king having all of the power.",
+  "The letters from other kings were found in 1887 by a village woman digging for fertiliser.",
+  "His son was called Tutankhaten. He changed it to Tutankhamun. You may have heard of him."
+ ],
+ "note": "The chisels, the open temples and the angry letter are real. The Assyrian line is translated from the letter and shortened. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Which god did Akhenaten allow?",
+   "options": [
+    "The sun disc",
+    "A cat",
+    "The moon"
+   ],
+   "answer": 0,
+   "explain": "It was called the Aten."
+  },
+  {
+   "q": "What was missing from his temples?",
+   "options": [
+    "Doors",
+    "Roofs",
+    "Floors"
+   ],
+   "answer": 1,
+   "explain": "To let the sun in."
+  },
+  {
+   "q": "What did the king of Assyria complain about?",
+   "options": [
+    "The food",
+    "The music",
+    "Messengers left standing in the sun"
+   ],
+   "answer": 2,
+   "explain": "In writing."
+  },
+  {
+   "q": "What was new about his pictures?",
+   "options": [
+    "He was shown as a loving dad",
+    "They were in 3D",
+    "They moved"
+   ],
+   "answer": 0,
+   "explain": "Kings did not usually do that."
+  },
+  {
+   "q": "What happened after he died?",
+   "options": [
+    "Everyone copied him",
+    "The old gods came back",
+    "The sun went out"
+   ],
+   "answer": 1,
+   "explain": "And he was wiped from the records."
+  }
+ ]
+}

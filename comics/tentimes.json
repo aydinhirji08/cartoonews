@@ -1,0 +1,110 @@
+{
+ "title": "Check Him Ten Times",
+ "background": "#fdf0d0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: CHECK HIM TEN TIMES. Egypt, about 2245 BC. King Pepi II rules the richest country in the world. He is eight years old. “The tax report, Your Majesty.” “Boring.”",
+  "Far away in the south, an explorer called Harkhuf was coming home with 300 donkeys, loaded with gold, ivory and perfume. He was also bringing a man who could dance. “The king will love the ivory.” “The king is EIGHT.”",
+  "Pepi got the news, went completely mad with joy, and wrote him a letter. We still have it. He did not care about the ivory. “\"Come north to the palace AT ONCE!\"” “Shall I write \"at once\" in capitals?”",
+  "The king was terrified that the dancer would fall into the river. He ordered guards to stand all round him on the boat. “Please step away from the edge, sir.” “I can SWIM.”",
+  "The best line in the whole letter is about bedtime. Harkhuf's men must sleep beside the dancer in his tent, and: \"Inspect him ten times a night!\" “That is ten. He is still there.” “I was ASLEEP.”",
+  "The dancer came from a small people of the African forest. The letter never tells us his name, or whether he had wanted to come. Nobody seems to have asked. “I have a name.”",
+  "Harkhuf was so proud of the letter that he had every word carved on the wall of his tomb. That is why we can still hear an excited boy from more than 4,000 years ago. “You want your boss's letter on your GRAVE?” “He used my name four times.”"
+ ],
+ "sources": "Egypt Centre Swansea, Biblical Archaeology Society, Wikipedia",
+ "links": [
+  {
+   "label": "Presents for the King, Egypt Centre, Swansea",
+   "url": "https://egyptcentrecollectionblog.blogspot.com/2024/01/presents-for-king.html?m=1"
+  },
+  {
+   "label": "Archaeology Odyssey, Biblical Archaeology Society",
+   "url": "https://old.biblicalarchaeology.org/node/117810"
+  },
+  {
+   "label": "Autobiography of Harkhuf, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Autobiography_of_Harkhuf"
+  },
+  {
+   "label": "Pepi II, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pepi_II_Neferkare"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Harkhuf brings gold, ivory and a dancer. What is the boy king excited about?",
+  "options": [
+   "The gold",
+   "The dancer",
+   "The donkeys"
+  ],
+  "answer": 1,
+  "explain": "He was eight."
+ },
+ "recap": [
+  "Pepi may have ruled for longer than any other king in history. Some lists give him more than 90 years.",
+  "By the end he was very old and weak, and Egypt fell apart soon afterwards.",
+  "Harkhuf made four long journeys into Africa. His tomb is one of the oldest travel stories in the world."
+ ],
+ "note": "The letter is real, and the lines in quote marks are translated from it, slightly shortened. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How old was King Pepi?",
+   "options": [
+    "About 8",
+    "About 80",
+    "30"
+   ],
+   "answer": 0,
+   "explain": "He was already in charge of Egypt."
+  },
+  {
+   "q": "What was he afraid of?",
+   "options": [
+    "The dark",
+    "The dancer falling into the river",
+    "Donkeys"
+   ],
+   "answer": 1,
+   "explain": "So he ordered guards."
+  },
+  {
+   "q": "How often did the men have to check on the dancer at night?",
+   "options": [
+    "Once",
+    "Never",
+    "Ten times"
+   ],
+   "answer": 2,
+   "explain": "The poor man."
+  },
+  {
+   "q": "What do we not know about the dancer?",
+   "options": [
+    "His name",
+    "That he could dance",
+    "That he existed"
+   ],
+   "answer": 0,
+   "explain": "Nobody wrote it down."
+  },
+  {
+   "q": "How did the letter survive?",
+   "options": [
+    "In a bottle",
+    "It was carved in Harkhuf's tomb",
+    "It was emailed"
+   ],
+   "answer": 1,
+   "explain": "He was very proud of it."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "King Nobody",
+ "background": "#fdeecb",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: KING NOBODY. Egypt, about 1323 BC. Tutankhamun has died, aged about 19. He was king for ten years. He put the old gods back, and he had a bad foot. That was about it. “Is his tomb ready?” “Is it WHAT?”",
+  "It was not. So they squeezed him into a tiny one, probably meant for somebody else. They piled everything in: chariots, beds, 130 walking sticks, and about 145 pairs of underpants. “That is a lot of pants.” “Eternity is long.”",
+  "Then the next kings wiped him off the lists because of his father, Akhenaten. Workers built huts on top of his door. Everybody forgot that he was there. That saved him. “Who is buried under here?” “Nobody.”",
+  "November 1922. Howard Carter had been digging in the valley for years, and his money was almost gone. The story goes that a local boy, Hussein, who carried the water, uncovered a step. “Mr Carter! STAIRS!” “Stairs to WHAT?”",
+  "Three weeks later he made a small hole in a door and held up a candle. Lord Carnarvon, who was paying for it all, asked if he could see anything. “\"Yes, wonderful things.\"” “Such as WHAT?”",
+  "There were more than 5,000 objects. It took ten years to clear them. When Carnarvon died of an infected mosquito bite, newspapers said it was a mummy's curse. “I opened it, and I feel fine.” “CURSED!”",
+  "Egypt had just become independent, and it said that the treasure had to stay. It is in Cairo today. The king that nobody remembered is now the most famous one of all. “So being forgotten was LUCKY?” “For him. After 3,000 years.”"
+ ],
+ "sources": "Griffith Institute, Wikipedia",
+ "links": [
+  {
+   "label": "Tutankhamun, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tutankhamun"
+  },
+  {
+   "label": "Discovery of the tomb of Tutankhamun, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun"
+  },
+  {
+   "label": "Howard Carter, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Howard_Carter"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Tutankhamun's tomb was hardly robbed. Why?",
+  "options": [
+   "It had a dragon",
+   "Everybody forgot about it",
+   "It was under the sea"
+  ],
+  "answer": 1,
+  "explain": "His name had been wiped out."
+ },
+ "recap": [
+  "Robbers did get in twice soon after the burial, but they were stopped before they could take much.",
+  "Most of the digging was done by Egyptian workers, whose names were hardly ever written down in the newspapers.",
+  "Of the people who were there when the coffin was opened, most lived for many more years. Carter lived for another 16."
+ ],
+ "note": "The pants, the step and the candle are real, though the water boy may be partly legend. Carter's line in quote marks is how he told it in his book. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How old was Tutankhamun when he died?",
+   "options": [
+    "About 19",
+    "About 90",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "We are still not sure why."
+  },
+  {
+   "q": "What was in his tomb?",
+   "options": [
+    "Nothing",
+    "About 145 pairs of underpants, and a lot more",
+    "A telephone"
+   ],
+   "answer": 1,
+   "explain": "He was ready for anything."
+  },
+  {
+   "q": "Why did robbers miss it?",
+   "options": [
+    "It was guarded by cats",
+    "It was invisible",
+    "Huts were built on top and he was forgotten"
+   ],
+   "answer": 2,
+   "explain": "Luckily for us."
+  },
+  {
+   "q": "What did Carter say he could see?",
+   "options": [
+    "Wonderful things",
+    "Nothing",
+    "A mouse"
+   ],
+   "answer": 0,
+   "explain": "By candlelight."
+  },
+  {
+   "q": "What killed Lord Carnarvon?",
+   "options": [
+    "A mummy",
+    "An infected mosquito bite",
+    "A falling rock"
+   ],
+   "answer": 1,
+   "explain": "It made a better story as a curse."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "No Food, No Tomb",
+ "background": "#fbe8cc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: NO FOOD, NO TOMB. Egypt, about 1157 BC. The men who build the kings' tombs are paid in grain. This month it has not come. It did not come last month either. “What did we eat yesterday?” “The word \"soon\".”",
+  "The king, Ramesses III, was busy planning an enormous party for his 30 years on the throne. There was money for that. “They need 46 sacks of wheat.” “We have 46 dancers.”",
+  "So one morning the men put down their tools, walked out past the guards and sat down behind a temple. Nobody had ever done this before. There was not even a word for it. “What are you DOING?” “Nothing. That is the point.”",
+  "A scribe wrote down what they said to the officials. We can still read it. “\"It was because of hunger and thirst that we came here.\"” “I have some cakes?”",
+  "The officials sent 55 cakes. The men were not impressed. They sat in one temple after another, day and night, and burned torches so that everyone could see them. “Fifty-five CAKES?” “There are forty families.”",
+  "The chief of police said that he agreed with them. He told them to bring their wives and children and sit down again. He even brought them beer. “Officially, I am very cross.” “Officially, thank you.”",
+  "The grain came. When it was late again, they did it again. It is the first strike in history that anybody wrote down, and they won. “Can you go back to work now?” “After lunch.”"
+ ],
+ "sources": "World History Encyclopedia, TheCollector, Wikipedia",
+ "links": [
+  {
+   "label": "The First Labor Strike in History, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/article/1089/the-first-labor-strike-in-history/"
+  },
+  {
+   "label": "What Caused the World's First Recorded Labor Strike?, TheCollector",
+   "url": "https://www.thecollector.com/ancient-egypt-worlds-first-labor-strike/"
+  },
+  {
+   "label": "Deir el-Medina strikes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deir_el-Medina_strikes"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The workers have not been paid. What do they do?",
+  "options": [
+   "Rob a bank",
+   "Sit down and refuse to work",
+   "Work harder"
+  ],
+  "answer": 1,
+  "explain": "It was the first recorded strike."
+ },
+ "recap": [
+  "Egyptians believed in ma'at, which means order and fairness. The king's main job was to keep it. A king who did not feed people had failed.",
+  "The strike was written down by a scribe called Amennakht. The papyrus is now in Turin, in Italy.",
+  "Not long afterwards Ramesses III was murdered in a plot by people in his own palace."
+ ],
+ "note": "The sit-in, the 55 cakes and the helpful police chief are real. The workers' line in quote marks is translated from the papyrus. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What were the workers paid in?",
+   "options": [
+    "Gold",
+    "Grain",
+    "Cats"
+   ],
+   "answer": 1,
+   "explain": "So late pay meant no dinner."
+  },
+  {
+   "q": "What did they do about it?",
+   "options": [
+    "Stopped work and sat down",
+    "Ran away",
+    "Sang"
+   ],
+   "answer": 0,
+   "explain": "Behind a temple."
+  },
+  {
+   "q": "What did the officials send first?",
+   "options": [
+    "Soldiers",
+    "A lion",
+    "55 cakes"
+   ],
+   "answer": 2,
+   "explain": "It did not go down well."
+  },
+  {
+   "q": "What did the chief of police do?",
+   "options": [
+    "Helped them",
+    "Arrested them",
+    "Hid"
+   ],
+   "answer": 0,
+   "explain": "He brought beer."
+  },
+  {
+   "q": "What is this kind of protest called?",
+   "options": [
+    "A nap",
+    "A strike",
+    "A picnic"
+   ],
+   "answer": 1,
+   "explain": "And this was the first on record."
+  }
+ ]
+}

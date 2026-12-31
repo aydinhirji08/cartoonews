@@ -194,6 +194,26 @@
    "name": "The Important Lettuce",
    "line": "Mistaken for an emperor",
    "fact": "Farm rabbits are said to have mobbed Napoleon because they thought he was bringing dinner."
+  },
+  "drunkards": {
+   "name": "The Beer Jug",
+   "line": "Technically lunch",
+   "fact": "Pyramid workers were paid in bread and beer. One team called itself the Drunkards of Menkaure."
+  },
+  "kingher": {
+   "name": "The Royal False Beard",
+   "line": "Comes with the job",
+   "fact": "Hatshepsut ruled Egypt as king, and her statues wear the false beard that all kings wore."
+  },
+  "sicknote": {
+   "name": "Seba's Scorpion",
+   "line": "The best excuse in Egypt",
+   "fact": "A 3,200-year-old work register says that a man called Seba was off because a scorpion bit him."
+  },
+  "nobodyking": {
+   "name": "The Eternal Underpants",
+   "line": "One of 145 pairs",
+   "fact": "Tutankhamun was buried with about 145 linen loincloths, so that he would never run out."
   }
  },
  "crew": {
@@ -460,8 +480,37 @@
    "name": "Tut-Tut",
    "role": "Ancient Egypt",
    "lines": {
-    "soon": [
-     "Still wrapping this one up."
+    "start": [
+     "Oh good, someone new. I have been lying down for 3,000 years. Start with {next}."
+    ],
+    "going": [
+     "{left} to go. Take your time. I did.",
+     "Next is {next}. I knew him. He still owes me a goat."
+    ],
+    "test": [
+     "You have read them all. Take the test. If you get 7 I will unwrap one finger."
+    ],
+    "waiting": [
+     "That is every scroll we have. More are being carved."
+    ],
+    "passed": [
+     "Wonderful! I would jump for joy, but bits fall off."
+    ],
+    "locked": [
+     "Sealed. Pass the test before this one, or be cursed. Mildly."
+    ],
+    "win": [
+     "Magnificent! You may be buried near me.",
+     "I would clap, but the last time I lost a hand."
+    ],
+    "lose": [
+     "I had my brain pulled out through my nose and I still knew that one.",
+     "Back to the scrolls. No curse this time."
+    ],
+    "tap": [
+     "Mind the bandages.",
+     "It is just a wrap.",
+     "Is it Tuesday yet?"
     ]
    }
   },

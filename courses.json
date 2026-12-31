@@ -45,9 +45,9 @@
   },
   {
    "name": "Ancient Egypt",
-   "note": "Coming soon",
+   "note": "10 cartoons so far",
    "color": "#2f7a56",
-   "icon": "pyr"
+   "map": "egypt"
   }
  ],
  "wwii": {
@@ -218,6 +218,26 @@
      "@mud",
      "@neighbour",
      "@notshort"
+    ]
+   }
+  ]
+ },
+ "egypt": {
+  "Ancient Egypt": [
+   {
+    "name": "Bosses, beer and beards",
+    "map": "map-egy1",
+    "cartoons": [
+     "@drunkards",
+     "@tentimes",
+     "@kingher",
+     "@onegod",
+     "@iwon",
+     "@sicknote",
+     "@worstboss",
+     "@nopay",
+     "@confession",
+     "@nobodyking"
     ]
    }
   ]

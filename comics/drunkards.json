@@ -1,0 +1,110 @@
+{
+ "title": "The Drunkards",
+ "background": "#fdecc4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE DRUNKARDS. Egypt, about 4,500 years ago. They are building the biggest thing on Earth. Films often show slaves being whipped. That is not what archaeologists found. “Who is on this block?” “The Drunkards, sir.”",
+  "The workers were in teams, and the teams had names. Some of them left graffiti inside the pyramids. One was \"Friends of Khufu\". Another was \"Drunkards of Menkaure\". “FRIENDS OF KHUFU!” “DRUNKARDS! DRUNKARDS!”",
+  "They were paid in food. They got bread, onions, a surprising amount of meat, and beer. The beer was thick, cloudy and full of calories. Everybody drank it, even children. “Is this lunch or a drink?” “Yes.”",
+  "In 2013 archaeologists found the diary of a boat captain called Merer. He carried stone down the Nile for the Great Pyramid. It is the oldest written papyrus ever found. “What did we do today, sir?” “Stone. Write \"stone\".”",
+  "This is really what most of it says: they loaded stones, they sailed, they slept, they went back for more stones. “That is what I wrote yesterday.” “Then you are getting faster.”",
+  "It was still a brutal job. Skeletons of the workers show broken bones and worn-out backs. But the breaks were set by doctors, and some men lived for years after losing a leg. “My back is like a pyramid.” “Pointy?”",
+  "When they died they were buried right next to the king's pyramid, in small tombs of their own, with bread and beer for the next life. Nobody did that for slaves. “So they were proud of it?” “They signed it, did they not?”"
+ ],
+ "sources": "National Geographic, Discover Magazine, PBS Nova, History Today",
+ "links": [
+  {
+   "label": "This ancient diary reveals how Egyptians built the Great Pyramid, National Geographic",
+   "url": "https://www.nationalgeographic.com/premium/article/red-sea-scrolls-pyramids-egypt"
+  },
+  {
+   "label": "Who Built the Egyptian Pyramids? Not Slaves, Discover Magazine",
+   "url": "https://www.discovermagazine.com/who-built-the-egyptian-pyramids-not-slaves-42207"
+  },
+  {
+   "label": "Who Built the Pyramids?, PBS Nova",
+   "url": "https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/"
+  },
+  {
+   "label": "A Monumental Record, History Today",
+   "url": "https://www.historytoday.com/archive/history-matters/monumental-record"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Teams of pyramid workers gave themselves names. Which one is real?",
+  "options": [
+   "The Drunkards of Menkaure",
+   "The Stone Cold Killers",
+   "Team Pointy"
+  ],
+  "answer": 0,
+  "explain": "They painted it on the stones."
+ },
+ "recap": [
+  "The Great Pyramid has about 2.3 million blocks. It was the tallest building in the world for more than 3,800 years.",
+  "Many workers were farmers who did a few months at a time, probably because they had to, like a kind of tax. So it was not slavery, but it was not exactly a choice either.",
+  "There were enslaved people in ancient Egypt, often prisoners of war."
+ ],
+ "note": "The team names, the beer and the diary are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How were pyramid workers paid?",
+   "options": [
+    "In gold coins",
+    "In food and beer",
+    "In sand"
+   ],
+   "answer": 1,
+   "explain": "Coins had not been invented."
+  },
+  {
+   "q": "What did the teams leave inside the pyramids?",
+   "options": [
+    "Graffiti with their names",
+    "Their lunch",
+    "A cat"
+   ],
+   "answer": 0,
+   "explain": "In red paint."
+  },
+  {
+   "q": "Who was Merer?",
+   "options": [
+    "A king",
+    "A mummy",
+    "A boat captain who kept a diary"
+   ],
+   "answer": 2,
+   "explain": "He carried the stone."
+  },
+  {
+   "q": "Where were the workers buried?",
+   "options": [
+    "Near the pyramid, in their own tombs",
+    "In the river",
+    "In France"
+   ],
+   "answer": 0,
+   "explain": "With bread and beer."
+  },
+  {
+   "q": "What do their skeletons show?",
+   "options": [
+    "That they were giants",
+    "Hard work, and good doctors",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explain": "Broken bones had been set."
+  }
+ ]
+}

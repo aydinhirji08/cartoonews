@@ -1,0 +1,106 @@
+{
+ "title": "The Confession",
+ "background": "#ece0cc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE CONFESSION. Egypt, about 1110 BC. Times are hard. The kings who are buried in the hills are covered in gold. A stonemason called Amenpanufer has a copper chisel. “They are not using it.” “They are DEAD.”",
+  "He and seven friends spent days digging a tunnel into a pyramid. Inside they found a king called Sobekemsaf, who had been dead for about 450 years. “He is all GOLD!” “Do not look at his face.”",
+  "They took the gold mask, the jewels and the weapons. Then they set fire to the coffins to get the last of the gold off. This is from his own confession. “\"We set fire to their coffins.\"”",
+  "There was plenty for everybody. They shared it into eight. He was soon arrested. He gave his whole share to an official, who let him go. “I think this man is innocent.” “I feel innocent.”",
+  "Then he went back to his friends. They felt sorry for him, so each of them gave him some of theirs. So he carried on robbing tombs. “You bribed them with ALL of it?” “So, same time tomorrow?”",
+  "A few years later the mayor started asking questions, and everything came out. The thieves were taken to the tomb to show how they had done it. A scribe wrote down every word. “How many of you do this?” “\"Many people do it.\"”",
+  "Robbing a king was the worst crime there was, and the punishment was death. The robberies did not stop. In the end the priests gathered up the kings and hid them all in one secret cave. “Forgive us. We are moving you again.”"
+ ],
+ "sources": "Heidelberg University Library, Google Arts & Culture, Wikipedia",
+ "links": [
+  {
+   "label": "Papyrus Leopold II, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Papyrus_Leopold_II"
+  },
+  {
+   "label": "The Abbott Papyrus, Google Arts & Culture",
+   "url": "https://artsandculture.google.com/asset/the-abbott-papyrus/7gHCOyoaYoQdWw?hl=en"
+  },
+  {
+   "label": "Royal Cache, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Royal_Cache"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The robber is arrested. How does he get out?",
+  "options": [
+   "He digs another tunnel",
+   "He bribes an official",
+   "He is innocent"
+  ],
+  "answer": 1,
+  "explain": "With his whole share."
+ },
+ "recap": [
+  "Almost every royal tomb in Egypt was robbed in ancient times, often by people who had helped to build them.",
+  "The court records were torn in half. One half was found in 1935, hidden inside a wooden statue.",
+  "The secret cave was found in the 1800s. It held more than 50 mummies, including Ramesses II."
+ ],
+ "note": "The tunnel, the bribe and the shared-out loot are from the robber's confession, and the lines in quote marks are translated from it, shortened. The confession may have been beaten out of him. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Amenpanufer's day job?",
+   "options": [
+    "Stonemason",
+    "Priest",
+    "King"
+   ],
+   "answer": 0,
+   "explain": "It came in handy."
+  },
+  {
+   "q": "What did they do to the coffins?",
+   "options": [
+    "Cleaned them",
+    "Burned them to get the gold",
+    "Slept in them"
+   ],
+   "answer": 1,
+   "explain": "It is in the confession."
+  },
+  {
+   "q": "How did he get out of jail the first time?",
+   "options": [
+    "He climbed out",
+    "He sang",
+    "He paid a bribe"
+   ],
+   "answer": 2,
+   "explain": "Then he went back to work."
+  },
+  {
+   "q": "What did his friends do when he came back?",
+   "options": [
+    "Gave him some of theirs",
+    "Told on him",
+    "Laughed"
+   ],
+   "answer": 0,
+   "explain": "Honour among thieves."
+  },
+  {
+   "q": "Where did priests hide the kings in the end?",
+   "options": [
+    "In the river",
+    "In a secret cave",
+    "In a bank"
+   ],
+   "answer": 1,
+   "explain": "More than 50 mummies."
+  }
+ ]
+}

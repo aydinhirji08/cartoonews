@@ -1,0 +1,106 @@
+{
+ "title": "His Majesty, Herself",
+ "background": "#f8ead0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HIS MAJESTY, HERSELF. Egypt, about 1479 BC. The king is dead. The new king is two years old. His stepmother, Hatshepsut, will look after the country until he grows up. “Just for a few years.” “Of course.”",
+  "After about seven years she had a better idea. She made herself king. She did not say queen. Egyptian had no word for a queen who ruled. “But a king is a man.” “Then change the word.”",
+  "So her statues show her as a king: the headcloth, the kilt and a false beard. All kings wore a false beard. It was tied on with string. “Beard or no beard?” “Beard. A BIG one.”",
+  "She did not go looking for wars. She sent ships to a faraway land called Punt. They came back with gold, baboons and 31 live incense trees, with their roots in baskets. “The baboons have opened the figs.” “Let them have the figs.”",
+  "She put up giant stone needles, 30 metres high, each cut from one piece of rock. On one of them she had this carved. “\"My heart turns this way and that, thinking what the people will say.\"” “They will say it is TALL.”",
+  "She ruled for about 20 years, and Egypt was rich and peaceful. Long after her death, her stepson had her name cut off the walls and her statues smashed. “Which name goes here now?” “Anyone's. Not hers.”",
+  "For over 3,000 years almost nobody knew that she had lived. Then people who could read hieroglyphs noticed something odd: a king with a beard who was called \"she\". “This king is a WOMAN!” “Then who scratched her OUT?”"
+ ],
+ "sources": "Metropolitan Museum of Art, Wikipedia",
+ "links": [
+  {
+   "label": "Hatshepsut, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hatshepsut"
+  },
+  {
+   "label": "Thutmose III, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thutmose_III"
+  },
+  {
+   "label": "Land of Punt, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Land_of_Punt"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Hatshepsut has become king. What do her statues have?",
+  "options": [
+   "A moustache",
+   "A false beard",
+   "Wings"
+  ],
+  "answer": 1,
+  "explain": "It came with the job."
+ },
+ "recap": [
+  "We are not sure why her stepson wiped her out. It started about 20 years after she died, so it was probably politics and not a tantrum.",
+  "Her temple at Deir el-Bahari is still one of the most beautiful buildings in Egypt.",
+  "She was not the only woman to rule Egypt, but she was one of the most successful."
+ ],
+ "note": "The beard, the baboons and the scratched-out names are real. The line about her heart is from her own monument, shortened. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was Hatshepsut in charge at first?",
+   "options": [
+    "The new king was two",
+    "She won a race",
+    "She was a god"
+   ],
+   "answer": 0,
+   "explain": "He was her stepson."
+  },
+  {
+   "q": "What did kings of Egypt wear on their chins?",
+   "options": [
+    "Paint",
+    "A false beard",
+    "Gold teeth"
+   ],
+   "answer": 1,
+   "explain": "It was tied on."
+  },
+  {
+   "q": "What did her ships bring back from Punt?",
+   "options": [
+    "Potatoes",
+    "Snow",
+    "Incense trees and baboons"
+   ],
+   "answer": 2,
+   "explain": "With the roots still on."
+  },
+  {
+   "q": "What happened to her name after she died?",
+   "options": [
+    "It was cut off the walls",
+    "It was put on coins",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "Somebody wanted her forgotten."
+  },
+  {
+   "q": "How did experts work it out?",
+   "options": [
+    "A film",
+    "They read hieroglyphs that called a king \"she\"",
+    "She told them"
+   ],
+   "answer": 1,
+   "explain": "It took a while."
+  }
+ ]
+}

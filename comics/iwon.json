@@ -1,0 +1,106 @@
+{
+ "title": "I Won (Sort Of)",
+ "background": "#fbeacb",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: I WON (SORT OF). Syria, 1274 BC. Ramesses II is marching north with 20,000 men to fight the Hittites for the city of Kadesh. He meets two friendly locals. “The Hittites? Miles away.” “They are SCARED of me!”",
+  "They were spies. The whole Hittite army was hiding behind the city. Ramesses hurried ahead and put up his tents with only part of his army. “Should we wait for the others?” “For what? A picnic?”",
+  "His men caught two more Hittite scouts, and beat them until they talked. That is when he found out where the enemy was. “They are behind that hill, sir.” “THAT hill?”",
+  "About 2,500 chariots smashed into his army. Many of his soldiers ran. Ramesses had to fight his way out with his guards, until more troops arrived from the coast. “RUN!” “NOT YOU! Come BACK!”",
+  "After two days neither side could win. Thousands of men were dead. Ramesses did not take Kadesh. He went home.",
+  "Then he had the story carved on temples all over Egypt, in huge pictures. In his version he beat the whole Hittite army on his own, with one hand. “On your own, sir? All of them?” “Make my arms bigger.”",
+  "About 15 years later the two countries signed a peace treaty. We have copies from both sides. Each one says that it was the OTHER side who asked for it. “You begged us.” “YOU begged US.”"
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Battle of Kadesh, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh"
+  },
+  {
+   "label": "Ramesses II, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ramesses_II"
+  },
+  {
+   "label": "Egyptian-Hittite peace treaty, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Hittite_peace_treaty"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The battle was a draw, and nearly a disaster. What does Ramesses tell Egypt?",
+  "options": [
+   "The truth",
+   "That he won it single-handed",
+   "Nothing"
+  ],
+  "answer": 1,
+  "explain": "In giant letters."
+ },
+ "recap": [
+  "It is one of the first battles in history that we can follow step by step.",
+  "A copy of the peace treaty hangs at the United Nations in New York.",
+  "Ramesses ruled for 66 years and had around 100 children. He put his name on everything, including other kings' statues."
+ ],
+ "note": "The spies, the ambush, the boasting and the treaty are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who fooled Ramesses?",
+   "options": [
+    "Two spies",
+    "His mother",
+    "A camel"
+   ],
+   "answer": 0,
+   "explain": "They told him the enemy was far away."
+  },
+  {
+   "q": "Where was the Hittite army really?",
+   "options": [
+    "In Italy",
+    "Behind the city",
+    "At home"
+   ],
+   "answer": 1,
+   "explain": "Waiting."
+  },
+  {
+   "q": "Who won the battle?",
+   "options": [
+    "Ramesses, alone",
+    "The Hittites",
+    "Nobody really"
+   ],
+   "answer": 2,
+   "explain": "He did not take the city."
+  },
+  {
+   "q": "What did he do afterwards?",
+   "options": [
+    "Had huge pictures of his victory carved",
+    "Said sorry",
+    "Hid"
+   ],
+   "answer": 0,
+   "explain": "All over Egypt."
+  },
+  {
+   "q": "What did both sides claim about the peace treaty?",
+   "options": [
+    "That it was a joke",
+    "That the other side had asked for it",
+    "That it was lost"
+   ],
+   "answer": 1,
+   "explain": "Some things never change."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "The Worst Boss",
+ "background": "#f4e8ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WORST BOSS. Egypt, about 1200 BC. Paneb is in charge of the men who build the royal tombs. One of his workers is writing a letter of complaint. It is going to be a long one. “Dear Sir. Where do I BEGIN.” “Is this about Paneb?”",
+  "He said that Paneb had stolen stones from the king's own tomb to build a nicer one for himself. He had his workers do it, too. “Is that not the KING'S column?” “It was just standing there.”",
+  "He said that Paneb had stolen a goose. It was from a royal funeral. Paneb swore by the gods that he did not have the goose. They found the goose at his house. “And what is THAT?” “A duck.”",
+  "He said that one night Paneb climbed up on a wall and threw bricks at people. “WHY are you doing this?” “I HAVE BRICKS!”",
+  "He said that Paneb had told the last foreman that he would kill him, chased him home and broken down his door with a stone. Guards had to be put outside. “He has the big hammer.” “He always has the big hammer.”",
+  "The letter also says that Paneb attacked women in the village, and it gives their names. That part is not funny at all. It is one of the oldest records anywhere of somebody reporting it. “Write my name down.” “I have written it.”",
+  "We only have one side of the story, from a man who wanted Paneb's job. But after this Paneb disappears from the records. A note from about then mentions \"the killing of the chief\". “So he is gone?” “Nobody has thrown a brick for weeks.”"
+ ],
+ "sources": "Encyclopedia.com, IFLScience, Wikipedia, British Museum (EA10055)",
+ "links": [
+  {
+   "label": "Paneb, Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/paneb"
+  },
+  {
+   "label": "Ancient text talks about a powerful man being called out, IFLScience",
+   "url": "https://www.iflscience.com/ancient-text-talks-about-a-powerful-man-being-called-out-for-sexual-assault-47136"
+  },
+  {
+   "label": "Paneb, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Paneb"
+  },
+  {
+   "label": "Papyrus Salt 124, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Papyrus_Salt_124"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "What did they find at Paneb's house, after he swore that he did not have it?",
+  "options": [
+   "A goose",
+   "A crocodile",
+   "The king"
+  ],
+  "answer": 0,
+  "explain": "It was from a royal funeral."
+ },
+ "recap": [
+  "The letter is called Papyrus Salt 124. It is in the British Museum.",
+  "The man who wrote it, Amennakht, thought that he should have been foreman. His brother had been killed, so the job went to Paneb.",
+  "Paneb's own tomb is still there, and in it he looks lovely."
+ ],
+ "note": "The accusations are all from the letter, though we cannot be sure that they were all true. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Paneb's job?",
+   "options": [
+    "Foreman of the tomb builders",
+    "King",
+    "Cook"
+   ],
+   "answer": 0,
+   "explain": "He was a terrible one."
+  },
+  {
+   "q": "What did he steal from a royal funeral?",
+   "options": [
+    "A boat",
+    "A goose",
+    "A crown"
+   ],
+   "answer": 1,
+   "explain": "He denied it."
+  },
+  {
+   "q": "What did he throw from the wall?",
+   "options": [
+    "Flowers",
+    "Money",
+    "Bricks"
+   ],
+   "answer": 2,
+   "explain": "At people."
+  },
+  {
+   "q": "Why should we be a bit careful with the letter?",
+   "options": [
+    "The writer wanted Paneb's job",
+    "It is a fake",
+    "It is in French"
+   ],
+   "answer": 0,
+   "explain": "But many of the charges are very detailed."
+  },
+  {
+   "q": "What happened to Paneb?",
+   "options": [
+    "He became pharaoh",
+    "He vanished from the records",
+    "He moved to Rome"
+   ],
+   "answer": 1,
+   "explain": "Possibly killed."
+  }
+ ]
+}
