@@ -1,0 +1,106 @@
+{
+ "title": "I'll Do It",
+ "background": "#fbeacb",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: I'LL DO IT. Paris, 2 December 1804. Napoleon is about to become an emperor. Eleven years ago the French cut off their king's head. “So we have a king again?” “No. An EMPEROR.”",
+  "He made the Pope come all the way from Rome to crown him. Then he kept him waiting in a freezing cathedral for hours. “I am 62. It is snowing.” “He is still getting dressed.”",
+  "His sisters were told to carry Josephine's long, heavy robe. They hated her. At one point they let go, and she nearly fell over backwards. “Oops.” “I felt that, Caroline.”",
+  "The big moment came. The Pope reached for the crown. Napoleon picked it up and put it on his own head. “That was my ONE job.” “Got it, thanks.”",
+  "Then he crowned Josephine too. He turned to his brother Joseph and, people say, whispered this. “\"If only our father could see us now!\"” “He would ask what it cost.”",
+  "His mother did not come. She was cross with him about a family row. He had her put in the official painting anyway, right in the middle. “I was in ROME.” “And yet, there you are.”",
+  "The composer Beethoven had named a symphony after Napoleon. When he heard the news he was furious. He scratched the name out so hard that he made a hole in the paper. “So he is just another TYRANT!” “That was the only copy.”"
+ ],
+ "sources": "Napoleon.org, Wikipedia",
+ "links": [
+  {
+   "label": "Coronation of Napoleon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coronation_of_Napoleon"
+  },
+  {
+   "label": "The Coronation of Napoleon (painting), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Coronation_of_Napoleon"
+  },
+  {
+   "label": "Beethoven's Symphony No. 3, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Symphony_No._3_(Beethoven)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The Pope is about to crown him. What happens?",
+  "options": [
+   "The Pope trips",
+   "Napoleon crowns himself",
+   "The crown is missing"
+  ],
+  "answer": 1,
+  "explain": "It had been planned beforehand."
+ },
+ "recap": [
+  "He crowned himself to show that he owed his power to nobody. The Pope had been told about it in advance.",
+  "He called himself emperor because king was a dirty word after the Revolution.",
+  "He made his brothers kings of other people's countries, including Spain, Holland and part of Germany."
+ ],
+ "note": "The waiting, the dropped robe, the missing mother and the hole in the paper are real. The line to Joseph is as it was reported. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who put the crown on Napoleon?",
+   "options": [
+    "The Pope",
+    "Napoleon",
+    "Josephine"
+   ],
+   "answer": 1,
+   "explain": "Then he crowned her."
+  },
+  {
+   "q": "What did his sisters do?",
+   "options": [
+    "Let go of Josephine's robe",
+    "Sang",
+    "Left early"
+   ],
+   "answer": 0,
+   "explain": "They could not stand her."
+  },
+  {
+   "q": "Who was in the painting but not at the event?",
+   "options": [
+    "The Pope",
+    "A dog",
+    "His mother"
+   ],
+   "answer": 2,
+   "explain": "She had stayed away on purpose."
+  },
+  {
+   "q": "What did Beethoven do?",
+   "options": [
+    "Scratched out Napoleon's name",
+    "Wrote him a song",
+    "Clapped"
+   ],
+   "answer": 0,
+   "explain": "You can still see the hole."
+  },
+  {
+   "q": "Why emperor and not king?",
+   "options": [
+    "It sounded shorter",
+    "The French had just got rid of a king",
+    "He could not spell king"
+   ],
+   "answer": 1,
+   "explain": "They had only recently beheaded one."
+  }
+ ]
+}

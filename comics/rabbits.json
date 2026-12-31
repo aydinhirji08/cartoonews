@@ -1,0 +1,102 @@
+{
+ "title": "Attack Of The Bunnies",
+ "background": "#e6f4d4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ATTACK OF THE BUNNIES. July 1807. Napoleon has beaten Russia, and he is in a good mood. He tells his chief of staff, Berthier, to organise a nice rabbit hunt. “Lots of rabbits, please.” “How many is lots?”",
+  "Berthier could organise anything. He got hold of hundreds of rabbits, maybe thousands. The men waited with their guns, and he opened the cages. “Release the enemy!” “Today we feast.”",
+  "Rabbits are meant to run away. These did not. They looked at Napoleon. Then they ran straight at him. “Are they... CHARGING?” “How sweet!”",
+  "Everyone laughed, until the rabbits did not stop. They climbed up his legs. They got inside his coat. “They are in your WAISTCOAT, sire!” “GET THEM OFF!”",
+  "Servants cracked whips. Soldiers waved sticks. The rabbits split into two groups and came round both sides, which was exactly how Napoleon liked to win battles. “They are doing YOUR move!” “I can SEE that!”",
+  "The man who had beaten Austria, Prussia and Russia ran for his coach. Some of the rabbits got in with him. “DRIVE!” “One is holding the MAP, sire.”",
+  "So what went wrong? Berthier had been too busy to catch wild rabbits, so he bought tame ones from farmers. They saw a man, and thought that he was bringing their dinner. “They thought I was LETTUCE?” “A very IMPORTANT lettuce, sire.”"
+ ],
+ "sources": "Mental Floss, Memoirs of General Thiébault",
+ "links": [
+  {
+   "label": "The Time Napoleon Was Attacked by Rabbits, Mental Floss",
+   "url": "https://www.mentalfloss.com/article/51364/time-napoleon-was-attacked-rabbits"
+  },
+  {
+   "label": "Louis-Alexandre Berthier, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Louis-Alexandre_Berthier"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Hundreds of rabbits are let out. What do they do?",
+  "options": [
+   "Run away",
+   "Attack Napoleon",
+   "Fall asleep"
+  ],
+  "answer": 1,
+  "explain": "Well, sort of attack."
+ },
+ "recap": [
+  "Tame rabbits do not run from people, because people bring the food.",
+  "Berthier was brilliant at his real job. He turned Napoleon's ideas into clear orders for huge armies.",
+  "Napoleon badly missed him at Waterloo."
+ ],
+ "note": "The story comes from the memoirs of one general, Paul Thiébault, who loved a good story, so parts of it may be exaggerated. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who organised the hunt?",
+   "options": [
+    "Berthier",
+    "Josephine",
+    "The rabbits"
+   ],
+   "answer": 0,
+   "explain": "Usually a very careful man."
+  },
+  {
+   "q": "What did the rabbits do?",
+   "options": [
+    "Hid",
+    "Ran at Napoleon",
+    "Flew"
+   ],
+   "answer": 1,
+   "explain": "In two groups."
+  },
+  {
+   "q": "Where did Napoleon escape to?",
+   "options": [
+    "Up a tree",
+    "A lake",
+    "His coach"
+   ],
+   "answer": 2,
+   "explain": "He was not alone in there."
+  },
+  {
+   "q": "Why were they not scared of people?",
+   "options": [
+    "They were tame farm rabbits",
+    "They were robots",
+    "They had been to school"
+   ],
+   "answer": 0,
+   "explain": "They wanted their dinner."
+  },
+  {
+   "q": "How sure are we that it is all true?",
+   "options": [
+    "Completely",
+    "It comes from one general's memoirs, so fairly sure",
+    "There is a video"
+   ],
+   "answer": 1,
+   "explain": "Good stories grow."
+  }
+ ]
+}

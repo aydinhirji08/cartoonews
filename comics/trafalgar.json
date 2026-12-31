@@ -1,0 +1,106 @@
+{
+ "title": "The Signal",
+ "background": "#dfe9f2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE SIGNAL. 21 October 1805, off the coast of Spain. If the French and Spanish navy wins today, Napoleon can invade Britain. “How many are there?” “Thirty-three. We have 27.”",
+  "Admiral Nelson had already lost an eye and an arm in battle. His captains begged him to cover up the shiny medals on his coat. He would not. “They will aim at YOU, sir.” “It is too late to change a coat.” Name tag: Horatio Nelson (Admiral).",
+  "He wanted to send every ship a message, by flags: \"England CONFIDES that every man will do his duty.\" It meant that he trusted them. “\"Confides\" is not in the flag book.” “How many flags is it?”",
+  "It needed eight flags to spell. The word \"expects\" was in the book, so it needed only one. That is how the most famous message in the navy was made. “So, \"England EXPECTS\"?” “Fine. Hurry up.”",
+  "Navies usually fought in two neat lines. Nelson sailed straight at the enemy and broke their line into pieces. It was risky, and it worked. “We are going to HIT them!” “That is the idea.”",
+  "A French sharpshooter spotted Nelson and shot him. He lived just long enough to hear that he had won. That day and in the storm afterwards, thousands of sailors on both sides died.",
+  "The British did not lose a single ship. Napoleon never tried to invade Britain again. His army was already marching on Austria instead. “Trafalgar went badly, sire.” “Good thing we can WALK to Austria.”"
+ ],
+ "sources": "Royal Museums Greenwich, Wikipedia",
+ "links": [
+  {
+   "label": "Battle of Trafalgar, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+  },
+  {
+   "label": "England expects that every man will do his duty, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/England_expects_that_every_man_will_do_his_duty"
+  },
+  {
+   "label": "Horatio Nelson, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Horatio_Nelson,_1st_Viscount_Nelson"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Nelson's favourite word is not in the flag book. What do they do?",
+  "options": [
+   "Give up",
+   "Use a different word",
+   "Shout it"
+  ],
+  "answer": 1,
+  "explain": "It needed one flag, not eight."
+ },
+ "recap": [
+  "Before the Revolution most French navy officers were nobles. Many had fled or been killed, so the ships were short of good leaders.",
+  "Sailors of many countries served on Nelson's ships, including Black sailors from Africa and the Caribbean.",
+  "Britain ruled the seas for the next hundred years. That helped it build its empire."
+ ],
+ "note": "The signal and the reason for changing it are real. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What would Napoleon do if his navy won?",
+   "options": [
+    "Go fishing",
+    "Invade Britain",
+    "Retire"
+   ],
+   "answer": 1,
+   "explain": "His army was waiting on the coast."
+  },
+  {
+   "q": "Why did they change \"confides\" to \"expects\"?",
+   "options": [
+    "It used fewer flags",
+    "It rhymed",
+    "The king said so"
+   ],
+   "answer": 0,
+   "explain": "One in place of eight."
+  },
+  {
+   "q": "What was unusual about Nelson's plan?",
+   "options": [
+    "He used balloons",
+    "He waited for winter",
+    "He sailed straight through the enemy line"
+   ],
+   "answer": 2,
+   "explain": "Instead of side by side."
+  },
+  {
+   "q": "What happened to Nelson?",
+   "options": [
+    "He was shot and died",
+    "He retired",
+    "He became king"
+   ],
+   "answer": 0,
+   "explain": "He heard that he had won."
+  },
+  {
+   "q": "How many ships did Britain lose?",
+   "options": [
+    "Ten",
+    "None",
+    "All of them"
+   ],
+   "answer": 1,
+   "explain": "But many sailors."
+  }
+ ]
+}

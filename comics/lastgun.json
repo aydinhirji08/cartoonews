@@ -1,0 +1,106 @@
+{
+ "title": "The Last Gun",
+ "background": "#f6e2c4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE LAST GUN. Spain, 1808. Napoleon has tricked the Spanish royal family and given their throne to his brother. The people of Spain are furious. “We have a king already.” “They have an army.”",
+  "The French attacked the city of Zaragoza. It had old walls and hardly any soldiers. Shopkeepers, priests, mothers and children all came out to defend it. “I brought apples for the gunners.” “Bring stones as well.”",
+  "At the Portillo gate, every man at the cannon was killed or wounded. The defenders began to run. The French were only a few steps away.",
+  "A woman of 22 called Agustina ran forward. She took the burning match from a wounded gunner's hand and fired straight into them. “I am NOT leaving!” Name tag: Agustina de Aragón (Aged 22).",
+  "When the others saw her standing there alone, they came back. The French were pushed out of the gate. The city held for two months that summer. “She is still there!” “Get back to the wall!”",
+  "That winter the French came back with a bigger army. They fought for the city house by house. When it gave up, about 50,000 people were dead, most of them from disease.",
+  "Agustina was captured, escaped, and became an officer in the Spanish army. The war in Spain dragged on for six years. Napoleon later called it his ulcer. “Is it true about the cannon?” “Somebody had to.”"
+ ],
+ "sources": "Lenguas de Aragón, World History, Wikipedia",
+ "links": [
+  {
+   "label": "Agustina of Aragón, Lenguas de Aragón",
+   "url": "https://personajesilustres.lenguasdearagon.org/agustina-de-aragon-en/"
+  },
+  {
+   "label": "Agustina de Aragón, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Agustina_de_Arag%C3%B3n"
+  },
+  {
+   "label": "Second siege of Zaragoza, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_siege_of_Zaragoza"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The gunners are all down and people are running. What does Agustina do?",
+  "options": [
+   "Runs too",
+   "Fires the cannon",
+   "Hides"
+  ],
+  "answer": 1,
+  "explain": "On her own."
+ },
+ "recap": [
+  "In Spain ordinary people attacked French soldiers from behind trees and rocks. This is where the word guerrilla, or little war, comes from.",
+  "The artist Francisco Goya drew the horrors of this war. One of the pictures shows Agustina.",
+  "Hundreds of thousands of soldiers were stuck in Spain when Napoleon needed them elsewhere."
+ ],
+ "note": "Agustina and the cannon are real, though details such as whose match it was change from one telling to another. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who did Napoleon make king of Spain?",
+   "options": [
+    "His brother",
+    "His horse",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "Joseph, the one from the bathtub."
+  },
+  {
+   "q": "Who defended Zaragoza?",
+   "options": [
+    "Only soldiers",
+    "Almost everybody in it",
+    "A dragon"
+   ],
+   "answer": 1,
+   "explain": "It hardly had an army."
+  },
+  {
+   "q": "What did Agustina do?",
+   "options": [
+    "Made a flag",
+    "Wrote a letter",
+    "Fired a cannon by herself"
+   ],
+   "answer": 2,
+   "explain": "With the French steps away."
+  },
+  {
+   "q": "What did the others do when they saw her?",
+   "options": [
+    "Came back to fight",
+    "Went home",
+    "Clapped"
+   ],
+   "answer": 0,
+   "explain": "And held the gate."
+  },
+  {
+   "q": "What does guerrilla mean?",
+   "options": [
+    "Big ape",
+    "Little war",
+    "Hot soup"
+   ],
+   "answer": 1,
+   "explain": "It is Spanish."
+  }
+ ]
+}

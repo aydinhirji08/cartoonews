@@ -1,0 +1,110 @@
+{
+ "title": "He Wasn't Short",
+ "background": "#efe4f2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE WASN'T SHORT. Everybody knows one thing about Napoleon. He was tiny. “Aww!” “I was AVERAGE.”",
+  "When he died, he measured 5 feet 2 inches. But those were French inches, which were longer than British ones. In modern units he was about 5 foot 6 or 7. “That is... completely normal.” “THANK you.”",
+  "So who made him small? The guilty man was James Gillray, a British cartoonist. In 1803 he drew \"Little Boney\", a tiny, furious man in a giant hat. “A bit smaller... perfect.” “I AM NOT THAT SMALL!” Name tag: James Gillray (Cartoonist).",
+  "Little Boney stamped his feet. He kicked over the furniture. He cried about the British newspapers. People queued up at the shop window to see him. “I WANT ENGLAND! NOW!” “It is past your bedtime, sire.”",
+  "The real Napoleon hated the cartoons so much that he complained to the British government. Then he had some made about them. Nobody laughed at those. “Arrest the cartoonist.” “He is in LONDON, sire.”",
+  "It did not help that his guards were picked for being tall and wore enormous hats. His soldiers called him \"the little corporal\", but they meant it kindly. “Morning, little corporal!” “Could you stand in a HOLE?”",
+  "It is said that Napoleon once claimed that Gillray did more than all the armies of Europe to bring him down. Two hundred years later the joke is still winning. “So cartoons beat an emperor?” “Do not put this in a comic.”"
+ ],
+ "sources": "History.com, National Geographic, Aspects of History, History Hit",
+ "links": [
+  {
+   "label": "Why Everyone Thinks Napoleon Was Short, History.com",
+   "url": "https://www.history.com/articles/napoleon-complex-short"
+  },
+  {
+   "label": "Was Napoleon even short?, National Geographic",
+   "url": "https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history"
+  },
+  {
+   "label": "Little Boney and the Satirist, Aspects of History",
+   "url": "https://aspectsofhistory.com/little-boney-and-the-satirist/"
+  },
+  {
+   "label": "How Did James Gillray Attack Napoleon?, History Hit",
+   "url": "https://www.historyhit.com/?p=10033"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "If Napoleon was not short, why do we think so?",
+  "options": [
+   "He told everyone",
+   "A cartoonist",
+   "A spelling mistake"
+  ],
+  "answer": 1,
+  "explain": "With some help from French inches."
+ },
+ "recap": [
+  "Napoleon left behind a set of clear laws, the Napoleonic Code. Many countries still use laws based on it. It also took rights away from women.",
+  "He spread schools, the metric system and the idea that jobs should go to talent. He also brought back slavery and led millions of people to their deaths.",
+  "People have argued for 200 years about whether he was a hero or a tyrant. What do you think?"
+ ],
+ "note": "The inches, the cartoons and the complaints are real. The line about armies is often repeated, but nobody is sure that he said it. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How tall was Napoleon?",
+   "options": [
+    "About average for his time",
+    "Tiny",
+    "A giant"
+   ],
+   "answer": 0,
+   "explain": "About 5 foot 6 or 7."
+  },
+  {
+   "q": "What caused the mix-up?",
+   "options": [
+    "A broken ruler",
+    "French inches were longer",
+    "His shoes"
+   ],
+   "answer": 1,
+   "explain": "The number was the same. The inches were not."
+  },
+  {
+   "q": "Who invented Little Boney?",
+   "options": [
+    "Wellington",
+    "Josephine",
+    "A cartoonist called Gillray"
+   ],
+   "answer": 2,
+   "explain": "He drew him having tantrums."
+  },
+  {
+   "q": "Why did he look small next to his guards?",
+   "options": [
+    "They were chosen for being tall",
+    "They stood on boxes",
+    "He was sitting down"
+   ],
+   "answer": 0,
+   "explain": "And then there were the hats."
+  },
+  {
+   "q": "What did soldiers mean by \"the little corporal\"?",
+   "options": [
+    "That he was tiny",
+    "It was a friendly nickname",
+    "He was a corporal"
+   ],
+   "answer": 1,
+   "explain": "They liked him."
+  }
+ ]
+}

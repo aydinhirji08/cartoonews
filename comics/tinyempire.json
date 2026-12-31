@@ -1,0 +1,106 @@
+{
+ "title": "Very Small Empire",
+ "background": "#e4f2ec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: VERY SMALL EMPIRE. May 1814. Napoleon has lost. His enemies let him keep the title of Emperor. They also give him something to be emperor of: a small island called Elba. “All yours, sire.” “I have had bigger LUNCHES.”",
+  "He had ruled about 70 million people. Now it was 12,000. On the way there, he designed himself a flag with bees on it. “Why bees?” “They get things DONE.”",
+  "He could not sit still. In ten months he built roads, drains, a theatre and new iron mines. He told farmers what to plant and townspeople where to put their rubbish. “We were fine before.” “NOBODY IS FINE! Plant potatoes!”",
+  "He had an army of about a thousand men and a navy of one ship. His mother and his sister came to stay. His mother caught him cheating at cards. “You are cheating, my son.” “You are rich, Mother. You can take it.”",
+  "France had promised him two million francs a year. It never paid. He heard rumours that he might be sent somewhere much further away. “We are nearly out of money, sire.” “How far is France?”",
+  "A British officer, Colonel Campbell, was there to keep an eye on him. In February 1815 Campbell went to Italy to see his doctor, and a lady friend. “You will be all right for a week?” “I will do some GARDENING.”",
+  "Ten days later Campbell came back. The Emperor, the army and the navy had gone. Napoleon's mother and sister were very polite about it. “Where IS he?” “Such a lovely garden.”"
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Principality of Elba, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Principality_of_Elba"
+  },
+  {
+   "label": "Neil Campbell, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Neil_Campbell_(British_Army_officer)"
+  },
+  {
+   "label": "Hundred Days, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Hundred_Days/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The guard has gone to see his doctor. What does Napoleon do?",
+  "options": [
+   "Waits for him",
+   "Leaves",
+   "Plants potatoes"
+  ],
+  "answer": 1,
+  "explain": "And takes his whole army."
+ },
+ "recap": [
+  "Napoleon tried to poison himself just before he was sent to Elba. He survived.",
+  "The island still has the roads he built, and its flag still has his bees.",
+  "While he was away, the winners were busy at a huge party and meeting in Vienna, redrawing the map of Europe."
+ ],
+ "note": "The bees, the card cheating and the doctor's appointment are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Napoleon get to rule?",
+   "options": [
+    "A small island",
+    "The Moon",
+    "Spain"
+   ],
+   "answer": 0,
+   "explain": "With 12,000 people on it."
+  },
+  {
+   "q": "What was on his flag?",
+   "options": [
+    "A lion",
+    "Bees",
+    "A hat"
+   ],
+   "answer": 1,
+   "explain": "They were already his family symbol."
+  },
+  {
+   "q": "How big was his navy?",
+   "options": [
+    "100 ships",
+    "No ships",
+    "One ship"
+   ],
+   "answer": 2,
+   "explain": "It was enough."
+  },
+  {
+   "q": "What did his mother catch him doing?",
+   "options": [
+    "Cheating at cards",
+    "Crying",
+    "Cooking"
+   ],
+   "answer": 0,
+   "explain": "He did it all the time."
+  },
+  {
+   "q": "How did he get away?",
+   "options": [
+    "By balloon",
+    "His guard had gone to Italy",
+    "He dug a tunnel"
+   ],
+   "answer": 1,
+   "explain": "For ten days."
+  }
+ ]
+}

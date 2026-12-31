@@ -1,0 +1,106 @@
+{
+ "title": "Is This Your Bridge?",
+ "background": "#f6ecd0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: IS THIS YOUR BRIDGE?. Vienna, November 1805. The French need this bridge over the river Danube. The Austrians have packed it with explosives. “They will blow it up!” “Not if we ask nicely.”",
+  "Two of Napoleon's top generals, Murat and Lannes, put on their best uniforms. Then they went for a stroll across it. “Lovely evening.” “STOP! Or I... Hello?”",
+  "They told the guards that the war was over. It was not. “Have you not heard? Peace! Hooray!” “Really? No more war?”",
+  "Behind them, French soldiers were creeping over the bridge and quietly dropping the explosives into the river. “What is that splashing?” “Fish.”",
+  "One Austrian gunner did not believe a word. He got ready to fire his cannon. Lannes sat down on it. “They are TRICKING us!” “What a comfy cannon.”",
+  "Then the commander arrived, Prince Auersperg. A sergeant told him it was a trick. Murat acted very shocked that a sergeant could speak to a prince like that. “Quite right. Arrest that man.” “I give up.”",
+  "By then the French had walked right up to them. They took the bridge, the guns and the whole Austrian camp. Hardly a shot was fired. “So there is no peace?” “There is now. Is this your bridge?”"
+ ],
+ "sources": "Wikipedia, Napoleon.org",
+ "links": [
+  {
+   "label": "Joachim Murat, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Joachim_Murat"
+  },
+  {
+   "label": "Jean Lannes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jean_Lannes"
+  },
+  {
+   "label": "Ulm campaign, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ulm_campaign"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "How do the two generals get over the bridge?",
+  "options": [
+   "They swim",
+   "They say that the war is over",
+   "They dig a tunnel"
+  ],
+  "answer": 1,
+  "explain": "With very straight faces."
+ },
+ "recap": [
+  "The bridge let the French chase the Austrian and Russian armies, which led to the Battle of Austerlitz.",
+  "A few days later a Russian general used the same fake peace trick on Murat. It worked.",
+  "Prince Auersperg was put on trial for losing the bridge."
+ ],
+ "note": "The stroll, the lie and the arrested sergeant are real, though the details vary from one account to the next. Lannes sitting on a cannon is part of the story as French officers told it. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why not just attack the bridge?",
+   "options": [
+    "It was full of explosives",
+    "It was too pretty",
+    "It was raining"
+   ],
+   "answer": 0,
+   "explain": "It would have been blown up."
+  },
+  {
+   "q": "What did the generals say?",
+   "options": [
+    "Boo",
+    "The war is over",
+    "We are lost"
+   ],
+   "answer": 1,
+   "explain": "It was a complete lie."
+  },
+  {
+   "q": "What was the splashing noise?",
+   "options": [
+    "Fish",
+    "Swimmers",
+    "Explosives going into the river"
+   ],
+   "answer": 2,
+   "explain": "Very quietly."
+  },
+  {
+   "q": "Who spotted the trick?",
+   "options": [
+    "A sergeant",
+    "The prince",
+    "A duck"
+   ],
+   "answer": 0,
+   "explain": "He was arrested for it."
+  },
+  {
+   "q": "What happened a few days later?",
+   "options": [
+    "It snowed",
+    "A Russian fooled Murat with the same trick",
+    "They gave it back"
+   ],
+   "answer": 1,
+   "explain": "Fair enough."
+  }
+ ]
+}

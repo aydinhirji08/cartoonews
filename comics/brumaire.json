@@ -1,0 +1,106 @@
+{
+ "title": "Worst Speech Ever",
+ "background": "#fbe8d4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WORST SPEECH EVER. November 1799. Napoleon has a plan to take over France. It is very simple. He will make a speech, and the politicians will let him. “And if they say no?” “Nobody says no to me.”",
+  "He spoke to the first group of politicians. He had won a lot of battles. He had not made a lot of speeches. This is something he really said. “\"I am accompanied by the god of war!\"” “By WHO, sorry?”",
+  "His secretary had to pull at his coat. This is what his secretary said he told him. “\"Leave, general. You no longer know what you are saying.\"” “I was just getting GOOD.”",
+  "Next he tried the other group, the Council of Five Hundred. They were wearing red robes. They were not in the mood. “DOWN WITH THE TYRANT!” “Let me fini... OW!”",
+  "They grabbed him, shook him and shouted. He went white. Four big soldiers had to carry him out, half fainting. “Going well, sir?” “Get my brother.”",
+  "His brother Lucien was in charge of the council. He ran outside, pointed a sword at Napoleon's chest and made a promise to the soldiers. “\"I swear to stab my own brother if he ever hurts liberty!\"” “We did not discuss this.”",
+  "It worked. Drums rolled, soldiers marched in, and the politicians jumped out of the windows in their robes. By that night Napoleon was running France. “That was not very legal.” “Mind the flowerbed, sir.”"
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Coup of 18 Brumaire, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Coup_of_18_Brumaire/"
+  },
+  {
+   "label": "Coup of 18 Brumaire, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coup_of_18_Brumaire"
+  },
+  {
+   "label": "Lucien Bonaparte, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lucien_Bonaparte"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "It is all going wrong. Who saves Napoleon?",
+  "options": [
+   "His brother",
+   "His horse",
+   "His mum"
+  ],
+  "answer": 0,
+  "explain": "With a very dramatic sword."
+ },
+ "recap": [
+  "A coup is when a small group takes over a country by force. This one is called 18 Brumaire, its date in the Revolution's own calendar.",
+  "Napoleon became First Consul. Then he held a vote on it, and his side made up millions of the yes votes.",
+  "Afterwards he claimed that politicians had attacked him with daggers. Nobody else saw any."
+ ],
+ "note": "The terrible speech, the fainting and the sword are real. The lines in quote marks are based on accounts from people who were there. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Napoleon trying to do?",
+   "options": [
+    "Take over France",
+    "Buy a house",
+    "Become an actor"
+   ],
+   "answer": 0,
+   "explain": "It is called a coup."
+  },
+  {
+   "q": "How was his speech?",
+   "options": [
+    "Brilliant",
+    "Terrible",
+    "In Latin"
+   ],
+   "answer": 1,
+   "explain": "He brought up the god of war."
+  },
+  {
+   "q": "What were the politicians wearing?",
+   "options": [
+    "Armour",
+    "Pyjamas",
+    "Red robes"
+   ],
+   "answer": 2,
+   "explain": "They were bad for running in."
+  },
+  {
+   "q": "What did Lucien do?",
+   "options": [
+    "Pointed a sword at his brother",
+    "Ran home",
+    "Sang"
+   ],
+   "answer": 0,
+   "explain": "To win over the soldiers."
+  },
+  {
+   "q": "How did the politicians leave?",
+   "options": [
+    "By balloon",
+    "Out of the windows",
+    "By the front door"
+   ],
+   "answer": 1,
+   "explain": "In a hurry."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "Dinner In A Bottle",
+ "background": "#fcecd0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: DINNER IN A BOTTLE. The French army is hungry. Food goes bad before it gets to the soldiers. So the government offers a prize: 12,000 francs to anyone who can stop it. “This biscuit moved.” “Then it is fresh.”",
+  "Nicolas Appert made sweets in Paris. He stuffed food into champagne bottles, sealed them, and boiled them. Then he waited to see what would happen. “What are you waiting for?” “I will tell you in MARCH.” Name tag: Nicolas Appert (Chef and sweet maker).",
+  "Some bottles exploded. Some smelled like a dead horse. He carried on for about 14 years. “That one was SOUP?” “It was hopeful soup.”",
+  "The navy took his bottles to sea for months. When they opened them, the peas were still green and the gravy was still nice. “It is JANUARY. These are PEAS.” “Do not question the peas.”",
+  "In 1810 he got his money, as long as he told everybody how it was done. The strange thing is that he had no idea why it worked. Nobody knew about germs yet. “So why does it not go bad?” “I boil it... very sincerely?”",
+  "That same year an Englishman patented a version in metal cans. They were tough. One of them came with instructions to cut round the top with a hammer and chisel. “How do I open it?” “Have you tried your BAYONET?”",
+  "A proper can opener was not invented until the 1850s. Everybody had to manage without one for more than 40 years. Appert did not get rich, but we still use his idea. “FORTY YEARS?” “We were very hungry and very cross.”"
+ ],
+ "sources": "History.com, Smithsonian Magazine, National Geographic, Wikipedia",
+ "links": [
+  {
+   "label": "What It Says on the Tin: A Brief History of Canned Food, History.com",
+   "url": "https://www.history.com/articles/what-it-says-on-the-tin-a-brief-history-of-canned-food"
+  },
+  {
+   "label": "The Father of Canning Knew His Process Worked, but Not Why, Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/father-canning-knew-his-process-worked-not-why-it-worked-180961960/"
+  },
+  {
+   "label": "Tin Can Titans and Bottle-Top Kings, National Geographic",
+   "url": "https://www.nationalgeographic.com/culture/article/tin-can-titans-and-bottle-top-kings"
+  },
+  {
+   "label": "Nicolas Appert, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nicolas_Appert"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "A sweet maker wants to keep food fresh. What does he put it in?",
+  "options": [
+   "Champagne bottles",
+   "Boots",
+   "Snow"
+  ],
+  "answer": 0,
+  "explain": "They are thick enough not to break."
+ },
+ "recap": [
+  "More soldiers in these wars died of hunger and disease than in battle.",
+  "About 50 years later another Frenchman, Louis Pasteur, showed that heat works because it kills germs.",
+  "Napoleon's armies mostly just took food from people along the way, which made them very unpopular."
+ ],
+ "note": "The bottles, the prize and the hammer and chisel are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was there a prize?",
+   "options": [
+    "To find the best cake",
+    "To keep army food from going bad",
+    "For fun"
+   ],
+   "answer": 1,
+   "explain": "Hungry soldiers cannot march."
+  },
+  {
+   "q": "What was Appert's job?",
+   "options": [
+    "He made sweets",
+    "He was a soldier",
+    "He was a king"
+   ],
+   "answer": 0,
+   "explain": "He was a chef as well."
+  },
+  {
+   "q": "What did he not know?",
+   "options": [
+    "How to cook",
+    "What peas were",
+    "Why his idea worked"
+   ],
+   "answer": 2,
+   "explain": "Germs had not been discovered."
+  },
+  {
+   "q": "How did people open the first cans?",
+   "options": [
+    "With hammers and bayonets",
+    "With a key",
+    "They bit them"
+   ],
+   "answer": 0,
+   "explain": "Dinner took a while."
+  },
+  {
+   "q": "When did can openers arrive?",
+   "options": [
+    "The same day",
+    "More than 40 years later",
+    "Never"
+   ],
+   "answer": 1,
+   "explain": "In the 1850s."
+  }
+ ]
+}

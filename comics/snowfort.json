@@ -1,0 +1,106 @@
+{
+ "title": "The Snow Fort",
+ "background": "#dce8f4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE SNOW FORT. 1779. Napoleone Buonaparte, aged 9, arrives at a French military school. He comes from the island of Corsica and barely speaks French. “Your name?” “Napoleone.”",
+  "The other boys laughed at his accent. They twisted his name into a French nickname that means \"straw up the nose\". “Oi! Straw Nose!” “I will REMEMBER this.”",
+  "He made hardly any friends. He read history books and got very good at maths. “Go outside and play.” “I'm invading Italy. On paper.”",
+  "Then came a winter with huge snowdrifts. Nobody could go for walks. A classmate wrote later that Napoleone had an idea: a proper fort, with trenches. “What's THAT?” “Your home until spring.”",
+  "He made two armies and gave orders to both. The battle went on for about two weeks. “We need a lunch break!” “The enemy does not have LUNCH!”",
+  "The snow began to run out. Boys started packing gravel into the snowballs, and people got hurt. The teachers stopped the war. “STONES, boys? Stones?” “Technically, sir, artillery.”",
+  "In 1785 he became an officer in the artillery, aged 16. His final report said he would make an excellent sailor. “A sailor, perhaps?” “I get seasick.”"
+ ],
+ "sources": "World History Encyclopedia, Bourrienne's memoirs, Wikipedia",
+ "links": [
+  {
+   "label": "Napoleon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Napoleon"
+  },
+  {
+   "label": "Bourrienne, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Louis_Antoine_de_Bourrienne"
+  },
+  {
+   "label": "Napoleon Bonaparte, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Napoleon_Bonaparte/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "It is snowing hard. What does young Napoleon organise?",
+  "options": [
+   "A bake sale",
+   "A war",
+   "A nap"
+  ],
+  "answer": 1,
+  "explain": "With trenches."
+ },
+ "recap": [
+  "Corsica had only become French the year before he was born. As a boy he hated France for it.",
+  "He later changed his name from Buonaparte to Bonaparte so that it sounded more French.",
+  "He was good at maths, which is how artillery officers work out where to aim."
+ ],
+ "note": "The nickname, the snow fort and the school report are real, though the snow battle comes from one friend's memoirs. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where was Napoleon born?",
+   "options": [
+    "Paris",
+    "Corsica",
+    "Russia"
+   ],
+   "answer": 1,
+   "explain": "An island in the Mediterranean."
+  },
+  {
+   "q": "Why did the other boys tease him?",
+   "options": [
+    "His accent and name",
+    "His hat",
+    "His dog"
+   ],
+   "answer": 0,
+   "explain": "He was still learning French."
+  },
+  {
+   "q": "What was he good at?",
+   "options": [
+    "Dancing",
+    "Singing",
+    "Maths"
+   ],
+   "answer": 2,
+   "explain": "And history."
+  },
+  {
+   "q": "Why was the snowball war stopped?",
+   "options": [
+    "Stones in the snowballs",
+    "It was bedtime",
+    "Someone won"
+   ],
+   "answer": 0,
+   "explain": "People got hurt."
+  },
+  {
+   "q": "What did he become at 16?",
+   "options": [
+    "A sailor",
+    "An artillery officer",
+    "A king"
+   ],
+   "answer": 1,
+   "explain": "He was in charge of cannons."
+  }
+ ]
+}

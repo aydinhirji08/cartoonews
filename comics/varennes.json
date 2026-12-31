@@ -1,0 +1,106 @@
+{
+ "title": "The King's Face",
+ "background": "#f0e0d4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE KING'S FACE. June 1791. The French Revolution has begun. King Louis XVI and his family are stuck in Paris, so they decide to run away. “You are a servant now.” “What do servants DO?”",
+  "They dressed up as servants. Then they set off in an enormous, brand new green coach, packed with food and wine. “Is that a small, secret coach?” “It has a wine rack.”",
+  "The king kept getting out to chat with farmers. The whole trip ran hours late. “Nice weather for it.” “Lovely! How are the TAXES?”",
+  "At a small town, the postmaster stared at the servant. He looked very like the man printed on the money. “Turn sideways, please.” “I would rather not.”",
+  "The postmaster jumped on a horse and beat them to the next town, Varennes. The people blocked the bridge. “Halt! Who are you?” “...Dave.”",
+  "Soldiers took the family back to Paris. Huge crowds watched in silence. Nobody took off their hats. “Why is it so quiet?” “Do not wave.”",
+  "After that, few people trusted him. France got rid of its king and was at war with most of Europe. In January 1793 Louis was executed, and later that year so was Marie Antoinette."
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Flight to Varennes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Flight_to_Varennes"
+  },
+  {
+   "label": "Jean-Baptiste Drouet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Drouet_(politician)"
+  },
+  {
+   "label": "French Revolution, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/French_Revolution/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "How does the postmaster recognise the king?",
+  "options": [
+   "By his smell",
+   "From the picture on the money",
+   "From his singing"
+  ],
+  "answer": 1,
+  "explain": "That is how the story is usually told."
+ },
+ "recap": [
+  "Before the Revolution, nobles paid very little tax and most officers had to be nobles.",
+  "When so many noble officers ran away, talented nobodies like Napoleon could rise very fast.",
+  "The family got within about 30 miles of the border."
+ ],
+ "note": "The coach, the chats and the postmaster are real. Whether it was really the money that gave the king away is not certain. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the royal family disguised as?",
+   "options": [
+    "Servants",
+    "Pirates",
+    "Nuns"
+   ],
+   "answer": 0,
+   "explain": "The king played a servant."
+  },
+  {
+   "q": "What was wrong with the coach?",
+   "options": [
+    "It had no wheels",
+    "It was huge and easy to notice",
+    "It was a boat"
+   ],
+   "answer": 1,
+   "explain": "It was brand new, too."
+  },
+  {
+   "q": "Why did they run late?",
+   "options": [
+    "Traffic",
+    "A flat tyre",
+    "The king kept stopping to chat"
+   ],
+   "answer": 2,
+   "explain": "Among other delays."
+  },
+  {
+   "q": "Where were they caught?",
+   "options": [
+    "Varennes",
+    "London",
+    "Rome"
+   ],
+   "answer": 0,
+   "explain": "In north-east France."
+  },
+  {
+   "q": "How did this help people like Napoleon?",
+   "options": [
+    "He won the coach",
+    "There were suddenly lots of army jobs free",
+    "It did not"
+   ],
+   "answer": 1,
+   "explain": "Many noble officers had fled."
+  }
+ ]
+}

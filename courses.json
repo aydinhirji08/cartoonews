@@ -3,7 +3,8 @@
   {
    "name": "WWII",
    "note": "70 cartoons",
-   "color": "#cf2f2a"
+   "color": "#cf2f2a",
+   "map": "wwii"
   },
   {
    "name": "Modern World",
@@ -26,9 +27,9 @@
   },
   {
    "name": "Napoleon",
-   "note": "Coming soon",
+   "note": "30 cartoons",
    "color": "#2f7f8c",
-   "icon": "hat"
+   "map": "napoleon"
   },
   {
    "name": "Ancient Greece",
@@ -165,6 +166,58 @@
      "@twice",
      "@vjday",
      "@onoda"
+    ]
+   }
+  ]
+ },
+ "napoleon": {
+  "Napoleon": [
+   {
+    "name": "The boy from Corsica",
+    "map": "map-nap1",
+    "cartoons": [
+     "@snowfort",
+     "@varennes",
+     "@toulon",
+     "@fortune",
+     "@arcole",
+     "@savants",
+     "@rosetta",
+     "@jaffa",
+     "@brumaire",
+     "@mule"
+    ]
+   },
+   {
+    "name": "Top of the world",
+    "map": "map-nap2",
+    "cartoons": [
+     "@toussaint",
+     "@bath",
+     "@crown",
+     "@yourbridge",
+     "@trafalgar",
+     "@austerlitz",
+     "@raft",
+     "@rabbits",
+     "@lastgun",
+     "@bottle"
+    ]
+   },
+   {
+    "name": "Everything goes wrong",
+    "map": "map-nap3",
+    "cartoons": [
+     "@alexandrov",
+     "@emptycity",
+     "@bridgemen",
+     "@toosoon",
+     "@fakenews",
+     "@tinyempire",
+     "@shootme",
+     "@mud",
+     "@neighbour",
+     "@notshort"
     ]
    }
   ]

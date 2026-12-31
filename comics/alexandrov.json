@@ -1,0 +1,110 @@
+{
+ "title": "The Soldier Who Vanished",
+ "background": "#dde6ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE SOLDIER WHO VANISHED. Russia, September 1806. Nadezhda Durova is 23. She grew up around soldiers and horses. She is told that a woman must stay at home and sew. “I hate sewing.” “Everybody hates sewing.”",
+  "That night she cut her hair, put on a soldier's uniform and left her dress on a river bank, so that people would think she had drowned. She rode away on her horse, Alkid. “Goodbye, sewing.”",
+  "The new recruit said that he was a nobleman's son called Alexander. He looked very young. The other soldiers wondered why he never grew a moustache. “Not even one hair?” “I am SAVING it.”",
+  "In battle the young soldier rode straight at a group of French horsemen to save a wounded officer. Then he lent the officer his own horse. “And how will YOU get out?” “I had not got that far.”",
+  "But a letter home had given the secret away. It went all the way up to the Tsar, who sent for the soldier. “I am told that you are not a man.” “I am a soldier, sire.”",
+  "The Tsar offered a medal and a safe trip home. The soldier begged to stay. So the Tsar gave him a medal, a place in the cavalry and a new last name, taken from his own. “You will be called Alexandrov.” “After YOU?”",
+  "Alexandrov fought Napoleon in 1812, was hit by a cannonball and kept going. He wrote a famous book, used that name for the rest of his life, and looked after stray cats and dogs. “What should I call you?” “Alexander. This one is Biscuit.”"
+ ],
+ "sources": "Encyclopedia.com, HistoryNet, University of Oxford, Wikipedia",
+ "links": [
+  {
+   "label": "Durova, Nadezhda, Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/durova-nadezhda-1783-1866"
+  },
+  {
+   "label": "Nadezhda Durova: Russian Cavalry Maiden, HistoryNet",
+   "url": "https://historynet.com/nadezhda-durova-russian-cavalry-maiden-in-the-napoleonic-wars/"
+  },
+  {
+   "label": "Nadezhda Durova, University of Oxford",
+   "url": "https://torch.ox.ac.uk/node/570751"
+  },
+  {
+   "label": "Aleksandr Aleksandrov, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aleksandr_Aleksandrov"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The Tsar has found out the secret. What does he do?",
+  "options": [
+   "Sends the soldier to prison",
+   "Lets him stay, with a new name",
+   "Laughs"
+  ],
+  "answer": 1,
+  "explain": "And gives him a medal."
+ },
+ "recap": [
+  "Older books call Alexandrov a woman in disguise. Many historians today say that he lived as a man, and use the name he chose.",
+  "He signed his letters as Alexandrov even when he was old, and got cross when people used the other name.",
+  "He left out of his book that he had been married and had a son."
+ ],
+ "note": "The dress by the river, the rescue and the meeting with the Tsar are real. All of the dialogue is invented, and so is Biscuit's name.",
+ "quiz": [
+  {
+   "q": "Why was the dress left by the river?",
+   "options": [
+    "To wash it",
+    "So people would think its owner had drowned",
+    "To sell it"
+   ],
+   "answer": 1,
+   "explain": "It was a clean getaway."
+  },
+  {
+   "q": "What did the other soldiers wonder about?",
+   "options": [
+    "The missing moustache",
+    "The horse",
+    "The hat"
+   ],
+   "answer": 0,
+   "explain": "Officers were expected to have one."
+  },
+  {
+   "q": "What gave the secret away?",
+   "options": [
+    "A photo",
+    "A dog",
+    "A letter home"
+   ],
+   "answer": 2,
+   "explain": "It ended up with the Tsar."
+  },
+  {
+   "q": "What did the Tsar give the soldier?",
+   "options": [
+    "A new name and a place in the cavalry",
+    "A telling off",
+    "A cat"
+   ],
+   "answer": 0,
+   "explain": "Alexandrov, from Alexander."
+  },
+  {
+   "q": "What did Alexandrov do later?",
+   "options": [
+    "Became a tsar",
+    "Wrote a famous book",
+    "Sewed"
+   ],
+   "answer": 1,
+   "explain": "It was a hit."
+  }
+ ]
+}

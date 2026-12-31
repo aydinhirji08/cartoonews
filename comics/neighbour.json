@@ -1,0 +1,110 @@
+{
+ "title": "The New Neighbour",
+ "background": "#e2f0ea",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE NEW NEIGHBOUR. 1815. This time they send Napoleon to St Helena, a lonely rock in the middle of the Atlantic Ocean. A 13-year-old called Betsy Balcombe lives there. “I heard that he eats PEOPLE.” “Not on Sundays.”",
+  "His house was not ready, so he moved in with her family for two months. Betsy spoke French, and he liked testing her on geography. “What is the capital of Russia?” “St Petersburg now. Moscow before.”",
+  "Then he asked who had burned Moscow. Betsy went red. She said that she did not know. In her book she remembered him laughing. “I... could not say, sir.” “You know very well. It was ME!”",
+  "She was not scared of him for long. She picked up his sword and chased him into a corner with it. The generals who had come with him were horrified. “Careful. That one is REAL.” “Then say sorry for cheating at cards!”",
+  "The garden was looked after by an old man called Toby. He had been kidnapped in Asia years before and enslaved. Napoleon asked to buy his freedom. The British governor said no. “He asked. That is more than most.” “I am sorry, Toby.”",
+  "Then he had to move to Longwood, a damp house full of rats, with soldiers all round it. In 1818 Betsy's family went back to England. He was very sad. “Will you be all right?” “\"Soon you will be sailing away, leaving me to die on this rock.\"”",
+  "Napoleon died there on 5 May 1821, aged 51. Betsy grew up and wrote a book about her neighbour. People still read it. “What was he really like?” “He was a terrible loser.”"
+ ],
+ "sources": "Napoleon.org, Cambridge University Press, Project Gutenberg, Wikipedia",
+ "links": [
+  {
+   "label": "To Befriend an Emperor, Napoleon.org",
+   "url": "https://www.napoleon.org/en/magazine/publications/to-befriend-an-emperor-betsy-balcombes-memoirs-of-napoleon-on-st-helena/"
+  },
+  {
+   "label": "Recollections of the Emperor Napoleon, Cambridge University Press",
+   "url": "https://cambridge.org/core/books/recollections-of-the-emperor-napoleon/11120C917E0E17FD564283B474AD055F"
+  },
+  {
+   "label": "Napoleon's Young Neighbor, Project Gutenberg",
+   "url": "https://gutenberg.org/files/35037/35037-h/35037-h.htm"
+  },
+  {
+   "label": "Betsy Balcombe, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Betsy_Balcombe"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Napoleon asks Betsy who burned Moscow. What does she say?",
+  "options": [
+   "It was you!",
+   "She does not know",
+   "A dragon"
+  ],
+  "answer": 1,
+  "explain": "She was being polite."
+ },
+ "recap": [
+  "His doctors said that he died of a stomach illness, and most experts today think it was stomach cancer.",
+  "Some people think he was poisoned with arsenic. Tests show that he had high levels of it all his life, as many people did then.",
+  "Napoleon had brought slavery back in French colonies in 1802. His kindness to Toby does not cancel that out."
+ ],
+ "note": "The geography test, the sword and Toby are from Betsy's own book. Napoleon's line in quote marks is as she remembered it. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where was Napoleon sent?",
+   "options": [
+    "Paris",
+    "St Helena",
+    "Elba again"
+   ],
+   "answer": 1,
+   "explain": "A long way from anywhere."
+  },
+  {
+   "q": "Who was Betsy?",
+   "options": [
+    "A 13-year-old who lived there",
+    "A soldier",
+    "His sister"
+   ],
+   "answer": 0,
+   "explain": "She was not easily scared."
+  },
+  {
+   "q": "What did she chase him with?",
+   "options": [
+    "A broom",
+    "A goose",
+    "His own sword"
+   ],
+   "answer": 2,
+   "explain": "The generals did not laugh."
+  },
+  {
+   "q": "What did Napoleon ask for on behalf of Toby?",
+   "options": [
+    "His freedom",
+    "A new hat",
+    "A holiday"
+   ],
+   "answer": 0,
+   "explain": "The answer was no."
+  },
+  {
+   "q": "What did Betsy do later?",
+   "options": [
+    "Became a queen",
+    "Wrote a book about him",
+    "Forgot him"
+   ],
+   "answer": 1,
+   "explain": "It is our best source for this story."
+  }
+ ]
+}

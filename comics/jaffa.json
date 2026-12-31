@@ -1,0 +1,106 @@
+{
+ "title": "The Painting",
+ "background": "#ebe2d4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE PAINTING. Paris, 1804. Everybody wants to see a new painting. It shows Napoleon bravely touching a man who has the plague. “How kind he looks.” “I was there.”",
+  "In March 1799 the army went from Egypt into Palestine and attacked the town of Jaffa. When the soldiers got in, they killed many of the people who lived there.",
+  "Thousands of soldiers inside gave up. They were promised that they would live. Napoleon said that he could not feed them, and ordered his men to kill them on the beach. It took days.",
+  "Some of his own officers were sickened by it. They wrote about it in their letters and diaries. “We gave them our word.” “I know.”",
+  "Then plague broke out in the French army. Napoleon did visit the hospital, and he did touch the sick, to show the others not to be afraid. “You should not be in here, sir.” “Then they would all run.”",
+  "When the army went back to Egypt, some men were too sick to move. Napoleon suggested giving them poison. His doctor said no. This is what he is said to have answered. “It might be kinder.” “\"My duty is to preserve life.\"”",
+  "Newspapers in Britain told the story of the killings. So Napoleon ordered this painting. It shows the hospital. It does not show the beach. “Is it true?” “Half of it.”"
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Napoleon's Campaign in Egypt and Syria, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Napoleon's_Campaign_in_Egypt_and_Syria/"
+  },
+  {
+   "label": "Siege of Jaffa, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Jaffa"
+  },
+  {
+   "label": "Bonaparte Visiting the Plague Victims of Jaffa, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bonaparte_Visiting_the_Plague_Victims_of_Jaffa"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The painting shows Napoleon touching a man with plague. Did that happen?",
+  "options": [
+   "Yes, but it is not the whole story",
+   "No, never",
+   "He was not in Jaffa"
+  ],
+  "answer": 0,
+  "explain": "The next panels show what it leaves out."
+ },
+ "recap": [
+  "Estimates of the number of prisoners killed go from about 2,000 to over 4,000.",
+  "The doctor was René-Nicolas Desgenettes. Napoleon later denied the story about the poison.",
+  "Paintings can lie without showing anything false, just by choosing what to leave out."
+ ],
+ "note": "The killings, the hospital visit and the painting are real. Except for the doctor's reported answer, all of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What does the painting show?",
+   "options": [
+    "A picnic",
+    "Napoleon visiting sick soldiers",
+    "A race"
+   ],
+   "answer": 1,
+   "explain": "It was made to look heroic."
+  },
+  {
+   "q": "What did Napoleon order at Jaffa?",
+   "options": [
+    "The killing of prisoners who had given up",
+    "A party",
+    "A new road"
+   ],
+   "answer": 0,
+   "explain": "They had been promised their lives."
+  },
+  {
+   "q": "Why did he touch the sick?",
+   "options": [
+    "By accident",
+    "To heal them",
+    "To stop his army panicking"
+   ],
+   "answer": 2,
+   "explain": "It was brave. It was also a show."
+  },
+  {
+   "q": "What did the doctor refuse to do?",
+   "options": [
+    "Poison his patients",
+    "Wash",
+    "Leave"
+   ],
+   "answer": 0,
+   "explain": "He said his job was to keep people alive."
+  },
+  {
+   "q": "Why was the painting ordered?",
+   "options": [
+    "For a birthday",
+    "To answer the bad stories about him",
+    "To sell"
+   ],
+   "answer": 1,
+   "explain": "It worked for a long time."
+  }
+ ]
+}

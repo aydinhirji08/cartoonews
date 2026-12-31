@@ -1,0 +1,106 @@
+{
+ "title": "The Bridge Builders",
+ "background": "#dfe8ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BRIDGE BUILDERS. November 1812. What is left of Napoleon's army is freezing, starving and trying to get out of Russia. There is a river in the way. “Where is the bridge?” “The Russians burned it.”",
+  "It was called the Berezina. It should have been frozen hard enough to walk on, but the ice had melted. Three Russian armies were closing in. “Can we build two bridges?” “We were told to burn our tools, sire.”",
+  "But General Eblé had not burned everything. He had disobeyed the order, and saved six wagons of tools, nails and coal. “You KEPT them?” “I am 54. I have met rivers before.” Name tag: Jean Baptiste Eblé (General of bridges).",
+  "About 400 men, many of them Dutch, took off their coats and got into the water. It was up to their chests, and full of ice. They could only work for a few minutes at a time. “Hand me the next one.” “Here.”",
+  "They built two bridges in a day. When the bridges broke, they got back in and mended them, three times in one night. Tens of thousands of people crossed. “Nobody ordered them to go back in. They just went.”",
+  "Many others, including women and children, were left behind when the bridges had to be burned. Thousands died there.",
+  "Of the bridge builders, almost none lived to see home. General Eblé died of exhaustion a month later. They had saved the army, and the Emperor."
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Battle of Berezina, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Berezina"
+  },
+  {
+   "label": "Jean Baptiste Eblé, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jean_Baptiste_Ebl%C3%A9"
+  },
+  {
+   "label": "French invasion of Russia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/French_invasion_of_Russia"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The army was ordered to burn its tools. How can it build a bridge?",
+  "options": [
+   "With spoons",
+   "One general had disobeyed",
+   "It cannot"
+  ],
+  "answer": 1,
+  "explain": "He had saved six wagons."
+ },
+ "recap": [
+  "More than 500,000 soldiers had gone into Russia. Perhaps 100,000 came out.",
+  "In French, \"a Berezina\" still means a total disaster.",
+  "Soon afterwards Napoleon left his army and raced home to Paris, where some officers had tried to take over by saying that he was dead."
+ ],
+ "note": "The river, the saved tools and the men in the water are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why could they not walk across the river?",
+   "options": [
+    "The ice had melted",
+    "It was too wide to see across",
+    "There were sharks"
+   ],
+   "answer": 0,
+   "explain": "It had turned just warm enough."
+  },
+  {
+   "q": "What had General Eblé kept?",
+   "options": [
+    "His diary",
+    "Tools, nails and coal",
+    "A boat"
+   ],
+   "answer": 1,
+   "explain": "Against orders."
+  },
+  {
+   "q": "Where were many of the builders from?",
+   "options": [
+    "Brazil",
+    "Spain",
+    "The Netherlands"
+   ],
+   "answer": 2,
+   "explain": "They were expert bridge men."
+  },
+  {
+   "q": "What did they do when the bridges broke?",
+   "options": [
+    "Got back into the water",
+    "Ran",
+    "Sang"
+   ],
+   "answer": 0,
+   "explain": "In the middle of the night."
+  },
+  {
+   "q": "What does \"a Berezina\" mean in French today?",
+   "options": [
+    "A party",
+    "A disaster",
+    "A bridge"
+   ],
+   "answer": 1,
+   "explain": "People still say it."
+  }
+ ]
+}

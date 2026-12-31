@@ -1,0 +1,110 @@
+{
+ "title": "Go On, Shoot Me",
+ "background": "#e4ecf6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: GO ON, SHOOT ME. 1 March 1815. Napoleon lands in France with about 1,000 men. The new king, Louis XVIII, has 200,000. “So the plan is...” “We walk to Paris.”",
+  "They went through the mountains, to keep away from towns that did not like him. They walked 50 kilometres a day through snow and mud. “My feet are SIBERIA, sire.” “You have BEEN to Siberia. Nearly.”",
+  "Near a village called Laffrey, a whole battalion of the king's soldiers blocked the road. They had orders to shoot him. “Is that really him?” “I was in Russia with him.”",
+  "Napoleon told his men to put down their guns. He walked up to the soldiers on his own, opened his coat and said something like this. “\"If any of you wants to shoot his Emperor, here I am!\"” “FIRE!”",
+  "There was a long silence. Then all of the soldiers shouted \"Long live the Emperor!\" and ran to hug him. They joined his army. “We MISSED you!” “I should hope so.”",
+  "Marshal Ney had once been his best general. Now he worked for the king. He promised to bring Napoleon back to Paris in an iron cage. Then he changed sides as well. “About the cage thing.” “We will not talk about it.”",
+  "Louis XVIII ran away in the middle of the night. On 20 March Napoleon was carried up the palace stairs by the crowd. He had taken back France without firing a shot. “So who is in charge THIS week?” “Same as the week before last year.”"
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Hundred Days, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Hundred_Days/"
+  },
+  {
+   "label": "Hundred Days, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hundred_Days"
+  },
+  {
+   "label": "Michel Ney, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Michel_Ney"
+  },
+  {
+   "label": "Route Napoléon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Route_Napol%C3%A9on"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Soldiers are blocking the road with orders to shoot. What does Napoleon do?",
+  "options": [
+   "Hides",
+   "Walks right up to them",
+   "Pays them"
+  ],
+  "answer": 1,
+  "explain": "With his coat open."
+ },
+ "recap": [
+  "Many people were glad to have him back. Others, especially in the west and south of France, hated the idea.",
+  "There is a famous list of newspaper headlines that go from \"The Monster has landed\" to \"His Majesty is in Paris\". It was probably made up later.",
+  "He was back for about 100 days. Then came Waterloo."
+ ],
+ "note": "The walk, the open coat and the iron cage are real. Napoleon's words were reported in several slightly different ways. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How many men did he land with?",
+   "options": [
+    "About 1,000",
+    "About a million",
+    "Two"
+   ],
+   "answer": 0,
+   "explain": "Against an army of 200,000."
+  },
+  {
+   "q": "What did the soldiers at Laffrey do?",
+   "options": [
+    "Shot him",
+    "Joined him",
+    "Fell asleep"
+   ],
+   "answer": 1,
+   "explain": "After a very long silence."
+  },
+  {
+   "q": "What had Marshal Ney promised to bring him back in?",
+   "options": [
+    "A box",
+    "A taxi",
+    "An iron cage"
+   ],
+   "answer": 2,
+   "explain": "He got over it."
+  },
+  {
+   "q": "What did King Louis do?",
+   "options": [
+    "Ran away",
+    "Fought him",
+    "Said hello"
+   ],
+   "answer": 0,
+   "explain": "At night."
+  },
+  {
+   "q": "How many shots did it take?",
+   "options": [
+    "A thousand",
+    "None",
+    "One"
+   ],
+   "answer": 1,
+   "explain": "All the way to Paris."
+  }
+ ]
+}

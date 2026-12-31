@@ -1,0 +1,102 @@
+{
+ "title": "No Fear",
+ "background": "#fbe6cc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: NO FEAR. Toulon, 1793. The town has let the British navy in. France wants it back. A captain of 24 turns up to look after the cannons. “Who are YOU?” “Your new boss.”",
+  "His general was an artist who knew nothing about guns. Napoleon showed him one hill. From there, he said, you could hit every ship in the harbour. “I mostly paint.” “Then paint THAT HILL. As ours.”",
+  "One of his gun positions was so close to the enemy that nobody would work there. Gunners who did were being killed. “I am not going up there.” “Neither am I.”",
+  "So Napoleon put up a sign. It said: \"Battery of men without fear\". After that, everybody wanted a turn. “I'M not scared!” “I was here FIRST!”",
+  "He was telling a sergeant called Junot what to write when a cannonball landed next to them. It covered the letter in sand. “Are you all right?” “Great! No need to blot the ink.”",
+  "In December they took the hill in the rain. Napoleon was stabbed in the leg. The British had to leave, just as he had said they would. “Sir, you are BLEEDING.” “I told you. THAT hill.”",
+  "He was made a general. He was still only 24. But the new government also shot hundreds of people in Toulon for helping the British. “Did they all deserve it?” “No.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Siege of Toulon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Toulon_(1793)"
+  },
+  {
+   "label": "Jean-Andoche Junot, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jean-Andoche_Junot"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Nobody will work the dangerous guns. What does Napoleon do?",
+  "options": [
+   "Shouts",
+   "Puts up a sign",
+   "Does it himself"
+  ],
+  "answer": 1,
+  "explain": "He called it the battery of men without fear."
+ },
+ "recap": [
+  "The Revolution meant you could be promoted for being good, not only for being noble.",
+  "Junot, the sergeant with the sandy letter, later became a general and a duke.",
+  "A few months later Napoleon was locked up for having the wrong political friends. He was soon let out."
+ ],
+ "note": "The sign, the sand and the leg wound are real, or at least very old stories. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who was helping the town of Toulon?",
+   "options": [
+    "The British navy",
+    "The Romans",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "France wanted them out."
+  },
+  {
+   "q": "How old was Napoleon?",
+   "options": [
+    "54",
+    "14",
+    "24"
+   ],
+   "answer": 2,
+   "explain": "Very young to run the guns."
+  },
+  {
+   "q": "What did his sign do?",
+   "options": [
+    "Fell over",
+    "Made everyone want the dangerous job",
+    "Scared the birds"
+   ],
+   "answer": 1,
+   "explain": "Clever, and a bit wicked."
+  },
+  {
+   "q": "What did Junot say about the sand?",
+   "options": [
+    "It would dry the ink",
+    "It was in his eye",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "People used sand to dry ink then."
+  },
+  {
+   "q": "What did he become afterwards?",
+   "options": [
+    "A painter",
+    "A general",
+    "A sailor"
+   ],
+   "answer": 1,
+   "explain": "At 24."
+  }
+ ]
+}

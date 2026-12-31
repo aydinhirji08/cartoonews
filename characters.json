@@ -159,6 +159,41 @@
    "name": "Sandor",
    "line": "Fast. Not bulletproof.",
    "fact": "Sandor was the white horse of Amedeo Guillet, the Devil Commander. The British captured him later in 1941."
+  },
+  "fortune": {
+   "name": "Fortuné",
+   "line": "He was here first",
+   "fact": "Josephine's pug bit Napoleon on their wedding night and left a scar."
+  },
+  "savants": {
+   "name": "The Cairo Balloon",
+   "line": "It was going so well",
+   "fact": "Napoleon's scientists launched a balloon in Cairo to impress everybody. It caught fire."
+  },
+  "rosetta": {
+   "name": "The Rosetta Stone",
+   "line": "Says everything three times",
+   "fact": "It carries the same text in three scripts, which let people read hieroglyphs again."
+  },
+  "bath": {
+   "name": "The Imperial Bathtub",
+   "line": "Has seen too much",
+   "fact": "Napoleon was in the bath when he told his brothers that he was selling Louisiana. He soaked one of them."
+  },
+  "bottle": {
+   "name": "The Hopeful Peas",
+   "line": "Still green. Nobody knows why.",
+   "fact": "Nicolas Appert kept food fresh in sealed, boiled bottles, years before anyone understood germs."
+  },
+  "tinyempire": {
+   "name": "The Bee of Elba",
+   "line": "Gets things done",
+   "fact": "Napoleon put bees on the flag of Elba, his tiny island empire. They are still on it."
+  },
+  "rabbits": {
+   "name": "The Important Lettuce",
+   "line": "Mistaken for an emperor",
+   "fact": "Farm rabbits are said to have mobbed Napoleon because they thought he was bringing dinner."
   }
  },
  "crew": {
@@ -366,10 +401,40 @@
   },
   "crouton": {
    "name": "Corporal Crouton",
-   "role": "Napoleon",
+   "role": "Loyal. Mostly hat.",
    "lines": {
-    "soon": [
-     "The Emperor is not ready. Also, I can't see a thing under this hat."
+    "start": [
+     "The Emperor orders you to read {next}. I can't see him, but I can hear him.",
+     "A new chapter! March! Which way is forward? This hat, you know."
+    ],
+    "going": [
+     "{left} to go. In Russia we walked further than that for a potato.",
+     "Onwards to {next}! I will follow your voice."
+    ],
+    "test": [
+     "All read! Now the test. 7 out of 10, or the Emperor makes his face."
+    ],
+    "waiting": [
+     "You have read everything. I salute you. Or possibly a tree."
+    ],
+    "passed": [
+     "Victory! I would throw my hat in the air, but it would kill someone."
+    ],
+    "locked": [
+     "Halt! The bridge is out. Pass the test before this one."
+    ],
+    "win": [
+     "Magnifique! They will put you in a painting. On a horse. You were on a mule.",
+     "Bravo! I almost saw it!"
+    ],
+    "lose": [
+     "A tactical retreat. We do not say the word 'lost'. Read it again.",
+     "Merde. Once more, from the top."
+    ],
+    "tap": [
+     "Who's there?",
+     "It is not a big hat. I am a small corporal.",
+     "Is it lunch?"
     ]
    }
   },
@@ -399,6 +464,44 @@
      "Still wrapping this one up."
     ]
    }
+  },
+  "bunny": {
+   "name": "General Fluff",
+   "role": "Beat Napoleon. Once.",
+   "lines": {
+    "start": [
+     "I made Napoleon run for his coach. You can manage ten comics. Start with {next}."
+    ],
+    "going": [
+     "{left} left. Attack from both sides. It worked for us.",
+     "Keep going. {next} next. I am told there is lettuce."
+    ],
+    "test": [
+     "The enemy is a 10-question test. Charge its ankles."
+    ],
+    "waiting": [
+     "All done. We feast. On leaves."
+    ],
+    "passed": [
+     "Chapter captured. I have seen emperors do worse. I have seen one cry."
+    ],
+    "locked": [
+     "No. Pass the test before this one first. Rules are rules, even for rabbits."
+    ],
+    "win": [
+     "Excellent. You may join the cavalry. We hop.",
+     "That is how you beat an emperor."
+    ],
+    "lose": [
+     "I have seen cabbages do better. Again.",
+     "Regroup. Nibble something. Read it again."
+    ],
+    "tap": [
+     "I am not cute. I am a general.",
+     "Do you have a carrot? Think carefully.",
+     "We were bought from a farm. We rose up."
+    ]
+   }
   }
  },
  "courses": {
@@ -421,7 +524,8 @@
    "phone"
   ],
   "Napoleon": [
-   "crouton"
+   "crouton",
+   "bunny"
   ],
   "Ancient Greece": [
    "bust"

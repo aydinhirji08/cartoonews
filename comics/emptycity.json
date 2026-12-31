@@ -1,0 +1,106 @@
+{
+ "title": "Nobody Home",
+ "background": "#f4e4d8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: NOBODY HOME. June 1812. Napoleon invades Russia with more than 500,000 soldiers from all over Europe. He thinks it will take three weeks. “Home by August!” “Did you pack a coat?”",
+  "The Russians would not stop and fight. They walked backwards for hundreds of miles, burning their own fields so that there was nothing to eat. “Stand STILL!” “They burned the bread, sire.”",
+  "In September they fought at last, at Borodino. In a single day about 70,000 men were killed or wounded. Neither side really won.",
+  "A week later Napoleon reached Moscow. He waited at the gate for somebody to come and surrender. Nobody came. Almost everyone had left. “Is it a HOLIDAY?” “We found one man, sire. He is drunk.”",
+  "That night fires broke out all over the city. The Russian governor had taken away all of the fire engines. “Where are the PUMPS?” “They have burned their own CAPITAL.”",
+  "Napoleon sat in the ruins for five weeks. He wrote to his old friend the Tsar to offer peace. The Tsar did not answer. “Any post?” “No, sire. And it is getting chilly.”",
+  "On 19 October he gave up and turned for home. It was a thousand miles away. Winter was coming, there was no food, and most of his army would never get back."
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "French invasion of Russia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/French_invasion_of_Russia"
+  },
+  {
+   "label": "Battle of Borodino, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Borodino"
+  },
+  {
+   "label": "Fire of Moscow, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fire_of_Moscow_(1812)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Napoleon gets to Moscow. Who comes to surrender?",
+  "options": [
+   "The Tsar",
+   "Nobody",
+   "A choir"
+  ],
+  "answer": 1,
+  "explain": "The city was almost empty."
+ },
+ "recap": [
+  "Only about half of the soldiers were French. The rest were Poles, Germans, Italians, Dutch, Swiss and more.",
+  "More soldiers were lost to heat, hunger and disease on the way there than to the snow on the way back.",
+  "The Russians call it the Patriotic War. Tolstoy's War and Peace is about it."
+ ],
+ "note": "The retreat, the empty city and the missing fire engines are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How many soldiers did Napoleon take?",
+   "options": [
+    "More than 500,000",
+    "500",
+    "5,000"
+   ],
+   "answer": 0,
+   "explain": "From all over Europe."
+  },
+  {
+   "q": "What did the Russians do at first?",
+   "options": [
+    "Surrendered",
+    "Went backwards and burned the food",
+    "Built a wall"
+   ],
+   "answer": 1,
+   "explain": "It worked terribly well."
+  },
+  {
+   "q": "What did he find in Moscow?",
+   "options": [
+    "A party",
+    "A trap door",
+    "Hardly anybody"
+   ],
+   "answer": 2,
+   "explain": "Then it burned down."
+  },
+  {
+   "q": "What had the governor taken away?",
+   "options": [
+    "The fire engines",
+    "The bells",
+    "The doors"
+   ],
+   "answer": 0,
+   "explain": "So that nobody could stop the fires."
+  },
+  {
+   "q": "What did the Tsar say to peace?",
+   "options": [
+    "Yes",
+    "Nothing at all",
+    "Maybe"
+   ],
+   "answer": 1,
+   "explain": "Napoleon waited for five weeks."
+  }
+ ]
+}

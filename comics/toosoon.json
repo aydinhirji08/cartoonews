@@ -1,0 +1,110 @@
+{
+ "title": "One Bridge",
+ "background": "#ece2d0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ONE BRIDGE. Leipzig, October 1813. Nearly all of Europe has joined up against Napoleon. Half a million soldiers fight here for four days. “We should leave, sire.” “How many bridges are there?”",
+  "It was the biggest battle Europe had ever seen. Around 90,000 people were killed or wounded.",
+  "Napoleon was beaten. His army had to get away over the river Elster, and there was one bridge. The plan was simple. Everybody crosses, and then it gets blown up. “Blow it up when we are all over.” “And WHEN is that?”",
+  "The general in charge gave the job to a colonel. The colonel was not sure about the time, so he went off to ask. He left a corporal with the match. “Wait here. Do not touch anything.” “What if somebody comes?”",
+  "The corporal heard shooting. He saw enemy soldiers near the river. There was nobody to ask. “Is it now? Is this it?” “I do not know. You have the match.”",
+  "He lit it. The bridge was still full of people. About 30,000 French soldiers were trapped on the wrong side. Many drowned trying to swim, including the Polish hero Prince Poniatowski.",
+  "Napoleon blamed the corporal and the colonel. He did not blame the man who had brought an army to a city with one way out. Six months later his enemies were in Paris. “We could have built more bridges, sire.” “Yes. I know.”"
+ ],
+ "sources": "World History Encyclopedia, History of War, Age of Revolution, History.com",
+ "links": [
+  {
+   "label": "Battle of Leipzig, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/article/2287/battle-of-leipzig/"
+  },
+  {
+   "label": "Fourth day of the battle of Leipzig, History of War",
+   "url": "https://www.historyofwar.org/articles/battles_leipzig_19_october.html"
+  },
+  {
+   "label": "Battle of Leipzig, History.com",
+   "url": "https://www.history.com/topics/france/battle-of-leipzig"
+  },
+  {
+   "label": "Battle of Leipzig, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Leipzig"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The corporal has the match and nobody to ask. What happens?",
+  "options": [
+   "He waits",
+   "He blows the bridge up too soon",
+   "He goes home"
+  ],
+  "answer": 1,
+  "explain": "With people still on it."
+ },
+ "recap": [
+  "It is called the Battle of the Nations, because more than a dozen countries were in it.",
+  "In the middle of the battle, soldiers from Saxony changed sides.",
+  "In April 1814 Napoleon had to give up his throne."
+ ],
+ "note": "The bridge, the missing colonel and the corporal are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How many bridges could the army use?",
+   "options": [
+    "One",
+    "Ten",
+    "None"
+   ],
+   "answer": 0,
+   "explain": "That was the whole problem."
+  },
+  {
+   "q": "Why was the colonel not there?",
+   "options": [
+    "He was asleep",
+    "He had gone to check the orders",
+    "He had been fired"
+   ],
+   "answer": 1,
+   "explain": "He left a corporal in charge."
+  },
+  {
+   "q": "What went wrong?",
+   "options": [
+    "The match was wet",
+    "The bridge fell down by itself",
+    "It was blown up too early"
+   ],
+   "answer": 2,
+   "explain": "Tens of thousands were cut off."
+  },
+  {
+   "q": "Who drowned in the river?",
+   "options": [
+    "Prince Poniatowski",
+    "Napoleon",
+    "The Tsar"
+   ],
+   "answer": 0,
+   "explain": "He had been made a marshal days before."
+  },
+  {
+   "q": "What is the battle also called?",
+   "options": [
+    "The Big One",
+    "The Battle of the Nations",
+    "The Bridge War"
+   ],
+   "answer": 1,
+   "explain": "So many countries were there."
+  }
+ ]
+}

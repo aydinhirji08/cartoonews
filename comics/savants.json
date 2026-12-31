@@ -1,0 +1,106 @@
+{
+ "title": "Bring A Scientist",
+ "background": "#fdeccb",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: BRING A SCIENTIST. 1798. Napoleon sails to conquer Egypt. He takes about 35,000 soldiers. He also takes more than 150 scientists, artists and engineers. “Can you shoot?” “I draw fish.”",
+  "Nobody told them where they were going until they were at sea. Then they had to march across the desert in thick wool uniforms. “I am being cooked.” “Interesting! At what temperature?”",
+  "When enemy horsemen attacked, the army made big squares. The soldiers liked to say that the order was: \"Donkeys and scientists in the middle!\" “Donkeys and scientists, IN!” “In THAT order?”",
+  "Near the pyramids they beat a big army of horsemen called Mamluks. Napoleon said later that he had told his men this before the battle. “\"Forty centuries look down upon you!\"” “Do they have water?”",
+  "In Cairo they set up a science club. To impress everybody, they launched a giant balloon. It caught fire and fell out of the sky. “Was it meant to do that?” “Yes.”",
+  "The people of Cairo rose up against the French. Napoleon's soldiers fired cannons at the great mosque of al-Azhar. Thousands of Egyptians were killed.",
+  "Meanwhile the scientists measured everything. They made a book so huge that it took more than 20 years to print. It started the modern study of ancient Egypt. “I drew 900 animals.” “I drew one. It was a camel. It bit me.”"
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Napoleon's Campaign in Egypt and Syria, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Napoleon's_Campaign_in_Egypt_and_Syria/"
+  },
+  {
+   "label": "Commission des Sciences et des Arts, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Commission_des_Sciences_et_des_Arts"
+  },
+  {
+   "label": "Description de l'Égypte, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Description_de_l%27%C3%89gypte"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Enemies are attacking! Who goes in the middle of the square, where it is safe?",
+  "options": [
+   "The general",
+   "The donkeys and the scientists",
+   "The flag"
+  ],
+  "answer": 1,
+  "explain": "The donkeys were carrying the water."
+ },
+ "recap": [
+  "Napoleon wanted to hurt Britain by cutting its route to India.",
+  "The British admiral Nelson found the French ships and destroyed nearly all of them. The army was stuck.",
+  "After a year Napoleon slipped away home. He left his army behind."
+ ],
+ "note": "The donkeys, the balloon and the giant book are real. The line in quote marks is Napoleon's own later version. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who did Napoleon take as well as soldiers?",
+   "options": [
+    "Clowns",
+    "Scientists and artists",
+    "His mother"
+   ],
+   "answer": 1,
+   "explain": "More than 150 of them."
+  },
+  {
+   "q": "Where did scientists go in a battle?",
+   "options": [
+    "In the middle, with the donkeys",
+    "At the front",
+    "Home"
+   ],
+   "answer": 0,
+   "explain": "The soldiers found it very funny."
+  },
+  {
+   "q": "What happened to the balloon?",
+   "options": [
+    "It reached France",
+    "It won a prize",
+    "It caught fire"
+   ],
+   "answer": 2,
+   "explain": "Nobody was impressed."
+  },
+  {
+   "q": "Who destroyed the French ships?",
+   "options": [
+    "Nelson",
+    "A storm",
+    "The donkeys"
+   ],
+   "answer": 0,
+   "explain": "At the Battle of the Nile."
+  },
+  {
+   "q": "What did the scientists make?",
+   "options": [
+    "A pyramid",
+    "A gigantic book about Egypt",
+    "A zoo"
+   ],
+   "answer": 1,
+   "explain": "It took over 20 years to print."
+  }
+ ]
+}

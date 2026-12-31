@@ -1,0 +1,106 @@
+{
+ "title": "Nice Horse",
+ "background": "#e0ebf2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: NICE HORSE. You may have seen this painting. Napoleon crosses the Alps on a wild white horse, calmly pointing at the sky. “Was he not cold?” “Oh, he was not THERE.”",
+  "What really happened: in May 1800 he crossed a few days after his army, in good weather. He was on a mule. “Hold on to the ears, sir.” “Tell no one.” Name tag: Pierre-Nicolas Dorsaz (Mule guide, 27).",
+  "The cannons were the hard part. The army put them inside hollow tree trunks. About a hundred men dragged each one up through the snow. “Why not go ROUND?” “\"It will be a surprise,\" he said.”",
+  "The mule slipped on a narrow path, and the guide caught Napoleon before he fell off. The guide did not know who his passenger was. They got chatting. “I want a farm, and to marry Eléonore.” “Do you, now?”",
+  "At the monastery at the top, monks gave the soldiers bread, cheese and wine. Napoleon wrote the guide a note. It was an order to pay him enough for a farm. “Who ARE you?” “I am in the army.”",
+  "Later the artist, David, asked him to sit for the painting. Napoleon refused. He said nobody cares if a picture of a great man looks like him. “I need to see your FACE.” “Just make it great.”",
+  "So the artist dressed his own son in Napoleon's uniform and put him at the top of a ladder. The horse was borrowed too. “More WIND in your hair!” “I want to get down, Dad.”"
+ ],
+ "sources": "Wikipedia, Palace of Versailles",
+ "links": [
+  {
+   "label": "Napoleon Crossing the Alps, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps"
+  },
+  {
+   "label": "Great St Bernard Pass, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_St_Bernard_Pass"
+  },
+  {
+   "label": "Battle of Marengo, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Marengo"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "In the painting he rides a horse. What did he really ride?",
+  "options": [
+   "A mule",
+   "A cow",
+   "A tank"
+  ],
+  "answer": 0,
+  "explain": "Led by a local guide."
+ },
+ "recap": [
+  "The crossing let him surprise the Austrians in Italy. He then almost lost the Battle of Marengo, until help arrived late in the day.",
+  "Napoleon liked the painting so much that he ordered three more.",
+  "Fifty years later another artist painted the true version, with the mule."
+ ],
+ "note": "The mule, the tree trunks, the farm and the ladder are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Napoleon ride over the Alps?",
+   "options": [
+    "A white horse",
+    "A mule",
+    "A sledge"
+   ],
+   "answer": 1,
+   "explain": "It was much safer."
+  },
+  {
+   "q": "How did they move the cannons?",
+   "options": [
+    "Inside hollow tree trunks",
+    "By magic",
+    "On a train"
+   ],
+   "answer": 0,
+   "explain": "About a hundred men to each."
+  },
+  {
+   "q": "What did the guide want?",
+   "options": [
+    "A medal",
+    "A hat",
+    "A farm and a wife"
+   ],
+   "answer": 2,
+   "explain": "He got the money for the farm."
+  },
+  {
+   "q": "Who posed for the painting?",
+   "options": [
+    "The artist's son",
+    "Napoleon",
+    "A monk"
+   ],
+   "answer": 0,
+   "explain": "On a ladder."
+  },
+  {
+   "q": "What did the crossing do?",
+   "options": [
+    "Nothing",
+    "Surprised the Austrians",
+    "Started a ski resort"
+   ],
+   "answer": 1,
+   "explain": "They did not expect him from that side."
+  }
+ ]
+}

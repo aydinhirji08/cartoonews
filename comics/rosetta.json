@@ -1,0 +1,106 @@
+{
+ "title": "The Stone",
+ "background": "#ece4d0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE STONE. Egypt, July 1799. French soldiers are fixing up an old fort near the town of Rashid. The French call it Rosetta. “More rocks.” “Keep digging.”",
+  "One rock was covered in tiny writing. Officer Pierre-François Bouchard saw that it might matter. “Nice. Shall I put it in the wall?” “DO NOT put it in the wall.”",
+  "It said the same thing three times: in Greek, in everyday Egyptian, and in hieroglyphs. Nobody had been able to read hieroglyphs for about 1,400 years. “It is a DICTIONARY!” “It is a tax notice, sir.”",
+  "In 1801 the British beat the French in Egypt and took the stone. The French scientists were so angry that they said they would rather burn their notes than hand them over. “Finders keepers.” “WE found it!”",
+  "Neither of them asked the Egyptians. It has been in the British Museum since 1802. Many people in Egypt would like it back. “May I say something?” “We are closed.”",
+  "Experts fought over the code for 20 years. In 1822 a Frenchman, Jean-François Champollion, saw how it worked. He ran to his brother, shouted \"I've got it!\" and fainted. “Got WHAT?” “...”",
+  "Three thousand years of writing could be read again: letters, love poems, jokes and complaints. “What does this one say?” “\"My brother owes me a goat.\"”"
+ ],
+ "sources": "British Museum, World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Everything you ever wanted to know about the Rosetta Stone, British Museum",
+   "url": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone"
+  },
+  {
+   "label": "Rosetta Stone, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+  },
+  {
+   "label": "Jean-François Champollion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Why was this stone so useful?",
+  "options": [
+   "It was gold",
+   "It said the same thing in three kinds of writing",
+   "It was heavy"
+  ],
+  "answer": 1,
+  "explain": "And scholars could already read the Greek."
+ },
+ "recap": [
+  "The text is about a priests' decree from 196 BC. It praises the king and mentions taxes.",
+  "Thomas Young, an Englishman, worked out part of the code before Champollion did.",
+  "The last known hieroglyphs were carved in the year 394."
+ ],
+ "note": "The find, the argument and the faint are real. All of the dialogue is invented, and so is the goat.",
+ "quiz": [
+  {
+   "q": "Who found the stone?",
+   "options": [
+    "Soldiers fixing a fort",
+    "A cat",
+    "Napoleon himself"
+   ],
+   "answer": 0,
+   "explain": "In 1799."
+  },
+  {
+   "q": "How many kinds of writing are on it?",
+   "options": [
+    "One",
+    "Three",
+    "Ten"
+   ],
+   "answer": 1,
+   "explain": "Two languages, three scripts."
+  },
+  {
+   "q": "Where is it today?",
+   "options": [
+    "Cairo",
+    "Paris",
+    "London"
+   ],
+   "answer": 2,
+   "explain": "In the British Museum."
+  },
+  {
+   "q": "Who cracked hieroglyphs in 1822?",
+   "options": [
+    "Champollion",
+    "Nelson",
+    "A robot"
+   ],
+   "answer": 0,
+   "explain": "Then he fainted."
+  },
+  {
+   "q": "What is the text about?",
+   "options": [
+    "Treasure",
+    "A decree about a king and taxes",
+    "Football"
+   ],
+   "answer": 1,
+   "explain": "Not very exciting, but very useful."
+  }
+ ]
+}

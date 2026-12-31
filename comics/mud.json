@@ -1,0 +1,106 @@
+{
+ "title": "Mud",
+ "background": "#e8e0d0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: MUD. 17 June 1815, near a village called Waterloo in Belgium. It pours with rain all night. Tomorrow Napoleon will fight the Duke of Wellington. “My boot has GONE.” “Gone where?”",
+  "In the morning the ground was too wet to move the cannons. Napoleon waited for it to dry. He gave away hours. More enemies were on their way. “Should we not start?” “It will be as easy as breakfast.”",
+  "He had sent Marshal Grouchy with 33,000 men to chase the Prussian army. Grouchy heard the guns of the battle in the distance. His generals begged him to go and help. “March to the CANNONS, sir!” “My orders say this way.”",
+  "Marshal Ney thought that Wellington was running away. He sent thousands of horsemen at him, with nobody to back them up. The British stood in squares, and the horses would not charge the bayonets. “Here they come again.” “Hold the line.”",
+  "Late in the afternoon a great dark mass of soldiers came out of the woods. Napoleon hoped it was Grouchy. It was the Prussians. “Is that Grouchy?” “No, sire.”",
+  "By night the French army had broken. About 50,000 men were dead or wounded in a few muddy fields. Wellington cried when he was read the list of names. This is what he wrote. \"Nothing except a battle lost can be half so melancholy as a battle won.\"",
+  "Napoleon gave up his throne four days later. It was the end of more than 20 years of war. Between three and six million people had died. “Is it over now?” “Yes. It is over.”"
+ ],
+ "sources": "National Army Museum, World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Battle of Waterloo, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+  },
+  {
+   "label": "Emmanuel de Grouchy, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Emmanuel_de_Grouchy,_marquis_de_Grouchy"
+  },
+  {
+   "label": "Battle of Waterloo, National Army Museum",
+   "url": "https://www.nam.ac.uk/explore/battle-waterloo"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Soldiers are coming out of the woods. Who are they?",
+  "options": [
+   "Grouchy's men, to help Napoleon",
+   "The Prussians, to help Wellington",
+   "Lost tourists"
+  ],
+  "answer": 1,
+  "explain": "It decided the battle."
+ },
+ "recap": [
+  "Only about a third of Wellington's army was British. The rest were Dutch, Belgian and German.",
+  "Historians still argue about what lost it: the mud, Grouchy, Ney or Napoleon himself.",
+  "Europe's big powers did not all fight each other again for almost 40 years."
+ ],
+ "note": "The mud, the lost marshal and the mistaken cavalry charge are real. Wellington's words are from a letter he wrote the next day, slightly shortened. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Napoleon start late?",
+   "options": [
+    "He overslept",
+    "The ground was too muddy for cannons",
+    "He lost his hat"
+   ],
+   "answer": 1,
+   "explain": "It cost him hours."
+  },
+  {
+   "q": "What did Marshal Grouchy do when he heard the guns?",
+   "options": [
+    "Stuck to his orders",
+    "Ran to help",
+    "Went home"
+   ],
+   "answer": 0,
+   "explain": "He never arrived."
+  },
+  {
+   "q": "How did the British stop the horsemen?",
+   "options": [
+    "With carrots",
+    "With a wall",
+    "By standing in squares"
+   ],
+   "answer": 2,
+   "explain": "Horses will not run onto bayonets."
+  },
+  {
+   "q": "Who arrived in the afternoon?",
+   "options": [
+    "The Prussians",
+    "The Russians",
+    "The rabbits"
+   ],
+   "answer": 0,
+   "explain": "On Wellington's side."
+  },
+  {
+   "q": "How did Wellington feel about winning?",
+   "options": [
+    "Thrilled",
+    "Terribly sad",
+    "Bored"
+   ],
+   "answer": 1,
+   "explain": "So many of his friends were dead."
+  }
+ ]
+}

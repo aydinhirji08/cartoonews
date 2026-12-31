@@ -1,0 +1,106 @@
+{
+ "title": "The Bathtub",
+ "background": "#dcf0f0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BATHTUB. Paris, April 1803. Napoleon is in his bath. It smells of cologne. His brothers Joseph and Lucien have come to shout at him. “You sold WHAT?” “Pass the soap.”",
+  "Napoleon owned a gigantic piece of America called Louisiana. After losing his army in Haiti, he had no use for it. He needed cash for another war with Britain. “You cannot sell a quarter of a CONTINENT!” “Watch me.”",
+  "Joseph said that he would fight the plan in parliament. Napoleon shot up out of the water, then let himself fall back in. It soaked Joseph from head to foot. “These are my GOOD trousers.” “You are INSOLENT!”",
+  "A servant in the corner was so frightened that he fainted. Everybody stopped shouting to pick him up. Then they carried on. “...” “AND ANOTHER THING!”",
+  "The Americans had only come to buy one city, New Orleans. They had a budget of about 10 million dollars. “Would you like all of it?” “All of... WHAT?” Name tag: Robert Livingston (US minister).",
+  "They agreed on 15 million dollars. It doubled the size of the United States, for about 3 cents an acre. The American government had to borrow the money. “Did we just buy a third of a country?” “No refunds.”",
+  "But the land was not empty. Dozens of Native nations lived there, and none of them had sold it. Nobody asked them. “He sold what?” “Our home. To each other.”"
+ ],
+ "sources": "History.com, Lewis-Clark.org, Library of Congress",
+ "links": [
+  {
+   "label": "8 Things You May Not Know About the Louisiana Purchase, History.com",
+   "url": "https://www.history.com/articles/8-things-you-may-not-know-about-the-louisiana-purchase"
+  },
+  {
+   "label": "April 11, 1803, Discover Lewis and Clark",
+   "url": "https://lewis-clark.org/day-by-day/11-apr-1803/"
+  },
+  {
+   "label": "The Louisiana Purchase, Library of Congress",
+   "url": "https://www.loc.gov/collections/louisiana-european-explorations-and-the-louisiana-purchase/articles-and-essays/the-louisiana-purchase/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "His brother says he will stop the deal. What does Napoleon do?",
+  "options": [
+   "Cries",
+   "Splashes him",
+   "Agrees"
+  ],
+  "answer": 1,
+  "explain": "On purpose."
+ },
+ "recap": [
+  "Louisiana was much bigger than today's state. All or part of 15 US states came out of it.",
+  "In practice America bought the right to take the land. It then spent decades forcing Native people off it.",
+  "The final cost, with interest, was more than 23 million dollars."
+ ],
+ "note": "The bath, the splash and the fainting servant come from Lucien's own memoirs. All of the dialogue is invented, except that Napoleon did call Joseph insolent.",
+ "quiz": [
+  {
+   "q": "Where did the big argument happen?",
+   "options": [
+    "In a bath",
+    "On a ship",
+    "At a zoo"
+   ],
+   "answer": 0,
+   "explain": "His brothers walked in on him."
+  },
+  {
+   "q": "What did Napoleon sell?",
+   "options": [
+    "His hat",
+    "Louisiana",
+    "Corsica"
+   ],
+   "answer": 1,
+   "explain": "It was enormous."
+  },
+  {
+   "q": "What had the Americans come to buy?",
+   "options": [
+    "Cheese",
+    "A boat",
+    "Just New Orleans"
+   ],
+   "answer": 2,
+   "explain": "They went home with a lot more."
+  },
+  {
+   "q": "What happened to the servant?",
+   "options": [
+    "He fainted",
+    "He bought it",
+    "He laughed"
+   ],
+   "answer": 0,
+   "explain": "It was a loud argument."
+  },
+  {
+   "q": "Who was left out of the deal?",
+   "options": [
+    "The King of Spain",
+    "The Native nations who lived there",
+    "Joseph"
+   ],
+   "answer": 1,
+   "explain": "It was their home."
+  }
+ ]
+}

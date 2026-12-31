@@ -1,0 +1,110 @@
+{
+ "title": "The Swamp",
+ "background": "#e8ecc8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE SWAMP. Italy, November 1796. Napoleon needs to get his army over a small bridge at Arcole. The Austrians are shooting at anyone who tries. “You go first.” “No, please. You.”",
+  "His men would not move. So he grabbed a flag and ran out in front of everybody. “WHO IS WITH ME?” “How far in front?”",
+  "The Austrians fired. His friend Jean-Baptiste Muiron was standing in front of him, and was killed. People said that he had saved Napoleon's life.",
+  "Everybody turned and ran. In the crush, Napoleon was pushed off the bank and into a swamp. He was stuck up to his shoulders in mud. “Where is the general?!” “That hat is talking.”",
+  "His brother and some soldiers pulled him out just before the Austrians reached him. “Good charge, sir.” “Not. One. Word.”",
+  "It took three days to win the battle. In the end they mostly went round the bridge, and tricked the Austrians with a few drums and trumpets behind them. “Trumpets! We are surrounded!” “Toot.”",
+  "Then he had a painting made. It shows him on the bridge, clean and handsome, with his hair blowing in the wind. There is no swamp. “Shall I put the mud in?” “What mud?”"
+ ],
+ "sources": "The Open University, Napoleon-Empire.org, TheCollector, Wikipedia",
+ "links": [
+  {
+   "label": "The portrait of Napoleon, OpenLearn, The Open University",
+   "url": "https://www.open.edu/openlearn/history-the-arts/history-art/napoleonic-paintings/content-section-2.1"
+  },
+  {
+   "label": "Battle of Arcole, Napoleon-Empire.org",
+   "url": "https://www.napoleon-empire.org/en/battles/arcole.php"
+  },
+  {
+   "label": "A Portrait of Napoleon Bonaparte as a Work of Propaganda, TheCollector",
+   "url": "https://www.thecollector.com/napoleon-bonaparte-portraits-propaganda-art/"
+  },
+  {
+   "label": "Jean-Baptiste Muiron, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Muiron"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Napoleon charges the bridge with a flag. Where does he end up?",
+  "options": [
+   "On the other side",
+   "In a swamp",
+   "In a tree"
+  ],
+  "answer": 1,
+  "explain": "The painting leaves that out."
+ },
+ "recap": [
+  "Muiron was not forgotten. Napoleon named a ship after him, and it later carried him home from Egypt.",
+  "Napoleon was one of the first leaders to use paintings and newspapers to turn himself into a legend.",
+  "In Italy he won battle after battle, and also sent home shiploads of stolen art."
+ ],
+ "note": "The flag, the swamp and the painting are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Napoleon grab to make his men follow?",
+   "options": [
+    "A trumpet",
+    "A flag",
+    "A sandwich"
+   ],
+   "answer": 1,
+   "explain": "It did not really work."
+  },
+  {
+   "q": "What happened to Muiron?",
+   "options": [
+    "He was killed protecting Napoleon",
+    "He ran away",
+    "He became king"
+   ],
+   "answer": 0,
+   "explain": "He was 22."
+  },
+  {
+   "q": "Where was Napoleon stuck?",
+   "options": [
+    "In a lift",
+    "In a tent",
+    "In a swamp"
+   ],
+   "answer": 2,
+   "explain": "Up to his shoulders."
+  },
+  {
+   "q": "How did they fool the Austrians?",
+   "options": [
+    "With drums and trumpets behind them",
+    "With a wooden horse",
+    "With a letter"
+   ],
+   "answer": 0,
+   "explain": "It sounded like an army."
+  },
+  {
+   "q": "What does the famous painting show?",
+   "options": [
+    "The mud",
+    "A heroic charge over the bridge",
+    "The lunch break"
+   ],
+   "answer": 1,
+   "explain": "It never happened like that."
+  }
+ ]
+}

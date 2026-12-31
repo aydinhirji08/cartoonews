@@ -1,0 +1,102 @@
+{
+ "title": "Napoleon Is Dead!",
+ "background": "#eee8d4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: NAPOLEON IS DEAD!. Dover, England, 21 February 1814, one in the morning. Somebody bangs on the door of an inn. He is soaking wet, in a bright red uniform. “What time do you call this?” “NAPOLEON IS DEAD!”",
+  "He said that he was an officer called du Bourg, just off a boat from France. The Allies were in Paris. The war was won! Then he jumped in a coach to London. “Dead? How?” “Chopped up by COSSACKS, madam.”",
+  "Then a second coach came over London Bridge, covered in green leaves. The men inside threw out bits of paper saying \"Long live the King!\" “Is it a parade?” “It is PEACE!”",
+  "At the Stock Exchange everybody went wild. When a war is going well, government bonds are worth more. Prices shot up all morning. “BUY! BUY!” “BUY WHAT?”",
+  "A few people were not buying. They were selling. They had bought more than a million pounds' worth the week before. “Oh, go on then. You have them.” “THANK YOU!”",
+  "By the afternoon nobody could find any officer called du Bourg. Napoleon was alive. In fact, he had just won some battles. “So he is not chopped up?” “Not even slightly.”",
+  "The wet officer turned out to be a conman who owed a lot of money. Lord Cochrane, a famous naval hero, went to prison for it as well. He always swore that he was innocent. “I had nothing to DO with this.” “Then why was he at your HOUSE?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Great Stock Exchange Fraud of 1814, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814"
+  },
+  {
+   "label": "Thomas Cochrane, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Cochrane,_10th_Earl_of_Dundonald"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The good news was a lie. What was it for?",
+  "options": [
+   "A birthday joke",
+   "To make money on the stock market",
+   "To cheer people up"
+  ],
+  "answer": 1,
+  "explain": "Prices went up, and they sold."
+ },
+ "recap": [
+  "With no phones or telegraph wires, it took hours to check whether news was true.",
+  "Spreading lies to push a price up and then selling is still a crime. It is called pump and dump.",
+  "Cochrane was thrown out of the navy. He went on to lead the navies of Chile and Brazil, and was forgiven in 1832."
+ ],
+ "note": "The wet officer, the leafy coach and the sale are real. Whether Cochrane was guilty is still argued about. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the fake news?",
+   "options": [
+    "It would snow",
+    "Napoleon was dead",
+    "The king had resigned"
+   ],
+   "answer": 1,
+   "explain": "He was fine."
+  },
+  {
+   "q": "Why did it make prices rise?",
+   "options": [
+    "People thought that the war was won",
+    "They were bored",
+    "It was a Monday"
+   ],
+   "answer": 0,
+   "explain": "Winning makes a government a safer bet."
+  },
+  {
+   "q": "What was on the second coach?",
+   "options": [
+    "Flowers",
+    "Cheese",
+    "Green leaves"
+   ],
+   "answer": 2,
+   "explain": "To look like a victory."
+  },
+  {
+   "q": "What did the plotters do when prices went up?",
+   "options": [
+    "Sold",
+    "Slept",
+    "Sang"
+   ],
+   "answer": 0,
+   "explain": "They had bought a week earlier."
+  },
+  {
+   "q": "What do we call this trick today?",
+   "options": [
+    "Hide and seek",
+    "Pump and dump",
+    "Tag"
+   ],
+   "answer": 1,
+   "explain": "It is still illegal."
+  }
+ ]
+}

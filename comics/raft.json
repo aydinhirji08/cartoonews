@@ -1,0 +1,106 @@
+{
+ "title": "Boys On A Raft",
+ "background": "#dcecf0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: BOYS ON A RAFT. June 1807. Napoleon has beaten Russia too. He and Tsar Alexander must talk. But where? Neither one will go to the other one's side of the river. “What about the middle?” “It is WATER.”",
+  "So the French built a raft in the middle of the river Neman, with a fancy tent on it. They rowed out from each side at exactly the same time. “Row FASTER.” “We have to be equal, sire.”",
+  "Napoleon got there first anyway. The first thing the Tsar is said to have told him was that he hated the English too. “\"I hate the English as much as you do.\"” “Then we have peace!”",
+  "The two most powerful men in Europe talked for almost two hours, and got on brilliantly. Later they swapped medals and went for rides together. “Nice boots.” “Nice hat.”",
+  "The King of Prussia was not invited. He had to wait on the bank in the rain, on his horse, while they decided what would happen to his country. “Can anybody hear them?” “They are laughing, sir.”",
+  "His wife, Queen Louise, went to ask Napoleon to be kind. She was brave and clever, and he admired her. He took half of Prussia all the same. “One city. Give us one city back.” “What a lovely dress.”",
+  "The new best friends stayed friends for five years. Then Napoleon invaded Russia. He started by crossing the very same river. “We had a RAFT.” “People change.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Treaties of Tilsit, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaties_of_Tilsit"
+  },
+  {
+   "label": "Queen Louise of Prussia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Louise_of_Mecklenburg-Strelitz"
+  },
+  {
+   "label": "Alexander I of Russia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alexander_I_of_Russia"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Neither emperor will cross the river. Where do they meet?",
+  "options": [
+   "On a bridge",
+   "On a raft in the middle",
+   "By letter"
+  ],
+  "answer": 1,
+  "explain": "With a tent on it."
+ },
+ "recap": [
+  "They agreed to stop all trade with Britain. It hurt Russia so much that the deal fell apart.",
+  "Out of the land taken from Prussia, Napoleon made a small Polish state. Many Poles fought for him because of it.",
+  "Prussia was so ashamed that it rebuilt its whole army and its schools."
+ ],
+ "note": "The raft, the rain and the queen are real. The Tsar's first words are as they were reported later. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where did the two emperors meet?",
+   "options": [
+    "On a raft",
+    "In a pub",
+    "On a mountain"
+   ],
+   "answer": 0,
+   "explain": "Exactly in the middle of a river."
+  },
+  {
+   "q": "Why there?",
+   "options": [
+    "To fish",
+    "So that neither had to go to the other",
+    "It was sunny"
+   ],
+   "answer": 1,
+   "explain": "It was all about pride."
+  },
+  {
+   "q": "Who had to wait in the rain?",
+   "options": [
+    "Napoleon",
+    "A dog",
+    "The King of Prussia"
+   ],
+   "answer": 2,
+   "explain": "It was about his country, too."
+  },
+  {
+   "q": "Who asked Napoleon for a city back?",
+   "options": [
+    "Queen Louise",
+    "Josephine",
+    "The Pope"
+   ],
+   "answer": 0,
+   "explain": "He said no."
+  },
+  {
+   "q": "What happened five years later?",
+   "options": [
+    "They went on holiday",
+    "Napoleon invaded Russia",
+    "They built a bigger raft"
+   ],
+   "answer": 1,
+   "explain": "Across the same river."
+  }
+ ]
+}

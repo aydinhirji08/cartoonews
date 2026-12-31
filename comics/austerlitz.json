@@ -1,0 +1,106 @@
+{
+ "title": "The Trap",
+ "background": "#f6ead4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE TRAP. December 1805, near the town of Austerlitz. Napoleon is far from home. The armies of Russia and Austria are bigger than his. “They have more men, sire.” “Good. Let us look WORSE.”",
+  "So he pretended to be scared. He asked for peace talks. He pulled back from the best hill on the battlefield, as if he was in a panic. “He is running away!” “He does seem a bit... tidy.”",
+  "The old Russian commander, Kutuzov, smelled a trap. The young Tsar did not want to wait. When the plan was read out that night, Kutuzov fell asleep. “And THEN, the third column...” “Zzz.”",
+  "Napoleon walked through his camp in the dark. His soldiers lit torches made of straw to show him the way. It was a year to the day since he was crowned. “Happy anniversary, sire!” “This is the finest evening of my life.”",
+  "In the morning there was thick fog. The Russians marched down off the hill to chase him. Then the sun came out, and 17,000 French soldiers walked up out of the fog. “They have left the hill EMPTY!” “Yes. It is mine now.”",
+  "The army was cut in half. By evening about 9,000 French soldiers and more than 15,000 Russians and Austrians were dead or wounded. Thousands more were captured.",
+  "Napoleon announced that 20,000 Russians had drowned in a frozen lake. Later the lake was drained. They found lots of horses and cannons, and very few people. “So you made up a number?” “I rounded it.”"
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Battle of Austerlitz, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz"
+  },
+  {
+   "label": "Mikhail Kutuzov, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mikhail_Kutuzov"
+  },
+  {
+   "label": "Napoleon Bonaparte, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Napoleon_Bonaparte/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "His enemies have a bigger army. What does Napoleon do?",
+  "options": [
+   "Runs home",
+   "Pretends to be weak",
+   "Sends flowers"
+  ],
+  "answer": 1,
+  "explain": "So that they would attack where he wanted."
+ },
+ "recap": [
+  "It is called the Battle of the Three Emperors, because the rulers of France, Russia and Austria were all there.",
+  "It is often said to be his best battle. Armies still study it.",
+  "It ended the Holy Roman Empire, which had lasted for about a thousand years."
+ ],
+ "note": "The fake panic, the sleeping general, the torches and the fog are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Napoleon leave the best hill?",
+   "options": [
+    "It was cold",
+    "To trick his enemies",
+    "He got lost"
+   ],
+   "answer": 1,
+   "explain": "He wanted them to come down after him."
+  },
+  {
+   "q": "What did Kutuzov do during the meeting?",
+   "options": [
+    "Slept",
+    "Danced",
+    "Cried"
+   ],
+   "answer": 0,
+   "explain": "He did not like the plan."
+  },
+  {
+   "q": "What hid the French army?",
+   "options": [
+    "Trees",
+    "A wall",
+    "Fog"
+   ],
+   "answer": 2,
+   "explain": "Until the sun came out."
+  },
+  {
+   "q": "What did the soldiers light for Napoleon?",
+   "options": [
+    "Straw torches",
+    "Fireworks",
+    "A cake"
+   ],
+   "answer": 0,
+   "explain": "On the anniversary of his crowning."
+  },
+  {
+   "q": "What did he make up afterwards?",
+   "options": [
+    "His name",
+    "The number of people who drowned",
+    "The weather"
+   ],
+   "answer": 1,
+   "explain": "The lake was drained and searched."
+  }
+ ]
+}

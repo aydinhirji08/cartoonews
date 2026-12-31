@@ -1,0 +1,110 @@
+{
+ "title": "The Dog Bites",
+ "background": "#fbe0e8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE DOG BITES. Paris, March 1796. Napoleon is marrying Josephine, a glamorous widow of 32. The wedding is at 8 in the evening. It is now 10. “He is LATE.” “Zzzz.”",
+  "He finally ran in, two hours late, and woke up the man who was marrying them. Then they both lied about their ages on the form. “I am 28.” “What a coincidence. So am I.”",
+  "That night there was somebody else in the bed. It was her dog, a bad-tempered pug called Fortuné. “He goes, or I go.” “Then goodnight, dear.”",
+  "Fortuné bit him on the leg. Napoleon had the scar for years. “AAARGH! My LEG!” “He likes you!”",
+  "Two days later he left to fight a war in Italy. He wrote her huge, soppy letters, sometimes several a day. “\"A thousand kisses... but send none back. They burn my blood!\"” “Sir, the Austrians are here.”",
+  "She hardly ever wrote back. She was busy with somebody else, a young officer called Hippolyte Charles. “Eleven letters from the general.” “Put them with the others.”",
+  "He forgave her, later. In 1810 he divorced her because he wanted a son to rule after him. When she died, he shut himself in his room for two days. “And what about the dog?” “He lost a fight. With the cook's dog.”"
+ ],
+ "sources": "National Geographic, Smithsonian Magazine, Mental Floss, Psychology Today",
+ "links": [
+  {
+   "label": "The truth behind the love story of Napoleon and Joséphine, National Geographic",
+   "url": "https://www.nationalgeographic.com/premium/article/napoleon-josephine-true-relationship-infidelity-influence"
+  },
+  {
+   "label": "The Real History Behind Empress Joséphine, Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/the-real-history-behind-empress-josephine-in-ridley-scotts-napoleon-180983290/"
+  },
+  {
+   "label": "Facts About Joséphine de Beauharnais, Mental Floss",
+   "url": "https://www.mentalfloss.com/history/royalty/josephine-de-beauharnais-napoleon-facts"
+  },
+  {
+   "label": "The Dogs of Napoleon Bonaparte, Psychology Today",
+   "url": "https://psychologytoday.com/us/blog/canine-corner/201803/the-dogs-napoleon-bonaparte"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "It is the wedding night. Who is already in the bed?",
+  "options": [
+   "A spy",
+   "A dog",
+   "A cannon"
+  ],
+  "answer": 1,
+  "explain": "And he was not moving."
+ },
+ "recap": [
+  "Josephine had nearly been executed in the Revolution. Her first husband was.",
+  "Her real first name was Marie Josèphe Rose. Everyone called her Rose, until Napoleon decided on Josephine.",
+  "His next wife, Marie Louise, was a princess of Austria, the country he kept fighting."
+ ],
+ "note": "The late arrival, the fake ages and the bite are real. The letter in quote marks is adapted from one of his. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How late was Napoleon to his own wedding?",
+   "options": [
+    "Two hours",
+    "Two minutes",
+    "A week"
+   ],
+   "answer": 0,
+   "explain": "The registrar fell asleep."
+  },
+  {
+   "q": "What did they both lie about?",
+   "options": [
+    "Their names",
+    "Their ages",
+    "The dog"
+   ],
+   "answer": 1,
+   "explain": "So the gap looked smaller."
+  },
+  {
+   "q": "Who was Fortuné?",
+   "options": [
+    "A general",
+    "A cook",
+    "A pug"
+   ],
+   "answer": 2,
+   "explain": "With strong opinions."
+  },
+  {
+   "q": "What did Fortuné do?",
+   "options": [
+    "Bit Napoleon",
+    "Ran away",
+    "Sang"
+   ],
+   "answer": 0,
+   "explain": "On the leg."
+  },
+  {
+   "q": "Why did Napoleon divorce Josephine?",
+   "options": [
+    "The dog",
+    "He wanted a son as his heir",
+    "She was late"
+   ],
+   "answer": 1,
+   "explain": "It took until 1810."
+  }
+ ]
+}

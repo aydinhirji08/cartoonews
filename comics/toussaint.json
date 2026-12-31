@@ -1,0 +1,106 @@
+{
+ "title": "The Roots",
+ "background": "#dcecd8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE ROOTS. Saint-Domingue, now called Haiti. About half a million enslaved Africans are forced to grow sugar here for France. In 1791 they rise up. “They have an army.” “So do we.”",
+  "Toussaint Louverture had been enslaved himself. He turned farm workers into an army that beat the French, the Spanish and the British. “Who taught him to do this?” “Nobody did.”",
+  "In 1794 France agreed that slavery was over. By 1801 Toussaint was running the whole island. He wrote it into law: nobody here will ever be a slave again. “Do you think it will last?” “There is a new man in Paris.” Name tag: Toussaint Louverture (Governor).",
+  "It was Napoleon. He wanted the sugar money. He brought slavery back in other French colonies, and sent a huge army to take this one. “Take away his soldiers. Then take him.” “And after that?”",
+  "They invited Toussaint to a meeting and arrested him. As they put him on the ship, he gave them a warning. “\"You have cut down only the trunk of the tree of liberty.\"” “Get on board.”",
+  "\"It will grow back from the roots, for they are many and deep.\" They locked him in a freezing fort in the mountains of France. He died there in April 1803.",
+  "The roots grew. The army Napoleon sent was destroyed by fighters and by yellow fever. On 1 January 1804 Haiti became a free country. “Are we really free?” “Say it again.”"
+ ],
+ "sources": "World History Encyclopedia, Wikipedia",
+ "links": [
+  {
+   "label": "Haitian Revolution, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Haitian_Revolution/"
+  },
+  {
+   "label": "Toussaint Louverture, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Toussaint_Louverture"
+  },
+  {
+   "label": "Haitian Revolution, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The French cannot beat Toussaint. How do they catch him?",
+  "options": [
+   "With a net",
+   "By inviting him to a meeting",
+   "He gives up"
+  ],
+  "answer": 1,
+  "explain": "It was a trap."
+ },
+ "recap": [
+  "It is the only time in history that enslaved people overthrew their masters and founded their own country.",
+  "France later made Haiti pay a huge sum for the \"property\" it had lost. That included the people. Paying it off took over a century.",
+  "Without Haiti, Napoleon had no use for his land in America. That is the next story."
+ ],
+ "note": "Toussaint's words in quote marks are as they were reported. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did enslaved people in Haiti have to grow?",
+   "options": [
+    "Tulips",
+    "Sugar",
+    "Rice"
+   ],
+   "answer": 1,
+   "explain": "It made France very rich."
+  },
+  {
+   "q": "Who led their army?",
+   "options": [
+    "Toussaint Louverture",
+    "Napoleon",
+    "Nelson"
+   ],
+   "answer": 0,
+   "explain": "He had been enslaved too."
+  },
+  {
+   "q": "What did Napoleon want to do?",
+   "options": [
+    "Say thank you",
+    "Go on holiday",
+    "Take control and bring slavery back"
+   ],
+   "answer": 2,
+   "explain": "For the money."
+  },
+  {
+   "q": "What did Toussaint say would grow back?",
+   "options": [
+    "The tree of liberty",
+    "His beard",
+    "The sugar"
+   ],
+   "answer": 0,
+   "explain": "From its roots."
+  },
+  {
+   "q": "What happened in 1804?",
+   "options": [
+    "Napoleon won",
+    "Haiti became free",
+    "The island sank"
+   ],
+   "answer": 1,
+   "explain": "On 1 January."
+  }
+ ]
+}
