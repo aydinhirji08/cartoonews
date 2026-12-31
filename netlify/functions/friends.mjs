@@ -4,11 +4,15 @@ import { createHash, randomInt } from 'node:crypto';
 import { signedIn, json, body, change, store, cleanName, tidy, okName, NAME_RULE } from '../lib.mjs';
 
 const ABC = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789', MAX = 100;
-// Everyone starts out friends with the host. This is a fingerprint of the host's email, so the address is not in a public repo.
-const HOST = 'ef03eac519815bde7ae78efaa53fb024233c32d1afe94d38b1e6185bdb25ea2c';
-const isHost = u => !!u.email && createHash('sha256').update('cartoonews-host:' + u.email.toLowerCase()).digest('hex') === HOST;
+// Everyone starts out friends with the people who make Cartoonews. These are fingerprints of their emails,
+// so the addresses are not in a public repo. Add new ones at the end; the order matters.
+const HOSTS = [
+  'ef03eac519815bde7ae78efaa53fb024233c32d1afe94d38b1e6185bdb25ea2c', // Aydin
+  '8198d360f4b562d3177f7ff8e80ec90407900e04c68fa22e4ce6a812742dda99', // Cassim
+];
+const hostNo = u => u.email ? HOSTS.indexOf(createHash('sha256').update('cartoonews-host:' + u.email.toLowerCase()).digest('hex')) : -1;
 const pub = id => createHash('sha256').update('friend:' + id).digest('hex').slice(0, 16);
-const blank = () => ({ username: '', code: '', friends: [], inbox: [], requests: [], sent: [], no: [], met: false, hidden: false });
+const blank = () => ({ username: '', code: '', friends: [], inbox: [], requests: [], sent: [], no: [], met: false, knows: [], hidden: false });
 const without = (a, x) => a.filter(i => i !== x), plus = (a, x) => a.includes(x) ? a : [...a, x];
 const db = () => store('friends'), load = id => db().get('u/' + id, { type: 'json' });
 const edit = (id, fn) => change('friends', 'u/' + id, old => fn({ ...blank(), ...old }));
@@ -68,12 +72,16 @@ async function view(user, me) {
 export default signedIn(async (req, user) => {
   let me = await mine(user);
   const byPub = (p, list = me.friends) => list.find(id => pub(id) === p);
-  // Once per person, so removing the host later sticks. The host cannot turn up in this step before having an account.
-  let met = null;
-  if (isHost(user)) { if (!me.host) { me = await edit(user.id, d => ({ ...d, host: true, met: true })); await db().setJSON('host', user.id); } }
-  else if (!me.met) {
-    const id = await db().get('host', { type: 'json' }), h = id && await load(id);
-    if (h) { const join = x => d => ({ ...d, met: true, friends: plus(d.friends, x), requests: without(d.requests, x), sent: without(d.sent, x) }); await edit(id, d => ({ ...join(user.id)(d) })); me = await edit(user.id, join(id)); met = h.username; }
+  // Once per person and host, so removing one later sticks. A host counts from the first time they open the site.
+  const met = [], own = hostNo(user);
+  if (own >= 0 && me.hostNo !== own) { me = await edit(user.id, d => ({ ...d, host: true, hostNo: own })); await db().setJSON('host/' + own, user.id); }
+  for (let i = 0; i < HOSTS.length; i++) {
+    if (i === own || me.knows.includes(i) || (i === 0 && me.met)) continue;
+    const id = await db().get('host/' + i, { type: 'json' }) || (i === 0 ? await db().get('host', { type: 'json' }) : null), h = id && await load(id);
+    if (!h) continue;
+    if (!me.friends.includes(id)) met.push(h.username);
+    const join = (x, n) => d => ({ ...d, knows: n < 0 ? d.knows : plus(d.knows, n), friends: plus(d.friends, x), requests: without(d.requests, x), sent: without(d.sent, x), no: without(d.no, x) });
+    await edit(id, join(user.id, own)); me = await edit(user.id, join(id, i));
   }
   const befriend = async id => { const join = x => d => ({ ...d, friends: plus(d.friends, x), requests: without(d.requests, x), sent: without(d.sent, x), no: without(d.no, x) }); await edit(id, join(user.id)); me = await edit(user.id, join(id)); };
   const full = d => d.friends.length >= MAX && !d.host;
