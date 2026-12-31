@@ -1,0 +1,110 @@
+{
+ "title": "Desert Rats",
+ "background": "#f6d9b4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: DESERT RATS. Britain's 7th Armoured Division wanted a fierce mascot. They chose a jerboa: small, fast, and very good at not dying in a desert. “Terrifying.” “I'm mostly ears.”",
+  "Who picked it? One story says the commander's wife spotted it at Cairo Zoo. Historians have checked, and they're not convinced. “It's ADORABLE.” “That's the problem, dear.”",
+  "February 1941. A beaten Italian army was escaping up the coast road. The Desert Rats' orders: cut across the open desert and get in front of it. “It's only 150 miles.” “Of ROCKS?”",
+  "About 2,000 men under Lieutenant-Colonel John Combe got there first. The Italian column turned up around 30 minutes later. “Time for tea?” “Not even slightly.”",
+  "Thousands of trapped men attacked again and again. Combe's little force held the road until the tanks caught up. “How many are you?” “Absolutely loads.”",
+  "Dawn, 7 February. The last Italian tanks drove at the officers' breakfast tent. The final one was stopped about 20 yards away. “Marmalade?” “Do shut the flap, Henry.”",
+  "About 25,000 prisoners from one battle. They wore the rat for the rest of the war, all the way to Germany. “Who looks silly now?” “Still you, mate.”"
+ ],
+ "sources": "Wikipedia, The Tank Museum, Imperial War Museums, World History Encyclopedia",
+ "links": [
+  {
+   "label": "Battle of Beda Fomm, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Beda_Fomm"
+  },
+  {
+   "label": "Where the badge came from, The Tank Museum",
+   "url": "https://tankmuseum.org/article/jerboa-stencil"
+  },
+  {
+   "label": "The badge, Imperial War Museums",
+   "url": "https://www.iwm.org.uk/collections/item/object/30071485"
+  },
+  {
+   "label": "Desert Rats, World History Encyclopedia",
+   "url": "https://worldhistory.org/Desert_Rats"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "By how much did they win the race to the road?",
+  "options": [
+   "Two days",
+   "About half an hour",
+   "They lost"
+  ],
+  "answer": 1,
+  "explain": "150 miles of rocks, 30 minutes to spare."
+ },
+ "recap": [
+  "The Desert Rats were the 7th Armoured Division. The Rats of Tobruk were a different group.",
+  "Getting behind an army can beat it faster than fighting it head on.",
+  "This battle, Beda Fomm, finished off the Italian army that had invaded Egypt."
+ ],
+ "note": "Combe was a real officer. The soldiers, the jerboa and the dialogue are invented.",
+ "quiz": [
+  {
+   "q": "What animal is the Desert Rats badge?",
+   "options": [
+    "A camel",
+    "A jerboa",
+    "A scorpion"
+   ],
+   "answer": 1,
+   "explain": "A small hopping rodent with enormous ears."
+  },
+  {
+   "q": "What were they trying to do?",
+   "options": [
+    "Cut off the Italian army's escape",
+    "Reach Cairo",
+    "Find water"
+   ],
+   "answer": 0,
+   "explain": "They crossed the desert to block the coast road."
+  },
+  {
+   "q": "How many men were in the force that got there first?",
+   "options": [
+    "200",
+    "20,000",
+    "About 2,000"
+   ],
+   "answer": 2,
+   "explain": "Led by Lieutenant-Colonel John Combe."
+  },
+  {
+   "q": "What did the last tank nearly hit?",
+   "options": [
+    "A fuel dump",
+    "The officers' breakfast tent",
+    "The zoo"
+   ],
+   "answer": 1,
+   "explain": "It stopped about 20 yards short."
+  },
+  {
+   "q": "About how many prisoners were taken?",
+   "options": [
+    "25,000",
+    "250",
+    "2,500"
+   ],
+   "answer": 0,
+   "explain": "An entire army was finished."
+  }
+ ]
+}

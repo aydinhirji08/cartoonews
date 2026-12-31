@@ -1,0 +1,110 @@
+{
+ "title": "Keep It Afloat",
+ "background": "#bfe0ea",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: KEEP IT AFLOAT. Malta, summer 1942. A tiny island in the middle of Rommel's supply route. It has been bombed for two years and is nearly out of food. “What's for dinner?” “Yesterday.”",
+  "In April the King gave the WHOLE ISLAND a medal, the George Cross. But without food and fuel by September, Malta would have to surrender. “We got a medal!” “Can we fucking eat it?”",
+  "August. 14 supply ships set out with a huge escort. The tanker Ohio carried most of the fuel, about 12,000 tons, so everyone aimed at her. “So we're a floating bomb.” “A SLOW floating bomb.” Name tag: Dudley Mason (Captain, SS Ohio).",
+  "A torpedo tore a hole in her side big enough to drive a bus through. Then a shot-down German dive bomber crashed onto the deck. “There's a PLANE on us!” “Is it paying?”",
+  "Her engines died and her back broke. So the navy tied a destroyer to each side and carried her the rest of the way. “Will the ropes hold?” “Don't even sneeze.” They did this while still being bombed.",
+  "15 August. She limped into harbour to cheering crowds. As the last of the fuel came off, she settled on the bottom. “NOW can we sink, sir?” “Go on, then.”",
+  "Five of the 14 supply ships got through. More than 500 sailors and airmen died. Malta held on, and its planes and submarines went back to sinking Rommel's supplies. Captain Mason was given the George Cross. The medal, not the island."
+ ],
+ "sources": "Wikipedia, The London Gazette, Naval Historical Society of Australia, Warfare History Network",
+ "links": [
+  {
+   "label": "Operation Pedestal, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Pedestal"
+  },
+  {
+   "label": "Mason's George Cross, The London Gazette",
+   "url": "https://www.thegazette.co.uk/London/issue/35695/supplement/3911/data.pdf"
+  },
+  {
+   "label": "Pedestal and the Ohio, Naval Historical Society of Australia",
+   "url": "https://navyhistory.au/operation-pedestal-and-the-tanker-ohio/"
+  },
+  {
+   "label": "The rescue of Malta, Warfare History Network",
+   "url": "https://warfarehistorynetwork.com/article/operation-pedestal-the-rescue-of-malta/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "What crash-landed on Ohio's deck?",
+  "options": [
+   "A seagull",
+   "A German dive bomber",
+   "A lifeboat"
+  ],
+  "answer": 1,
+  "explain": "No ticket, either."
+ },
+ "recap": [
+  "Malta sat between Italy and Libya, so planes and submarines based there could sink Rommel's supplies.",
+  "Fuel decided the desert war. That is why one tanker mattered so much.",
+  "Most of the convoy was lost, but five ships were enough to keep the island going."
+ ],
+ "note": "Captain Mason was real. The islanders and the dialogue are invented.",
+ "quiz": [
+  {
+   "q": "Why was Malta so important?",
+   "options": [
+    "It had gold",
+    "It sat on Rommel's supply route",
+    "It was a holiday spot"
+   ],
+   "answer": 1,
+   "explain": "Ships to Libya had to pass near it."
+  },
+  {
+   "q": "What did King George VI give the island?",
+   "options": [
+    "The George Cross",
+    "A warship",
+    "A castle"
+   ],
+   "answer": 0,
+   "explain": "The whole island was awarded it in April 1942."
+  },
+  {
+   "q": "What was the Ohio carrying?",
+   "options": [
+    "Bread",
+    "Spitfires",
+    "Fuel"
+   ],
+   "answer": 2,
+   "explain": "About 12,000 tons of it."
+  },
+  {
+   "q": "How did she get to harbour?",
+   "options": [
+    "Under her own power",
+    "Tied between destroyers",
+    "On a beach at low tide"
+   ],
+   "answer": 1,
+   "explain": "Her engines were dead and her back was broken."
+  },
+  {
+   "q": "How many of the 14 supply ships arrived?",
+   "options": [
+    "All 14",
+    "None",
+    "Five"
+   ],
+   "answer": 2,
+   "explain": "Nine were sunk on the way."
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "title": "La Miss",
+ "background": "#d9cfe6",
+ "panels": [
+  [
+   800,
+   1080
+  ],
+  [
+   800,
+   1080
+  ],
+  [
+   800,
+   1080
+  ],
+  [
+   800,
+   1080
+  ],
+  [
+   800,
+   1080
+  ],
+  [
+   800,
+   1080
+  ],
+  [
+   800,
+   1080
+  ]
+ ],
+ "alt": [
+  "Title: LA MISS. Libya, May 1942. About 3,700 Free French soldiers hold a ruined desert fort called Bir Hakeim. “France gave up, no?” “Not this bit.”",
+  "General Koenig's driver was Susan Travers, an English admiral's daughter. The soldiers called her La Miss. He sent her to safety. She came back. “I ordered ALL women to leave.” “I did leave.” Name tag: Marie-Pierre Koenig (General. Losing this one.). Name tag: Susan Travers (Back already).",
+  "For two weeks Rommel's army hit them with tanks, guns and bombs. One shell tore the roof clean off the general's car. “My car!” “It's a convertible now.”",
+  "10 June. Surrounded and running out of everything, they broke out at night. The only way was through a minefield, and the column was stuck. “We have to get in front.” “Finally.”",
+  "She put her foot down and drove through mines and machine-gun fire in the pitch dark. “MINES!” “I'd worked that out, thanks!”",
+  "They reached British lines at 10:30 the next morning. The car had 11 bullet holes, a dead shock absorber and no working brakes. “You had no BRAKES?” “Didn't need them.”",
+  "About 2,700 of the 3,700 escaped. After the war Susan Travers became the only woman to officially join the French Foreign Legion. The form had no box for \"woman\". “It doesn't ask if you're a man.” “Then don't bring it up.”"
+ ],
+ "sources": "National WWII Museum, Wikipedia, World History Encyclopedia, Chemins de mémoire",
+ "links": [
+  {
+   "label": "The Free French at Bir Hacheim, National WWII Museum",
+   "url": "https://www.nationalww2museum.org/war/articles/free-french-bir-hacheim-1942"
+  },
+  {
+   "label": "Susan Travers, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Susan_Travers"
+  },
+  {
+   "label": "Battle of Bir Hakeim, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/article/2504/battle-of-bir-hakeim"
+  },
+  {
+   "label": "Susan Travers, Chemins de mémoire (PDF, French)",
+   "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/2022-07/Susan_Travers.pdf"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Surrounded, with supplies running out. What did they do?",
+  "options": [
+   "They surrendered",
+   "They drove out through a minefield",
+   "They dug a tunnel"
+  ],
+  "answer": 1,
+  "explain": "At night, with an admiral's daughter at the wheel."
+ },
+ "recap": [
+  "France surrendered in 1940, but the Free French kept fighting alongside the Allies.",
+  "Holding Bir Hakeim for two weeks slowed Rommel down and proved the Free French could fight.",
+  "Rommel still won the wider battle and took Tobruk later that month."
+ ],
+ "note": "Koenig and Travers were real, and \"We have to get in front\" is how she remembered his order. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who were the Free French?",
+   "options": [
+    "French troops who kept fighting after 1940",
+    "Released prisoners",
+    "A circus"
+   ],
+   "answer": 0,
+   "explain": "They followed Charles de Gaulle instead of surrendering."
+  },
+  {
+   "q": "What was Susan Travers's job?",
+   "options": [
+    "Pilot",
+    "General Koenig's driver",
+    "Cook"
+   ],
+   "answer": 1,
+   "explain": "She drove his staff car."
+  },
+  {
+   "q": "What happened to the car during the siege?",
+   "options": [
+    "It was stolen",
+    "It ran out of petrol",
+    "A shell tore the roof off"
+   ],
+   "answer": 2,
+   "explain": "Air conditioning, 1942 style."
+  },
+  {
+   "q": "How did they get past the Germans?",
+   "options": [
+    "A night breakout through a minefield",
+    "A fake surrender",
+    "By sea"
+   ],
+   "answer": 0,
+   "explain": "She led the column from the front."
+  },
+  {
+   "q": "What did she do after the war?",
+   "options": [
+    "Became a racing driver",
+    "Officially joined the Foreign Legion",
+    "Became a general"
+   ],
+   "answer": 1,
+   "explain": "She is the only woman who has."
+  }
+ ]
+}

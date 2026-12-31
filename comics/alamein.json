@@ -1,0 +1,135 @@
+{
+ "title": "The Devil's Gardens",
+ "background": "#e3e6b8",
+ "panels": [
+  [
+   800,
+   1080
+  ],
+  [
+   800,
+   1080
+  ],
+  [
+   800,
+   1080
+  ],
+  [
+   800,
+   1080
+  ],
+  [
+   800,
+   1080
+  ],
+  [
+   800,
+   1080
+  ],
+  [
+   800,
+   1080
+  ]
+ ],
+ "alt": [
+  "Title: THE DEVIL'S GARDENS. El Alamein, Egypt. October 1942. Rommel's men have planted about 500,000 mines. They call them the Devil's Gardens. “What's in bloom?” “Do NOT pick the fucking flowers.”",
+  "Prime Minister Winston Churchill wanted an attack right away. General Bernard Montgomery refused to move until he had more men, tanks and guns. “NOW?” “No.” “...Now?” Name tag: Bernard Montgomery (Will not be rushed).",
+  "When the attack came, Rommel was sick and on leave in Europe. His stand-in was General Georg Stumme. “Relax. What could go wrong?” “*cough*” Name tag: Georg Stumme (Stand-in).",
+  "23 October, 9:40 pm. Around 900 guns fired together. It was the biggest British bombardment since the First World War. “DID IT START?” “WHAT?”",
+  "Tanks could not cross the mines. So engineers cleared lanes by hand in the dark. Some had metal detectors. Many just poked the sand with a bayonet. “Found one.” “Lovely. Stop bloody breathing.”",
+  "Stumme died of a heart attack under fire on the second day. Rommel flew back to find his army stuck, outnumbered and almost out of fuel. “How bad is it?” “Did you unpack, sir?”",
+  "By 4 November Rommel was in full retreat. It cost about 13,500 Allied casualties. In Britain church bells rang for the first time since 1940, when they were saved for an invasion alarm. “Are we being INVADED?” “No, love. We won one.”"
+ ],
+ "sources": "Imperial War Museums, National Army Museum, World History Encyclopedia, Spartacus Educational",
+ "links": [
+  {
+   "label": "A short history of El Alamein, Imperial War Museums",
+   "url": "https://www.iwm.org.uk/history/a-5-minute-history-of-the-battle-of-el-alamein"
+  },
+  {
+   "label": "Battle of El Alamein, National Army Museum",
+   "url": "https://www.nam.ac.uk/explore/battle-alamein"
+  },
+  {
+   "label": "Second Battle of El Alamein, World History Encyclopedia",
+   "url": "https://www.worldhistory.org/article/2519"
+  },
+  {
+   "label": "El Alamein, Spartacus Educational",
+   "url": "https://spartacus-educational.com/2WWelalamein.htm"
+  },
+  {
+   "label": "Breaching the Devil's Garden (PDF)",
+   "url": "https://apps.dtic.mil/sti/pdfs/ADA447540.pdf"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "How did engineers find mines in the dark?",
+  "options": [
+   "Trained sheep",
+   "Poking the sand with bayonets",
+   "They guessed"
+  ],
+  "answer": 1,
+  "explain": "Slowly. Very slowly."
+ },
+ "recap": [
+  "Suez stayed in Allied hands, which is what the whole desert war was about.",
+  "Montgomery won with preparation and numbers. Rommel was short of fuel, partly because of Malta.",
+  "The fake army in \"Nice Truck!\" was part of this same battle."
+ ],
+ "note": "Montgomery, Churchill, Rommel and Stumme were real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What were the Devil's Gardens?",
+   "options": [
+    "Minefields",
+    "An oasis",
+    "A bar in Cairo"
+   ],
+   "answer": 0,
+   "explain": "Rommel's men laid about 500,000 mines."
+  },
+  {
+   "q": "Where was Rommel when the battle began?",
+   "options": [
+    "In the front trench",
+    "On sick leave in Europe",
+    "In Tobruk"
+   ],
+   "answer": 1,
+   "explain": "General Stumme was standing in for him."
+  },
+  {
+   "q": "How did the attack open?",
+   "options": [
+    "With a speech",
+    "With a parachute drop",
+    "With around 900 guns firing"
+   ],
+   "answer": 2,
+   "explain": "At 9:40 pm on 23 October 1942."
+  },
+  {
+   "q": "What was Rommel almost out of?",
+   "options": [
+    "Fuel",
+    "Sand",
+    "Maps"
+   ],
+   "answer": 0,
+   "explain": "Tanks without petrol are just expensive sheds."
+  },
+  {
+   "q": "Why were church bells special?",
+   "options": [
+    "They were brand new",
+    "They had been silent since 1940",
+    "They were made of tanks"
+   ],
+   "answer": 1,
+   "explain": "They had been kept as an invasion alarm."
+  }
+ ]
+}
