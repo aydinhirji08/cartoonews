@@ -1,0 +1,110 @@
+{
+ "title": "By Hand",
+ "background": "#f3dcc0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: BY HAND. 1937. Japan has blocked China's ports. China needs a new way in, so it plans a 717-mile road over the mountains from Burma. “Who has the machines?” “What machines?”",
+  "Most young men were away fighting. So about 200,000 villagers did it instead: women, children and old people. “Where are your engineers?” “You are looking at her.”",
+  "They broke rocks with hammers and carried them in baskets. Mothers worked with babies on their backs. Some children brought their pet monkeys. “What does the monkey do?” “He's the boss.”",
+  "A hundred people at a time hauled stone rollers that weighed five tons. On steep slopes the rollers sometimes broke free. People were crushed. “Hold on.” “I'm holding.”",
+  "Many workers died of malaria, falls and rockslides. Most were buried beside the road, without a name. “What was her name?” “I will remember it.”",
+  "They finished it in about a year. Trucks full of supplies began to roll into China. “I said it would take years!” “You didn't ask me.”",
+  "In 1942 Japan took Burma and cut the road. The Allies flew supplies over the Himalayas instead, while thousands of people built another one. “They took our road.” “We know how to make roads.”"
+ ],
+ "sources": "National Geographic Out of Eden Walk, China Daily, Wikipedia, Dangerous Roads",
+ "links": [
+  {
+   "label": "Walking the Burma Road, National Geographic Out of Eden Walk",
+   "url": "https://outofedenwalk.nationalgeographic.org/2021-12-walking-burma-road/"
+  },
+  {
+   "label": "Building the Burma Road, China Daily",
+   "url": "https://www.chinadaily.com.cn/a/201810/31/WS5bd90ad8a310eff303285977_2.html"
+  },
+  {
+   "label": "Burma Road, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Burma_Road"
+  },
+  {
+   "label": "Burma Road and Ledo Road, Citizendium",
+   "url": "https://en.citizendium.org/wiki/Ledo_Road"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Most young men are away at war. Who builds the road?",
+  "options": [
+   "Robots",
+   "Women, children and old people",
+   "Nobody"
+  ],
+  "answer": 1,
+  "explain": "About 200,000 of them."
+ },
+ "recap": [
+  "For China the war began in 1937, two years before it began in Europe.",
+  "Without supplies China might have been forced to surrender, which would have freed a huge Japanese army to fight elsewhere.",
+  "Most of the people who built the road were never paid properly or thanked."
+ ],
+ "note": "The builders, the rollers and the pet monkeys are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did China need the road?",
+   "options": [
+    "Japan had blocked its ports",
+    "For a race",
+    "To visit friends"
+   ],
+   "answer": 0,
+   "explain": "Supplies had to come in by land."
+  },
+  {
+   "q": "How long was it?",
+   "options": [
+    "7 miles",
+    "717 miles",
+    "7,000 miles"
+   ],
+   "answer": 1,
+   "explain": "Over some of the steepest land on Earth."
+  },
+  {
+   "q": "What did they mostly use to build it?",
+   "options": [
+    "Bulldozers",
+    "Dynamite only",
+    "Hand tools and baskets"
+   ],
+   "answer": 2,
+   "explain": "And giant stone rollers."
+  },
+  {
+   "q": "What did some children bring to work?",
+   "options": [
+    "Pet monkeys",
+    "Televisions",
+    "Skateboards"
+   ],
+   "answer": 0,
+   "explain": "Really."
+  },
+  {
+   "q": "How did supplies travel after Japan cut the road?",
+   "options": [
+    "By submarine",
+    "By plane over the Himalayas",
+    "By post"
+   ],
+   "answer": 1,
+   "explain": "Pilots called it flying the Hump."
+  }
+ ]
+}

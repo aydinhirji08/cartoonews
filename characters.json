@@ -129,6 +129,21 @@
    "name": "The Bedsheet",
    "line": "Technically a flag",
    "fact": "Painted into an American flag so the Soviets would stop shooting."
+  },
+  "burma": {
+   "name": "The Monkey",
+   "line": "Site manager",
+   "fact": "Some children brought pet monkeys along when villagers built the Burma Road by hand."
+  },
+  "roy": {
+   "name": "The Mule",
+   "line": "Knows the way. Won't say.",
+   "fact": "Mules carried the supplies for Merrill's Marauders through the jungle in Burma."
+  },
+  "samar": {
+   "name": "The Tin Can",
+   "line": "Small, rattly, very brave",
+   "fact": "Sailors called small warships tin cans. At Samar a few of them faced the biggest battleship ever built."
   }
  },
  "crew": {

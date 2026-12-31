@@ -1,0 +1,110 @@
+{
+ "title": "Twice",
+ "background": "#e8e6dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: TWICE. Hiroshima, Japan, 6 August 1945. Tsutomu Yamaguchi, 29, is an engineer. It is the last day of a long work trip. “Going home today?” “At last. I have missed my son.”",
+  "At 8:15 in the morning an American plane dropped one bomb.",
+  "It was the first atomic bomb used in war. Tens of thousands of people died at once. By the end of the year about 140,000 were dead. Nearly all of them were ordinary people. Mr Yamaguchi was badly burned, but alive.",
+  "The next day he got on a train and went home to his wife and baby son. Home was a city called Nagasaki. “Is it you?” “I am home.”",
+  "On 9 August he went to work, covered in bandages. He told his boss what he had seen. “One bomb cannot destroy a city.” “I was there.”",
+  "Then the room filled with white light again. About 70,000 people had died in Nagasaki by the end of the year. His wife and son lived.",
+  "He lived to be 93. When he was old, he spoke at the United Nations and asked the world to get rid of nuclear weapons. “Why do you keep telling it?” “So it never happens again.”"
+ ],
+ "sources": "History.com, RNZ, Council on Foreign Relations, US National Park Service",
+ "links": [
+  {
+   "label": "The Man Who Survived Two Atomic Bombs, History.com",
+   "url": "https://www.history.com/articles/the-man-who-survived-two-atomic-bombs"
+  },
+  {
+   "label": "Tsutomu Yamaguchi, RNZ",
+   "url": "https://www.rnz.co.nz/news/top/569474/tsutomu-yamaguchi-the-man-who-survived-both-atomic-bombs"
+  },
+  {
+   "label": "The Bombing of Hiroshima, Council on Foreign Relations",
+   "url": "https://www.cfr.org/articles/the-bombing-of-hiroshima"
+  },
+  {
+   "label": "August 1945, US National Park Service",
+   "url": "https://www.nps.gov/wwii/historyculture/august-1945.htm"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "He survived Hiroshima. Which city was his home?",
+  "options": [
+   "Tokyo",
+   "Nagasaki",
+   "Kyoto"
+  ],
+  "answer": 1,
+  "explain": "He got back there on 8 August."
+ },
+ "recap": [
+  "People who defend the bombs say they ended the war quickly and avoided an invasion that could have killed far more people on both sides.",
+  "People who condemn them say it was wrong to kill so many civilians, and that Japan was already close to giving up, or that the Soviet attack mattered more.",
+  "Historians still disagree. No nuclear weapon has been used in war since."
+ ],
+ "note": "The events are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was dropped on Hiroshima?",
+   "options": [
+    "Leaflets",
+    "The first atomic bomb used in war",
+    "Food"
+   ],
+   "answer": 1,
+   "explain": "6 August 1945."
+  },
+  {
+   "q": "Who were most of the people killed?",
+   "options": [
+    "Ordinary people",
+    "Soldiers",
+    "Pilots"
+   ],
+   "answer": 0,
+   "explain": "Families, workers and children."
+  },
+  {
+   "q": "What did his boss think?",
+   "options": [
+    "That he was right",
+    "That he was late",
+    "That one bomb could not destroy a city"
+   ],
+   "answer": 2,
+   "explain": "Then it happened again."
+  },
+  {
+   "q": "Where was the second bomb dropped?",
+   "options": [
+    "Nagasaki",
+    "Tokyo",
+    "Osaka"
+   ],
+   "answer": 0,
+   "explain": "Three days later."
+  },
+  {
+   "q": "What did Mr Yamaguchi ask for when he was old?",
+   "options": [
+    "A medal",
+    "An end to nuclear weapons",
+    "A new job"
+   ],
+   "answer": 1,
+   "explain": "He spoke at the United Nations in 2006."
+  }
+ ]
+}

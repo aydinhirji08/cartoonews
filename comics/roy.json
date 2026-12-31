@@ -1,0 +1,110 @@
+{
+ "title": "Charge!",
+ "background": "#e0ecc4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: CHARGE!. 1942. America locks up about 120,000 people because their families came from Japan. Most are US citizens. Roy Matsumoto is one of them. “What did I do?” “It is orders.”",
+  "Then the army found it needed people who could speak Japanese. Roy volunteered. “We could really use your help.” “You LOCKED ME UP.”",
+  "Burma, 1944. He joined Merrill's Marauders, who walked hundreds of miles through the jungle behind enemy lines, with mules. “How much further?” “Ask the mule.” Name tag: Roy Matsumoto (One of 14 interpreters).",
+  "The Japanese surrounded his battalion at a village called Nhpum Ga. Every night Roy crawled out alone, close enough to hear them talk. “What are they saying?” “They attack at dawn.”",
+  "The Americans were ready. The first wave was shot down. The rest stopped, waiting to be told what to do. “Why have they stopped?” “They need an order.”",
+  "So Roy stood up, in the open, and shouted it in Japanese: \"Charge! Advance!\" They obeyed. Many were killed, and the attack was over. “\"Totsugeki! Susume!\"”",
+  "He saved his battalion, and he lived to be 100. But his own family was in Japan. His brothers were in the Japanese army. “You saved all of us.” “I hope my brothers were not there.”"
+ ],
+ "sources": "US Army, Intel.gov, HistoryNet, Densho, Go For Broke",
+ "links": [
+  {
+   "label": "Roy Hiroshi Matsumoto, US Army",
+   "url": "https://www.army.mil/article/222562/roy_hiroshi_matsumoto"
+  },
+  {
+   "label": "Barrier Breakers: Roy Matsumoto, Intel.gov",
+   "url": "https://intel.gov/people/barrier-breakers-in-history/452-roy-matsumoto"
+  },
+  {
+   "label": "Japanese American Linguists in the Army, HistoryNet",
+   "url": "https://historynet.com/japanese-american-linguists-in-army/"
+  },
+  {
+   "label": "Merrill's Marauders, Go For Broke",
+   "url": "https://www.goforbroke.org/learn/conflicts/china-burma-india-theater/merrills-marauders"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The attackers have stopped. What does Roy do?",
+  "options": [
+   "Runs away",
+   "Shouts orders at them in Japanese",
+   "Throws a mule"
+  ],
+  "answer": 1,
+  "explain": "They thought he was their officer."
+ },
+ "recap": [
+  "No Japanese American was ever found guilty of spying for Japan during the war. In 1988 America said sorry for the camps.",
+  "Only a few hundred of the nearly 3,000 Marauders were still fit to fight by the end. Most of the rest were sick.",
+  "More than 6,000 Japanese Americans served as army interpreters."
+ ],
+ "note": "The camp, the crawling and the shout are real. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was Roy locked up?",
+   "options": [
+    "He robbed a bank",
+    "His family came from Japan",
+    "He was a spy"
+   ],
+   "answer": 1,
+   "explain": "It was wrong, and America later apologised."
+  },
+  {
+   "q": "Why did the army need him?",
+   "options": [
+    "He spoke Japanese",
+    "He could cook",
+    "He was tall"
+   ],
+   "answer": 0,
+   "explain": "He volunteered from inside a camp."
+  },
+  {
+   "q": "What carried the supplies?",
+   "options": [
+    "Elephants",
+    "Taxis",
+    "Mules"
+   ],
+   "answer": 2,
+   "explain": "Through the jungle."
+  },
+  {
+   "q": "What did he do at night?",
+   "options": [
+    "Crawled out and listened to the enemy",
+    "Slept",
+    "Played cards"
+   ],
+   "answer": 0,
+   "explain": "Alone."
+  },
+  {
+   "q": "What did he shout?",
+   "options": [
+    "Help!",
+    "Charge! Advance!",
+    "Good morning!"
+   ],
+   "answer": 1,
+   "explain": "In Japanese."
+  }
+ ]
+}

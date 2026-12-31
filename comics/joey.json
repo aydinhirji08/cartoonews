@@ -1,0 +1,110 @@
+{
+ "title": "The Map",
+ "background": "#f0dfee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MAP. Manila, the Philippines. Josefina Guerrero has leprosy, now called Hansen's disease. People fear it so much that her little girl is taken away. “When can I see her?” “When you are well.”",
+  "Then Japan invaded, and there was no more medicine. She joined the resistance. Her friends called her Joey. “It is very dangerous.” “So is doing nothing.” Name tag: Joey Guerrero (In her twenties).",
+  "Soldiers searched everyone at the checkpoints. But when they saw the sores on her skin, they backed away. “Go! Just GO!” “If you insist.”",
+  "So she carried secret messages right past them. She hid them in her hair, and between two pairs of socks. “Did they search you?” “They never do.”",
+  "January 1945. The Americans were coming, straight towards a minefield. Joey taped a map of it to her back and set off to find them, about 35 miles on foot. “You are too ill for this.” “Then I will go slowly.”",
+  "The map got through. The battle for Manila killed about 100,000 civilians. Joey went into the city to help the wounded and carry children out. “You need a doctor too.” “After them.”",
+  "America gave her a medal and nine years of treatment, and she got better. But people were still afraid of the disease. She stopped telling anyone who she had been. “What did you do in the war?” “I went for a walk.”"
+ ],
+ "sources": "National WWII Museum, Smithsonian Magazine, Time, Atlas Obscura",
+ "links": [
+  {
+   "label": "From Outcast to Spy to Outcast, National WWII Museum",
+   "url": "https://www.nationalww2museum.org/war/articles/philippines-spy-joey-guerrero"
+  },
+  {
+   "label": "This Filipina Spy Used Her Leprosy as a Cover, Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/this-filipina-spy-used-her-leprosy-as-a-cover-to-thwart-the-japanese-during-world-war-ii-180984226/"
+  },
+  {
+   "label": "Heroes: Joey, Time",
+   "url": "https://time.com/archive/6601204/heroes-joey"
+  },
+  {
+   "label": "The Invisible, Afflicted Spy, Atlas Obscura",
+   "url": "https://atlasobscura.com/articles/josefina-guerrero-spy-philippines-world-war-ii"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Guards search everyone. Why does Joey get through?",
+  "options": [
+   "She is invisible",
+   "They are afraid of her illness",
+   "She bribes them"
+  ],
+  "answer": 1,
+  "explain": "She used their fear against them."
+ },
+ "recap": [
+  "Hansen's disease is hard to catch and can now be cured with tablets.",
+  "About a million Filipinos died in the war and the occupation.",
+  "Joey fought to be allowed to stay in America, and won. She died in 1996."
+ ],
+ "note": "The checkpoints, the socks and the map are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was her daughter taken away?",
+   "options": [
+    "She was naughty",
+    "People feared Joey's illness",
+    "She joined a circus"
+   ],
+   "answer": 1,
+   "explain": "It is much harder to catch than people thought."
+  },
+  {
+   "q": "What did guards do when they saw her skin?",
+   "options": [
+    "Backed away",
+    "Clapped",
+    "Arrested her"
+   ],
+   "answer": 0,
+   "explain": "They did not search her."
+  },
+  {
+   "q": "Where did she hide messages?",
+   "options": [
+    "In a cake",
+    "In a shoebox",
+    "In her hair and socks"
+   ],
+   "answer": 2,
+   "explain": "Between two pairs."
+  },
+  {
+   "q": "What did the map show?",
+   "options": [
+    "A minefield",
+    "Buried treasure",
+    "A bus route"
+   ],
+   "answer": 0,
+   "explain": "It saved American lives."
+  },
+  {
+   "q": "How did she get there?",
+   "options": [
+    "By bicycle",
+    "Mostly on foot",
+    "By plane"
+   ],
+   "answer": 1,
+   "explain": "While very ill."
+  }
+ ]
+}

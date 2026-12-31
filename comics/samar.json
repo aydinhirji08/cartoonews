@@ -1,0 +1,110 @@
+{
+ "title": "Tin Cans",
+ "background": "#d3e8ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: TIN CANS. 25 October 1944, off the Philippines. A group of small American ships gets a nasty surprise at breakfast time. “Are those ours?” “Ours aren't that BIG.”",
+  "Four Japanese battleships were coming. One was the Yamato, the biggest ever built. She weighed more than all 13 American ships put together. “What is the plan?” “Hide behind smoke. Panic.”",
+  "Commander Ernest Evans had promised his crew that he would never run from a fight. He turned USS Johnston round and charged, alone. “We're going TOWARDS them?” “Full speed.” Name tag: Ernest Evans (USS Johnston).",
+  "On the little USS Samuel B. Roberts, the captain told his men the truth. This is what he said. “\"...a fight against overwhelming odds from which survival cannot be expected.\"” “Aye, sir.” Name tag: Robert Copeland (A lawyer from Tacoma).",
+  "Planes dropped everything they had. When they ran out, they kept diving at the ships anyway, to scare them. One pilot did it ten times. “I'm out of bullets!” “THEY don't know that!”",
+  "USS Johnston was the last to stop shooting. Evans and 185 of his men died. More than 1,000 Americans were lost that day. Survivors said a Japanese captain saluted them as his ship passed.",
+  "The Japanese admiral thought he had run into the main American fleet. He turned his giant ships round and went home. “They had us. Why stop?” “They thought we'd be bigger.”"
+ ],
+ "sources": "US Navy, US Naval Institute, Warfare History Network, Wikipedia",
+ "links": [
+  {
+   "label": "The Sacrifice of Taffy 3, US Navy",
+   "url": "https://history.navy.mil/browse-by-topic/wars-conflicts-and-operations/world-war-ii/1944/samar.html"
+  },
+  {
+   "label": "No Higher Honor: The Battle off Samar, US Navy",
+   "url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-special-edition-samar.html"
+  },
+  {
+   "label": "So Beautifully and Bravely Fought, US Naval Institute",
+   "url": "https://www.usni.org/magazines/naval-history/2004/october/so-beautifully-and-bravely-fought"
+  },
+  {
+   "label": "Battle off Samar, Wikipedia",
+   "url": "https://www.wikipedia.org/wiki/Battle_off_Samar"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The American pilots have run out of bombs and bullets. What do they do?",
+  "options": [
+   "Go home",
+   "Keep diving at the ships",
+   "Throw their lunch"
+  ],
+  "answer": 1,
+  "explain": "The gunners still had to duck."
+ },
+ "recap": [
+  "This was one part of the Battle of Leyte Gulf, one of the biggest sea battles ever fought.",
+  "If the giant ships had got past, they could have fired on the soldiers landing on Leyte.",
+  "Ernest Evans was the first Native American in the navy to be awarded the Medal of Honor."
+ ],
+ "note": "The captain's warning in quote marks is real. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why were the small ships called tin cans?",
+   "options": [
+    "They were made by a soup company",
+    "They were small and had thin sides",
+    "They carried beans"
+   ],
+   "answer": 1,
+   "explain": "It was a sailors' nickname for destroyers."
+  },
+  {
+   "q": "What was special about the Yamato?",
+   "options": [
+    "It was the biggest battleship ever built",
+    "It could fly",
+    "It was made of wood"
+   ],
+   "answer": 0,
+   "explain": "It weighed more than all the American ships there."
+  },
+  {
+   "q": "What did Commander Evans do?",
+   "options": [
+    "Hid",
+    "Went to bed",
+    "Charged"
+   ],
+   "answer": 2,
+   "explain": "He had said he would never run."
+  },
+  {
+   "q": "Why did pilots dive with no bullets?",
+   "options": [
+    "To distract the enemy gunners",
+    "They were lost",
+    "For fun"
+   ],
+   "answer": 0,
+   "explain": "It worked."
+  },
+  {
+   "q": "Why did the Japanese ships turn back?",
+   "options": [
+    "They were bored",
+    "They thought they faced a much bigger fleet",
+    "It was raining"
+   ],
+   "answer": 1,
+   "explain": "The bluff saved the landings."
+  }
+ ]
+}

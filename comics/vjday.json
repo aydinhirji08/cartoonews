@@ -1,0 +1,110 @@
+{
+ "title": "The Record",
+ "background": "#f1e2c8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE RECORD. Tokyo, 14 August 1945. Emperor Hirohito has decided to surrender. He records a speech for the radio. Most of his people have never heard his voice. “Please speak here, Your Majesty.” “I have never done this.”",
+  "Some army officers refused to give up. That night they broke into the palace to steal the recording before anybody could hear it. “Find that record!” “There are HOW many rooms?”",
+  "They searched for hours in the dark. The staff had hidden it in a small office safe, under a pile of paperwork. They did not mention this. “WHERE is it?” “I only do the filing.”",
+  "By morning the rest of the army had stopped the plot. Two copies of the record went quietly to the radio station. “Did you check in there?” “Tax forms, sir.”",
+  "At noon the whole country stood by the radio. It crackled. He used very old, formal words, and he never once said \"surrender\". “What did he say?” “I think it is over.”",
+  "In Korea, China and across Asia, people came out into the streets. Japan had ruled or fought there for years. Many millions had died. “Are we free?” “Yes. We are free.”",
+  "On 2 September 1945 Japan signed the surrender on a ship in Tokyo Bay. The Second World War was over. More than 70 million people were dead. “What do we do now?” “Go home. Start again.”"
+ ],
+ "sources": "Time, Japan Times, Air & Space Forces Magazine, Associated Press, Wikipedia",
+ "links": [
+  {
+   "label": "The Plot to Stop Japan's Surrender, Time",
+   "url": "https://time.com/5877433"
+  },
+  {
+   "label": "The coup against the Emperor's broadcast that never was, Japan Times",
+   "url": "https://japantimes.co.jp/news/2015/08/06/national/history/coup-emperors-broadcast-never"
+  },
+  {
+   "label": "Hirohito's Jewel Voice Broadcast, Air & Space Forces Magazine",
+   "url": "https://www.airandspaceforces.com/article/0812keeperfile/"
+  },
+  {
+   "label": "Hirohito surrender broadcast, Wikipedia",
+   "url": "https://www.wikipedia.org/wiki/Hirohito_surrender_broadcast"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Rebels are hunting for the record. Where did the staff hide it?",
+  "options": [
+   "In a tree",
+   "Under some paperwork",
+   "In a cake"
+  ],
+  "answer": 1,
+  "explain": "Nobody ever wants to look there."
+ },
+ "recap": [
+  "Japan surrendered after two atomic bombs and an attack by the Soviet Union, all within a week.",
+  "VJ Day means Victory over Japan. Some countries mark it on 15 August and others on 2 September.",
+  "A few Japanese soldiers never got the message. One of them, Hiroo Onoda, kept going until 1974."
+ ],
+ "note": "The recording, the search and the safe are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the Emperor record?",
+   "options": [
+    "A song",
+    "A speech ending the war",
+    "A weather report"
+   ],
+   "answer": 1,
+   "explain": "Hardly anyone had heard his voice before."
+  },
+  {
+   "q": "What did the rebels want?",
+   "options": [
+    "To stop the broadcast",
+    "His autograph",
+    "Breakfast"
+   ],
+   "answer": 0,
+   "explain": "They wanted to keep fighting."
+  },
+  {
+   "q": "Why were many listeners confused?",
+   "options": [
+    "It was in French",
+    "He whispered",
+    "He used old, formal words and never said \"surrender\""
+   ],
+   "answer": 2,
+   "explain": "The radio crackled too."
+  },
+  {
+   "q": "Where was the surrender signed?",
+   "options": [
+    "On a ship in Tokyo Bay",
+    "In a school",
+    "On a mountain"
+   ],
+   "answer": 0,
+   "explain": "2 September 1945."
+  },
+  {
+   "q": "About how many people died in the war?",
+   "options": [
+    "7,000",
+    "More than 70 million",
+    "700,000"
+   ],
+   "answer": 1,
+   "explain": "Most of them were civilians."
+  }
+ ]
+}

@@ -155,15 +155,15 @@
     "name": "The long way home",
     "map": "map-pacific2",
     "cartoons": [
-     "Burma Road",
-     "Marauders",
-     "Leyte Gulf",
-     "Philippines",
+     "@burma",
+     "@roy",
+     "@samar",
+     "@joey",
      "@bats",
-     "Iwo Jima",
-     "Okinawa",
-     "Atomic bomb",
-     "VJ Day",
+     "@iwo",
+     "@doss",
+     "@twice",
+     "@vjday",
      "@onoda"
     ]
    }

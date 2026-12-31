@@ -1,0 +1,106 @@
+{
+ "title": "Two Flags",
+ "background": "#dcdcd4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: TWO FLAGS. February 1945. US Marines land on Iwo Jima, a tiny volcanic island. About 21,000 Japanese soldiers are waiting in tunnels. “Where are they?” “Under us.”",
+  "On the fifth day a patrol climbed the mountain and put up a small flag. Every ship around the island blew its horn. “Can you hear that?” “That is for us.”",
+  "An officer wanted a bigger flag that everyone could see. So another group carried one up. Photographer Joe Rosenthal was late and out of breath. “Have I missed it?” “They are doing it again.” Name tag: Joe Rosenthal (Associated Press).",
+  "He swung his camera round and pressed the button once. He did not have time to look through it. “Did you get it?” “I don't know.”",
+  "It became the most famous photo of the war. Someone asked him about it. He thought they meant a different picture. People called it a fake for years. “Did you pose that photo?” “Sure.”",
+  "Six men are in the picture. Three of them were killed in the weeks that followed. Nearly 7,000 Americans and about 19,000 Japanese died on the island.",
+  "For 70 years some of the names were wrong. In 2016 and 2019 the Marines corrected them, after ordinary people studied the photos. “Does it still matter?” “It does to their families.”"
+ ],
+ "sources": "Smithsonian Magazine, US Marine Corps, CBS News, Wikipedia",
+ "links": [
+  {
+   "label": "The Story Behind the World-Famous Photograph, Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/the-story-behind-the-world-famous-photograph-of-us-marines-raising-the-american-flag-during-the-battle-of-iwo-jima-180986055/"
+  },
+  {
+   "label": "Correction to the Identity of Marines in Photograph, US Marine Corps",
+   "url": "https://www.marines.mil/News/Press-Releases/Press-Release-Display/Article/1991234/"
+  },
+  {
+   "label": "Raising the Flag on Iwo Jima, Wikipedia",
+   "url": "https://www.wikipedia.org/wiki/Raising_the_Flag_on_Iwo_Jima"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The Marines have put up a flag. Why do they put up another?",
+  "options": [
+   "The first one fell down",
+   "They wanted a bigger one",
+   "It was a rehearsal"
+  ],
+  "answer": 1,
+  "explain": "So everyone on the island could see it."
+ },
+ "recap": [
+  "The battle went on for another month after the photo was taken.",
+  "Only about 200 Japanese soldiers were taken prisoner at first. They had been told never to surrender.",
+  "Rosenthal always said the credit belonged to the Marines, not to him."
+ ],
+ "note": "The two flags, the single shot and the misunderstanding are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where were the Japanese soldiers?",
+   "options": [
+    "In tunnels under the island",
+    "On boats",
+    "In the trees"
+   ],
+   "answer": 0,
+   "explain": "Miles of them."
+  },
+  {
+   "q": "How many flags went up that day?",
+   "options": [
+    "One",
+    "Two",
+    "Ten"
+   ],
+   "answer": 1,
+   "explain": "The famous photo shows the second."
+  },
+  {
+   "q": "Was the photo posed?",
+   "options": [
+    "Yes",
+    "It was a painting",
+    "No"
+   ],
+   "answer": 2,
+   "explain": "It took one press of a button."
+  },
+  {
+   "q": "What happened to three of the six men?",
+   "options": [
+    "They were killed in the battle",
+    "They became actors",
+    "They got lost"
+   ],
+   "answer": 0,
+   "explain": "Within weeks."
+  },
+  {
+   "q": "What was put right in 2016 and 2019?",
+   "options": [
+    "The flag",
+    "Some of the names",
+    "The mountain"
+   ],
+   "answer": 1,
+   "explain": "More than 70 years later."
+  }
+ ]
+}

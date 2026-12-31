@@ -1,0 +1,110 @@
+{
+ "title": "One More",
+ "background": "#dfe8de",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ONE MORE. 1942. Desmond Doss joins the US Army as a medic. His faith says he must never kill. He wants to save people instead. “Pick up your rifle.” “I won't carry one, sir.”",
+  "The other soldiers bullied him. Officers tried to throw him out. He would not leave, and he would not pick up a gun. “You'll get us killed.” “I'll be there if you're hurt.” Name tag: Desmond Doss (Medic).",
+  "Okinawa, April 1945. This battle was different. About half a million people lived on the island, and most were still there. “Where are we going?” “To the caves. Hold my hand.”",
+  "In May his unit climbed a cliff they called Hacksaw Ridge. They were driven back. Around 75 wounded men were left at the top. “Everybody off the ridge!” “There are men up there.”",
+  "He stayed. For hours, under fire, he dragged them to the edge and let them down on a rope, one at a time. This was his prayer. “\"Let me save just one more.\"”",
+  "More than 200,000 people died on Okinawa. Between a quarter and a third of its people were killed. Schoolgirls called the Himeyuri, the Lily girls, were made to work as nurses in the caves. More than half of them died.",
+  "Doss was given the Medal of Honor. On Okinawa there is a memorial with the name of everyone who died there, from every country. “Which side are these?” “All of them.”"
+ ],
+ "sources": "National WWII Museum, US Army, Stars and Stripes, Asia-Pacific Journal, Nippon.com",
+ "links": [
+  {
+   "label": "Private First Class Desmond Thomas Doss, National WWII Museum",
+   "url": "https://www.nationalww2museum.org/war/articles/private-first-class-desmond-thomas-doss-medal-of-honor"
+  },
+  {
+   "label": "How Do You Thank a Hero?, US Army",
+   "url": "https://www.army.mil/article/176953/how_do_you_thank_a_hero_tell_his_story_again_and_again"
+  },
+  {
+   "label": "Student nurses who survived Battle of Okinawa, Stars and Stripes",
+   "url": "https://stripes.com/migration/student-nurses-who-survived-battle-of-okinawa-still-campaign-against-war-1.21239"
+  },
+  {
+   "label": "Descent Into Hell: The Battle of Okinawa, Asia-Pacific Journal",
+   "url": "https://apjjf.org/2014/12/48/ota-masahide/4230"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Everyone is ordered off the ridge. What does Desmond Doss do?",
+  "options": [
+   "Leaves first",
+   "Stays with the wounded",
+   "Picks up a gun"
+  ],
+  "answer": 1,
+  "explain": "He got about 75 men down."
+ },
+ "recap": [
+  "Japanese soldiers told the islanders that the Americans were monsters, and forced many to give up their caves, their food or their lives.",
+  "Doss was wounded several times on Okinawa. He lived until 2006.",
+  "The heavy losses here shaped what American leaders decided to do next."
+ ],
+ "note": "The prayer in quote marks is real. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What would Desmond Doss not do?",
+   "options": [
+    "Carry a weapon",
+    "Help people",
+    "Climb"
+   ],
+   "answer": 0,
+   "explain": "His faith said he must never kill."
+  },
+  {
+   "q": "About how many men did he save on the ridge?",
+   "options": [
+    "5",
+    "75",
+    "1,000"
+   ],
+   "answer": 1,
+   "explain": "One at a time."
+  },
+  {
+   "q": "How did he get them down?",
+   "options": [
+    "By helicopter",
+    "On his back",
+    "On a rope"
+   ],
+   "answer": 2,
+   "explain": "Over the edge of a cliff."
+  },
+  {
+   "q": "Who were the Himeyuri?",
+   "options": [
+    "Schoolgirls made to work as nurses",
+    "A football team",
+    "Pilots"
+   ],
+   "answer": 0,
+   "explain": "More than half of them died."
+  },
+  {
+   "q": "Whose names are on the memorial?",
+   "options": [
+    "Only the winners",
+    "Everyone who died, from every side",
+    "Only generals"
+   ],
+   "answer": 1,
+   "explain": "More than 240,000 names."
+  }
+ ]
+}
