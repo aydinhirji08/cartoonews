@@ -87,3 +87,11 @@ nav{grid-area:1/2;display:flex;justify-content:center;gap:6px;padding:0}nav butt
 @media(min-width:900px){.stars{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}.meds{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.pz{width:400px}.ph img{height:min(280px,36vh)}.cb{width:44px;height:44px}.rb{max-width:520px}}
 @media(min-width:900px) and (max-width:1240px){nav button{font-size:15px;padding:8px 9px;gap:5px}nav svg{width:20px;height:20px}header .logo{font-size:28px;padding:0 8px 0 18px}.pills{padding-right:16px}}
 @media(min-width:900px){header .logo{background:var(--y)}nav button{white-space:nowrap}}
+
+/* ---- accounts ---- */
+#acct{border:3px solid var(--k);background:var(--r);color:#fff;border-radius:99px;min-height:0;height:36px;padding:0 12px;font-size:14px;white-space:nowrap;position:relative;flex:none}#acct::after{content:"";position:absolute;inset:-6px -3px}#acct.in{width:36px;padding:0;font:400 20px/1 Bangers,Impact,sans-serif;background:var(--t)}
+#auth{position:absolute;inset:0;background:#14100ed9;display:none;place-items:center;z-index:9;padding:12px}#auth.on{display:grid}
+.au{text-align:left}.au h3{margin:0 0 4px;text-align:center}.au>label:not(.ck){display:block;margin:10px 0 3px;font-size:15px}.au input:not([type=checkbox]){width:100%;height:46px;border:3px solid var(--k);border-radius:10px;padding:0 12px;background:#fff;font-size:16px}
+.ck{display:grid;grid-template-columns:24px 1fr;gap:10px;margin-top:12px;font-size:14px;line-height:1.35}.ck input{width:24px;height:24px;margin:0;accent-color:var(--r)}.ck a{color:var(--n)}
+.au .er{color:#a51d18;margin-top:8px;font-size:15px}.au .er:empty{display:none}.au>.btn{width:100%;margin-top:12px}.al{display:flex;flex-wrap:wrap;justify-content:center;gap:0 18px;margin-top:8px}.al button{background:none;border:0;padding:0 4px;text-decoration:underline;text-underline-offset:3px;font-size:15px}.au .talk{margin:4px 0}.au>p{margin:6px 0}
+@media(max-width:899.9px){header .logo{font-size:24px}.pill{padding:2px 8px;font-size:14px}.pills{gap:6px}}

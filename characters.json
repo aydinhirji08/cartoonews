@@ -134,6 +134,12 @@
      "Coo.",
      "Got any bread?",
      "I have a rank, you know."
+    ],
+    "join": [
+     "Coo! Sign up and I'll carry your points, characters and streak to any phone."
+    ],
+    "mail": [
+     "I sent the letter myself. Flew it over and everything."
     ]
    }
   },

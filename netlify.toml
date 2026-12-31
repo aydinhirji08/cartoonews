@@ -1,4 +1,7 @@
-# Plain files, nothing to build: Netlify serves this folder as it is.
+# Copies the public files into dist, so tools, notes and packages are never served.
 [build]
-  publish = "."
-  command = ""
+  publish = "dist"
+  command = "rm -rf dist && mkdir dist && cp -r index.html privacy.html characters.json courses.json css js img comics dist/"
+
+[functions]
+  directory = "netlify/functions"

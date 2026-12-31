@@ -1,0 +1,11 @@
+{
+  "name": "cartoonews",
+  "private": true,
+  "type": "module",
+  "description": "Only the functions in netlify/functions and the sign-in bundle need these packages. The pages have no build step.",
+  "scripts": {
+    "identity": "esbuild tools/identity-entry.js --bundle --minify --format=iife --target=es2020 --outfile=js/identity.js"
+  },
+  "dependencies": { "@netlify/blobs": "^11.1.15", "@netlify/identity": "^2.0.1" },
+  "devDependencies": { "esbuild": "^0.28.2" }
+}

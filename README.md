@@ -1,6 +1,6 @@
 # Cartoonews website
 
-Plain HTML, CSS and JavaScript. Nothing to install or build.
+Plain HTML, CSS and JavaScript. The pages need nothing installed. Netlify copies them into `dist` when it publishes. Sign-in, saved progress and time spent are explained under "Accounts and time spent".
 
 ## See it on your computer
 
@@ -46,6 +46,21 @@ Add `--split` if each page holds several panels. Then:
 2. Open a pull request and have one other person look at it.
 3. For a new comic, that person also checks the facts against the sources.
 
+## Accounts and time spent
+
+| What | Where |
+|---|---|
+| Sign-up, log in, passwords, emails | Netlify Identity. People and settings are in the Netlify dashboard under Users and sign-in. |
+| Saved progress | `netlify/functions/progress.mjs`, kept in Netlify Blobs |
+| Time spent | The page counts it (see "Counts only time" in `js/app.js`). `netlify/functions/time.mjs` stores it. |
+| The team's Google Sheet | Reads `netlify/functions/usage.mjs` with a secret key |
+
+- **The key is only in the sheet.** Never put it in this public repo. To change it, make a long random key, put its SHA-256 fingerprint in `usage.mjs`, and the key itself in the sheet.
+- Time counts only when the page is showing and the person did something in the last two minutes. Days follow Calgary time. People without an account are not counted.
+- `privacy.html` says what is kept. If you start saving anything new, update it.
+- Sign-in does not work on a plain local server. Test it on a Netlify preview.
+- After updating `@netlify/identity`, run `npm install` and `npm run identity`.
+
 ## Not real yet
 
-Friends, the leaderboard, starting points and streaks are sample data. Progress is saved only in each person's browser. Real accounts need a database.
+Friends and their scores are sample data.
