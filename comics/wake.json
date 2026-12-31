@@ -1,0 +1,106 @@
+{
+ "title": "The White Mouse",
+ "background": "#fbe3c2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WHITE MOUSE. France, 1943. The Gestapo want one agent so badly they offer five million francs. “Nobody knows her face.” “I hear she is gorgeous.”",
+  "Nancy Wake grew up in Australia and married a rich Frenchman. She carried messages and helped escaped airmen reach Spain. “Papers. Are you a spy?” “In these SHOES?”",
+  "It got too dangerous, so she escaped over the mountains herself. In Britain she trained as a secret agent. “Can you shoot, fight and blow up bridges?” “Before or after lunch?” Name tag: Nancy Wake (Also good at lunch).",
+  "April 1944. She parachutes back into France and gets stuck up a tree. A Resistance man comes to help. “I hope all the trees in France bear such beautiful fruit.”",
+  "She told this story for the rest of her life. This was her answer. “Cut out that bullshit and get me out of this tree.”",
+  "Her radio codes were lost in a battle. She said she cycled about 500 km through German areas in 72 hours to call London. “Where are you off to?” “The... shops.”",
+  "She lived to 98, with a chest full of medals. Asked which thing she was proudest of, she picked the bike ride. “Would you do it all again?” “The war, yes. The bike, fuck no.”"
+ ],
+ "sources": "The National Archives, Wikipedia, Defense Media Network, Tel Aviv University Library",
+ "links": [
+  {
+   "label": "Nancy Wake, The National Archives",
+   "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/nancy-wake/"
+  },
+  {
+   "label": "Nancy Wake, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nancy_Wake"
+  },
+  {
+   "label": "SOE's Dangerous White Mouse, Defense Media Network",
+   "url": "https://www.defensemedianetwork.com/stories/soes-dangerous-white-mouse-nancy-wake/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "He pays her a compliment while she hangs there. What did she say?",
+  "options": [
+   "\"Merci, monsieur.\"",
+   "\"Cut out that bullshit and get me out of this tree.\"",
+   "\"Help!\""
+  ],
+  "answer": 1,
+  "explain": "Those are her words, as the story is usually told."
+ },
+ "recap": [
+  "Her husband Henri stayed behind in France. The Gestapo arrested and killed him.",
+  "The Resistance groups she worked with helped tie down German troops around D-Day.",
+  "Many of her best stories come from her own book, and nobody else can confirm them."
+ ],
+ "note": "The tree story and the bike ride are as Nancy Wake told them. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was she called the White Mouse?",
+   "options": [
+    "She kept escaping",
+    "She loved cheese",
+    "She was tiny"
+   ],
+   "answer": 0,
+   "explain": "The Gestapo picked the name."
+  },
+  {
+   "q": "What was the reward for catching her?",
+   "options": [
+    "A medal",
+    "Five million francs",
+    "A free bike"
+   ],
+   "answer": 1,
+   "explain": "Nobody ever collected it."
+  },
+  {
+   "q": "How did she get back into France in 1944?",
+   "options": [
+    "By boat",
+    "By train",
+    "By parachute"
+   ],
+   "answer": 2,
+   "explain": "And then by tree."
+  },
+  {
+   "q": "Why did she make the bike ride?",
+   "options": [
+    "To reach a radio",
+    "For charity",
+    "To escape a dog"
+   ],
+   "answer": 0,
+   "explain": "Without codes, her group was cut off from London."
+  },
+  {
+   "q": "About how far did she say she rode?",
+   "options": [
+    "5 km",
+    "50 km",
+    "500 km"
+   ],
+   "answer": 2,
+   "explain": "In about three days."
+  }
+ ]
+}

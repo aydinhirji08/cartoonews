@@ -1,0 +1,110 @@
+{
+ "title": "Cuthbert",
+ "background": "#dde6ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: CUTHBERT. Virginia Hall, from Baltimore, shot her own foot in a hunting accident. She lost the leg, got a wooden one and gave it a name. “This is Cuthbert.” “He's a bit stiff.”",
+  "She wanted to be an American diplomat. The rules said no, because of the leg. So in 1941 she became a spy for Britain. “I want a job.” “Not with that leg.” Name tag: Virginia Hall (Has other offers).",
+  "Lyon, 1941. She posed as a reporter. One of her best helpers ran a brothel and heard what German officers let slip. “What did he tell you?” “Everything. All I did was unlace his boots.”",
+  "Twelve agents were locked up at Mauzac. A prisoner's wife smuggled in tools, hidden in sardine tins. They got out. “Sardines, for my husband.” “AGAIN?”",
+  "November 1942. The Germans are after \"the limping lady\". She walks up to 50 miles over the snowy Pyrenees to escape. “Tell London I hope Cuthbert behaves.” “Who?”",
+  "London had no idea Cuthbert was a leg. This is what it sent back. “\"If Cuthbert troublesome, eliminate him.\"” “Poor bastard.”",
+  "In 1944 she went back, disguised as an old milkmaid, and sold cheese to German soldiers. America gave her a top medal. She refused a public ceremony. She was still working. “Good cheese, Grandma.” “Thank you, dear. Do talk louder.”"
+ ],
+ "sources": "CIA, Smithsonian Magazine, Wikipedia, US Defense Intelligence Agency",
+ "links": [
+  {
+   "label": "The Courage and Daring of the Limping Lady, CIA",
+   "url": "https://www.cia.gov/stories/story/virginia-hall-the-courage-and-daring-of-the-limping-lady/"
+  },
+  {
+   "label": "Wanted: The Limping Lady, Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/wanted-the-limping-lady-146541513/"
+  },
+  {
+   "label": "Virginia Hall, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Virginia_Hall"
+  },
+  {
+   "label": "Faces of Defense Intelligence: Virginia Hall",
+   "url": "https://www.dia.mil/News-Features/Articles/Article-View/Article/988284/faces-of-defense-intelligence-virginia-hall-the-limping-lady/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "She radioed that she hoped Cuthbert would not be trouble. What did London reply?",
+  "options": [
+   "Give him a biscuit",
+   "Eliminate him",
+   "Send him home"
+  ],
+  "answer": 1,
+  "explain": "Nobody in London knew he was a leg."
+ },
+ "recap": [
+  "The Gestapo reportedly called her the most dangerous of all Allied spies.",
+  "She was turned down for the job she wanted and ended up with one of the best records of the war.",
+  "She worked for the CIA until 1966."
+ ],
+ "note": "London's reply about Cuthbert is quoted in histories of her life, with small differences in the wording. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who was Cuthbert?",
+   "options": [
+    "Her wooden leg",
+    "Her boss",
+    "Her cat"
+   ],
+   "answer": 0,
+   "explain": "A hunting accident cost her the real one."
+  },
+  {
+   "q": "What was her cover job in Lyon?",
+   "options": [
+    "Nun",
+    "Reporter",
+    "Chef"
+   ],
+   "answer": 1,
+   "explain": "It let her ask lots of questions."
+  },
+  {
+   "q": "Where were the escape tools hidden?",
+   "options": [
+    "In a cake",
+    "In a piano",
+    "In sardine tins"
+   ],
+   "answer": 2,
+   "explain": "Brought in by a prisoner's wife."
+  },
+  {
+   "q": "How did she get out of France in 1942?",
+   "options": [
+    "Walked over the Pyrenees",
+    "By submarine",
+    "Hidden in a barrel"
+   ],
+   "answer": 0,
+   "explain": "In November, in the snow."
+  },
+  {
+   "q": "How did she hide in 1944?",
+   "options": [
+    "As a statue",
+    "As an old milkmaid",
+    "As a general"
+   ],
+   "answer": 1,
+   "explain": "An old woman's shuffle hid the limp."
+  }
+ ]
+}

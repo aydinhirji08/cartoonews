@@ -59,6 +59,26 @@
    "name": "The Towel Bear",
    "line": "A campaign promise",
    "fact": "Iceland's Best Party promised a polar bear for the zoo and free towels at the pools. It won 6 of 15 council seats."
+  },
+  "hall": {
+   "name": "Cuthbert",
+   "line": "Do not eliminate",
+   "fact": "Virginia Hall's wooden leg crossed the Pyrenees in the snow. London thought he was a troublesome man and told her to eliminate him."
+  },
+  "wake": {
+   "name": "The White Mouse",
+   "line": "Worth five million francs",
+   "fact": "The Gestapo's name for Nancy Wake, because she kept getting away. Nobody ever collected the reward."
+  },
+  "cross": {
+   "name": "Babs",
+   "line": "The dog who nearly stopped D-Day",
+   "fact": "Agent Treasure was so angry about losing Babs that she threatened to tell the Germans everything. She never did."
+  },
+  "radar": {
+   "name": "Officer Carrot",
+   "line": "Tired of taking the credit",
+   "fact": "Britain said carrots helped its night pilots see in the dark. It was radar. People still believe the carrot story."
   }
  },
  "crew": {

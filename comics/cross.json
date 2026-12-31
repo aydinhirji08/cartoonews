@@ -1,0 +1,106 @@
+{
+ "title": "Double Cross",
+ "background": "#e6e2d8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: DOUBLE CROSS. London, 1941. A secret group meets to run captured spies. “Why the Twenty Committee?” “Try Roman numerals.”",
+  "By then MI5 was running nearly every German spy in Britain. Germany was paying for a spy ring that worked for the other side. “So how many REAL German spies are there?” “We keep looking.” Name tag: John Masterman (Oxford don. Sneaky.).",
+  "Agent Tricycle: Dusko Popov. Gambler, charmer, expensive. His cover was running an import-export business. “What do you import?” “Lies.” Name tag: Dusko Popov (Said to have inspired James Bond).",
+  "Agent Bronx: Elvira Chaudoir. Her family got rich selling guano. MI5 named her after a cocktail. “And what is the family business?” “Bird shit, darling. Tons of it.”",
+  "Agent Treasure: Lily Sergueiev. Britain's animal rules kept her dog Babs out of the country. Then Babs died. “WHERE is my dog?” “Ah. About that.”",
+  "She was furious. In May 1944 she let slip that she had a secret signal that would tell the Germans she was working for the British. “One extra dash and D-Day is over.” “She was a VERY good dog.”",
+  "She never sent it. On D-Day the spies said the real attack was still coming, at Calais. German troops waited there for weeks. “ALL our spies agree!” “Every single one? Huh.”"
+ ],
+ "sources": "MI5, National WWII Museum, HistoryNet, Kirkus Reviews",
+ "links": [
+  {
+   "label": "MI5 in World War II",
+   "url": "https://www.mi5.gov.uk/world-war-ii-0"
+  },
+  {
+   "label": "The D-Day Misfit Spies, National WWII Museum",
+   "url": "https://www.nationalww2museum.org/war/articles/d-day-spies"
+  },
+  {
+   "label": "Double-Cross System, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Double-Cross_System"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "What nearly gave away the D-Day secret?",
+  "options": [
+   "A dead dog",
+   "A drunk general",
+   "A lost map"
+  ],
+  "answer": 0,
+  "explain": "Never mess with someone's dog."
+ },
+ "recap": [
+  "XX is 20 in Roman numerals. It is also a double cross.",
+  "To fool someone for years, you have to tell them a lot of true but useless things.",
+  "Garbo and Zigzag, who have their own comics, were part of the same system."
+ ],
+ "note": "The agents, code names and dog were real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was it called the Twenty Committee?",
+   "options": [
+    "It had 20 members",
+    "XX means 20 and also double cross",
+    "It met at 8 pm"
+   ],
+   "answer": 1,
+   "explain": "Spies love a pun."
+  },
+  {
+   "q": "Who controlled most German spies in Britain?",
+   "options": [
+    "Berlin",
+    "MI5",
+    "Nobody"
+   ],
+   "answer": 1,
+   "explain": "Masterman said they actively ran the whole system."
+  },
+  {
+   "q": "Where did Bronx's family money come from?",
+   "options": [
+    "Oil",
+    "Gold",
+    "Bird droppings"
+   ],
+   "answer": 2,
+   "explain": "Guano was a very valuable fertiliser."
+  },
+  {
+   "q": "What did Treasure threaten to do?",
+   "options": [
+    "Warn the Germans with a signal",
+    "Quit and open a kennel",
+    "Steal a plane"
+   ],
+   "answer": 0,
+   "explain": "She never used it."
+  },
+  {
+   "q": "Where did the spies say the main attack would come?",
+   "options": [
+    "Calais",
+    "Norway",
+    "Scotland"
+   ],
+   "answer": 0,
+   "explain": "So German troops waited in the wrong place."
+  }
+ ]
+}

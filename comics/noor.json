@@ -1,0 +1,106 @@
+{
+ "title": "Madeleine",
+ "background": "#f5e3cd",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: MADELEINE. Paris, 1939. Noor Inayat Khan writes children's stories. Her family tree goes back to an Indian ruler, Tipu Sultan. “...and the little hare was very brave.” “Are YOU brave?”",
+  "War came. She escaped to Britain and trained as a secret radio operator. Her report was rude. Her boss wrote one word beside it. “\"Not overburdened with brains.\"” “\"Nonsense.\"” Name tag: Maurice Buckmaster (Head of her section).",
+  "16 June 1943. A small plane drops her in a French field by moonlight. She is the first woman radio operator Britain sends in. Code name: Madeleine. “Any questions?” “Which way is Paris?”",
+  "Within days the Gestapo arrested most of her network. London offered her a plane home. She said no. “There's a plane. GO.” “Then who answers the radio?”",
+  "For more than three months she moved from flat to flat with her radio in a case. She thought she was the last operator left in Paris. “What's in the case?” “Stories.”",
+  "In October 1943 she was betrayed. She tried to escape twice. They asked her to promise not to try again. “Just sign the paper.” “No.”",
+  "She told them nothing. On 13 September 1944 Noor was shot at Dachau. She was 30. Britain gave her the George Cross. Her stories are still read. “And was SHE brave?” “Yes, love. Very.”"
+ ],
+ "sources": "English Heritage, Science and Media Museum, Wikipedia, Open University",
+ "links": [
+  {
+   "label": "Noor Inayat Khan, English Heritage",
+   "url": "https://www.english-heritage.org.uk/visit/blue-plaques/noor-inayat-khan/"
+  },
+  {
+   "label": "Noor Inayat Khan, National Science and Media Museum",
+   "url": "https://blog.scienceandmediamuseum.org.uk/noor-inayat-khan"
+  },
+  {
+   "label": "Noor Inayat Khan, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Noor_Inayat_Khan"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Her network was being arrested. London offered to fly her home. What did she do?",
+  "options": [
+   "Went home",
+   "Stayed",
+   "Fled to Spain"
+  ],
+  "answer": 1,
+  "explain": "Without her, Paris would have gone silent."
+ },
+ "recap": [
+  "A radio operator was one of the most dangerous jobs in occupied France. The Germans could track the signal.",
+  "A German security chief later said she gave them nothing and lied every time.",
+  "After her arrest the Germans used her notes and codes to fool London. More agents were caught because of it."
+ ],
+ "note": "\"Not overburdened with brains\" and \"Nonsense\" are from her real training report. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Noor do before the war?",
+   "options": [
+    "Wrote children's stories",
+    "Flew planes",
+    "Ran a bank"
+   ],
+   "answer": 0,
+   "explain": "Her book of tales came out in 1939."
+  },
+  {
+   "q": "What was her job in France?",
+   "options": [
+    "Sniper",
+    "Radio operator",
+    "Driver"
+   ],
+   "answer": 1,
+   "explain": "She was the first woman Britain sent to do it."
+  },
+  {
+   "q": "What did Buckmaster write beside her bad report?",
+   "options": [
+    "Agreed",
+    "Fire her",
+    "Nonsense"
+   ],
+   "answer": 2,
+   "explain": "He was right."
+  },
+  {
+   "q": "Why did she stay in Paris?",
+   "options": [
+    "She thought she was the last operator there",
+    "She missed the plane",
+    "She liked the food"
+   ],
+   "answer": 0,
+   "explain": "Her friends needed a link to London."
+  },
+  {
+   "q": "Which medal did Britain give her?",
+   "options": [
+    "The Iron Cross",
+    "The George Cross",
+    "A swimming badge"
+   ],
+   "answer": 1,
+   "explain": "Awarded in 1949, after her death."
+  }
+ ]
+}

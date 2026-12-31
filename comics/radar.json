@@ -1,0 +1,106 @@
+{
+ "title": "Carrots",
+ "background": "#ffe7bf",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: CARROTS. Britain, 1935. The Germans are said to have a ray that kills. So Britain asks its own scientists. “Can you build me a DEATH RAY?” “It wouldn't warm your tea.”",
+  "Radio waves cannot melt a plane. But they bounce off it. In February 1935 two scientists spotted a bomber that way. “So it can't kill the plane?” “No. It just knows where it is.”",
+  "By the time war came, a line of odd towers stood along the coast. What they did was top secret. “What are those for?” “The... weather.”",
+  "Then radar got small enough to fit in a plane. Night fighter John Cunningham started shooting down bombers in the dark. People asked how. “How does he SEE them?” “He eats... carrots.”",
+  "Britain had too many carrots and not enough of everything else. Posters told everyone they helped you see in the blackout. “Eat up. You'll see in the dark.” “I can see it's carrot AGAIN.”",
+  "The papers called him Cat's Eyes. He later said it would have been easier if the carrots had worked. “Will you sign my carrot?” “...Fine.” Name tag: John Cunningham (20 kills. Sick of carrots.).",
+  "It probably never fooled the Germans, who had radar too. It did fool the British. Parents still say it today. “The British say it's CARROTS!” “It's radar, you turnip. We have it too.”"
+ ],
+ "sources": "Smithsonian Magazine, Air & Space Magazine, Today I Found Out",
+ "links": [
+  {
+   "label": "Carrots Can't Help You See in the Dark, Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/carrots-cant-help-you-see-in-the-dark-heres-how-a-world-war-ii-propaganda-campaign-popularized-the-myth-28812484/"
+  },
+  {
+   "label": "Cat's Eyes, Air & Space Magazine",
+   "url": "https://www.smithsonianmag.com/history-of-flight/cats-eyes-72622832/"
+  },
+  {
+   "label": "How WWII made everybody think carrots were good for eyes",
+   "url": "https://www.todayifoundout.com/index.php/2021/06/how-wwii-made-everybody-think-carrots-were-good-for-eyes-and-why-it-didnt-really-have-to-do-with-tricking-the-germans/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "What did people hear was his secret?",
+  "options": [
+   "Carrots",
+   "Magic",
+   "An owl"
+  ],
+  "answer": 0,
+  "explain": "It was really radar."
+ },
+ "recap": [
+  "Radar told British fighters where to go in the Battle of Britain, so they did not waste fuel searching.",
+  "Carrots have vitamin A. If you lack it, your night vision suffers. Extra carrots do not give you super sight.",
+  "A good cover story is one people want to believe."
+ ],
+ "note": "John Cunningham was real, and his line about the carrots is based on an interview. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Britain first ask scientists about?",
+   "options": [
+    "A death ray",
+    "A tea machine",
+    "A time machine"
+   ],
+   "answer": 0,
+   "explain": "They found something more useful."
+  },
+  {
+   "q": "How does radar find a plane?",
+   "options": [
+    "It smells it",
+    "Radio waves bounce off it",
+    "It hears the engine"
+   ],
+   "answer": 1,
+   "explain": "The echo gives it away."
+  },
+  {
+   "q": "What were the coastal towers for?",
+   "options": [
+    "Weather",
+    "Radar",
+    "Lighthouses"
+   ],
+   "answer": 1,
+   "explain": "The line was called Chain Home."
+  },
+  {
+   "q": "What was John Cunningham's nickname?",
+   "options": [
+    "Cat's Eyes",
+    "Carrot Jack",
+    "Night Owl"
+   ],
+   "answer": 0,
+   "explain": "He did not love it."
+  },
+  {
+   "q": "Did the carrot story fool the Germans?",
+   "options": [
+    "Yes, completely",
+    "Probably not",
+    "They banned carrots"
+   ],
+   "answer": 1,
+   "explain": "They had radar as well."
+  }
+ ]
+}

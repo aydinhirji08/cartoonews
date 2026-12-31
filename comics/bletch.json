@@ -1,0 +1,110 @@
+{
+ "title": "Action This Day",
+ "background": "#dfe3bf",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ACTION THIS DAY. Bletchley Park, England. Britain's codebreakers work in secret huts. Some were picked for being good at puzzles. “Are you good at crosswords?” “Is that a threat?”",
+  "Alan Turing was brilliant and a bit odd. Every June he cycled to work in a gas mask, because of his hay fever. “Pollen.” “GAS ATTACK?!”",
+  "Mugs were hard to come by, so he locked his to a radiator. The others picked the lock to wind him up. “Where's my mug?” “What mug?” Name tag: Alan Turing (Trusts nobody with a mug).",
+  "October 1941. They can read U-boat messages, but they are short of typists and clerks. The bosses keep saying no. “We can't write to CHURCHILL.” “I already did. Sign it.”",
+  "It went straight over everyone's head, to the Prime Minister. He sent a note marked ACTION THIS DAY. “Make sure they have all they want.” “ALL of it, sir?” Name tag: Winston Churchill (Gets it).",
+  "By 1945 nearly 10,000 people worked there and at its outstations. None of them could talk about it, even to family. (They were both at Bletchley.) “So what did you do in the war, love?” “Office work. You?”",
+  "Turing turned his savings into silver bars and buried them in case Britain lost. He wrote coded clues to find them. He never did. “Can't you break the code?” “It's MY fucking code.”"
+ ],
+ "sources": "The National Archives, International Churchill Society, The Register, Bletchley Park",
+ "links": [
+  {
+   "label": "A dramatic plea for Churchill's help, The National Archives",
+   "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/a-dramatic-plea-for-churchills-help/"
+  },
+  {
+   "label": "Action This Day, International Churchill Society",
+   "url": "https://winstonchurchill.org/publications/finest-hour/finest-hour-195/action-this-dayfour-scientists-who-made-a-difference/"
+  },
+  {
+   "label": "Turing's quirks, The Register",
+   "url": "https://www.theregister.com/2012/04/27/turing_ace_computer/"
+  },
+  {
+   "label": "Action This Day, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Action_This_Day_(memo)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "They needed more staff and the bosses said no. What did they do?",
+  "options": [
+   "Went on strike",
+   "Hired their mums",
+   "Wrote straight to the Prime Minister"
+  ],
+  "answer": 2,
+  "explain": "Four of them signed it."
+ },
+ "recap": [
+  "Reading secret messages helped Allied ships steer around the U-boats.",
+  "Codebreaking was not one genius in a room. It took thousands of people, most of them women.",
+  "Turing did more than anyone to invent the modern computer. In 1952 Britain convicted him for being gay. It has since apologised."
+ ],
+ "note": "Churchill's \"all they want\" is from his real note. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Bletchley Park?",
+   "options": [
+    "A theme park",
+    "Britain's codebreaking centre",
+    "A prison"
+   ],
+   "answer": 1,
+   "explain": "It ran from huts in the grounds of a country house."
+  },
+  {
+   "q": "Why did Turing wear a gas mask on his bike?",
+   "options": [
+    "Hay fever",
+    "A dare",
+    "Bad smells"
+   ],
+   "answer": 0,
+   "explain": "Pollen season was rough."
+  },
+  {
+   "q": "What did he lock to a radiator?",
+   "options": [
+    "His bike",
+    "His boss",
+    "His mug"
+   ],
+   "answer": 2,
+   "explain": "Mugs were hard to replace in wartime."
+  },
+  {
+   "q": "What did the letter to Churchill ask for?",
+   "options": [
+    "More staff",
+    "A pay rise",
+    "A holiday"
+   ],
+   "answer": 0,
+   "explain": "They were short of typists and clerks."
+  },
+  {
+   "q": "What did Turing bury and lose?",
+   "options": [
+    "A tank",
+    "Silver bars",
+    "His diary"
+   ],
+   "answer": 1,
+   "explain": "They have never been found."
+  }
+ ]
+}

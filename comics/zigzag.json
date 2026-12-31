@@ -1,0 +1,106 @@
+{
+ "title": "Zigzag",
+ "background": "#e6daf2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ZIGZAG. 1939. Eddie Chapman blows open safes for a living. He runs to Jersey, robs a nightclub and gets caught. “Whose safe is that?” “What safe?”",
+  "1940. The Germans take over Jersey while he is still in prison. Eddie offers to spy for them. “Why should we trust a criminal?” “You're NAZIS.”",
+  "December 1942. They drop him into England by parachute to blow up a plane factory. He goes straight to the police. “Hello. I'm a German spy.” “Course you are, love. Tea?”",
+  "British secret services had already broken German codes and knew he was coming. They hired him. Code name: Zigzag. “We've been expecting you.” “Well, that's no fun.” Name tag: Eddie Chapman (Everybody's spy).",
+  "January 1943. MI5 fakes the explosion with painted sheets, rubble and papier-mache. It even fools people who work there. “WHO BLEW UP THE FACTORY?” “My nephew. Mind the glue.”",
+  "A fake story in the newspaper finished the job. The Germans were thrilled. They gave him an Iron Cross. “For services to Germany!” “You really shouldn't have.”",
+  "He is the only British citizen known to have won one. He came home, survived the war and wrote books about it. “And the safes you robbed?” “Never heard of them.”"
+ ],
+ "sources": "MI5, The National Archives, National WWII Museum",
+ "links": [
+  {
+   "label": "Eddie Chapman, MI5",
+   "url": "https://www.mi5.gov.uk/eddie-chapman"
+  },
+  {
+   "label": "Aerial photo of the faked sabotage, The National Archives",
+   "url": "https://images.nationalarchives.gov.uk/asset/28473"
+  },
+  {
+   "label": "The D-Day Misfit Spies, National WWII Museum",
+   "url": "https://www.nationalww2museum.org/war/articles/d-day-spies"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Germany expected a bombed factory. What did the British do?",
+  "options": [
+   "Blew it up for real",
+   "Faked the damage",
+   "Said the bomb got lost"
+  ],
+  "answer": 1,
+  "explain": "From the air it looked terrible."
+ },
+ "recap": [
+  "The factory made the Mosquito, a fast wooden bomber the Germans hated.",
+  "A double agent is worth more than a captured one, because the enemy keeps believing him.",
+  "MI5 never fully relaxed about Eddie. The name Zigzag was a hint."
+ ],
+ "note": "Eddie Chapman was real, and so were the fake explosion and the medal. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Eddie's job before the war?",
+   "options": [
+    "Policeman",
+    "Safecracker",
+    "Pilot"
+   ],
+   "answer": 1,
+   "explain": "He used explosives to open safes."
+  },
+  {
+   "q": "Where was he when Germany took Jersey?",
+   "options": [
+    "In prison",
+    "At the beach",
+    "In the army"
+   ],
+   "answer": 0,
+   "explain": "For burgling a nightclub."
+  },
+  {
+   "q": "What did he do when he landed in England?",
+   "options": [
+    "Hid in a barn",
+    "Turned himself in",
+    "Robbed a bank"
+   ],
+   "answer": 1,
+   "explain": "They already knew he was coming."
+  },
+  {
+   "q": "What was the damage made of?",
+   "options": [
+    "Real rubble only",
+    "Cake",
+    "Painted sheets and papier-mache"
+   ],
+   "answer": 2,
+   "explain": "It fooled the factory staff too."
+  },
+  {
+   "q": "What did Germany give him?",
+   "options": [
+    "An Iron Cross",
+    "A house",
+    "A parking ticket"
+   ],
+   "answer": 0,
+   "explain": "Awkward to wear at home."
+  }
+ ]
+}

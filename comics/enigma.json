@@ -1,0 +1,110 @@
+{
+ "title": "We Broke It First",
+ "background": "#ead9bd",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WE BROKE IT FIRST. Warsaw, 1932. Germany hides its messages with a machine called Enigma. “Unbreakable.” “Give me till Christmas.”",
+  "The French passed on some papers from a spy. The Poles gave them to Marian Rejewski, a mathematician aged 27. “Here are the papers.” “Where's the machine?” Name tag: Marian Rejewski (Good at sums).",
+  "He worked out almost everything with maths. One piece was missing: how the keys were wired up inside. “It could be anything.” “Then we are screwed.”",
+  "It was A, B, C, in order. In Britain, Dilly Knox had thought of that and ruled it out. Too obvious. “It's the bloody alphabet.” “You are joking.”",
+  "Rejewski and his friends Zygalski and Rozycki read German messages for about six years. They told nobody. “Should we tell the British?” “They haven't asked.”",
+  "July 1939. War is five weeks away. In a forest near Warsaw they finally tell their allies. Knox is furious. “How long have you been able to read it?” “Six years. Biscuit?” Name tag: Dilly Knox (Not taking it well).",
+  "They gave Britain and France a copy of the machine each. Then Germany invaded. It saved British codebreakers at least a year. “You're just GIVING it to us?” “We won't be able to use it. You will.”"
+ ],
+ "sources": "GCHQ, British Library, UK Government history blog, BBC via History News Network",
+ "links": [
+  {
+   "label": "The Pyry Forest meeting, GCHQ",
+   "url": "https://www.gchq.gov.uk/information/the-pyry-forest-meeting"
+  },
+  {
+   "label": "Polish mathematicians and cracking the Enigma, British Library",
+   "url": "https://www.bl.uk/stories/blogs/posts/polish-mathematicians-and-cracking-the-enigma"
+  },
+  {
+   "label": "Polish cryptologists reveal they have cracked Enigma, UK Government history blog",
+   "url": "https://history.blog.gov.uk/2019/07/26/whats-the-context-polish-cryptologists-reveal-they-have-cracked-the-enigma-code-26-july-1939/"
+  },
+  {
+   "label": "How Poles cracked Nazi Enigma secret",
+   "url": "https://www.hnn.us/article/103821"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "How had the Germans wired up the keys?",
+  "options": [
+   "By a secret formula",
+   "A, B, C, in order",
+   "At random"
+  ],
+  "answer": 1,
+  "explain": "Sometimes the clever answer is the stupid one."
+ },
+ "recap": [
+  "Most films start this story in England. It starts in Poland.",
+  "Later Enigma settings got much harder, so Bletchley Park still had years of work to do.",
+  "Sharing what you know with a friend can matter more than being first."
+ ],
+ "note": "The people and events are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who first broke the German army Enigma?",
+   "options": [
+    "Polish mathematicians",
+    "A British film star",
+    "The French navy"
+   ],
+   "answer": 0,
+   "explain": "Rejewski cracked it at the end of 1932."
+  },
+  {
+   "q": "What did the French give the Poles?",
+   "options": [
+    "A stolen tank",
+    "Papers from a spy",
+    "Cheese"
+   ],
+   "answer": 1,
+   "explain": "The papers helped, but the maths did the rest."
+  },
+  {
+   "q": "Why had Dilly Knox missed the key wiring?",
+   "options": [
+    "He never looked",
+    "He thought alphabetical was too obvious",
+    "He lost his glasses"
+   ],
+   "answer": 1,
+   "explain": "He had considered it and said no."
+  },
+  {
+   "q": "When did the Poles tell Britain and France?",
+   "options": [
+    "In 1932",
+    "After the war",
+    "July 1939"
+   ],
+   "answer": 2,
+   "explain": "About five weeks before Germany invaded."
+  },
+  {
+   "q": "What did they hand over?",
+   "options": [
+    "A copy of the machine each",
+    "A bill",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "And everything they knew about it."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "Bombe",
+ "background": "#cfe6d6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: BOMBE. The Germans changed their Enigma settings every day. There were far too many to try by hand. “How many have you tried?” “Four.”",
+  "Weak spot one: the machine never turned a letter into itself. An A could be anything except A. “So what?” “So we know what it ISN'T.”",
+  "Weak spot two: people. Some stations started every message with the same words. Every day. “Same first words again.” “What words?”",
+  "It was often the weather forecast. If you know what a message says, you can work backwards to the settings. “\"Weather report.\" EVERY morning.” “Bless the idiot.”",
+  "Turing designed a machine to test those guesses. Gordon Welchman made it far faster. It weighed about a ton. “What does it do?” “It's wrong, very quickly.”",
+  "Wrens from the navy ran them on long shifts in dark, stuffy rooms. Hardly anyone told them what it was for. “WHAT ARE WE MAKING?” “NOISE, MOSTLY.”",
+  "About 200 were built. Most were smashed after the war, and the whole thing stayed secret for decades. “You never saw this.” “I OILED it for three years!”"
+ ],
+ "sources": "Bletchley Park, Wikipedia, Expert Reviews, US National Archives",
+ "links": [
+  {
+   "label": "6 facts about the Bombe, Bletchley Park",
+   "url": "https://bletchleypark.org.uk/our-story/6-facts-about-the-bombe"
+  },
+  {
+   "label": "Bombe, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombe"
+  },
+  {
+   "label": "How Bletchley Park broke the Enigma code, Expert Reviews",
+   "url": "https://www.expertreviews.co.uk/technology/7857/how-bletchley-park-broke-the-german-enigma-code"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "What words gave the Germans away?",
+  "options": [
+   "Love letters",
+   "The weather report",
+   "A football score"
+  ],
+  "answer": 1,
+  "explain": "Being tidy and polite every day is a terrible way to keep a secret."
+ },
+ "recap": [
+  "A guess at part of a message was called a crib. No crib, no answer.",
+  "The bombe did not read messages. It ruled out settings that could not be right.",
+  "The machine was good. The people using it had habits, and habits can be guessed."
+ ],
+ "note": "The people and the machine are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What could Enigma never do?",
+   "options": [
+    "Print",
+    "Turn a letter into itself",
+    "Work at night"
+   ],
+   "answer": 1,
+   "explain": "That one flaw helped a lot."
+  },
+  {
+   "q": "What was a crib?",
+   "options": [
+    "A baby's bed",
+    "A guess at what a message said",
+    "A spy"
+   ],
+   "answer": 1,
+   "explain": "The weather was a favourite."
+  },
+  {
+   "q": "What did a bombe do?",
+   "options": [
+    "Explode",
+    "Test Enigma settings quickly",
+    "Predict rain"
+   ],
+   "answer": 1,
+   "explain": "It threw out the wrong answers."
+  },
+  {
+   "q": "Who ran most of the machines?",
+   "options": [
+    "Wrens, from the navy",
+    "Robots",
+    "Schoolboys"
+   ],
+   "answer": 0,
+   "explain": "Hundreds of them, in shifts."
+  },
+  {
+   "q": "What happened to most bombes after the war?",
+   "options": [
+    "Sold as jukeboxes",
+    "Put in museums",
+    "Destroyed"
+   ],
+   "answer": 2,
+   "explain": "The secret came first."
+  }
+ ]
+}
