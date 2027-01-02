@@ -1,0 +1,110 @@
+{
+ "title": "The Yellow Girls",
+ "background": "#f8f0d0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE YELLOW GIRLS. Britain, 1916. Most of the men have gone to war. Somebody has to make the bullets and the shells. So nearly a million women go to work in factories, many of them for the first time. “How hard can it be?” “It might explode.”",
+  "They filled the shells with TNT, which is a yellow powder. It got into their skin. Their faces went yellow. Their hair went orange. People called them canaries. “Is it me, or are you yellow?” “You are ORANGE, love.”",
+  "Some people thought that it was funny. Some restaurants would not let them sit down. Some people gave them the best seats on the train, because they knew what it meant. “Is it catching?” “No. Is being RUDE?”",
+  "It was not just a colour. It was poison. Hundreds of women became very ill, and more than a hundred died. Factories blew up. In one explosion, in Kent, over a hundred workers were killed. Some women had babies who were born yellow. The colour faded. “We knew. We went back the next day.”",
+  "They got about half of what a man was paid. But for many of them it was more money than they had ever had. They went to the cinema. They rode bicycles. And they started football teams. “PASS IT, MABEL!” “SHOOT!”",
+  "They were brilliant. Bella Reay, from Blyth, scored 133 goals in one season. In 1920 a women's match in Liverpool had 53,000 people watching, and thousands more could not get in. “They are BETTER than us.” “Yes.”",
+  "In 1918 some women in Britain got the vote. Then the men came home, and the women were told to leave their jobs. In 1921 the football bosses banned them from big pitches. They said that the game was \"quite unsuitable for females\". The ban lasted for 50 years. “WHO said that?” “I am just going over here now.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Munitionette, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Munitionette"
+  },
+  {
+   "label": "Canary girls, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Canary_girls"
+  },
+  {
+   "label": "Bella Reay, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bella_Reay"
+  },
+  {
+   "label": "Dick, Kerr Ladies, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dick,_Kerr_Ladies_F.C."
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The women are filling shells with a powder called TNT. What does it do to them?",
+  "options": [
+   "Makes them sneeze",
+   "Turns them yellow",
+   "Nothing"
+  ],
+  "answer": 1,
+  "explain": "People called them canaries."
+ },
+ "recap": [
+  "By the end of the war women had made about 80 per cent of the British army's shells and weapons.",
+  "You were not allowed to bring matches, hairpins or anything metal into the danger areas. One spark was enough.",
+  "Dick, Kerr Ladies, a factory team, played more than 800 matches, and lost only about 24 of them."
+ ],
+ "note": "The panel about the deaths is serious. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the women make?",
+   "options": [
+    "Shells and bullets",
+    "Cakes",
+    "Bicycles"
+   ],
+   "answer": 0,
+   "explain": "It was very dangerous."
+  },
+  {
+   "q": "Why were they called canaries?",
+   "options": [
+    "They sang",
+    "The powder turned them yellow",
+    "They were small"
+   ],
+   "answer": 1,
+   "explain": "It was the TNT."
+  },
+  {
+   "q": "How much were they paid?",
+   "options": [
+    "More than men",
+    "The same as men",
+    "About half as much as men"
+   ],
+   "answer": 2,
+   "explain": "For the same work."
+  },
+  {
+   "q": "What did they get very good at?",
+   "options": [
+    "Football",
+    "Chess",
+    "Fishing"
+   ],
+   "answer": 0,
+   "explain": "Huge crowds came to watch."
+  },
+  {
+   "q": "What happened to women's football in 1921?",
+   "options": [
+    "It won a prize",
+    "It was banned from the big grounds",
+    "It moved to France"
+   ],
+   "answer": 1,
+   "explain": "For 50 years."
+  }
+ ]
+}

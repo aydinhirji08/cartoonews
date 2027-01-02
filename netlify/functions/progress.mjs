@@ -4,9 +4,10 @@ import { signedIn, json, body, change, store, tidy } from '../lib.mjs';
 import { forget } from './friends.mjs';
 
 const best = (a, b) => { const o = { ...a }; for (const k in b) o[k] = Math.max(b[k], o[k] ?? 0); return o; };
+const sameDay = (a, b) => !a || !b ? a || b : a.d !== b.d ? (a.d > b.d ? a : b) : { ...best(a, b), d: a.d, k: best(a.k, b.k) };
 // Two devices never undo each other: the better score always wins.
 const merge = (a, b) => { const s = a.last === b.last ? Math.max(a.streak, b.streak) : a.last > b.last ? a.streak : b.streak;
-  return { pts: Math.max(a.pts, b.pts), streak: s, last: a.last > b.last ? a.last : b.last, done: best(a.done, b.done), guess: { ...b.guess, ...a.guess }, ch: best(a.ch, b.ch) }; };
+  return { pts: Math.max(a.pts, b.pts), streak: s, last: a.last > b.last ? a.last : b.last, done: best(a.done, b.done), guess: { ...b.guess, ...a.guess }, ch: best(a.ch, b.ch), day: sameDay(a.day, b.day) }; };
 
 export default signedIn(async (req, user) => {
   if (req.method === 'GET') { const p = await store('progress').get(user.id, { type: 'json' }); return json({ progress: p ? tidy(p) : null }); }

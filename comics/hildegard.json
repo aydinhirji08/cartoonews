@@ -1,0 +1,102 @@
+{
+ "title": "The Nun Who Told Off the Pope",
+ "background": "#ece6f6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE NUN WHO TOLD OFF THE POPE. Germany, about 1106. Hildegard is a little girl. Her family has ten children. They give her to the church. She has to live in a small stone room, next to a monastery, with one older woman. She is there for about 30 years. “Is there a window?”",
+  "When she was 42, she said that she had been seeing bright lights and visions since she was a child. Now a voice told her to write them down. She was scared of what people would say. She got ill from keeping it in. So she wrote. “I saw a mountain, full of EYES.” “I will... get a pen.”",
+  "She did not stop at that. She wrote about 70 songs, and people still buy them today. She wrote about plants, stones, fish and medicine. She said that you should put hops in beer, because it keeps for longer. Every brewer on Earth agrees with her. “Also, drink more beer. The water is filthy.” “I LIKE her.”",
+  "She made up her own secret language, with its own alphabet. It had about 1,000 words. We do not know why. Maybe it was for her nuns, so that the monks next door could not understand them. She had a word for everything. Even for moustache. “Psst. Inimois.” “What are they SAYING?”",
+  "She wanted her own house, for her own nuns. The abbot said no. He liked the money that they brought in. So she lay down in bed, and could not move. She was as stiff as a rock. God is angry, she said. He gave in. She got up. “All RIGHT! Have the house!” “I feel much better.”",
+  "She wrote to everybody: kings, queens, two popes, an emperor. She did not flatter them. You are acting like a baby, she told Frederick Barbarossa, more or less. Nobody talked to emperors like that. They wrote back to ask for more advice. “She called me a WHAT?” “Shall I read it again?”",
+  "When she was 80 the bishops banned her nuns from singing. She wrote that people who stop music in church will not get any in Heaven. They backed down. She died at 81. In 2012, the pope gave her one of the highest titles in the church. It only took 833 years. “Now. From the top.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Hildegard of Bingen, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hildegard_of_Bingen"
+  },
+  {
+   "label": "Lingua Ignota, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lingua_Ignota"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The abbot will not let her go. What does Hildegard do?",
+  "options": [
+   "She runs away",
+   "She lies in bed, as stiff as a rock, until he gives in",
+   "She sues him"
+  ],
+  "answer": 1,
+  "explain": "I feel much better."
+ },
+ "recap": [
+  "Her music was nearly forgotten. In the 1980s and 90s it sold hundreds of thousands of CDs.",
+  "Some doctors think that her lights and visions may have been bad migraines.",
+  "She went on four long preaching tours, when she was over 60. Women were not supposed to preach at all."
+ ],
+ "note": "Her letters are in our own words. We made up the line about the secret word, but the language is real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where did she grow up?",
+   "options": [
+    "In a palace",
+    "In a small stone room",
+    "On a boat"
+   ],
+   "answer": 1,
+   "explain": "For about 30 years."
+  },
+  {
+   "q": "What did she say to put in beer?",
+   "options": [
+    "Hops",
+    "Sugar",
+    "Fish"
+   ],
+   "answer": 0,
+   "explain": "It keeps for longer."
+  },
+  {
+   "q": "What did she invent?",
+   "options": [
+    "A clock",
+    "A cake",
+    "A secret language"
+   ],
+   "answer": 2,
+   "explain": "With a word for moustache."
+  },
+  {
+   "q": "How did she talk to emperors?",
+   "options": [
+    "She told them off",
+    "She bowed",
+    "She did not"
+   ],
+   "answer": 0,
+   "explain": "And they wrote back."
+  },
+  {
+   "q": "What did the bishops ban?",
+   "options": [
+    "Beer",
+    "Singing",
+    "Shoes"
+   ],
+   "answer": 1,
+   "explain": "They backed down."
+  }
+ ]
+}

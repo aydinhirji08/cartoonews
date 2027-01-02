@@ -1,0 +1,106 @@
+{
+ "title": "He Fell Off, And Won",
+ "background": "#fbf0d0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE FELL OFF, AND WON. Greece, AD 67. The Olympic Games should have been two years ago. But the emperor Nero wants to take part, so they have moved them. He has also added singing. “Singing is not a SPORT.” “It is now.”",
+  "When he sang, nobody was allowed to leave. Not for anything. Writers say that people jumped off the back wall to escape. Some pretended to be dead, so that they would be carried out. “I am dead. Carry me.” “Me too. SO dead.”",
+  "He was so nervous. He followed every rule. He never cleared his throat. He bowed to the judges, trembling. The judges were trembling more. “Was I flat?” “NO! NO, SIRE! PERFECT!”",
+  "Next: chariot racing. Everybody used four horses. Nero turned up with ten. You try steering ten horses. “That is a LOT of horse.”",
+  "He fell off. They helped him back in. He set off again. Then he gave up. He did not get to the finish line. “OW. My royal ARSE.”",
+  "The judges put their heads together for a very short time. They announced the winner. It was Nero. He WOULD have won, they said, if he had not fallen off. “Congratulations, sire!” “I knew it.”",
+  "He went home with 1,808 first prizes. He had won everything, even things he was not in. The next year he was dead. The Greeks crossed the whole thing out of the record, as if it had never happened. “1,808! In one year!” “Wow. What are the chances.”"
+ ],
+ "sources": "Suetonius, Cassius Dio, Wikipedia",
+ "links": [
+  {
+   "label": "Nero, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nero"
+  },
+  {
+   "label": "Ancient Olympic Games, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games"
+  },
+  {
+   "label": "Quadriga, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Quadriga"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "Nero falls out of his chariot, and does not finish. Who wins?",
+  "options": [
+   "The fastest driver",
+   "A horse",
+   "Nero"
+  ],
+  "answer": 2,
+  "explain": "He would have won, you see."
+ },
+ "recap": [
+  "He loved Greece so much that he let it off paying taxes. The Greeks really did like him for that.",
+  "When he was about to die he is said to have cried: \"What an artist dies in me!\"",
+  "He paid hundreds of young men to clap for him. They had different kinds of clap, with names such as \"the bees\" and \"the bricks\"."
+ ],
+ "note": "The jokes about his concerts come from Suetonius, who enjoyed a good story. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Nero add to the Olympics?",
+   "options": [
+    "Football",
+    "Singing",
+    "Sleeping"
+   ],
+   "answer": 1,
+   "explain": "He was going to win that too."
+  },
+  {
+   "q": "Why did people pretend to be dead?",
+   "options": [
+    "To get out of his concert",
+    "For a play",
+    "To win a prize"
+   ],
+   "answer": 0,
+   "explain": "You were not allowed to leave."
+  },
+  {
+   "q": "How many horses did he use?",
+   "options": [
+    "Two",
+    "Four",
+    "Ten"
+   ],
+   "answer": 2,
+   "explain": "It did not go well."
+  },
+  {
+   "q": "How many prizes did he take home?",
+   "options": [
+    "1",
+    "1,808",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "Funny, that."
+  },
+  {
+   "q": "What did the Greeks do later?",
+   "options": [
+    "They crossed it out",
+    "They did it again",
+    "They gave him a horse"
+   ],
+   "answer": 0,
+   "explain": "It never counted."
+  }
+ ]
+}

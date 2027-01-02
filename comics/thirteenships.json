@@ -1,0 +1,106 @@
+{
+ "title": "13 Ships Against 133",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: 13 SHIPS AGAINST 133. Korea, 1597. Japan has invaded for the second time. This is Admiral Yi Sun-sin. He has never lost a battle. So, naturally, his own king has had him put in prison, and beaten. “Somebody told him a lie.”",
+  "The king gave the navy to somebody else. He lost ALL of it. 150 ships, in one night. So the king wrote to Yi: er, sorry. Could you come back? By the way, we have no navy. “We have got 12 ships, sir.” “...He has still got 12.”",
+  "Give up, said the king. Come and fight on land. Yi wrote back. \"I still have 12 ships,\" he said. \"As long as I am alive, they will not dare to look down on us.\" Then he found one more. “Thirteen.” “Oh, GOOD.”",
+  "He picked his spot: a narrow channel, where the sea rushes through like a river, and turns round every few hours. The Japanese came with about 133 warships. They could only get in a few at a time. “There are only THIRTEEN!” “This will be quick.”",
+  "His captains were so scared that they hung back. For a while he fought alone: ONE ship against 133. He shouted at the others. Do you want to die running away? “GET OVER HERE!” “Coming, sir!”",
+  "Then the tide turned. It pushed the Japanese ships back into each other. They crashed, and jammed, and burned. They lost about 31. He did not lose one. In his diary he wrote: this was luck from heaven. “REVERSE! Who is REVERSING?” “I CANNOT!”",
+  "In the last battle of the war, in 1598, a bullet hit him. \"The war is at its height,\" he said. \"Do not tell anybody that I am dead.\" They won. He had fought 23 battles at sea, and he had lost none of them."
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Yi Sun-sin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yi_Sun-sin"
+  },
+  {
+   "label": "Battle of Myeongnyang, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang"
+  },
+  {
+   "label": "Turtle ship, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Turtle_ship"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The king says: you have no navy. Yi has 12 ships. What does he say?",
+  "options": [
+   "I quit",
+   "I still have 12 ships",
+   "Buy me more"
+  ],
+  "answer": 1,
+  "explain": "And then he found one more."
+ },
+ "recap": [
+  "He also used \"turtle ships\", with a roof covered in spikes, so that nobody could climb on.",
+  "His diary is now on a UNESCO list. He writes about the weather, his mum, and his tummy trouble.",
+  "He is on a Korean coin, and there is a huge statue of him in Seoul."
+ ],
+ "note": "This comes from his own war diary and from Korean records. Some numbers are argued about. It is in this course because it is part of Japan's story, too. The dialogue is mostly invented.",
+ "quiz": [
+  {
+   "q": "Which country did Yi fight for?",
+   "options": [
+    "Japan",
+    "Korea",
+    "China"
+   ],
+   "answer": 1,
+   "explain": "Against Japan."
+  },
+  {
+   "q": "What had his own king done to him?",
+   "options": [
+    "Put him in prison",
+    "Given him a cake",
+    "Made him a prince"
+   ],
+   "answer": 0,
+   "explain": "Because of a lie."
+  },
+  {
+   "q": "How many ships did he have?",
+   "options": [
+    "133",
+    "1,300",
+    "13"
+   ],
+   "answer": 2,
+   "explain": "Oh, good."
+  },
+  {
+   "q": "What helped him to win?",
+   "options": [
+    "The tide",
+    "A whale",
+    "A bribe"
+   ],
+   "answer": 0,
+   "explain": "Who is reversing?"
+  },
+  {
+   "q": "How many sea battles did he lose?",
+   "options": [
+    "Ten",
+    "None",
+    "One"
+   ],
+   "answer": 1,
+   "explain": "Out of 23."
+  }
+ ]
+}

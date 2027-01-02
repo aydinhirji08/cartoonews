@@ -1,0 +1,106 @@
+{
+ "title": "The World's Shortest Boss",
+ "background": "#eef4e0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WORLD'S SHORTEST BOSS. Near Rome, 458 BC. Cincinnatus used to be important. Now he has a small farm and four fields. He is ploughing when some men from the Senate turn up. “If it is about the fence, I know.” “Put on a toga! It is an EMERGENCY!”",
+  "A Roman army was trapped in the hills, surrounded. In a real emergency, Rome could pick one man to be in charge of absolutely everything, for six months. It was called being the dictator. “Congratulations! It is you.” “Who will do my beans?”",
+  "His wife, Racilia, fetched his toga. He wiped off the mud and went to Rome. He told every man of fighting age to turn up by sunset, with five days of food and twelve wooden stakes. “Twelve. Each.” “Is it a barbecue?”",
+  "They marched that same night. In the dark, they made a circle around the enemy, who were making a circle around the Romans. Then they stuck the stakes in the ground. It was a sandwich. “We are around them...” “...who are around us!”",
+  "In the morning, the enemy woke up inside a fence. They gave up. He made them walk out under a low gate made of spears, bending down, to embarrass them. “This is humiliating.” “Yes. Mind your head.”",
+  "He had saved Rome. He was in charge of everything. He had the job for six months. He could have done anything he wanted. After 15 days, he quit. “But you have months LEFT!” “I have beans.”",
+  "He went home to his plough. For Romans, he was the perfect leader, because he gave the power back. More than 2,000 years later, people said the same about George Washington. “Hello, beans.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Cincinnatus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lucius_Quinctius_Cincinnatus"
+  },
+  {
+   "label": "Roman dictator, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Roman_dictator"
+  },
+  {
+   "label": "Society of the Cincinnati, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Society_of_the_Cincinnati"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "He has total power for six months. What does he do after 15 days?",
+  "options": [
+   "Makes himself king",
+   "Goes back to his farm",
+   "Builds a palace"
+  ],
+  "answer": 1,
+  "explain": "The beans were waiting."
+ },
+ "recap": [
+  "The American city of Cincinnati is named after him, by way of a club of George Washington's officers.",
+  "The word \"dictator\" was not a rude word at first. That came later, because of people who did not go home.",
+  "There is a story that he was called back to do the job again when he was about 80."
+ ],
+ "note": "Roman writers told this story, but it was so long ago that we cannot be sure how much is true. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was he doing when they came for him?",
+   "options": [
+    "Farming",
+    "Sleeping",
+    "Fighting"
+   ],
+   "answer": 0,
+   "explain": "He had to go and get his toga."
+  },
+  {
+   "q": "What was a Roman dictator?",
+   "options": [
+    "A teacher",
+    "A king for life",
+    "One man in charge for an emergency"
+   ],
+   "answer": 2,
+   "explain": "For six months at most."
+  },
+  {
+   "q": "How did he trap the enemy?",
+   "options": [
+    "With a fence around them at night",
+    "With a big net",
+    "With honey"
+   ],
+   "answer": 0,
+   "explain": "That was what the stakes were for."
+  },
+  {
+   "q": "How long did he keep the job?",
+   "options": [
+    "Six months",
+    "About 15 days",
+    "40 years"
+   ],
+   "answer": 1,
+   "explain": "He did not hang about."
+  },
+  {
+   "q": "Why did Romans admire him?",
+   "options": [
+    "He was tall",
+    "He gave the power back",
+    "He was rich"
+   ],
+   "answer": 1,
+   "explain": "Not many people do."
+  }
+ ]
+}

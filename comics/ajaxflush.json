@@ -1,0 +1,106 @@
+{
+ "title": "He Invented the Flush. She Sent Him Away",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE INVENTED THE FLUSH. SHE SENT HIM AWAY. England, 1596. This is Sir John Harington. Queen Elizabeth is his godmother. He is funny, and he is rude. She has already sent him away once, for showing her ladies a very naughty poem. “It is in ITALIAN.” “I can READ Italian, John.”",
+  "He had a lot of time. He was at home, in Somerset. And he had a problem. His house STANK. Everybody's did. A toilet was a hole, and the hole did not go anywhere. Grand people just moved house every few weeks, and had it scraped out. “The wind has changed.” “There must be a BETTER way.”",
+  "So he built one. There was a tank of water at the top. You turned a handle. WHOOSH. The water came down, and everything was... gone. He called it Ajax. At the time \"jakes\" was slang for a toilet. He was SO pleased with that. “A JAKES! Ajax! Get it?” “Yes, Sir John.”",
+  "Then he wrote a book about it. It tells you how to make one. There are drawings, with little fish swimming in the tank. It is also full of fart jokes, and insults about important people. He could not help himself. “Chapter four is about ME!” “Is it? Goodness.”",
+  "The queen was furious about the jokes. She sent him away AGAIN. But she was also curious. She had one put in at Richmond Palace. They hung a copy of the book next to it, on a chain. “Everybody OUT.” “Yes, ma'am.”",
+  "WHOOSH. People say that she did not like the noise. Everybody in the palace knew when she had been. So it did not catch on. England went back to buckets for about 180 years. “Did you HEAR that?” “Hear what, ma'am?”",
+  "In 1775 a watchmaker called Alexander Cumming made a better one, with an S-shaped pipe that kept out the smell. You have got one of those at home. Americans still call a toilet \"the john\". It may be after him. He would LOVE that. “I am going to the JOHN.” “YES!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "John Harington, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Harington_(writer)"
+  },
+  {
+   "label": "Flush toilet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Flush_toilet"
+  },
+  {
+   "label": "Alexander Cumming, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alexander_Cumming"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The queen tries the new flushing toilet. What is the problem?",
+  "options": [
+   "It is cold",
+   "It is loud",
+   "It is too small"
+  ],
+  "answer": 1,
+  "explain": "Did you hear that?"
+ },
+ "recap": [
+  "The book is called \"A New Discourse of a Stale Subject, called the Metamorphosis of Ajax\".",
+  "He said that one flush a day was enough for 20 people. It was not.",
+  "Thomas Crapper was real, too. He sold toilets 300 years later. He did not invent them."
+ ],
+ "note": "The poem, the book and the toilet at Richmond are real. The noise is a story. Nobody knows where \"the john\" comes from. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was Harington sent away the first time?",
+   "options": [
+    "A naughty poem",
+    "A fire",
+    "A dog"
+   ],
+   "answer": 0,
+   "explain": "I can read Italian, John."
+  },
+  {
+   "q": "What did he call his toilet?",
+   "options": [
+    "The Queen",
+    "Ajax",
+    "Bob"
+   ],
+   "answer": 1,
+   "explain": "Get it?"
+  },
+  {
+   "q": "What is swimming in the drawing of the tank?",
+   "options": [
+    "A duck",
+    "A shark",
+    "Little fish"
+   ],
+   "answer": 2,
+   "explain": "In his book."
+  },
+  {
+   "q": "Why did it not catch on?",
+   "options": [
+    "It was noisy",
+    "It exploded",
+    "It was pink"
+   ],
+   "answer": 0,
+   "explain": "Hear what, ma'am?"
+  },
+  {
+   "q": "What did Cumming add?",
+   "options": [
+    "A light",
+    "An S-shaped pipe",
+    "Music"
+   ],
+   "answer": 1,
+   "explain": "It keeps out the smell."
+  }
+ ]
+}

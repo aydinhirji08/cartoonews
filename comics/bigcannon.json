@@ -1,0 +1,110 @@
+{
+ "title": "The Wall That Lasted 1,000 Years",
+ "background": "#f6e6e6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WALL THAT LASTED 1,000 YEARS. Constantinople, 1452. It is the last bit of the Roman Empire. It is just one city now. But it has the best walls in the world. In 1,000 years, more than 20 armies have tried to get over them. Nearly all of them failed. “They will hold. They always hold.”",
+  "A Hungarian called Orban came to see the emperor, Constantine. I can make you the biggest cannon in the world, he said. The emperor loved it. But he was broke. He could not pay him. So Orban went to see the other side. “No money at ALL?” “I have got some nice icons.”",
+  "On the other side was Sultan Mehmed II. He was 20. He spoke about five languages, and he had wanted this city since he was a boy. Could it break the walls of Constantinople? It could break the walls of Babylon, said Orban. Mehmed paid him four times what he had asked for. “How soon?” “How big do you WANT it?”",
+  "It was more than eight metres long. It took 60 oxen and hundreds of men to pull it. It threw a stone that weighed half a ton for more than a kilometre. It was so hot after each shot that they could only use it about seven times a day. “WHAT?” “I SAID, COVER YOUR EARS!”",
+  "There was a giant chain across the harbour. So Mehmed had about 70 ships pulled up a hill, on greased logs, and down the other side. One morning, the people on the walls looked out. There were SHIPS, sailing over the LAND. “That is CHEATING!”",
+  "After 53 days, on 29 May 1453, before dawn, they broke in. There were about 7,000 men to defend the city, against 80,000. The last emperor took off his royal cloak, and ran into the fight. Nobody ever found his body. Thousands were killed, or sold as slaves.",
+  "Mehmed rebuilt it, and invited people of all religions to live there. It became one of the greatest cities in the world. We call it Istanbul. Scholars ran away to Italy, with their old Greek books. Castle walls were finished. The Middle Ages were too. “I saved Plato. I lost my hat.” “We will print it!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Fall of Constantinople, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+  },
+  {
+   "label": "Orban, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Orban"
+  },
+  {
+   "label": "Mehmed II, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mehmed_II"
+  },
+  {
+   "label": "Constantine XI Palaiologos, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Constantine_XI_Palaiologos"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "There is a chain across the harbour. How does the sultan get his ships past it?",
+  "options": [
+   "He cuts it",
+   "He drags them over the land",
+   "He flies them"
+  ],
+  "answer": 1,
+  "explain": "On greased logs."
+ },
+ "recap": [
+  "A legend says that somebody forgot to lock a small gate, the Kerkoporta. Historians are not sure.",
+  "The Roman Empire, in one form or another, had lasted for about 1,500 years.",
+  "Orban may have been killed by one of his own cannons. They did explode sometimes."
+ ],
+ "note": "What Orban says about Babylon was reported at the time. The numbers of soldiers are only estimates. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Orban go to the sultan?",
+   "options": [
+    "He was lost",
+    "The emperor could not pay him",
+    "He liked oxen"
+   ],
+   "answer": 1,
+   "explain": "So he asked the other side."
+  },
+  {
+   "q": "How many oxen pulled the cannon?",
+   "options": [
+    "60",
+    "6",
+    "600"
+   ],
+   "answer": 0,
+   "explain": "And hundreds of men."
+  },
+  {
+   "q": "How often could they fire it?",
+   "options": [
+    "Every minute",
+    "Once a year",
+    "About seven times a day"
+   ],
+   "answer": 2,
+   "explain": "It was too hot."
+  },
+  {
+   "q": "What surprised the people on the walls?",
+   "options": [
+    "Ships moving over land",
+    "An elephant",
+    "A song"
+   ],
+   "answer": 0,
+   "explain": "That is cheating!"
+  },
+  {
+   "q": "What is the city called today?",
+   "options": [
+    "Rome",
+    "Istanbul",
+    "Budapest"
+   ],
+   "answer": 1,
+   "explain": "And it is still magnificent."
+  }
+ ]
+}

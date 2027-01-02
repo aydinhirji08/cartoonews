@@ -1,0 +1,106 @@
+{
+ "title": "The Map That Is Upside Down",
+ "background": "#e6f0ea",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MAP THAT IS UPSIDE DOWN. Sicily, 1138. King Roger is a Norman. His family were Vikings. He rules over Christians, Muslims and Jews, he speaks Arabic, and he wants to know one thing. What does the world look like? “All of it, please.” “ALL of it?”",
+  "Every map that he had was rubbish. Christian maps had monsters on them, and Jerusalem in the middle. So he hired the best mapmaker alive: al-Idrisi, a Muslim traveller from North Africa. He had been nearly everywhere. “What is THIS?” “A man with a dog's head. Apparently.”",
+  "For 15 years, every ship that came in got the same visit. Where have you been? How far was it? What do they eat? They asked each person on their own. If two stories matched, it went in. If they did not, it went in the bin. “And how many DAYS was that?” “I only came to sell fish.”",
+  "Then they made it. It was a giant disc of solid silver, about two metres wide, with the whole known world carved on it. There was a book too. He wrote that the Earth is round like a ball. “That is my WHOLE budget.” “You said ALL of it.”",
+  "If you look at his map today, you will think that it is broken. Africa is at the top. Europe is at the bottom. South was \"up\". Lots of Arab maps were like that. There is no \"up\" in space. North only won because of who was printing the maps later. “Is it upside down?” “Are YOU?”",
+  "It was the best map in the world for 300 years. He even wrote about England. It is a great island, he said, shaped like the head of an ostrich. The people are brave. It is always winter there. “ALWAYS?” “I said what I said.”",
+  "The king died a few weeks after it was finished. A few years later a mob broke into the palace, and smashed the silver disc into bits, to sell it. But people had copied the book. Ten copies are left. That is how we know. “Always make a copy.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Al-Idrisi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_al-Idrisi"
+  },
+  {
+   "label": "Tabula Rogeriana, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tabula_Rogeriana"
+  },
+  {
+   "label": "Roger II of Sicily, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Roger_II_of_Sicily"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "You are looking at al-Idrisi's map. What is strange about it?",
+  "options": [
+   "It is blank",
+   "South is at the top",
+   "It is a picture of a cat"
+  ],
+  "answer": 1,
+  "explain": "There is no \"up\" in space."
+ },
+ "recap": [
+  "We do not know how he died, or where. He may have been out of favour at home for working for a Christian king.",
+  "The book had a very long name: \"The Pleasure of Him Who Longs to Cross the Horizons\".",
+  "Al-Idrisi may have been the first to write that lots of rivers flow out of lakes in the middle of Africa. Europeans spent the 1800s looking for them."
+ ],
+ "note": "What he says about England is from his book, in our words. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who wanted the map?",
+   "options": [
+    "King Roger of Sicily",
+    "Saladin",
+    "Columbus"
+   ],
+   "answer": 0,
+   "explain": "He spoke Arabic."
+  },
+  {
+   "q": "How did they check the facts?",
+   "options": [
+    "They guessed",
+    "They asked people one by one, and compared",
+    "They asked a bird"
+   ],
+   "answer": 1,
+   "explain": "If two matched, it went in."
+  },
+  {
+   "q": "What was the big map made of?",
+   "options": [
+    "Paper",
+    "Gold",
+    "Silver"
+   ],
+   "answer": 2,
+   "explain": "It was about two metres wide."
+  },
+  {
+   "q": "What shape did he say the Earth was?",
+   "options": [
+    "Round",
+    "Flat",
+    "Square"
+   ],
+   "answer": 0,
+   "explain": "Like a ball."
+  },
+  {
+   "q": "What did he say about English weather?",
+   "options": [
+    "It is lovely",
+    "It is always winter",
+    "It is hot"
+   ],
+   "answer": 1,
+   "explain": "He was nearly right."
+  }
+ ]
+}

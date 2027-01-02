@@ -1,0 +1,106 @@
+{
+ "title": "The Queen with 13,000 Soldiers",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE QUEEN WITH 13,000 SOLDIERS. China, about 1200 BC. The king is called Wu Ding. He has more than 60 wives. That sounds like a lot of birthdays. But one of them is different. She is called Fu Hao. “This is my wife.” “Which one?”",
+  "She was his top general. She led 13,000 men, the biggest army of her time. She beat one enemy that had been a problem for generations. Two famous generals worked for HER. “Left side, MOVE!” “Yes, ma'am!”",
+  "She planned the first ambush that we know of in Chinese history. The king chased the enemy from one side. She was waiting on the other. “Is that... a lady?” “Surprise.”",
+  "How do we know? The king asked the bones about her. All the time. Will she win? Is she well? Will the baby be all right? Is it her tooth? About 200 bones are about her. He was worried sick. “Is she cold? Ask it if she is cold.” “It is a BONE, sire.”",
+  "She died before him, when she was about 33. He built her tomb next to the palace, so that he could be near her. He went on asking the bones. Is she all right, where she is now?",
+  "Robbers got into all of the big royal tombs. They missed hers. In 1976 a woman called Zheng Zhenxiang was told that there was nothing there. She kept on digging. Eight metres down, the pole came up red, with a jade earring in it. “STOP! Nobody MOVE!” “It is only mud.”",
+  "There were 468 bronze things, 755 jades, and nearly 7,000 shells, which were money. There were combs. And there were more than 100 weapons. Her favourite was an axe. It weighs nine kilos. “She had an AXE?” “I had two.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Fu Hao, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fu_Hao"
+  },
+  {
+   "label": "Tomb of Fu Hao, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tomb_of_Fu_Hao"
+  },
+  {
+   "label": "Wu Ding, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wu_Ding"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The king's wife is away at war. How does he find out how she is?",
+  "options": [
+   "He rings her",
+   "He asks the bones",
+   "He follows her"
+  ],
+  "answer": 1,
+  "explain": "Is she cold?"
+ },
+ "recap": [
+  "She had her own land, and she paid the king tax on it. Even though they were married.",
+  "She was also a priestess. She did some of the most important ceremonies.",
+  "There were also people and dogs buried in the tomb. It was a cruel custom of the time."
+ ],
+ "note": "The army, the questions and the tomb are all real. Her age is a guess. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Fu Hao?",
+   "options": [
+    "A general",
+    "A baker",
+    "A ghost"
+   ],
+   "answer": 0,
+   "explain": "And a queen."
+  },
+  {
+   "q": "How big was her army?",
+   "options": [
+    "130",
+    "13,000",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "The biggest of her time."
+  },
+  {
+   "q": "What did she invent, as far as we know?",
+   "options": [
+    "The fork",
+    "The wheel",
+    "The ambush"
+   ],
+   "answer": 2,
+   "explain": "Surprise."
+  },
+  {
+   "q": "Who missed her tomb?",
+   "options": [
+    "Robbers",
+    "The king",
+    "Cows"
+   ],
+   "answer": 0,
+   "explain": "So everything was still there."
+  },
+  {
+   "q": "What did they find a lot of?",
+   "options": [
+    "Shoes",
+    "Bronze and jade",
+    "Books"
+   ],
+   "answer": 1,
+   "explain": "And an axe."
+  }
+ ]
+}

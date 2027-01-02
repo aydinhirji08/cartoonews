@@ -1,0 +1,106 @@
+{
+ "title": "The Riot About Bad Wine",
+ "background": "#f4e6ec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE RIOT ABOUT BAD WINE. Oxford, 10 February 1355. Some students are in a pub called the Swindlestock. One of them has a sip of his wine. He calls over the landlord, John Croidon. He has some feedback. “This wine is CRAP.” “You what?”",
+  "They argued. The landlord told them where to go. So the student threw the wine in his face. Then he hit him on the head with the jug. “MY NOSE!” “That came out a bit strong.”",
+  "The landlord's friends ran and rang the church bell, to call the town. The students rang the OTHER church bell, to call the university. The two of them had hated each other for 150 years. They had just been waiting for a reason. “TOWN!” “GOWN!”",
+  "The next day, 2,000 men came in from the villages with bows and axes. For two days they broke into the students' rooms. When it was over, 63 students were dead, and about 30 people from the town.",
+  "The king was furious. He was on the side of the university. He took power away from the town, and gave it to the students. They were put in charge of the bread, the beer, and, of course, the wine. “THEY are in charge now.” “The STUDENTS?”",
+  "The town had a punishment too. Every single year, on 10 February, the mayor had to go to church, and pay the university one penny for each dead student. Every mayor had to. Every year. Until 1825. “Sixty-one... sixty-two... sixty-three.” “See you next year.”",
+  "On 10 February 1955, exactly 600 years later, they finally made up. The mayor got a degree, and the head of the university became a citizen of the town. There is a bank where the pub used to be. Nobody has reviewed the wine since. “Friends?” “Friends. Red or white?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "St Scholastica Day riot, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/St_Scholastica_Day_riot"
+  },
+  {
+   "label": "Town and gown, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Town_and_gown"
+  },
+  {
+   "label": "University of Oxford, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/University_of_Oxford"
+  }
+ ],
+ "guess": {
+  "beforePanel": 1,
+  "q": "A student does not like his wine. What does he do?",
+  "options": [
+   "He sends a letter",
+   "He throws it in the landlord's face",
+   "He orders a beer"
+  ],
+  "answer": 1,
+  "explain": "And then the jug."
+ },
+ "recap": [
+  "It is called the St Scholastica Day riot.",
+  "An earlier fight, in 1209, made some scared scholars run away to another town. They started the University of Cambridge.",
+  "\"Town and gown\" still means the people of a city, and its university."
+ ],
+ "note": "The quarrel, the bells and the pennies are all in old records. The exact words of the argument are invented.",
+ "quiz": [
+  {
+   "q": "What was the argument about?",
+   "options": [
+    "Money",
+    "Bad wine",
+    "Football"
+   ],
+   "answer": 1,
+   "explain": "He had some feedback."
+  },
+  {
+   "q": "What did each side ring?",
+   "options": [
+    "A church bell",
+    "A phone",
+    "A dinner gong"
+   ],
+   "answer": 0,
+   "explain": "One each."
+  },
+  {
+   "q": "Whose side was the king on?",
+   "options": [
+    "The town's",
+    "Nobody's",
+    "The university's"
+   ],
+   "answer": 2,
+   "explain": "They got the beer as well."
+  },
+  {
+   "q": "What did the mayor have to do each year?",
+   "options": [
+    "Pay 63 pennies",
+    "Dance",
+    "Drink the wine"
+   ],
+   "answer": 0,
+   "explain": "Until 1825."
+  },
+  {
+   "q": "When did they make up?",
+   "options": [
+    "The next day",
+    "600 years later",
+    "Never"
+   ],
+   "answer": 1,
+   "explain": "In 1955."
+  }
+ ]
+}

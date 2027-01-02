@@ -1,0 +1,110 @@
+{
+ "title": "The King Who Was 14",
+ "background": "#f6e8dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE KING WHO WAS 14. England, 1381. The king needs money for a war. So there is a new tax. Everybody over 15 has to pay the same: the duke, and the man who cleans up after the duke's horse. People have had enough. “One shilling, please.” “I do not HAVE a shilling!”",
+  "They refused. Then they chased the tax men out. It spread to Essex and Kent. A man called Wat Tyler was in charge. A priest called John Ball asked a question that is still famous: when Adam dug, and Eve spun, who was then the gentleman? “Nobody was BORN a lord.” “...He has got a point.”",
+  "Tens of thousands of them marched on London. Somebody inside opened the gates. They let out the prisoners, and burned the tax papers. They wrecked the palace of John of Gaunt. They were not there to steal. One man who took a silver cup was killed for it. “We are not THIEVES!” “Put it back. Now.”",
+  "The king was called Richard. He was 14. He hid in the Tower of London with his ministers. The rebels got in there, too. They found the archbishop, and the man who had thought up the tax, and they cut off their heads.",
+  "The next day, Richard rode out to meet them, at a field called Smithfield. Wat Tyler rode up on a little horse. He shook the king's hand, and called him \"brother\". He wanted everyone to be free, and equal. There was an argument. The mayor pulled a sword, and Tyler fell.",
+  "Thousands of archers picked up their bows. They were about to shoot. And the 14-year-old king rode his horse out in front of all of them, on his own. I am your captain, he shouted. Follow me. And they did. “I will be your LEADER!” “He is just a KID.”",
+  "He promised them everything. He did not keep any of it. \"Villeins you are, and villeins you will stay,\" he told them later. Their leaders were hanged. But no king dared to try that tax again for 300 years. And slowly, they did all become free. “We will remember this.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The Peasants' Revolt, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Peasants%27_Revolt"
+  },
+  {
+   "label": "Wat Tyler, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wat_Tyler"
+  },
+  {
+   "label": "John Ball, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Ball_(priest)"
+  },
+  {
+   "label": "Richard II, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Richard_II_of_England"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Their leader is down, and thousands of archers are ready to shoot. What does the 14-year-old king do?",
+  "options": [
+   "He hides",
+   "He rides out to them, all alone",
+   "He cries"
+  ],
+  "answer": 1,
+  "explain": "It was the bravest thing that he ever did."
+ },
+ "recap": [
+  "\"Villein\" meant a farm worker who belonged to a lord. It is where we get the word \"villain\".",
+  "Margaret Thatcher's government brought in a tax like this in 1990. There were riots. People carried signs about Wat Tyler.",
+  "Richard was later thrown out by his cousin. Shakespeare wrote a play about it."
+ ],
+ "note": "What John Ball and the king say is in books from that time. Nobody is sure exactly how the fight with Tyler began. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was unfair about the tax?",
+   "options": [
+    "Rich and poor paid the same",
+    "It was in French",
+    "It was on hats"
+   ],
+   "answer": 0,
+   "explain": "One shilling each."
+  },
+  {
+   "q": "What did John Ball ask?",
+   "options": [
+    "What is for tea?",
+    "Who was the gentleman, when Adam dug?",
+    "Where is the king?"
+   ],
+   "answer": 1,
+   "explain": "Nobody was born a lord."
+  },
+  {
+   "q": "What happened to a man who stole a cup?",
+   "options": [
+    "He got a prize",
+    "Nothing",
+    "The rebels killed him"
+   ],
+   "answer": 2,
+   "explain": "We are not thieves."
+  },
+  {
+   "q": "How old was the king?",
+   "options": [
+    "14",
+    "40",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "He was very brave, once."
+  },
+  {
+   "q": "Did he keep his promises?",
+   "options": [
+    "Yes",
+    "No",
+    "Most of them"
+   ],
+   "answer": 1,
+   "explain": "Not one."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "The Last Fourth of July",
+ "background": "#e8ecf4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE LAST FOURTH OF JULY. John Adams and Thomas Jefferson were best friends. They made a country together. Then they both wanted to be president, and it all went horribly wrong. “You want to BURN it all down!” “You want to be a KING!”",
+  "The election of 1800 was one of the nastiest ever. Jefferson's side said that Adams was fat, blind and mad. Adams's side said that if Jefferson won, he would take away everybody's Bibles. Jefferson won. “Hide the BIBLES!” “Down the well, dear.”",
+  "Adams left town at four in the morning, so that he would not have to watch. They did not speak to each other for twelve years. “Is he still alive?” “John. Just write to him.”",
+  "A friend, Dr Rush, would not give up. He told each of them that the other one still loved him. He even said that he had seen it in a dream. On New Year's Day 1812, Adams picked up his pen. “It was a very CLEAR dream.” “Fine. FINE.”",
+  "They wrote 158 letters in 14 years. They wrote about books, God, getting old, and their grandchildren. \"You and I ought not to die,\" wrote Adams, \"before we have explained ourselves to each other.\" “He writes three to every one of mine.”",
+  "They both died on the same day. It was 4 July 1826: fifty years, to the day, since the Declaration of Independence. Adams was 90, and Jefferson was 83.",
+  "Adams's last words are said to have been: \"Thomas Jefferson survives.\" He was wrong. Jefferson had gone about five hours earlier, 500 miles away. News was slow. He never knew. “I am glad that they wrote the letters.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "John Adams, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Adams"
+  },
+  {
+   "label": "Thomas Jefferson, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Jefferson"
+  },
+  {
+   "label": "The election of 1800, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1800_United_States_presidential_election"
+  },
+  {
+   "label": "Benjamin Rush, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Benjamin_Rush"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "They have not spoken for twelve years. How do they become friends again?",
+  "options": [
+   "They have a fight",
+   "A friend talks them into writing letters",
+   "They meet at a wedding"
+  ],
+  "answer": 1,
+  "explain": "With a bit of help from a dream."
+ },
+ "recap": [
+  "Five years later another president, James Monroe, died on the 4th of July as well.",
+  "Jefferson had been invited to Washington for the big birthday, but he was too ill. His last letter said that all eyes were opening to the rights of man. He died deep in debt, and about 130 of the people he had enslaved were sold to pay for it.",
+  "You can read every one of their letters online."
+ ],
+ "note": "The lines in quote marks are from letters and from people who were there. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did they stop being friends?",
+   "options": [
+    "Politics",
+    "A horse",
+    "A cheese"
+   ],
+   "answer": 0,
+   "explain": "They ran against each other for president."
+  },
+  {
+   "q": "What did people say that Jefferson would take away?",
+   "options": [
+    "The cows",
+    "Their Bibles",
+    "Their shoes"
+   ],
+   "answer": 1,
+   "explain": "Some of them really hid them."
+  },
+  {
+   "q": "Who got them talking again?",
+   "options": [
+    "Abigail",
+    "Franklin",
+    "Their friend Dr Rush"
+   ],
+   "answer": 2,
+   "explain": "He did not give up."
+  },
+  {
+   "q": "What was special about the day that they died?",
+   "options": [
+    "It was the 50th birthday of the Declaration",
+    "It was Christmas",
+    "It was raining"
+   ],
+   "answer": 0,
+   "explain": "4 July 1826."
+  },
+  {
+   "q": "What was Adams wrong about?",
+   "options": [
+    "The date",
+    "Jefferson had already died",
+    "The weather"
+   ],
+   "answer": 1,
+   "explain": "He never knew."
+  }
+ ]
+}

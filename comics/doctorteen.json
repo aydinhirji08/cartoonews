@@ -1,0 +1,106 @@
+{
+ "title": "Doctor at Sixteen",
+ "background": "#e2ecf6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: DOCTOR AT SIXTEEN. Bukhara, in today's Uzbekistan, about 996. Ibn Sina is 16. He has read every book in his house. He says that medicine is \"not one of the difficult sciences\". He is already treating patients. He is a LOT. “It is actually quite easy.” “Is it. Is it REALLY.”",
+  "Then the king fell ill, and the best doctors were stuck. Somebody said: there is this teenager. He came, and the king got better. He could have asked for gold. He asked if he could use the library. “Just... the LIBRARY?” “ALL of it.”",
+  "They say that a young prince was wasting away, and nobody knew why. Ibn Sina held his wrist, and had somebody read out the names of every town, then every street, then every family. At one name, his pulse jumped. “There. Who lives THERE?” “Nobody! A GIRL.”",
+  "The prince was not dying. He was in love. The cure was a wedding. It is one of the first stories about a doctor working out that an illness is in somebody's mind, just from their pulse. “Take one wife, and call me in the morning.” “I feel better already.”",
+  "Kings kept fighting over him. He worked all day for a prince, and wrote all night. He hid in a friend's house, and wrote 50 pages a day. He was locked up in a castle, and wrote three books in there. Then he got away, in disguise. “Nobody saw me.” “You are still WRITING.”",
+  "His \"Canon of Medicine\" had five books, and about a million words. It covered everything from headaches to how diseases can spread. He said that new drugs had to be TESTED. On people. Not just on lions. “It is only a short introduction.” “I need a CART.”",
+  "Europe called him Avicenna. They used his book to teach doctors until the 1600s. That is 600 years. Your textbook is out of date by the time you have paid for it. “It is the SAME book that my grandad had.” “And his grandad.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Ibn Sina, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Avicenna"
+  },
+  {
+   "label": "The Canon of Medicine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Canon_of_Medicine"
+  },
+  {
+   "label": "Bukhara, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bukhara"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The king is well again, and offers a reward. What does the teenager ask for?",
+  "options": [
+   "Gold",
+   "To use the library",
+   "A horse"
+  ],
+  "answer": 1,
+  "explain": "All of it, please."
+ },
+ "recap": [
+  "He said that he had read one book by Aristotle 40 times, and still did not get it. Then he bought a cheap book that explained it, and was so happy that he gave money to the poor.",
+  "He noticed that some diseases can spread through water and soil.",
+  "His friends told him to slow down. He said that he would rather have a short life that was wide than a long one that was narrow."
+ ],
+ "note": "Most of this is from his own life story, which he told to a student. The prince is a famous story that was written down later. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How old was he when he was treating patients?",
+   "options": [
+    "6",
+    "16",
+    "60"
+   ],
+   "answer": 1,
+   "explain": "He was very confident."
+  },
+  {
+   "q": "What did he want as a reward?",
+   "options": [
+    "The library",
+    "A palace",
+    "A camel"
+   ],
+   "answer": 0,
+   "explain": "The king was amazed."
+  },
+  {
+   "q": "What was wrong with the prince in the story?",
+   "options": [
+    "He had a cold",
+    "He ate too much",
+    "He was in love"
+   ],
+   "answer": 2,
+   "explain": "His pulse gave him away."
+  },
+  {
+   "q": "Where did he write some of his books?",
+   "options": [
+    "In prison",
+    "On a boat",
+    "On the Moon"
+   ],
+   "answer": 0,
+   "explain": "He never stopped."
+  },
+  {
+   "q": "How long did Europe use his book?",
+   "options": [
+    "A week",
+    "About 600 years",
+    "Ten years"
+   ],
+   "answer": 1,
+   "explain": "The same book as grandad."
+  }
+ ]
+}

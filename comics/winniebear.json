@@ -1,0 +1,106 @@
+{
+ "title": "The Bear Who Went to War for 20 Dollars",
+ "background": "#f4e8d2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BEAR WHO WENT TO WAR FOR 20 DOLLARS. White River, Ontario, 24 August 1914. A train full of soldiers stops for a few minutes. Harry Colebourn, an army vet from Winnipeg, gets off to stretch his legs. A trapper is sitting there, with a baby bear on a string. “Is that a BEAR?” “Twenty dollars.”",
+  "He bought her. That was a lot of money, about 500 dollars today. He called her Winnie, after Winnipeg. Then he had to explain it to his colonel, on the train. “You have brought a BEAR on my TRAIN?” “She is very small, sir.”",
+  "She went with them on the ship to England. She lived in the camp, slept under his bed, and followed the soldiers about like a dog. She could climb tent poles. She shook them until the tents fell down. “WINNIE! NOT AGAIN!” “She gets bored.”",
+  "In December they had to go to France. That was no place for a bear. He drove her to London Zoo, and promised to come and get her when it was all over. He thought that it would take a few months. “Be good. I will be back.”",
+  "It took four years. He looked after wounded horses the whole time. Whenever he was on leave, he went to see her. “Hello, old girl. It is only me.”",
+  "By then she was famous. She was so gentle that children could ride on her back, and feed her from their hands. So when he came to take her home, he saw them together. He changed his mind. “Can I give her some MILK?” “Yes. She likes that.”",
+  "One little boy loved her so much that he renamed his teddy bear after her. His name was Christopher Robin. His dad was a writer. You may have heard of what happened next. “He is called Winnie now, Daddy.” “Is he? Hm. Where is my pen?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Winnipeg the bear, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Winnipeg_(bear)"
+  },
+  {
+   "label": "Harry Colebourn, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Harry_Colebourn"
+  },
+  {
+   "label": "White River, Ontario, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/White_River,_Ontario"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The soldiers have to go to France. What does Harry do with his bear?",
+  "options": [
+   "He takes her",
+   "He leaves her at London Zoo",
+   "He sells her"
+  ],
+  "answer": 1,
+  "explain": "He thought that it would only be for a few months."
+ },
+ "recap": [
+  "Winnie lived at the zoo for 20 years, until 1934. The \"Pooh\" part came from a swan.",
+  "Harry's diary for that day just says: \"Bought bear $20.\"",
+  "He went home to Winnipeg, and was a vet there for the rest of his life. He often treated the pets of poor people for free."
+ ],
+ "note": "The bear, the diary and the boy are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How much did the bear cost?",
+   "options": [
+    "20 dollars",
+    "A sandwich",
+    "She was free"
+   ],
+   "answer": 0,
+   "explain": "It is in his diary."
+  },
+  {
+   "q": "Why was she called Winnie?",
+   "options": [
+    "She always won",
+    "After the city of Winnipeg",
+    "She whinnied"
+   ],
+   "answer": 1,
+   "explain": "That was his home town."
+  },
+  {
+   "q": "What did she do in the camp?",
+   "options": [
+    "She cooked",
+    "She stood guard",
+    "She pulled down tents"
+   ],
+   "answer": 2,
+   "explain": "She got bored."
+  },
+  {
+   "q": "Why did Harry leave her at the zoo in the end?",
+   "options": [
+    "Children loved her so much",
+    "He had forgotten her",
+    "She had moved"
+   ],
+   "answer": 0,
+   "explain": "He could see that she was happy."
+  },
+  {
+   "q": "Who named his teddy after her?",
+   "options": [
+    "Harry",
+    "A boy called Christopher Robin",
+    "The king"
+   ],
+   "answer": 1,
+   "explain": "His dad wrote some stories about it."
+  }
+ ]
+}

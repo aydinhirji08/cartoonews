@@ -1,0 +1,106 @@
+{
+ "title": "Please Stop Shooting Us",
+ "background": "#e4eef2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: PLEASE STOP SHOOTING US. The Argonne forest, France, October 1918. Major Charles Whittlesey and more than 500 American soldiers have gone too far forward. They are in a small valley, and there are Germans on every side. They have no food, and hardly any water. “Where is everybody else?” “Behind us. A long way behind us.”",
+  "They had no radio and no phone. Every man whom they sent for help was caught or killed. The only way to send a message was by pigeon. They had a few. One after another, they were shot down. “There goes another one, sir.”",
+  "Then it got worse. Their own side began to shell them, by mistake. It was coming down right on top of them, and they could not make it stop. “That is OUR artillery!” “Get me the last pigeon.”",
+  "The last one was called Cher Ami. That is French for \"dear friend\". Whittlesey wrote a note: \"Our own artillery is dropping a barrage directly on us. For heaven's sake, stop it.\" “Please, little one.” “It has gone to sit in a TREE.”",
+  "It sat on a branch. They threw stones and sticks, and shouted at it. At last it took off. The Germans saw it, and everybody fired. It was hit, and fell. Then, somehow, it got up again, and went on flying. “GO! GO, YOU BEAUTIFUL BASTARD!”",
+  "It flew 40 kilometres in about half an hour. It had been shot through the chest, it was blind in one eye, and one leg was hanging by a thread. The note was still tied to that leg. The guns stopped. “Get the doctor! NOW!”",
+  "Four days later the men were rescued. 194 of them could still walk out. The army's doctors saved the pigeon, and made it a tiny wooden leg. A general came to the ship to see it off. “Thank you, dear friend.” “Take good care of it, sir.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Cher Ami, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cher_Ami"
+  },
+  {
+   "label": "The Lost Battalion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lost_Battalion_(World_War_I)"
+  },
+  {
+   "label": "Charles White Whittlesey, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charles_White_Whittlesey"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Their own side is shelling them by mistake. What is their last chance?",
+  "options": [
+   "A flag",
+   "One pigeon",
+   "A very loud shout"
+  ],
+  "answer": 1,
+  "explain": "Dear friend."
+ },
+ "recap": [
+  "Cher Ami was given a French medal, and is in the Smithsonian museum, next to Sergeant Stubby.",
+  "For a hundred years people argued about whether it was a he or a she. In 2021 a DNA test settled it: he.",
+  "Armies used hundreds of thousands of pigeons in this war. More than nine out of ten messages got through."
+ ],
+ "note": "The note is real. Some historians are not sure that the bird with one leg was really the one who carried it. All of the other dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why were the men in trouble?",
+   "options": [
+    "They had gone too far, and were surrounded",
+    "They were late",
+    "They had no hats"
+   ],
+   "answer": 0,
+   "explain": "With no food."
+  },
+  {
+   "q": "What does \"Cher Ami\" mean?",
+   "options": [
+    "Fast bird",
+    "Dear friend",
+    "Lunch"
+   ],
+   "answer": 1,
+   "explain": "In French."
+  },
+  {
+   "q": "What did the note ask for?",
+   "options": [
+    "More food",
+    "A taxi",
+    "Their own guns to stop firing at them"
+   ],
+   "answer": 2,
+   "explain": "For heaven's sake."
+  },
+  {
+   "q": "What did the pigeon do first?",
+   "options": [
+    "He sat in a tree",
+    "He flew straight home",
+    "He went to sleep"
+   ],
+   "answer": 0,
+   "explain": "Everybody shouted at him."
+  },
+  {
+   "q": "What did the doctors make him?",
+   "options": [
+    "A hat",
+    "A wooden leg",
+    "A nest"
+   ],
+   "answer": 1,
+   "explain": "He lived for another year."
+  }
+ ]
+}

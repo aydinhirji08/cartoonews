@@ -1,0 +1,106 @@
+{
+ "title": "Nice House. Mine Now",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: NICE HOUSE. MINE NOW. England, about 1515. This is Cardinal Wolsey. His dad was a butcher. He is so clever, and works so hard, that now he runs the country. Henry VIII lets him. Henry would rather be out hunting. “Sign here. And here.” “Is it about deer?”",
+  "Wolsey built himself a house by the river. It was called Hampton Court. It had about 1,000 rooms. It had 280 silk beds for guests. It had hot water, and drains. It was much nicer than any of the king's houses. That was a mistake. “It is just a small place.” “I got LOST in the hall.”",
+  "The king came to stay. He looked at the gold ceilings. He looked at the carpets. He had a look at the toilets. He said: why has a cardinal got a house like this? “Why.” “...It is a PRESENT! For YOU!”",
+  "The story says that he thought of that on the spot. Henry said thank you very much. He let Wolsey stay for a bit. Wolsey had to ask permission to use his own bedroom. “You are so KIND.” “It is nothing. It is EVERYTHING.”",
+  "Then Henry wanted something harder. He wanted to get rid of his wife. Only the Pope could say yes. Wolsey tried for years. The Pope was being held prisoner by the queen's nephew. So that was awkward. “WELL?” “He says... not today.”",
+  "In 1529 Henry sacked him, and took everything else. A year later he sent for him, to put him on trial. Wolsey was ill. He died on the way. He said: if I had served God as well as I have served the king, he would not have left me in my old age.",
+  "Hampton Court is still there. Henry lived in it with all six of his wives, though not at the same time. There is a real wine fountain, and a maze. If you go, look at the walls: Wolsey's badge is still on some of them. “Nice house.” “Do NOT say that.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Thomas Wolsey, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Wolsey"
+  },
+  {
+   "label": "Hampton Court Palace, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hampton_Court_Palace"
+  },
+  {
+   "label": "Henry VIII, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Henry_VIII"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The king asks why Wolsey has such a grand house. What does Wolsey say?",
+  "options": [
+   "\"I won it\"",
+   "\"It is a present for you!\"",
+   "\"What house?\""
+  ],
+  "answer": 1,
+  "explain": "He had to think fast."
+ },
+ "recap": [
+  "The kitchens at Hampton Court could make 800 meals, twice a day.",
+  "The queen's nephew was Charles V. He ruled about half of Europe.",
+  "Wolsey had made himself a beautiful black tomb. Henry took that as well. Nelson is in it now."
+ ],
+ "note": "The house, the present and his last words are in books of the time. Exactly what was said about the house is a story. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Wolsey's dad?",
+   "options": [
+    "A butcher",
+    "A king",
+    "A monk"
+   ],
+   "answer": 0,
+   "explain": "He came a long way."
+  },
+  {
+   "q": "What was his house called?",
+   "options": [
+    "Buckingham Palace",
+    "Hampton Court",
+    "Dave's"
+   ],
+   "answer": 1,
+   "explain": "1,000 rooms."
+  },
+  {
+   "q": "What did he do with it?",
+   "options": [
+    "Burned it",
+    "Sold it",
+    "Gave it to the king"
+   ],
+   "answer": 2,
+   "explain": "It is nothing. It is everything."
+  },
+  {
+   "q": "What could he not get for Henry?",
+   "options": [
+    "A divorce",
+    "A dog",
+    "A hat"
+   ],
+   "answer": 0,
+   "explain": "The Pope said no."
+  },
+  {
+   "q": "How did he die?",
+   "options": [
+    "In a battle",
+    "Ill, on his way to a trial",
+    "He fell in the river"
+   ],
+   "answer": 1,
+   "explain": "In 1530."
+  }
+ ]
+}

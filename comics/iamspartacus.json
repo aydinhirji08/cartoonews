@@ -1,0 +1,106 @@
+{
+ "title": "Seventy Men and Some Kitchen Knives",
+ "background": "#f2e6dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SEVENTY MEN AND SOME KITCHEN KNIVES. Capua, 73 BC. Spartacus is from Thrace. He was a soldier, and then he was made a slave. Now he is being trained to fight to the death, so that people can have a nice day out. “No.” “What did you say?”",
+  "About 200 of them planned to break out. Somebody told. So about 70 went early. They ran into the kitchen, and took the choppers and the roasting spits. “Grab ANYTHING!” “I have got a big fork!”",
+  "They found a cart full of proper weapons. They hid on top of a mountain: Vesuvius. Rome sent 3,000 men to block the only path down, and wait for them to starve. “Easy money.” “What can they do, FLY?”",
+  "They made ropes out of wild vines. At night, they climbed down the cliff on the other side, crept round behind the camp, and attacked. The Romans ran for it. “Like this. Hand over hand.”",
+  "People ran away from farms all over Italy to join him. Soon there were 70,000 of them or more. They beat army after army. When they took treasure, Spartacus shared it out equally. “Is it true? Are we free?” “As long as we stand up.”",
+  "In 71 BC the army caught them in the south. Spartacus is said to have killed his own horse before the battle, so that he could not run. He died fighting. They never found his body.",
+  "The Romans took 6,000 prisoners. They killed them on crosses, all the way along the road from Capua to Rome. It was meant to make sure that nobody ever tried again. But nobody ever forgot his name."
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Spartacus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spartacus"
+  },
+  {
+   "label": "Third Servile War, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Third_Servile_War"
+  },
+  {
+   "label": "Slavery in ancient Rome, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Slavery_in_ancient_Rome"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "They are stuck on a mountain, and there is only one path. How do they get down?",
+  "options": [
+   "They ask nicely",
+   "Ropes made of vines",
+   "They wait"
+  ],
+  "answer": 1,
+  "explain": "Straight down the cliff."
+ },
+ "recap": [
+  "About a quarter or more of the people in Italy were slaves at that time.",
+  "The line \"I am Spartacus!\" is from a film made in 1960. It did not really happen.",
+  "Enslaved people who wanted to be free have used his name ever since. It was one of the names given to Toussaint Louverture, who helped to free Haiti."
+ ],
+ "note": "Everything that we know about Spartacus was written by his enemies. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Spartacus being trained to do?",
+   "options": [
+    "Cook",
+    "Fight in the arena",
+    "Ride"
+   ],
+   "answer": 1,
+   "explain": "For other people's fun."
+  },
+  {
+   "q": "What weapons did they start with?",
+   "options": [
+    "Kitchen tools",
+    "Bows",
+    "None at all"
+   ],
+   "answer": 0,
+   "explain": "Choppers and roasting spits."
+  },
+  {
+   "q": "How did they get off the mountain?",
+   "options": [
+    "By the path",
+    "On horses",
+    "Down the cliff on vines"
+   ],
+   "answer": 2,
+   "explain": "The Romans did not see it coming."
+  },
+  {
+   "q": "How did he share the treasure?",
+   "options": [
+    "He kept it",
+    "Equally",
+    "By height"
+   ],
+   "answer": 1,
+   "explain": "It was unusual for a general."
+  },
+  {
+   "q": "Why did Rome punish them so cruelly?",
+   "options": [
+    "To scare others",
+    "By mistake",
+    "To be kind"
+   ],
+   "answer": 0,
+   "explain": "It was a warning along the main road."
+  }
+ ]
+}

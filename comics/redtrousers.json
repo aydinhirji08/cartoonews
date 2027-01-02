@@ -1,0 +1,110 @@
+{
+ "title": "The Red Trousers",
+ "background": "#f4e2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE RED TROUSERS. Paris, 1913. The British fight in muddy brown. The Germans have changed to grey. The French army still wears a bright blue coat, and bright red trousers. You can see them from about three kilometres away. “Could we have some GREEN ones?” “GREEN?”",
+  "The war minister had tried to change it. People went mad. A politician stood up in parliament, and shouted: \"Get rid of the red trousers? Never! The red trousers ARE France!\" “NEVER!” “He is so RIGHT.”",
+  "Generals said that hiding was for cowards. A real French soldier, they said, would just run at the enemy with a bayonet, full of spirit. They had a word for this spirit: élan. “We do not need to HIDE. We have ÉLAN!” “Does élan stop bullets?”",
+  "In August 1914 they marched off to war like that, through the yellow corn. The officers wore white gloves as well. “I feel like a TARGET.” “At least we match.”",
+  "The Germans had machine guns. On one day, 22 August 1914, about 27,000 French soldiers were killed. It is still the worst day in the history of the French army.",
+  "After that, everything changed quickly. They got a new coat, in a pale colour called horizon blue. They got steel helmets. At first, some just pulled blue overalls on, over their red trousers. “Now I look like the SKY.” “It is so... sensible.”",
+  "By 1915 the red trousers were gone. A lot of generals had been sacked as well. It took a terrible month to win an argument that a tailor could have won in five minutes. “My wife kept my old ones.” “For the cat?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Horizon blue, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Horizon_blue"
+  },
+  {
+   "label": "Battle of the Frontiers, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Frontiers"
+  },
+  {
+   "label": "Adrian helmet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Adrian_helmet"
+  },
+  {
+   "label": "French Army in World War I, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/French_Army_in_World_War_I"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The minister wants to get rid of the bright red trousers. What do people say?",
+  "options": [
+   "About time",
+   "The red trousers ARE France",
+   "Make them yellow"
+  ],
+  "answer": 1,
+  "explain": "They really did."
+ },
+ "recap": [
+  "The red dye came from Germany.",
+  "The steel helmet that the French invented saved so many lives that other armies copied the idea within months.",
+  "Painters who were good at camouflage were given their own unit. Their badge was a chameleon."
+ ],
+ "note": "The shout about the trousers is real. All of the other dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was wrong with the French uniform?",
+   "options": [
+    "It was very easy to see",
+    "It was itchy",
+    "It had no pockets"
+   ],
+   "answer": 0,
+   "explain": "From miles away."
+  },
+  {
+   "q": "Why did they keep it?",
+   "options": [
+    "It was cheap",
+    "People thought that it stood for France",
+    "They had lost the keys"
+   ],
+   "answer": 1,
+   "explain": "It was a matter of pride."
+  },
+  {
+   "q": "What did \"élan\" mean?",
+   "options": [
+    "Red",
+    "Lunch",
+    "Fighting spirit"
+   ],
+   "answer": 2,
+   "explain": "It does not stop bullets."
+  },
+  {
+   "q": "What happened on 22 August 1914?",
+   "options": [
+    "About 27,000 French soldiers were killed",
+    "The war ended",
+    "They got new trousers"
+   ],
+   "answer": 0,
+   "explain": "In a single day."
+  },
+  {
+   "q": "What colour did they change to?",
+   "options": [
+    "Black",
+    "Horizon blue",
+    "Pink"
+   ],
+   "answer": 1,
+   "explain": "Like the sky."
+  }
+ ]
+}

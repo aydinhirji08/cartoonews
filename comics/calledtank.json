@@ -1,0 +1,106 @@
+{
+ "title": "Why It Is Called a Tank",
+ "background": "#ececd8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WHY IT IS CALLED A TANK. London, 1915. Soldiers are stuck in the mud, and get shot if they move. Some people want to build a giant metal box, with guns, that can drive over trenches. The army thinks that it is silly. So the navy does it. “It is a LAND SHIP.” “It is a WHAT?”",
+  "The first one was called \"Little Willie\". It was useless. The next one was called \"Mother\". It was 28 tons. It had guns sticking out of its sides, and it moved at walking speed. “She is beautiful.” “She is going SIDEWAYS.”",
+  "It had to be kept secret. But you cannot hide something the size of a house. So they told the factory workers that they were making water tanks, for soldiers in the desert. “It has got a CANNON on it.” “For the water.”",
+  "They wrote \"With care to Petrograd\" on the side, in Russian, so that people would think it was going to Russia. The name \"tank\" stuck. They nearly called it a \"cistern\". “Here comes the big CISTERN.” “No. It does not work.”",
+  "On 15 September 1916, 49 of them were sent to attack on the Somme. Some broke down. Some got stuck. But some of them kept going. The Germans had never seen anything like it. “THE DEVIL IS COMING!” “RUN!”",
+  "Inside it was worse. Eight men sat around a roaring engine with no cover on it. It was 50 degrees. The fumes made them faint. They could not hear each other, so they hit the wall with a hammer. “LEFT!” “WHAT?”",
+  "One tank drove right down the main street of a village called Flers, with cheering soldiers walking behind it. War had changed for ever. And every language in the world got a new word, because of a lie about water. “So where is the water?” “Do not ask.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Little Willie, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Little_Willie"
+  },
+  {
+   "label": "British tanks of WW1, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/British_heavy_tanks_of_the_First_World_War"
+  },
+  {
+   "label": "Battle of Flers–Courcelette, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Flers–Courcelette"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The new machine is top secret. What do they tell the workers that they are building?",
+  "options": [
+   "A bus",
+   "Water tanks",
+   "A cinema"
+  ],
+  "answer": 1,
+  "explain": "And the name stuck."
+ },
+ "recap": [
+  "There were \"male\" tanks, with cannons, and \"female\" tanks, with only machine guns.",
+  "Crews wore leather masks with chain mail on them, because hot bits of metal flew off the inside walls.",
+  "Winston Churchill, who was in charge of the navy, pushed the idea when the army was not interested."
+ ],
+ "note": "The cover story is real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who built the first tanks?",
+   "options": [
+    "The navy",
+    "The Vikings",
+    "A circus"
+   ],
+   "answer": 0,
+   "explain": "The army was not keen."
+  },
+  {
+   "q": "Why are they called tanks?",
+   "options": [
+    "After Mr Tank",
+    "It was a cover story about water tanks",
+    "They held fish"
+   ],
+   "answer": 1,
+   "explain": "It was nearly \"cistern\"."
+  },
+  {
+   "q": "What was \"Mother\"?",
+   "options": [
+    "A song",
+    "A nurse",
+    "An early tank"
+   ],
+   "answer": 2,
+   "explain": "28 tons."
+  },
+  {
+   "q": "What was it like inside?",
+   "options": [
+    "Hot, loud and full of fumes",
+    "Cosy",
+    "Very quiet"
+   ],
+   "answer": 0,
+   "explain": "About 50 degrees."
+  },
+  {
+   "q": "How did the crew talk to each other?",
+   "options": [
+    "By phone",
+    "By hitting the wall with a hammer",
+    "They sang"
+   ],
+   "answer": 1,
+   "explain": "The engine was too loud."
+  }
+ ]
+}

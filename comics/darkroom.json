@@ -1,0 +1,110 @@
+{
+ "title": "The Genius Who Pretended to Be Mad",
+ "background": "#e8e4f4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE GENIUS WHO PRETENDED TO BE MAD. Iraq, about 1010. Ibn al-Haytham is a brilliant engineer, and he knows it. He is telling people that he could stop the River Nile from flooding. In Cairo, the caliph hears about it. “It is really not that hard.” “Say that QUIETLY.”",
+  "The caliph, al-Hakim, was dangerous. He had once banned chess. He gave Ibn al-Haytham money and men, and sent him up the river. He went a long way south. He looked at the Nile. It was ENORMOUS. “So. Where do we put the dam?” “Ah.”",
+  "He also saw the giant temples of the ancient Egyptians. If THOSE people could not do it, he thought, then it cannot be done. Now he had to go back, and tell a man who killed people when he was in a bad mood. “I am going to die.”",
+  "So he made a plan. He pretended that he had lost his mind. The law protected people who were ill. The caliph took away his things, and locked him up in his own house. He was there for about ten years. “I am a TEAPOT.” “Take him home. Gently.”",
+  "In a dark room, he noticed something. A bit of light came through a tiny hole. And there on the wall was the world outside. Upside down. He stared at it for a very long time. “Oh. OH!”",
+  "Most people thought that eyes shot out beams, like lasers. No, he said. Light comes INTO your eyes. He did not ask anybody to just believe him. He tested it with lamps and holes, again and again. Do not trust me, he wrote. Check. “But Aristotle said-” “Did Aristotle TEST it?”",
+  "When the caliph was gone, Ibn al-Haytham got better in about one minute. His \"Book of Optics\" taught Europe how to see. Every camera is his dark room. And testing things, to find out if they are true? We call it science. “Say cheese!” “It is upside down in there, you know.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Ibn al-Haytham, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ibn_al-Haytham"
+  },
+  {
+   "label": "Book of Optics, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Book_of_Optics"
+  },
+  {
+   "label": "Camera obscura, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Camera_obscura"
+  },
+  {
+   "label": "Al-Hakim bi-Amr Allah, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Al-Hakim_bi-Amr_Allah"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "He cannot stop the Nile, and the caliph kills people who let him down. What does he do?",
+  "options": [
+   "He runs away to Spain",
+   "He pretends to be mad",
+   "He blames the river"
+  ],
+  "answer": 1,
+  "explain": "For about ten years."
+ },
+ "recap": [
+  "\"Camera\" is the Latin word for a room. \"Camera obscura\" means a dark room.",
+  "Europeans called him Alhazen. Roger Bacon, Kepler and others all studied his book.",
+  "In the end, a dam was built at Aswan, close to where he gave up. It was finished in 1970."
+ ],
+ "note": "The story of the Nile and the pretend madness was written down about 200 years later, so historians are not sure about all of it. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did he say that he could do?",
+   "options": [
+    "Fly",
+    "Control the Nile",
+    "Turn lead into gold"
+   ],
+   "answer": 1,
+   "explain": "It was a big mistake."
+  },
+  {
+   "q": "Why did he pretend to be mad?",
+   "options": [
+    "To save his life",
+    "For a play",
+    "To get a day off"
+   ],
+   "answer": 0,
+   "explain": "The law protected the sick."
+  },
+  {
+   "q": "What did he see on the wall?",
+   "options": [
+    "A spider",
+    "His mum",
+    "The world outside, upside down"
+   ],
+   "answer": 2,
+   "explain": "Through one tiny hole."
+  },
+  {
+   "q": "How do we see things?",
+   "options": [
+    "Light comes into our eyes",
+    "Our eyes shoot beams",
+    "By magic"
+   ],
+   "answer": 0,
+   "explain": "He proved it."
+  },
+  {
+   "q": "What did he tell people to do?",
+   "options": [
+    "Trust him",
+    "Check for themselves",
+    "Be quiet"
+   ],
+   "answer": 1,
+   "explain": "That is science."
+  }
+ ]
+}

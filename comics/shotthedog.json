@@ -1,0 +1,106 @@
+{
+ "title": "The Uncle Who Shot the Dog",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE UNCLE WHO SHOT THE DOG. England, 1547. Henry VIII is dead. His son Edward is nine, and he is king. He is clever, and serious, and he keeps a diary. He has got two uncles. One runs the country. The other one is cross about it. “Dear diary. I am king.” “I should be in charge.”",
+  "The cross one is Thomas Seymour. He is handsome, and loud, and not very bright. He gives the king secret pocket money. He says: your other uncle keeps you POOR. “Do not tell Uncle Edward.” “I will tell my diary.”",
+  "He married Henry's last wife, Catherine Parr. Then she died, and he started to ask about marrying a princess. Everybody at court began to wonder what he was up to. “I am WATCHING you, Thomas.” “Who, me?”",
+  "On the night of 16 January 1549 he had his worst idea yet. He had got a key to the king's garden. He was going to get into his bedroom, and take him away. He had a loaded pistol. There was one thing that he had forgotten. “Shhh.”",
+  "Outside the door was a small spaniel. The king had put it there himself. WOOF! said the spaniel. WOOF WOOF WOOF! “Quiet! QUIET!”",
+  "He panicked. He shot it. The whole palace woke up. The guards ran in. There he was, with a smoking gun, next to the king's dead dog. He said that he had been checking that the king was safe.",
+  "They found 33 charges against him. In March they cut off his head. The king wrote in his diary: \"The Lord Sudeley was condemned to death, and died the March ensuing.\" That was all. He did not mention the dog. We think that he minded about the dog. “He was a very good dog.” “The best, sire.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Thomas Seymour, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Seymour,_1st_Baron_Seymour_of_Sudeley"
+  },
+  {
+   "label": "Edward VI, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edward_VI"
+  },
+  {
+   "label": "Catherine Parr, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Catherine_Parr"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Thomas creeps up to the king's bedroom at night. Who is in the way?",
+  "options": [
+   "A ghost",
+   "A spaniel",
+   "His brother"
+  ],
+  "answer": 1,
+  "explain": "Woof!"
+ },
+ "recap": [
+  "Three years later Edward signed for his other uncle to be executed, too. That got one line in the diary as well.",
+  "Elizabeth is supposed to have said that Thomas died \"a man of much wit, and very little judgement\".",
+  "Edward was only 15 when he died. It was probably from his lungs."
+ ],
+ "note": "The key, the dog, the gun and the diary are all real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How old was Edward when he became king?",
+   "options": [
+    "Nine",
+    "19",
+    "90"
+   ],
+   "answer": 0,
+   "explain": "Dear diary."
+  },
+  {
+   "q": "What did Thomas secretly give him?",
+   "options": [
+    "A sword",
+    "Pocket money",
+    "A dog"
+   ],
+   "answer": 1,
+   "explain": "Do not tell Uncle Edward."
+  },
+  {
+   "q": "What did he have with him that night?",
+   "options": [
+    "A cake",
+    "A ladder",
+    "A key and a pistol"
+   ],
+   "answer": 2,
+   "explain": "And a very bad idea."
+  },
+  {
+   "q": "Who raised the alarm?",
+   "options": [
+    "The king's dog",
+    "The cook",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "Good dog."
+  },
+  {
+   "q": "What did the king write about it?",
+   "options": [
+    "A long poem",
+    "One short line",
+    "Nothing at all"
+   ],
+   "answer": 1,
+   "explain": "He did not mention the dog."
+  }
+ ]
+}

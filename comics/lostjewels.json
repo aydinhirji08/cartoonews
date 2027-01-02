@@ -1,0 +1,106 @@
+{
+ "title": "He Lost the Crown in the Mud",
+ "background": "#e2f0f0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE LOST THE CROWN IN THE MUD. England, June 1215. King John has lost France. He has fallen out with the pope. He has put up everybody's taxes. He takes people's money, and sometimes their wives. So the barons have made him sign something. “Sign it.” “Is there a shorter version?”",
+  "It was Magna Carta: the Great Charter. Lots of it was about fish traps, and who owed what. But one line said that no free man could be put in prison without a proper trial. Even the KING had to obey the law. It was huge. “Of COURSE I will follow it.” “His fingers are crossed.”",
+  "He broke it almost at once. He got the pope to cancel it. It had lasted about ten weeks. Now it was war. The barons even invited a French prince to come and be king instead. John spent a year rushing round the country, burning things. “Ha! It does not COUNT!” “You absolute WEASEL.”",
+  "In October 1216 he was near the sea, at a place called the Wash. When the tide is out you can walk across the sand. He took the long way round. He sent his baggage carts by the short cut. “Should we ask a local?” “It is SAND. How hard can it be?”",
+  "The sand was soft. The wheels got stuck. And then the tide came in. The carts went down, with the horses, and the men. So did everything that he owned: gold cups, his grandmother's crown, the lot.",
+  "He was already ill. To cheer himself up he ate a huge pile of peaches, and drank a lot of new cider. It was a very bad idea. A week later, he was dead. He was 49.",
+  "People have been looking for the treasure for 800 years. The sea has moved, so it must be under a field somewhere. And Magna Carta? They brought it back without him. It is still one of the most famous bits of paper in the world. “BEEP! I have got something!” “It is a can, Dave.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "King John, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John,_King_of_England"
+  },
+  {
+   "label": "Magna Carta, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Magna_Carta"
+  },
+  {
+   "label": "The Wash, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Wash"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The king sends his treasure across the sand by the short cut. What happens?",
+  "options": [
+   "It gets there first",
+   "The tide comes in",
+   "Robbers take it"
+  ],
+  "answer": 1,
+  "explain": "He did not ask a local."
+ },
+ "recap": [
+  "There are four copies of the 1215 Magna Carta left. John never signed it with a pen. He put his seal on it.",
+  "No other king of England has ever been called John. They did not want to risk it.",
+  "Three parts of Magna Carta are still the law in England today."
+ ],
+ "note": "The story of the peaches comes from writers who did not like him. Experts argue about how much treasure was really lost. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Magna Carta say about the king?",
+   "options": [
+    "He could do anything",
+    "He had to obey the law too",
+    "He had to dance"
+   ],
+   "answer": 1,
+   "explain": "It was a very big idea."
+  },
+  {
+   "q": "How long did he stick to it?",
+   "options": [
+    "About ten weeks",
+    "50 years",
+    "He still does"
+   ],
+   "answer": 0,
+   "explain": "You absolute weasel."
+  },
+  {
+   "q": "Where did he lose his treasure?",
+   "options": [
+    "In the Thames",
+    "In France",
+    "In the Wash"
+   ],
+   "answer": 2,
+   "explain": "Under the sand."
+  },
+  {
+   "q": "What did he eat too much of?",
+   "options": [
+    "Peaches",
+    "Pies",
+    "Eels"
+   ],
+   "answer": 0,
+   "explain": "With cider."
+  },
+  {
+   "q": "What is under that treasure now, probably?",
+   "options": [
+    "The sea",
+    "A field",
+    "A car park"
+   ],
+   "answer": 1,
+   "explain": "The coast has moved. And it is still there."
+  }
+ ]
+}

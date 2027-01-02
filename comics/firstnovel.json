@@ -1,0 +1,106 @@
+{
+ "title": "She Invented the Novel",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SHE INVENTED THE NOVEL. Kyoto, about the year 1000. A girl is listening at the door. Her brother is learning Chinese. Girls are not allowed to. She is much, MUCH better at it than he is. “It says \"tree\".” “Go AWAY.”",
+  "Her father said that it was a shame that she was not born a man. She remembered that. We do not know her real name. We call her Murasaki Shikibu. “What a waste.” “I will put that in a book.”",
+  "Her husband died, and left her with a small daughter. She was sad and bored. So she began to write a story. It was about a very, very handsome prince. “He is gorgeous. And an idiot.”",
+  "Everybody at court went mad for it. They passed it round, one chapter at a time. They cried. They argued. They begged for more. “What does he do NEXT?” “Wait until Tuesday.”",
+  "The empress gave her a job. She also gave the empress secret Chinese lessons, because girls were still not allowed. She told nobody. “Repeat after me. Quietly.” “Tree.”",
+  "The Tale of Genji has 54 chapters, and about 400 characters. And then it just stops. In the middle. Nobody knows if she meant it to. “Where is the END?” “My hand hurts.”",
+  "It is often called the first novel in the world. It is 1,000 years old, and people are still cross with the prince. She is still not famous enough. “He is a walking red flag.” “Everybody says that.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The Tale of Genji, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Tale_of_Genji"
+  },
+  {
+   "label": "Murasaki Shikibu, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Murasaki_Shikibu"
+  },
+  {
+   "label": "The Diary of Lady Murasaki, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Diary_of_Lady_Murasaki"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The empress wants to learn something that girls are not meant to know. What?",
+  "options": [
+   "How to fight",
+   "Chinese",
+   "How to swim"
+  ],
+  "answer": 1,
+  "explain": "In secret."
+ },
+ "recap": [
+  "\"Murasaki\" is the name of a character in her book. People began to use it for her.",
+  "She kept a diary as well. She is quite rude in it about the other writers.",
+  "There is a picture from the book on a Japanese banknote: the 2,000-yen note."
+ ],
+ "note": "The brother, the lessons and the secret Chinese are in her own diary. Experts do not all agree on what counts as \"the first novel\". The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Murasaki write?",
+   "options": [
+    "The Tale of Genji",
+    "A cookbook",
+    "The law"
+   ],
+   "answer": 0,
+   "explain": "54 chapters."
+  },
+  {
+   "q": "What did she learn by listening at the door?",
+   "options": [
+    "Sword fighting",
+    "Chinese",
+    "Cooking"
+   ],
+   "answer": 1,
+   "explain": "Better than her brother."
+  },
+  {
+   "q": "About how old is the book?",
+   "options": [
+    "100 years",
+    "500 years",
+    "1,000 years"
+   ],
+   "answer": 2,
+   "explain": "And still good."
+  },
+  {
+   "q": "How does the story end?",
+   "options": [
+    "With a wedding",
+    "It just stops",
+    "With a dragon"
+   ],
+   "answer": 1,
+   "explain": "In the middle."
+  },
+  {
+   "q": "Do we know her real name?",
+   "options": [
+    "No",
+    "Yes, Kevin",
+    "Yes, Genji"
+   ],
+   "answer": 0,
+   "explain": "Only a nickname."
+  }
+ ]
+}

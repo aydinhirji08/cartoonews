@@ -1,0 +1,106 @@
+{
+ "title": "It Was the Giant Catfish",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: IT WAS THE GIANT CATFISH. Why does the ground shake? In old Japan, everybody knew. There is a giant catfish under the country. It is asleep. A god holds its head down with a big rock. “Nobody wake it.”",
+  "But once a year the god goes away for a meeting. He leaves somebody else in charge. And then the catfish starts to wiggle. “I only looked away for a MINUTE.”",
+  "On the night of 11 November 1855, a huge earthquake hit Edo, the biggest city in Japan. Lamps fell over. Paper houses burned. About 7,000 people died.",
+  "Two days later, somebody was selling pictures of catfish. Then there were more. In a few weeks there were about 400 kinds. It was against the law, and everybody bought them. “Catfish? Get your catfish.” “I will take two.”",
+  "In some pictures people are beating the catfish up. In others, it says sorry. In one, gold coins come pouring out of it. Because rich people had to pay to fix everything. Carpenters had never had it so good. “Another round! The fish is paying.” “It was MY gold.”",
+  "They called it \"world fixing\". The world had been unfair, and it had just had a good shake. The government did NOT find it funny. It banned the pictures, and smashed the blocks. It had other things to worry about. American warships had just forced their way in. “No more FISH!” “What fish?”",
+  "Today Japan is the best in the world at earthquakes. It has warnings on your phone, and buildings that sway. And on some of the signs for the earthquake roads there is a little catfish. “Is that HIM?” “Shh. Do not wake him.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Namazu-e, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Namazu-e"
+  },
+  {
+   "label": "Namazu, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Namazu"
+  },
+  {
+   "label": "1855 Edo earthquake, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1855_Edo_earthquake"
+  }
+ ],
+ "guess": {
+  "beforePanel": 1,
+  "q": "Old Japan had an idea about why the ground shakes. What was under it?",
+  "options": [
+   "A dragon",
+   "A giant catfish",
+   "A train"
+  ],
+  "answer": 1,
+  "explain": "Nobody wake it."
+ },
+ "recap": [
+  "The pictures are called \"namazu-e\": catfish pictures.",
+  "Scientists did study whether catfish can feel an earthquake coming. They are still not sure.",
+  "The month when the gods go away was called \"the month without gods\"."
+ ],
+ "note": "The earthquake, the pictures and the road signs are all real. The catfish is not. Probably. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the catfish called in the story?",
+   "options": [
+    "The cause of earthquakes",
+    "The king of the sea",
+    "A snack"
+   ],
+   "answer": 0,
+   "explain": "It wiggles."
+  },
+  {
+   "q": "What held its head down?",
+   "options": [
+    "A chain",
+    "A rock",
+    "A sandwich"
+   ],
+   "answer": 1,
+   "explain": "And a god."
+  },
+  {
+   "q": "When was the big Edo earthquake?",
+   "options": [
+    "1999",
+    "1066",
+    "1855"
+   ],
+   "answer": 2,
+   "explain": "In November."
+  },
+  {
+   "q": "Who made money after it?",
+   "options": [
+    "Carpenters",
+    "Fish",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "The fish is paying."
+  },
+  {
+   "q": "Where can you see a catfish today?",
+   "options": [
+    "On the flag",
+    "On earthquake road signs",
+    "On the moon"
+   ],
+   "answer": 1,
+   "explain": "Shh."
+  }
+ ]
+}

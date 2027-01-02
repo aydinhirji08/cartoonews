@@ -1,0 +1,106 @@
+{
+ "title": "How to Win an Argument with a Moose",
+ "background": "#e6f0e6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HOW TO WIN AN ARGUMENT WITH A MOOSE. Paris, 1780s. The Count of Buffon is the most important animal expert in the world. He has written that everything in America is small, weak and a bit rubbish. Because of the damp. “Small animals. Small people. Small... everything.” “Excuse me?”",
+  "Thomas Jefferson took this very personally. He wrote to everybody he knew in America, and asked them to go out and measure things. James Madison measured a weasel. He measured it 33 different ways. “Keep STILL.” “Is this what presidents do?”",
+  "At a dinner in Paris a Frenchman was saying the same thing about Americans. So Franklin asked everybody to stand up. Every American was taller than every Frenchman. One of them was \"a mere shrimp\", Franklin said. “Shall we measure?” “I am sitting down again.”",
+  "But Jefferson wanted to win properly. He needed the biggest animal in America. He asked General Sullivan, in New Hampshire, to please send him a moose. Seven feet tall. By ship. “He wants a WHAT?” “Sir, it is SNOWING.”",
+  "It took a team of men two weeks to drag it out of the forest, and it was starting to rot. The antlers were lost. So Sullivan put in some deer horns, and said that they could be fixed on if he liked. “It STINKS.” “Put it in the box. Do not breathe.”",
+  "In 1787 it got to Paris. The hair was falling out. The horns were the wrong ones. Jefferson was delighted. He put it up in front of Buffon. The bill nearly made him faint. “BEHOLD!” “It is... large.”",
+  "Jefferson said that Buffon agreed he had been wrong, and promised to fix it in his next book. He never got round to it. So America won the argument, with a bald, smelly moose, and it was never printed. “I think the moose won.” “The moose always wins.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The Count of Buffon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Georges-Louis_Leclerc,_Comte_de_Buffon"
+  },
+  {
+   "label": "Notes on the State of Virginia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Notes_on_the_State_of_Virginia"
+  },
+  {
+   "label": "John Sullivan, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Sullivan_(general)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "A French expert says that American animals are tiny. What does Jefferson send for?",
+  "options": [
+   "A strongly worded letter",
+   "A dead moose, seven feet tall",
+   "An army"
+  ],
+  "answer": 1,
+  "explain": "By ship. In a box."
+ },
+ "recap": [
+  "Buffon had never been to America.",
+  "Jefferson was mad about fossils as well. He asked the explorers Lewis and Clark to look out for living mammoths.",
+  "Buffon was still a great scientist. He was one of the first to say that the Earth was far older than people thought."
+ ],
+ "note": "The weasel, the dinner and the moose are all in letters. We have shortened them. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Buffon say about America?",
+   "options": [
+    "Everything there was smaller and weaker",
+    "It was too hot",
+    "It did not exist"
+   ],
+   "answer": 0,
+   "explain": "Because of the damp."
+  },
+  {
+   "q": "What did Madison measure?",
+   "options": [
+    "His hat",
+    "A weasel",
+    "A mountain"
+   ],
+   "answer": 1,
+   "explain": "In great detail."
+  },
+  {
+   "q": "What did Jefferson want from General Sullivan?",
+   "options": [
+    "A horse",
+    "A cannon",
+    "A moose"
+   ],
+   "answer": 2,
+   "explain": "A big one."
+  },
+  {
+   "q": "What was wrong with it when it arrived?",
+   "options": [
+    "It had lost its hair and had the wrong horns",
+    "It was alive",
+    "It was a cow"
+   ],
+   "answer": 0,
+   "explain": "And it smelled."
+  },
+  {
+   "q": "Who was taller at the dinner?",
+   "options": [
+    "The French",
+    "The Americans",
+    "The moose"
+   ],
+   "answer": 1,
+   "explain": "All of them."
+  }
+ ]
+}

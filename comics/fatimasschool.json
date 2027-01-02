@@ -1,0 +1,106 @@
+{
+ "title": "She Spent It All on a School",
+ "background": "#efe6f6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SHE SPENT IT ALL ON A SCHOOL. Fez, Morocco, 859. Fatima al-Fihri has just lost her father and her husband. Her family had come here as refugees. They had worked hard, and they got rich. Now she and her sister have a huge pile of money. “What do we do with it?” “We could do something useful.”",
+  "She could have bought a palace, jewels, or a very quiet life. She bought a piece of land. She wanted to build a place where people could come together, pray and learn. “Not even ONE palace?” “Where would I put it?”",
+  "She was the boss of the building site. She said that all of the sand and stone had to be dug up right there, on the land, so that nobody could say that it was stolen or borrowed. They even dug their own well. “Deeper.” “Yes, miss.”",
+  "It was called al-Qarawiyyin, after the town that her family came from. First people came for lessons in religion and grammar. Then it was law, medicine, maths and the stars. Students came from everywhere. “Today: the MOON.” “YES!”",
+  "Ibn Khaldun studied there. So did the great Jewish thinker Maimonides, they say. The map man, al-Idrisi, may have been there too. Some people even say that a future pope dropped in, and took the new numbers home. “Psst. What is this round one?” “That is a zero.”",
+  "The library is still there. It was falling to bits. In the 2010s it was fixed up, by another woman: an architect called Aziza Chaouni. They found a river running underneath the floor. “Why are my feet WET?” “That is not a good sign.”",
+  "It is still open. It is often called the oldest university in the world that has never closed. Oxford is about 200 years younger. Bologna is too. If you ever think that one person cannot do very much, remember Fatima. “So a GIRL started it?” “A woman. With a plan.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Fatima al-Fihriya, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fatima_al-Fihriya"
+  },
+  {
+   "label": "University of al-Qarawiyyin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin"
+  },
+  {
+   "label": "Aziza Chaouni, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aziza_Chaouni"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "She has a fortune. What does she build?",
+  "options": [
+   "A palace",
+   "A place to learn",
+   "A racetrack"
+  ],
+  "answer": 1,
+  "explain": "It is still open."
+ },
+ "recap": [
+  "Her sister Mariam built one as well: the Andalusian Mosque, in the same city. Nobody wants to be outdone by a sister.",
+  "The library has a very old door with four locks. Four different people each had a key, so they all had to agree to open it.",
+  "Some people think that the gowns worn at graduations began with the robes that teachers wore in schools like this."
+ ],
+ "note": "We know about Fatima from a history that was written about 500 years later, so some historians are not sure about the details, or about all of the famous students. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where did her money come from?",
+   "options": [
+    "She inherited it",
+    "She found it",
+    "She stole it"
+   ],
+   "answer": 0,
+   "explain": "And she gave it all away."
+  },
+  {
+   "q": "How did she make sure it was fair?",
+   "options": [
+    "She asked a king",
+    "She used only things from her own land",
+    "She guessed"
+   ],
+   "answer": 1,
+   "explain": "Even the sand."
+  },
+  {
+   "q": "What could you learn there?",
+   "options": [
+    "Only singing",
+    "Only cooking",
+    "Law, medicine, maths and stars"
+   ],
+   "answer": 2,
+   "explain": "And much more."
+  },
+  {
+   "q": "Who fixed the library?",
+   "options": [
+    "Another woman, an architect",
+    "A robot",
+    "Napoleon"
+   ],
+   "answer": 0,
+   "explain": "Aziza Chaouni."
+  },
+  {
+   "q": "How does it compare with Oxford?",
+   "options": [
+    "It is younger",
+    "It is about 200 years older",
+    "It is the same age"
+   ],
+   "answer": 1,
+   "explain": "And it is still open."
+  }
+ ]
+}

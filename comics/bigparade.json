@@ -1,0 +1,106 @@
+{
+ "title": "The Most Expensive Walk Ever",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MOST EXPENSIVE WALK EVER. Japan, 1635. The shogun has a problem. There are about 260 lords. They have castles, and armies, and ideas. How do you stop them from starting a war? He has thought of something horrible. “Admin.” “Oh, that is EVIL.”",
+  "Every lord must live in Edo for one year. Then he can go home for one year. Then back to Edo. For ever. And when he goes home, his wife and his kids have to stay behind. “See you next year.” “Bye, darling. Again.”",
+  "You could not just walk. You had to have a parade. The richest lord took up to 4,000 people. There were men who threw spears with feathers on, to each other, in step. It went on for kilometres. “My FEET.” “Only 400 kilometres to go.”",
+  "When a lord came past, everybody had to get down, with their face in the dirt. Except if you were having a baby. Or if you were delivering one. “Is he gone yet?” “There are 3,000 more.”",
+  "It cost a FORTUNE. Some lords spent half of all their money on it. So they cheated. When they got near a town, they hired extras, to make the line look longer. When they were out of town, they sent them home. “Look rich.” “I am a potato farmer.”",
+  "And bathtubs. One lord took his own bath, his own pickles, and his own toilet. Two parades in one town was a nightmare. Inns got booked a year early. People shouted about who got the good room. “I booked the bath!” “I BROUGHT a bath!”",
+  "It went on for more than 200 years, and there was no war. Everybody was too broke, and too tired. And by accident it gave Japan good roads, lovely inns, and the biggest city on Earth. Well played. “You are welcome.” “I hate how well it worked.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Sankin-kōtai, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sankin-kōtai"
+  },
+  {
+   "label": "Daimyo, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Daimyo"
+  },
+  {
+   "label": "Tōkaidō, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tōkaidō_(road)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 1,
+  "q": "The shogun wants to keep 260 lords busy. What does he use?",
+  "options": [
+   "Dragons",
+   "A very long walk, for ever",
+   "Free cake"
+  ],
+  "answer": 1,
+  "explain": "That is evil."
+ },
+ "recap": [
+  "It was called \"sankin-kotai\".",
+  "By about 1700, a million people lived in Edo. It is called Tokyo now.",
+  "Guards on the roads looked for two things: guns going in, and women going out."
+ ],
+ "note": "The system, the extras and the personal bathtubs are real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How often did the lords have to move?",
+   "options": [
+    "Every other year",
+    "Every day",
+    "Once"
+   ],
+   "answer": 0,
+   "explain": "For ever."
+  },
+  {
+   "q": "Who had to stay in Edo?",
+   "options": [
+    "Their horses",
+    "Their wives and children",
+    "Their cooks"
+   ],
+   "answer": 1,
+   "explain": "So that they behaved."
+  },
+  {
+   "q": "What did people do when a parade came by?",
+   "options": [
+    "Danced",
+    "Threw eggs",
+    "Put their faces in the dirt"
+   ],
+   "answer": 2,
+   "explain": "Is he gone yet?"
+  },
+  {
+   "q": "How did poor lords make the line look longer?",
+   "options": [
+    "They hired extras",
+    "They used mirrors",
+    "They walked slowly"
+   ],
+   "answer": 0,
+   "explain": "I am a potato farmer."
+  },
+  {
+   "q": "What did it do for Japan?",
+   "options": [
+    "It started a war",
+    "Good roads and a big city",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explain": "By accident."
+  }
+ ]
+}

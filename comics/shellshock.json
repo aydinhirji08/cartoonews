@@ -1,0 +1,110 @@
+{
+ "title": "The Doctor Who Listened",
+ "background": "#e6edf0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE DOCTOR WHO LISTENED. 1915. Doctors on the Western Front start to see men who are not wounded, but who cannot stop shaking. Some cannot speak. Some cannot see. Some scream in their sleep. They call it shell shock. “There is nothing wrong with his eyes.”",
+  "At first people thought that the explosions had damaged their brains. Then it happened to men who had not been near one. Many officers said that they were just cowards, and that they should be ashamed. “Pull yourself TOGETHER, man.” “I... I am t-trying, sir.”",
+  "Some of them were given electric shocks. Some were sent straight back. Britain shot 306 of its own soldiers for running away or refusing to fight. We now think that many of them were ill. They were pardoned in 2006.",
+  "At a hospital in Scotland called Craiglockhart, one doctor did something different. His name was William Rivers. He sat down, and asked the men to tell him what had happened. Then he listened. “Start wherever you like.” “Nobody has asked me that.”",
+  "The other doctors told people to forget. Rivers said that trying to forget was what was making them ill. Fear was not a weakness, he said. It was what happens to any person, if you ask too much of them. “How long were you out there?” “Long enough, sir.”",
+  "Two famous poets met in that hospital, Siegfried Sassoon and Wilfred Owen. They helped each other to write. Owen went back to the front, and was killed a week before the end of the war. He was 25. “His words are still here.”",
+  "That was the hard part for Rivers. He made them well enough to be sent back. He never got used to it. Today we have another name for it: PTSD. And the best thing that you can do is still what he did. “What is that?” “Listen.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Shell shock, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shell_shock"
+  },
+  {
+   "label": "W. H. R. Rivers, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/W._H._R._Rivers"
+  },
+  {
+   "label": "Craiglockhart War Hospital, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Craiglockhart_War_Hospital"
+  },
+  {
+   "label": "Wilfred Owen, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wilfred_Owen"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Other doctors shouted, or gave electric shocks. What did Dr Rivers do?",
+  "options": [
+   "He gave them rum",
+   "He listened",
+   "He sang"
+  ],
+  "answer": 1,
+  "explain": "Nobody had asked them before."
+ },
+ "recap": [
+  "About 80,000 British soldiers were treated for shell shock. The real number was probably much bigger.",
+  "Sassoon had been sent there because he wrote a public letter against the war. It was easier to call him ill than to put a hero on trial.",
+  "If something bad has happened to you, and it keeps coming back, telling somebody you trust is a good first step. It is not a weakness."
+ ],
+ "note": "This is a serious one. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was shell shock?",
+   "options": [
+    "An illness of the mind, caused by war",
+    "A kind of wound",
+    "A weapon"
+   ],
+   "answer": 0,
+   "explain": "We would call it PTSD now."
+  },
+  {
+   "q": "What did many officers think?",
+   "options": [
+    "That it was catching",
+    "That the men were cowards",
+    "That it was funny"
+   ],
+   "answer": 1,
+   "explain": "They were wrong."
+  },
+  {
+   "q": "What did Rivers ask the men to do?",
+   "options": [
+    "Run",
+    "Forget",
+    "Talk about what had happened"
+   ],
+   "answer": 2,
+   "explain": "And he listened."
+  },
+  {
+   "q": "Who met at Craiglockhart?",
+   "options": [
+    "Two poets",
+    "Two kings",
+    "Two pilots"
+   ],
+   "answer": 0,
+   "explain": "Sassoon and Owen."
+  },
+  {
+   "q": "What was hard for Rivers?",
+   "options": [
+    "The food",
+    "He was making men well enough to go back to war",
+    "The weather"
+   ],
+   "answer": 1,
+   "explain": "He never got used to it."
+  }
+ ]
+}

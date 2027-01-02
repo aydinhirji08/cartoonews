@@ -1,0 +1,114 @@
+{
+ "title": "Too Much Gold",
+ "background": "#fbf0cc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: TOO MUCH GOLD. West Africa, 1324. Mansa Musa is the king of Mali. About half of the gold in the Old World comes from his part of Africa. He may be the richest person who has ever lived. He is going on a trip. “Pack light.” “How light, sire?”",
+  "He did not pack light. People said that he took 60,000 people, and thousands of them were slaves. Hundreds of them carried a staff of gold each. There were 80 or more camels, and each one had bags and bags of gold dust.",
+  "In July, he got to Cairo. The sultan wanted to meet him. At court, everybody had to kiss the ground in front of the sultan. Musa said no. There was a very long, awkward silence. In the end they worked something out. “You have to KISS the GROUND.” “How about... I do not?”",
+  "Then he went shopping. He gave gold to every official in the city. He gave gold to the poor. Shopkeepers saw him coming, and charged his people five times the price. They paid. They had GOLD. “This shirt? Five coins.” “I will take ten!”",
+  "If everybody has gold, it is not special any more. So its price fell. Writers in Cairo were still complaining about it 12 years later. He had broken the economy by being nice. “My savings! What HAPPENED?” “HE happened.”",
+  "On the way home, he ran out of money. The richest man in the world had to borrow some, from the same people in Cairo. They charged him a horrible amount of interest. “I am a bit short this week.” “Oh, REALLY.”",
+  "He brought an architect, scholars and books back with him. Timbuktu became one of the great cities for learning. In 1375 a map was made in Spain. In the middle of Africa, it shows a king, holding a big gold ball. He looks really pleased. “You are on the MAP, sire!” “As I should be.”"
+ ],
+ "sources": "Al-Umari, Boston University, Wikipedia",
+ "links": [
+  {
+   "label": "Mansa Musa, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mansa_Musa"
+  },
+  {
+   "label": "Mali Empire, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mali_Empire"
+  },
+  {
+   "label": "Timbuktu, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timbuktu"
+  },
+  {
+   "label": "Catalan Atlas, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Catalan_Atlas"
+  },
+  {
+   "label": "Al-Umari on Mansa Musa in Cairo, Boston University",
+   "url": "https://www.bu.edu/africa/outreach/teachingresources/history/k_o_mali/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "He has given gold to everybody in Cairo. What happens to the price of gold?",
+  "options": [
+   "It goes up",
+   "It falls",
+   "Nothing"
+  ],
+  "answer": 1,
+  "explain": "It was not rare any more."
+ },
+ "recap": [
+  "People often say that he was worth 400 billion dollars today. That number was made up. Nobody can really know.",
+  "The king before him is said to have sailed off into the Atlantic with 2,000 boats, to see what was there. He never came back.",
+  "Families in Timbuktu still look after hundreds of thousands of old books. In 2012 they smuggled them out, past an army, in metal boxes."
+ ],
+ "note": "The visit is from al-Umari, who talked to people in Cairo about 12 years later. Historians still argue about the numbers, and about how long the price stayed low. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where did he get his money?",
+   "options": [
+    "Fish",
+    "Gold",
+    "Football"
+   ],
+   "answer": 1,
+   "explain": "Mali had loads of it."
+  },
+  {
+   "q": "What would he not do in Cairo?",
+   "options": [
+    "Kiss the ground",
+    "Eat",
+    "Sleep"
+   ],
+   "answer": 0,
+   "explain": "It was very awkward."
+  },
+  {
+   "q": "What did shopkeepers do?",
+   "options": [
+    "They hid",
+    "They gave him things",
+    "They charged his people far too much"
+   ],
+   "answer": 2,
+   "explain": "Five times the price."
+  },
+  {
+   "q": "What was the problem with all the gold?",
+   "options": [
+    "There was so much that its price fell",
+    "It was heavy",
+    "It was fake"
+   ],
+   "answer": 0,
+   "explain": "For years."
+  },
+  {
+   "q": "What does the famous map show him holding?",
+   "options": [
+    "A camel",
+    "A gold ball",
+    "A book"
+   ],
+   "answer": 1,
+   "explain": "As he should."
+  }
+ ]
+}

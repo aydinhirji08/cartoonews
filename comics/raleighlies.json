@@ -1,0 +1,106 @@
+{
+ "title": "Three Lies About Walter Raleigh",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THREE LIES ABOUT WALTER RALEIGH. Lie number one. The queen comes to a muddy puddle. Walter Raleigh, who is very handsome, takes off his best coat, and puts it down for her to walk on. Aaah. “Your Majesty.” “That was a NICE coat.”",
+  "It was written down about 80 years later, by a man who made things up. But he was a bit like that. His coat had pearls on it. His SHOES had jewels on them. He had a tall hat, and a thick Devon accent. The queen called him \"Water\", because of how he said his own name. “I be Warrrter.” “Hello, WATER.”",
+  "Lie number two. He brought the first potato to England. He did not. The Spanish had them years before. A story says that his cook boiled the leaves, threw away the potatoes, and made everybody sick. “What is this?” “It is GREEN, sir. That is good.”",
+  "Lie number three. He was the first to smoke in England. No. But he did make it cool. They say that his servant came in, saw smoke coming out of his head, and threw a whole jug of beer over him. “HE IS ON FIRE!” “...Thank you, Tom.”",
+  "Here are some true things. He paid for the first English colony in America, though he never went there himself. He secretly married one of the queen's ladies, so the queen locked them both up. And he went to look for El Dorado, the city of gold. Twice. He found a lot of trees. “It must be JUST round this corner.” “You said that in May.”",
+  "The next king did not like him. He was in the Tower for 13 years. He grew plants, and wrote a history of the whole world. He only got as far as 168 BC. In 1618 he was beheaded. He asked to see the axe. He ran his thumb along it. \"This is a sharp medicine,\" he said, \"but it is a cure for all diseases.\"",
+  "His wife, Bess, kept his head in a red bag for the rest of her life, they say. She was not letting go of him twice. So: no coat, no potato, and no first smoke. And still one of the most interesting people in England. “I liked the coat.” “She kept his WHAT?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Walter Raleigh, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Walter_Raleigh"
+  },
+  {
+   "label": "Roanoke Colony, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Roanoke_Colony"
+  },
+  {
+   "label": "El Dorado, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/El_Dorado"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Raleigh is smoking. His servant has never seen that before. What does he do?",
+  "options": [
+   "He joins in",
+   "He throws beer over him",
+   "He runs away"
+  ],
+  "answer": 1,
+  "explain": "He is on fire!"
+ },
+ "recap": [
+  "The same story about the beer is told about at least one other man.",
+  "The colony that he paid for was Roanoke. Everybody there disappeared.",
+  "He spelled his own name in several ways. He never once wrote \"Raleigh\"."
+ ],
+ "note": "The accent, the jewels, the book and his last joke are real. The bag is a strong tradition. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What is he meant to have put on the puddle?",
+   "options": [
+    "His coat",
+    "A plank",
+    "His servant"
+   ],
+   "answer": 0,
+   "explain": "Probably not true."
+  },
+  {
+   "q": "What did the queen call him?",
+   "options": [
+    "Wally",
+    "Water",
+    "Sir"
+   ],
+   "answer": 1,
+   "explain": "Because of his accent."
+  },
+  {
+   "q": "What did the cook boil, in the story?",
+   "options": [
+    "The queen",
+    "The boots",
+    "The potato leaves"
+   ],
+   "answer": 2,
+   "explain": "It is green, sir."
+  },
+  {
+   "q": "What did he look for, twice?",
+   "options": [
+    "A city of gold",
+    "A lost dog",
+    "His hat"
+   ],
+   "answer": 0,
+   "explain": "He found a lot of trees."
+  },
+  {
+   "q": "What did he write in the Tower?",
+   "options": [
+    "A cookbook",
+    "A history of the world",
+    "A song"
+   ],
+   "answer": 1,
+   "explain": "He got as far as 168 BC."
+  }
+ ]
+}

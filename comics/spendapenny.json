@@ -1,0 +1,106 @@
+{
+ "title": "The Man Who Charged You to Wee",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MAN WHO CHARGED YOU TO WEE. London, 1851. It is the Great Exhibition. There is a giant glass palace in Hyde Park. It is so big that they built it round the trees. Six million people will come. They will look at 100,000 things. And then, sooner or later... “George. I need to GO.” “Go WHERE?”",
+  "There was nowhere. There were no public flushing toilets in Britain. If you were a man, there was a wall. If you were a lady, you stayed at home. Or you stopped drinking on Tuesday. “I have not had tea since TUESDAY.” “Sit very still.”",
+  "Then along came a plumber. His name was George Jennings. He said: I will put in some flushing toilets. I will call them \"Monkey Closets\". The organisers were shocked. Visitors are not coming here to WASH, they said. “Trust me.” “MONKEY closets?”",
+  "They let him do it. It cost one penny. For that you got a clean seat, a towel, a comb and a shoe shine. By the end 827,280 people had paid. We know, because he counted every one of them. “827,279... 827,280.” “Best penny EVER.”",
+  "That is why British grannies still say \"I am going to spend a penny\". When the Exhibition closed, they wanted to shut the toilets, too. He said: they are making 1,000 pounds a year! They stayed open. “How MUCH?” “Everybody has to go.”",
+  "He said that you can judge a country by its toilets. He offered to put them in the street for free, if he could charge a penny. The City of London said no. It was too rude to talk about. One lord said that he could not look at a building that was just for THAT. “Do not say the word.” “Toilet.”",
+  "The glass palace also had the world's biggest diamond, a knife with 80 blades, a bed that tipped you out in the morning, and a stuffed frog having a shave. Nobody remembers any of it. Everybody remembers the toilets. “I want the FROG.” “I need to GO.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "George Jennings, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/George_Jennings"
+  },
+  {
+   "label": "Great Exhibition, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Exhibition"
+  },
+  {
+   "label": "The Crystal Palace, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Crystal_Palace"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The new toilets cost a penny. How many people pay?",
+  "options": [
+   "About 50",
+   "Nobody",
+   "827,280"
+  ],
+  "answer": 2,
+  "explain": "He counted."
+ },
+ "recap": [
+  "The building was designed by a gardener, Joseph Paxton. He got the idea from a giant water lily.",
+  "There were sparrows stuck inside. Queen Victoria asked what to do. \"Sparrowhawks, ma'am,\" said the Duke of Wellington.",
+  "The Exhibition made so much money that it paid for three big museums."
+ ],
+ "note": "The closets, the penny, the number and the frog are all real. The saying was written down much later, so this may not be the only reason for it. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the building made of?",
+   "options": [
+    "Glass",
+    "Gold",
+    "Straw"
+   ],
+   "answer": 0,
+   "explain": "They built it round the trees."
+  },
+  {
+   "q": "What did Jennings call his toilets?",
+   "options": [
+    "The Loo",
+    "Monkey Closets",
+    "Thrones"
+   ],
+   "answer": 1,
+   "explain": "Trust me."
+  },
+  {
+   "q": "What did you get for a penny?",
+   "options": [
+    "A pie",
+    "A seat only",
+    "A seat, a towel, a comb and a shoe shine"
+   ],
+   "answer": 2,
+   "explain": "Best penny ever."
+  },
+  {
+   "q": "What do people still say?",
+   "options": [
+    "\"Spend a penny\"",
+    "\"Shave a frog\"",
+    "\"Flush a pound\""
+   ],
+   "answer": 0,
+   "explain": "Now you know why."
+  },
+  {
+   "q": "Who designed the building?",
+   "options": [
+    "A king",
+    "A gardener",
+    "A plumber"
+   ],
+   "answer": 1,
+   "explain": "From a water lily."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "He Measured the Earth From a Hill",
+ "background": "#e6f0e4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE MEASURED THE EARTH FROM A HILL. Central Asia, about 1017. Al-Biruni is the cleverest man for a thousand miles in any direction. So Sultan Mahmud, who collects things, has conquered his country, and collected HIM. “You are mine now.” “Can I at least bring my books?”",
+  "How big is the Earth? People already had a way to find out. You walked in a straight line across a desert, for days, holding a rope, and measured the stars at each end. Al-Biruni thought about that. “My feet hurt.” “There has to be a better way.”",
+  "Then the sultan took him to India. In what is now Pakistan, at a fort called Nandana, he saw a tall hill. In front of it was a huge, flat plain. It was perfect. He almost ran up it. “THAT ONE!” “It is just a hill, sir.”",
+  "First he worked out exactly how high it was. Then he climbed up, and looked at the horizon through an instrument. It was not straight ahead. It was a tiny bit DOWN. About half of one degree. The Earth was curving away from him. “Hold my tea.” “What are you LOOKING at?”",
+  "One hill. One angle. One sum. He sat down, and worked out the size of the whole planet. He got about 6,340 kilometres for the radius. “Is that... good?” “It is ROUND, and it is BIG.”",
+  "The real answer is about 6,371. He was out by less than one per cent. He did it with a brass plate, a hill, and his brain. He may also have been a little bit lucky. “I will take it.”",
+  "He was not finished. He learned Sanskrit, and wrote a giant, fair book about India, its science and its beliefs, while his boss was busy robbing it. He wrote about 146 books. The day before he died, they say, he asked a friend a maths question. “Before I go... about that sum...” “NOW?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Al-Biruni, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Al-Biruni"
+  },
+  {
+   "label": "How we measure the Earth, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Earth_radius"
+  },
+  {
+   "label": "Nandana, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nandana"
+  },
+  {
+   "label": "Mahmud of Ghazni, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "He is on top of a hill. What does he look at, to measure the Earth?",
+  "options": [
+   "The sun",
+   "How far down the horizon is",
+   "A camel"
+  ],
+  "answer": 1,
+  "explain": "It was half of one degree."
+ },
+ "recap": [
+  "He wrote letters to Ibn Sina, the great doctor. They were 18 quite rude questions about Aristotle. Ibn Sina got a student to answer.",
+  "He said that you could explain the sky just as well if the Earth was the thing that was turning.",
+  "He worked out that there might be land in the ocean between Asia and Europe. There was. It was America."
+ ],
+ "note": "The measurement is from his own book. Experts say that bending light should have made it less exact, so luck helped. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did people do before, to measure the Earth?",
+   "options": [
+    "They asked a king",
+    "They walked across a desert with a rope",
+    "They guessed"
+   ],
+   "answer": 1,
+   "explain": "It was very tiring."
+  },
+  {
+   "q": "What did he need?",
+   "options": [
+    "A hill next to a flat plain",
+    "A boat",
+    "A telescope"
+   ],
+   "answer": 0,
+   "explain": "And a brass instrument."
+  },
+  {
+   "q": "How close was he?",
+   "options": [
+    "Not at all",
+    "Half",
+    "Within one per cent"
+   ],
+   "answer": 2,
+   "explain": "With one hill."
+  },
+  {
+   "q": "What else did he write about?",
+   "options": [
+    "India",
+    "Football",
+    "Cheese"
+   ],
+   "answer": 0,
+   "explain": "He learned the language first."
+  },
+  {
+   "q": "What did he do right before he died, in the story?",
+   "options": [
+    "He had a nap",
+    "He asked a maths question",
+    "He sang"
+   ],
+   "answer": 1,
+   "explain": "He just had to know."
+  }
+ ]
+}

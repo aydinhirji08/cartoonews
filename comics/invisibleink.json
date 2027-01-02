@@ -1,0 +1,110 @@
+{
+ "title": "The Spies Nobody Found",
+ "background": "#e6e2ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE SPIES NOBODY FOUND. New York, 1778. The city is packed with British soldiers, and Washington needs eyes inside. So he starts a spy ring. It is made up of a farmer, a shopkeeper, a pub owner and a man with a boat. “Have you ever spied before?” “I grow cabbages.”",
+  "They had fake names and a code book. Every important word had a number. New York was 727. Washington was 711. A lady was 355. “711 wants a 355 in 727.” “He wants a WHAT?”",
+  "They wrote in invisible ink, between the lines of a boring letter about shopping. To read it, you brushed on a second liquid. They called it the \"sympathetic stain\". “It is a letter about turnips.” “I LOVE turnips.”",
+  "The story goes that Anna Strong used her washing line. If a black petticoat was hanging up, the boat was in. The number of white hankies said which bay it was hiding in. “Two hankies. Maybe three.” “Why is the washing DRY, Mum?”",
+  "The farmer, Abraham Woodhull, was terrified the whole time. Once he was writing a secret letter when two people burst through the door. He jumped up and spilled all of the ink. It was his nieces, playing a joke. “I am NOT A SPY! ...Oh.” “Boo!”",
+  "It worked. In 1780 they found out that the British were about to attack the French, who had just landed. Washington let a fake plan to attack New York fall into British hands. The British turned round and went home. “They are attacking US?” “Are we?”",
+  "None of them was ever caught. Most of them never told anybody. Even Washington did not know who the man in New York was. It took until 1930, when somebody matched the handwriting. “It was the SHOPKEEPER!” “For 150 YEARS?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Culper Ring, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Culper_Ring"
+  },
+  {
+   "label": "Abraham Woodhull, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Abraham_Woodhull"
+  },
+  {
+   "label": "Robert Townsend, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Robert_Townsend_(spy)"
+  },
+  {
+   "label": "Anna Strong, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Anna_Strong_(spy)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The spy is writing a secret letter when people burst through the door. Who is it?",
+  "options": [
+   "The British army",
+   "His nieces, playing a joke",
+   "Washington"
+  ],
+  "answer": 1,
+  "explain": "He had to throw away the whole lot."
+ },
+ "recap": [
+  "The ring was called the Culper Ring. Its real names stayed secret: Woodhull, Robert Townsend, Austin Roe, Caleb Brewster and Benjamin Tallmadge.",
+  "Washington reminded them more than once to stop wasting his invisible ink.",
+  "Nobody knows who the \"355\" in one of their letters was. She may have just been any lady."
+ ],
+ "note": "The codes, the ink and the nieces are in the spies' own letters. The washing line is a family story. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Washington's code number?",
+   "options": [
+    "711",
+    "1",
+    "007"
+   ],
+   "answer": 0,
+   "explain": "In their code book."
+  },
+  {
+   "q": "Where did they hide their secret writing?",
+   "options": [
+    "In a cake",
+    "Between the lines of a boring letter",
+    "On a wall"
+   ],
+   "answer": 1,
+   "explain": "In invisible ink."
+  },
+  {
+   "q": "What did Anna Strong use to send signals?",
+   "options": [
+    "A trumpet",
+    "Smoke",
+    "Her washing"
+   ],
+   "answer": 2,
+   "explain": "So the story goes."
+  },
+  {
+   "q": "How did they save the French?",
+   "options": [
+    "With a fake plan",
+    "With a giant horse",
+    "With turnips"
+   ],
+   "answer": 0,
+   "explain": "The British turned back."
+  },
+  {
+   "q": "How was the last spy found out?",
+   "options": [
+    "He told his wife",
+    "By his handwriting, about 150 years later",
+    "He left a note"
+   ],
+   "answer": 1,
+   "explain": "He was a shopkeeper."
+  }
+ ]
+}

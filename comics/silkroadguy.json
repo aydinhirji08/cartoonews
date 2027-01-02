@@ -1,0 +1,106 @@
+{
+ "title": "Ten Years Late, No Army",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: TEN YEARS LATE, NO ARMY. China, 138 BC. The emperor needs friends. There are some people far away in the west who hate the same enemy. Somebody has to go and find them. Zhang Qian puts up his hand. So do 100 others. “It is that way. I think.” “How hard can it be?”",
+  "To get there, he had to go right through the middle of the enemy. He was caught in about a week. Their boss looked at him, and laughed. Would YOUR emperor let MY men walk through China? “Nice try.” “It was worth asking.”",
+  "They kept him for TEN YEARS. They gave him a wife. He had a child. He looked after sheep. But he kept the emperor's stick, with the yak tail on it, by his bed. He never forgot the job. “Are you still holding that stick?” “It is my work stick.”",
+  "One day the guards were not looking. He ran. He could have gone home. He did not. He went WEST. He walked over deserts and mountains, and at last he found them. Hello! he said. Let us fight together! “I have come to SAVE you!” “Save us from what?”",
+  "They had moved. They had a lovely new place, with rivers and grapes. They were very happy. They did not want a war. No, thank you. Would you like some lunch? “Grape?” “TEN YEARS.”",
+  "So he went home. He got caught AGAIN. He was there for another year. He ran away again. In 126 BC, 13 years after he left, he walked into the palace. 100 men had gone. Two came back. And his wife. “They said no.” “Who ARE you?”",
+  "But he told the emperor what he had seen. Horses that sweat blood. Wine. Elephants. India. Cities that nobody had heard of. Everybody wanted to go. Traders set off. He had failed at his job, and he had opened the Silk Road. “Tell me about the HORSES again.” “Can I sit down first?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Zhang Qian, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zhang_Qian"
+  },
+  {
+   "label": "Silk Road, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Silk_Road"
+  },
+  {
+   "label": "Emperor Wu of Han, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Wu_of_Han"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Zhang Qian finds the people in the west after ten years. What do they say?",
+  "options": [
+   "Yes!",
+   "No, thank you. Lunch?",
+   "Who are you?"
+  ],
+  "answer": 1,
+  "explain": "Ten years."
+ },
+ "recap": [
+  "He also saw Chinese bamboo in a market in Afghanistan. It had got there before him, by way of India.",
+  "The \"blood-sweating\" horses were real. It may have been from a tiny worm in their skin.",
+  "Grapes and alfalfa came to China because of trips like his."
+ ],
+ "note": "The trip, the wife, the stick and both escapes are in Chinese history books from the time. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the emperor want?",
+   "options": [
+    "Friends to fight with",
+    "A sandwich",
+    "A new hat"
+   ],
+   "answer": 0,
+   "explain": "Far away in the west."
+  },
+  {
+   "q": "How long was he a prisoner the first time?",
+   "options": [
+    "Ten days",
+    "Ten years",
+    "Ten minutes"
+   ],
+   "answer": 1,
+   "explain": "With sheep."
+  },
+  {
+   "q": "What did he always keep?",
+   "options": [
+    "A sheep",
+    "A grape",
+    "The emperor's stick"
+   ],
+   "answer": 2,
+   "explain": "It is my work stick."
+  },
+  {
+   "q": "What did the people in the west say?",
+   "options": [
+    "No, thanks",
+    "Yes, please",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "They had grapes."
+  },
+  {
+   "q": "What did his trip start?",
+   "options": [
+    "The Silk Road",
+    "A war with France",
+    "The Olympics"
+   ],
+   "answer": 0,
+   "explain": "By failing."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "He Is Just Resting",
+ "background": "#e2f2f2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE IS JUST RESTING. Egypt, 1249. King Louis of France has landed with a giant army. The Sultan of Egypt is very ill. Then, in November, he dies. If anybody finds out, it is all over. His wife, Shajar al-Durr, thinks fast. “Close the door.”",
+  "Nobody must know. She told only two people. She had the body taken away at night, in a boat. And then she told everybody that the sultan was fine. He was just tired. “What do we SAY?” “He is RESTING.”",
+  "They took his dinner in to him every day. They brought out the plates. He had his orders signed, too. Before he died he had signed a pile of blank papers, or a servant was very good at his handwriting. The war went on. “He finished his soup again!” “He has a good appetite.”",
+  "The French attacked. They got right into the town of Mansoura. They were trapped in the narrow streets, and were smashed. Then they ran out of food, and everybody got ill. In April 1250 the whole army gave up. They had caught the KING. “Is that the king of FRANCE?” “I have a bad tummy.”",
+  "The sultan's son had come home by now. He was horrible to her, and to the soldiers. So the soldiers killed him. Then they looked around for somebody that they could trust. They picked her. “Me?”",
+  "She was Sultan of Egypt. She made a great deal: France paid a mountain of gold, left the city that they had taken, and got their king back. Then a letter came from the caliph in Baghdad. If you have no men there, it said, tell us, and we will send you one. “Shall I... read that again?” “No. Thank you.”",
+  "After 80 days, she married a general, and let him have the title. She kept on running things herself for seven years. It ended badly: he planned to take another wife, she had him killed, and then she was killed too. But she had saved Egypt."
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Shajar al-Durr, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shajar_al-Durr"
+  },
+  {
+   "label": "Seventh Crusade, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Seventh_Crusade"
+  },
+  {
+   "label": "Louis IX of France, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Louis_IX_of_France"
+  },
+  {
+   "label": "Battle of Mansurah, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Mansurah_(1250)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The sultan is dead, and nobody must know. What does she do at dinner time?",
+  "options": [
+   "She cancels dinner",
+   "She sends his meals in, as if he is alive",
+   "She tells the cook"
+  ],
+  "answer": 1,
+  "explain": "He finished his soup again."
+ },
+ "recap": [
+  "Her name means \"Tree of Pearls\". Inside her tomb in Cairo there is a picture of a tree, made with real mother-of-pearl.",
+  "She had been a slave when the sultan first met her.",
+  "King Louis later became Saint Louis. The city in America is named after him."
+ ],
+ "note": "The letter from the caliph was reported by later historians. The dialogue is invented, and so is the soup.",
+ "quiz": [
+  {
+   "q": "What was the big secret?",
+   "options": [
+    "The sultan was dead",
+    "The soup was cold",
+    "The king was French"
+   ],
+   "answer": 0,
+   "explain": "In the middle of a war."
+  },
+  {
+   "q": "How did she keep it?",
+   "options": [
+    "She ran away",
+    "Food still went in, and orders still came out",
+    "She wore a mask"
+   ],
+   "answer": 1,
+   "explain": "He had a good appetite."
+  },
+  {
+   "q": "Who did they catch?",
+   "options": [
+    "Saladin",
+    "A spy",
+    "The king of France"
+   ],
+   "answer": 2,
+   "explain": "He was not feeling well."
+  },
+  {
+   "q": "What did the rude letter say?",
+   "options": [
+    "We can send you a man",
+    "Happy birthday",
+    "Send soup"
+   ],
+   "answer": 0,
+   "explain": "She was not amused."
+  },
+  {
+   "q": "What does her name mean?",
+   "options": [
+    "Queen of Soup",
+    "Tree of Pearls",
+    "Little Star"
+   ],
+   "answer": 1,
+   "explain": "It is in her tomb."
+  }
+ ]
+}

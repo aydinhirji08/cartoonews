@@ -1,0 +1,106 @@
+{
+ "title": "Pay Us to Go Away",
+ "background": "#f8f0d4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: PAY US TO GO AWAY. England, 991. King Ethelred has lost a battle to the Vikings, at Maldon. There are 93 ships parked on his river. One of his advisers has an idea. What if we just... pay them? “They only want money, sire.” “And then they will go away?”",
+  "They gave them 10,000 pounds of silver. That is over three tons. The Vikings were amazed. They counted it, said thank you very much, and sailed home. “Lovely doing business with you!” “See? GONE. For EVER.”",
+  "And then they told all of their friends. “They PAY you! To LEAVE!” “Shut UP.”",
+  "In 994 they came back. It was 16,000 pounds this time. In 1002 it was 24,000. In 1007 it was 36,000. In 1012 it was 48,000. Can you see the pattern? Ethelred could not. “Ooh. It has gone up.” “AGAIN?!”",
+  "People called him Ethelred the Unready. In Old English that is a joke. His name means \"good advice\". \"Unræd\" means \"bad advice\". So they were calling him Good Advice the Badly Advised. “Ha. Ha ha ha.” “I get it. I GET it.”",
+  "They made so much silver money to pay the Vikings that more English coins from that time have been found in Scandinavia than in England. Some Vikings had it carved on their gravestones. “\"He took three payments in England.\"” “That is so romantic.”",
+  "In 1013 they came for the whole country, and got it. Later they made England pay one last bill: 82,500 pounds. The lesson? If you pay a man to go away, you have only taught him the way to your house. “Who GAVE me this advice?” “I could not say, sire.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Danegeld, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Danegeld"
+  },
+  {
+   "label": "Æthelred the Unready, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Æthelred_the_Unready"
+  },
+  {
+   "label": "Battle of Maldon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Maldon"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The Vikings took the money and left. What happens next?",
+  "options": [
+   "They never come back",
+   "They come back for more",
+   "They send a gift"
+  ],
+  "answer": 1,
+  "explain": "They told their friends, too."
+ },
+ "recap": [
+  "The tax to pay for it was called the Danegeld. Kings carried on collecting it long after the Vikings had gone. Funny, that.",
+  "There is a stone in Sweden for a man called Ulf. It says that he was paid three times in England, by three different leaders.",
+  "An archbishop called Alphege refused to let his people pay for him. The Vikings got drunk and killed him with ox bones. He is a saint now."
+ ],
+ "note": "The sums of money are from the Anglo-Saxon Chronicle. Some historians think that they are too high. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Ethelred's plan?",
+   "options": [
+    "To fight",
+    "To pay them to leave",
+    "To hide"
+   ],
+   "answer": 1,
+   "explain": "What could go wrong?"
+  },
+  {
+   "q": "What did the Vikings do?",
+   "options": [
+    "Came back for more, again and again",
+    "Said no",
+    "Became monks"
+   ],
+   "answer": 0,
+   "explain": "The price kept going up."
+  },
+  {
+   "q": "What does \"Unready\" really mean?",
+   "options": [
+    "Late",
+    "Sleepy",
+    "Badly advised"
+   ],
+   "answer": 2,
+   "explain": "It was a joke about his name."
+  },
+  {
+   "q": "Where have lots of his coins been found?",
+   "options": [
+    "In Scandinavia",
+    "In Egypt",
+    "On the moon"
+   ],
+   "answer": 0,
+   "explain": "More than in England."
+  },
+  {
+   "q": "What happened in 1013?",
+   "options": [
+    "They went home",
+    "They took the whole country",
+    "They ran out of boats"
+   ],
+   "answer": 1,
+   "explain": "Oops."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "One Man and a Knife",
+ "background": "#f4ead0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ONE MAN AND A KNIFE. New York, 1917. Henry Johnson is a small man who carries bags at a train station. He joins the army. His regiment is all black, and is from Harlem. The American army does not want them to fight. It makes them unload ships. “I did not sign up for boxes.” “Nor did I.”",
+  "White American soldiers would not fight next to them. So the army gave them away, to the French. The French said: wonderful. They gave them helmets, guns and wine. “Bienvenue! Who is hungry?” “I LIKE these people.”",
+  "In the dark, on 15 May 1918, Johnson and Needham Roberts were on guard. They heard wire being cut. Snip. Snip. Then about two dozen Germans came at them out of the night. “Did you hear that?” “I hope that it was a rat.”",
+  "Roberts was hit straight away, and could not stand. He lay there, and passed grenades up to Johnson. When the grenades ran out, Johnson fired his rifle. He put the wrong bullets in, and it jammed. “You have GOT to be KIDDING me!” “Grenade, Henry?”",
+  "So he used the rifle as a club, until it broke. Then he saw them dragging Roberts away. He pulled out a big, heavy knife, and went after them. “PUT HIM DOWN!” “WHO IS THIS MAN?”",
+  "When help came, the Germans had gone. He had 21 wounds. He had saved his friend. They were the first Americans to be given France's medal for bravery. A newspaper called it \"The Battle of Henry Johnson\". “All by YOURSELF?” “There was nothing else to do.”",
+  "He rode up Fifth Avenue in an open car, and a million people cheered. But his army papers did not say that he had been wounded, so he got no pension. He could not work. He died at about 37. America gave him its highest medal in 2015. It was 97 years late. “Say his name right, at least.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Henry Johnson, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Henry_Johnson_(World_War_I_soldier)"
+  },
+  {
+   "label": "The Harlem Hellfighters, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/369th_Infantry_Regiment_(United_States)"
+  },
+  {
+   "label": "James Reese Europe, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/James_Reese_Europe"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "He has run out of grenades, and his rifle is broken. They are taking his friend. What does he do?",
+  "options": [
+   "He hides",
+   "He goes after them with a knife",
+   "He shouts for help"
+  ],
+  "answer": 1,
+  "explain": "And he got him back."
+ },
+ "recap": [
+  "They were called the Harlem Hellfighters. They spent 191 days at the front, more than any other American unit their size.",
+  "Their band, led by James Reese Europe, brought jazz to France. French crowds had never heard anything like it.",
+  "Johnson said of it: \"There wasn't anything so fine about it. Just fought for my life. A rabbit would have done that.\""
+ ],
+ "note": "What he did is in the army's records. The last quote in \"Now you know\" is his own. The dialogue in the comic is invented.",
+ "quiz": [
+  {
+   "q": "What was Henry Johnson's job before the war?",
+   "options": [
+    "He carried bags at a station",
+    "He was a boxer",
+    "He was a cook"
+   ],
+   "answer": 0,
+   "explain": "In Albany, New York."
+  },
+  {
+   "q": "Why did they fight with the French?",
+   "options": [
+    "They spoke French",
+    "Many white Americans would not serve with them",
+    "They got lost"
+   ],
+   "answer": 1,
+   "explain": "The French were happy to have them."
+  },
+  {
+   "q": "What went wrong with his rifle?",
+   "options": [
+    "It was a toy",
+    "He dropped it",
+    "He put in the wrong bullets"
+   ],
+   "answer": 2,
+   "explain": "So he used it as a club."
+  },
+  {
+   "q": "Why did he fight so hard?",
+   "options": [
+    "They were taking his friend",
+    "For a medal",
+    "He was bored"
+   ],
+   "answer": 0,
+   "explain": "Needham Roberts."
+  },
+  {
+   "q": "When did America give him its top medal?",
+   "options": [
+    "1918",
+    "2015",
+    "Never"
+   ],
+   "answer": 1,
+   "explain": "97 years late."
+  }
+ ]
+}

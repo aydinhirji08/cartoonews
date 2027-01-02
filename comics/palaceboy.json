@@ -1,0 +1,106 @@
+{
+ "title": "The Boy in the Palace Chimney",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BOY IN THE PALACE CHIMNEY. Buckingham Palace, 14 December 1838. It is five in the morning. A porter sees a dirty face in the hall. He chases it across the lawn. It is a boy of about 14. He has got a sword. And he has got the Queen's underpants down his trousers. “STOP!” “These are MINE.”",
+  "He was called Edward Jones. The papers called him \"the Boy Jones\". In court he said that he had lived in the palace for a year. He hid behind the furniture, and in the chimneys. He washed his shirt in the kitchen. They let him off. The jury could not stop laughing. “In the CHIMNEY?” “It is warm, sir.”",
+  "Two years later Queen Victoria had just had her first baby. In the room next door the nurse heard a creak. She looked under the sofa. There were two feet. “AAAAAAH!” “Good evening.”",
+  "He told them proudly that he had sat on the throne. He had seen the Queen. He had heard the baby squeal. He had eaten soup. The Queen wrote in her diary: suppose he had come into the bedroom! How frightened I should have been! “He sat on my THRONE?” “He says that it is comfy, ma'am.”",
+  "They put him in prison for three months. They asked him if he wanted to be a sailor. No, thank you. They let him out in March 1841. Two weeks later they caught him again. He was in the palace. With a plate of cold meat and potatoes. “EDWARD.” “It is REALLY good meat.”",
+  "The government had had enough. They more or less kidnapped him, and put him in the navy. He ran away. They got him back. He ran away again. He once walked from Portsmouth to London to have a look at the palace. “I just like it there.” “GET ON THE BOAT.”",
+  "In the end he was caught stealing, and sent to Australia. He sold pies. He was a town crier. He hated being called \"the Boy Jones\" for the rest of his life. And at Buckingham Palace they finally bought some better locks. “Pies! Hot pies!” “Are you the underpants man?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Boy Jones, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Boy_Jones"
+  },
+  {
+   "label": "Buckingham Palace, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Buckingham_Palace"
+  },
+  {
+   "label": "Queen Victoria, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Queen_Victoria"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The nurse hears a noise next to the Queen's baby. What is under the sofa?",
+  "options": [
+   "A cat",
+   "Edward Jones",
+   "A mouse"
+  ],
+  "answer": 1,
+  "explain": "Good evening."
+ },
+ "recap": [
+  "Charles Dickens wanted to meet him. He thought that he was a bit strange.",
+  "He got in by climbing over the wall, and in through a kitchen window.",
+  "In 1982 a man called Michael Fagan also climbed in. He got right into the Queen's bedroom. The locks were still not very good."
+ ],
+ "note": "The underpants, the sofa, the throne and the diary are all real. The year in the palace was probably not. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was down his trousers?",
+   "options": [
+    "A cat",
+    "The Queen's underpants",
+    "A pie"
+   ],
+   "answer": 1,
+   "explain": "And he had a sword."
+  },
+  {
+   "q": "What did the jury do?",
+   "options": [
+    "They laughed",
+    "They cried",
+    "They slept"
+   ],
+   "answer": 0,
+   "explain": "They let him off."
+  },
+  {
+   "q": "What did he tell them proudly?",
+   "options": [
+    "He could fly",
+    "He was the king",
+    "He had sat on the throne"
+   ],
+   "answer": 2,
+   "explain": "It is comfy."
+  },
+  {
+   "q": "Where did they send him?",
+   "options": [
+    "To the navy",
+    "To school",
+    "To France"
+   ],
+   "answer": 0,
+   "explain": "He ran away."
+  },
+  {
+   "q": "What did he do in Australia?",
+   "options": [
+    "He sold pies",
+    "He sold sheep",
+    "He built a palace"
+   ],
+   "answer": 0,
+   "explain": "And he shouted the news."
+  }
+ ]
+}

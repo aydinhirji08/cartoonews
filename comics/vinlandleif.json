@@ -1,0 +1,110 @@
+{
+ "title": "500 Years Before Columbus",
+ "background": "#f4e6ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: 500 YEARS BEFORE COLUMBUS. The North Atlantic, about 986. Bjarni is trying to visit his dad in Greenland. He gets lost in the fog. When it clears, he sees a strange coast, with trees. He has discovered America. “That is not Dad's house.” “Should we LOOK at it?”",
+  "His men begged him to let them go ashore. No, said Bjarni. We are going to Dad's. He turned round, and sailed away. People made fun of him for the rest of his life. “It is a whole WORLD!” “Dad has made soup.”",
+  "Erik the Red had a son called Leif. He heard the story, and went to see Bjarni. He did not laugh at him. He bought his boat. “Same way, but backwards?” “And bring a coat.”",
+  "About the year 1000, Leif stepped out on to the beach. There were salmon bigger than he had ever seen. There was grass, and timber. It hardly froze in winter. It was almost 500 years before Columbus. “Oh, this is NICE.”",
+  "One day a man called Tyrkir came back late, grinning, and talking nonsense in German. He had found grapes. We will never know how he was drunk already. Leif called the place Vinland: Wine Land. “GRAPESH! I found GRAPESH!” “How many did you EAT?”",
+  "For centuries people thought that this was just a story. Then, in 1960, two Norwegians, Helge and Anne Stine Ingstad, asked a fisherman in Newfoundland if he had seen any old ruins. Oh yes, he said. Over there. “Those bumps?” “Those are HOUSES, Helge.”",
+  "It was real. They found a forge, nails, and a pin for a cloak. Scientists looked at the tree rings in the wood. One tree was cut down in exactly 1021. So: sorry, Columbus. You were not even close. “But I had a DAY.” “I had a boat. In 1000.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Leif Erikson, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Leif_Erikson"
+  },
+  {
+   "label": "Bjarni Herjólfsson, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bjarni_Herjólfsson"
+  },
+  {
+   "label": "L'Anse aux Meadows, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/L%27Anse_aux_Meadows"
+  },
+  {
+   "label": "Vinland, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vinland"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Bjarni has just seen America by accident. His men want to land. What does he do?",
+  "options": [
+   "He puts up a flag",
+   "He sails away to see his dad",
+   "He builds a house"
+  ],
+  "answer": 1,
+  "explain": "There was soup."
+ },
+ "recap": [
+  "The place is called L'Anse aux Meadows, in Canada. You can visit it, and sit in a rebuilt Viking house.",
+  "Of course, people were already living there, and had been for thousands of years. They had discovered it first.",
+  "The date of 1021 comes from a huge storm on the sun, which left a mark in tree rings all over the world."
+ ],
+ "note": "The voyages come from two Icelandic sagas, which do not agree on everything. The dialogue is invented. We do not know about the soup.",
+ "quiz": [
+  {
+   "q": "Who saw America first, by accident?",
+   "options": [
+    "Bjarni",
+    "Columbus",
+    "Leif"
+   ],
+   "answer": 0,
+   "explain": "He did not even get off the boat."
+  },
+  {
+   "q": "What did Leif do differently?",
+   "options": [
+    "He ate more",
+    "He bought the boat, and went to look",
+    "He asked a fish"
+   ],
+   "answer": 1,
+   "explain": "And he did not laugh."
+  },
+  {
+   "q": "What does Vinland mean?",
+   "options": [
+    "Cold Land",
+    "Dad's Land",
+    "Wine Land"
+   ],
+   "answer": 2,
+   "explain": "Because of the grapes."
+  },
+  {
+   "q": "Where did they find the Viking houses?",
+   "options": [
+    "In Newfoundland, in Canada",
+    "In Florida",
+    "In Spain"
+   ],
+   "answer": 0,
+   "explain": "Under some grassy bumps."
+  },
+  {
+   "q": "How do we know that it was 1021?",
+   "options": [
+    "There was a sign",
+    "From tree rings",
+    "Somebody said so"
+   ],
+   "answer": 1,
+   "explain": "Science is brilliant."
+  }
+ ]
+}

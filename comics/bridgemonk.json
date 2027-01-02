@@ -1,0 +1,106 @@
+{
+ "title": "The Monk Who Stole 999 Swords",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MONK WHO STOLE 999 SWORDS. Kyoto, about 1175, at night. This is Benkei. He is a monk. He is two metres tall. He has a hobby. He waits on a bridge, and takes swords off people. He has 999. “Just one more.” “Take it! TAKE it!”",
+  "Then number 1,000 came along. It was a boy, playing the flute. He was small, and pretty, and he had a LOVELY sword. This was going to be easy. “Hand it over.” “Toot toot. No.”",
+  "The boy jumped. He hopped along the top of the railing. He hit Benkei on the head with a fan. Benkei swung, and missed. And missed. And missed. “Stand STILL!” “Toot.”",
+  "Benkei lost. To a child. With a fan. He sat down, and had a think. Then he said: I work for you now. The boy was Yoshitsune, and he was going to be the best general in Japan. “Forever?” “Forever. Carry this.”",
+  "They won battle after battle. Then Yoshitsune's big brother got jealous. He wanted him dead. They had to run, dressed up as monks. At one gate, Benkei had to read out a letter that did not exist. “It says... \"Dear... sir...\"” “That paper is blank.”",
+  "In 1189 they were trapped. Benkei held the bridge to the castle, alone, to give his master time. They shot him full of arrows, and he did not fall. When they came close, they found that he had died on his feet.",
+  "In Japan, the soft bit of your shin is called \"Benkei's weeping spot\". Even the toughest man in the world would cry if you kicked him there. “OW! My BENKEI!” “Everybody hurts there.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Benkei, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Benkei"
+  },
+  {
+   "label": "Minamoto no Yoshitsune, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Minamoto_no_Yoshitsune"
+  },
+  {
+   "label": "Kanjinchō, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kanjinchō"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Benkei needs one more sword. Who comes along?",
+  "options": [
+   "A giant",
+   "A boy with a flute",
+   "His mum"
+  ],
+  "answer": 1,
+  "explain": "This will be easy."
+ },
+ "recap": [
+  "Yoshitsune was real. So was the jealous brother, who became the first shogun.",
+  "Plays about the two of them are still put on all the time.",
+  "There are statues of the fight on the bridge in Kyoto."
+ ],
+ "note": "Yoshitsune and his wars are real history. Benkei was probably a real man, but the bridge, the swords and the last stand are legend. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Benkei collect?",
+   "options": [
+    "Hats",
+    "Swords",
+    "Flutes"
+   ],
+   "answer": 1,
+   "explain": "999 of them."
+  },
+  {
+   "q": "What did the boy hit him with?",
+   "options": [
+    "A fan",
+    "A fish",
+    "A rock"
+   ],
+   "answer": 0,
+   "explain": "On the head."
+  },
+  {
+   "q": "What did Benkei do when he lost?",
+   "options": [
+    "He cried",
+    "He ran away",
+    "He went to work for the boy"
+   ],
+   "answer": 2,
+   "explain": "Forever."
+  },
+  {
+   "q": "Who wanted Yoshitsune dead?",
+   "options": [
+    "His brother",
+    "His dentist",
+    "The emperor of China"
+   ],
+   "answer": 0,
+   "explain": "He was jealous."
+  },
+  {
+   "q": "What is \"Benkei's weeping spot\"?",
+   "options": [
+    "His eye",
+    "Your shin",
+    "A pond"
+   ],
+   "answer": 1,
+   "explain": "Ow."
+  }
+ ]
+}

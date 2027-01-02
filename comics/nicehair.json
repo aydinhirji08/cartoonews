@@ -1,0 +1,106 @@
+{
+ "title": "The Cleanest Men in England",
+ "background": "#e4f2f4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE CLEANEST MEN IN ENGLAND. England, about AD 1000. Lots of Danes have settled here. The English hate them. It is not just the fighting. It is something far worse. They are really good-looking. “Look at him. With his HAIR.” “Morning!”",
+  "A writer called John of Wallingford explained the problem. The Danes combed their hair EVERY DAY. They had a bath EVERY SATURDAY. They even changed their clothes. It was cheating. “Every WEEK?” “Yes. Do you not?”",
+  "It was working. English wives were falling for them. Even the daughters of nobles were. He said so, in writing, and he was still angry about it 200 years later. “He smells of SOAP.” “I had a wash at Easter!”",
+  "It was true. When people dig up Viking graves, they find combs all over the place. And tweezers, razors, and little spoons for cleaning out your ears. They took them everywhere. “Never leave home without it.” “Is that an ear spoon?”",
+  "In Scandinavia, Saturday is still called \"washing day\": lørdag, or lördag. They were so proud of being blond that they used strong soap to bleach their beards. It also killed the lice. Two jobs in one. “Because I am worth it.” “It BURNS.”",
+  "Then it stopped being funny. In 1002, King Ethelred was told that the Danes were plotting against him. He ordered that every Danish man in England should be killed. It happened on 13 November, St Brice's Day.",
+  "We do not know how many died. Graves have been found in Oxford. It did not work. The king of Denmark came for revenge, and in the end, a Dane ruled England. And the English? They did start to wash. A bit. “Once a week. That is the rule now.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Viking Age, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Viking_Age"
+  },
+  {
+   "label": "St Brice's Day massacre, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/St._Brice%27s_Day_massacre"
+  },
+  {
+   "label": "John of Wallingford, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_of_Wallingford"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Why are English men so jealous of the Danes?",
+  "options": [
+   "They are richer",
+   "They have a bath once a week",
+   "They have better boats"
+  ],
+  "answer": 1,
+  "explain": "And they comb their hair."
+ },
+ "recap": [
+  "The English words \"egg\", \"husband\", \"ugly\", \"window\" and \"knife\" all come from the Vikings.",
+  "Thursday is Thor's day, and Friday is named after the goddess Frigg.",
+  "Viking women often had the key to the house, and wore it on a belt, so that everybody knew who was the boss."
+ ],
+ "note": "John of Wallingford wrote about 200 years after this, so he may have been exaggerating. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How often did the Danes bathe?",
+   "options": [
+    "Once a week",
+    "Once a year",
+    "Never"
+   ],
+   "answer": 0,
+   "explain": "On Saturday."
+  },
+  {
+   "q": "What do we find a lot of in Viking graves?",
+   "options": [
+    "Books",
+    "Combs",
+    "Hats"
+   ],
+   "answer": 1,
+   "explain": "And ear spoons."
+  },
+  {
+   "q": "Why did they bleach their beards?",
+   "options": [
+    "For a dare",
+    "To hide",
+    "It looked good, and it killed lice"
+   ],
+   "answer": 2,
+   "explain": "Two jobs in one."
+  },
+  {
+   "q": "What did King Ethelred do?",
+   "options": [
+    "He ordered Danes to be killed",
+    "He gave them soap",
+    "He left"
+   ],
+   "answer": 0,
+   "explain": "On St Brice's Day, in 1002."
+  },
+  {
+   "q": "What does \"lørdag\" mean?",
+   "options": [
+    "Lord's day",
+    "Washing day",
+    "Loud day"
+   ],
+   "answer": 1,
+   "explain": "It is Saturday."
+  }
+ ]
+}

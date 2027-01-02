@@ -1,0 +1,106 @@
+{
+ "title": "The Castle That Lost to Bacon",
+ "background": "#fae4ea",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE CASTLE THAT LOST TO BACON. Rochester, England, autumn 1215. King John has signed Magna Carta, and has changed his mind. Now his barons are at war with him. About 100 of their knights have locked themselves in the strongest tower in the country. “Get OUT of my castle!” “Make us!”",
+  "He tried everything. Five giant catapults threw rocks at it, day and night. The rocks bounced off. The walls were nearly four metres thick. Inside, they were so hungry that they were eating their own horses. “What is it MADE of?” “Spite, sire.”",
+  "One day a man inside had a clear shot at the king with his crossbow. He asked his boss: shall I? No, said the boss. It is not for us to kill a king. That is God's job. He must have thought about that quite a lot, afterwards. “No. It would be rude.” “He is RIGHT THERE!”",
+  "So John went under it. Miners dug a tunnel beneath one corner of the tower, and held the roof up with wooden posts. Now he needed a really, REALLY hot fire. He wrote a letter to his top man in London. “What did he ask for?” “You are not going to believe this.”",
+  "\"Send us, day and night, forty of the fattest pigs, the sort that are least good for eating.\" The letter still exists. Somebody had to go round choosing the worst pigs in Kent.",
+  "They stuffed the tunnel with pig fat, and lit it. WHOOSH. The posts burned through. The ground sank. And one whole corner of the biggest tower in England came crashing down. It was defeated by bacon. “THAT is how you cook a castle.”",
+  "You can still see it. Three corners of the tower are square. The fourth is round. It is the one that they had to build again. People said afterwards that nobody would ever trust in castles again. They had not thought about pigs. “Why is that bit round?” “Ham.”"
+ ],
+ "sources": "The Magna Carta Project, Wikipedia",
+ "links": [
+  {
+   "label": "Rochester Castle, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rochester_Castle"
+  },
+  {
+   "label": "King John, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John,_King_of_England"
+  },
+  {
+   "label": "John and the siege of Rochester, The Magna Carta Project",
+   "url": "https://magnacarta.cmp.uea.ac.uk/read/itinerary/John_and_the_siege_of_Rochester__week_seven"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The king has dug a tunnel under the tower. What does he send for?",
+  "options": [
+   "More soldiers",
+   "40 very fat pigs",
+   "A bigger shovel"
+  ],
+  "answer": 1,
+  "explain": "The fat burns really hot."
+ },
+ "recap": [
+  "The men inside still did not give up. They held on behind another wall, until there was no food left at all.",
+  "John wanted to hang every one of them. One of his own captains told him not to, in case the other side did the same back.",
+  "It is still one of the tallest castle towers in England: about 34 metres."
+ ],
+ "note": "The king's letter is real, and we give it in our own short version. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who was in the castle?",
+   "options": [
+    "The king",
+    "Rebel knights",
+    "Pigs"
+   ],
+   "answer": 1,
+   "explain": "They had locked the door."
+  },
+  {
+   "q": "Why did the crossbowman not shoot the king?",
+   "options": [
+    "His boss said no",
+    "He missed",
+    "He was asleep"
+   ],
+   "answer": 0,
+   "explain": "It was not their job to kill a king."
+  },
+  {
+   "q": "What was the pig fat for?",
+   "options": [
+    "Dinner",
+    "Soap",
+    "To make a very hot fire"
+   ],
+   "answer": 2,
+   "explain": "Under the tower."
+  },
+  {
+   "q": "What fell down?",
+   "options": [
+    "One corner of the tower",
+    "The king",
+    "The bridge"
+   ],
+   "answer": 0,
+   "explain": "They built it again, round."
+  },
+  {
+   "q": "How do we know about the pigs?",
+   "options": [
+    "A pig told us",
+    "We have the king's letter",
+    "There is a song"
+   ],
+   "answer": 1,
+   "explain": "The sort that are least good for eating."
+  }
+ ]
+}

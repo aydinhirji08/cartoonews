@@ -1,0 +1,102 @@
+{
+ "title": "They Could Not Stop Dancing",
+ "background": "#fae4ea",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THEY COULD NOT STOP DANCING. Strasbourg, July 1518. It is hot, and there is not much food. A woman called Frau Troffea walks out into the street. She starts to dance. There is no music. She is not smiling. “Everyone, I do not KNOW why!” “Is it somebody's birthday?”",
+  "She danced all day, until she dropped. She slept a bit, got up, and started again. Her feet were bleeding. Her husband begged her to stop. After a week, more than 30 other people were dancing too. “Please sit down.” “I CANNOT.”",
+  "The town council got worried. They asked the doctors. The doctors were sure. It was \"hot blood\". There was only one cure. They had to dance MORE. “Dance it OUT of them.” “Are you... sure?”",
+  "So they cleared out the corn market. They built a stage. They hired a BAND. They paid strong men to hold people up, so that they could keep going. It was the worst plan in the history of medicine. “Any requests?” “Something SLOW.”",
+  "It spread, of course. In August there were about 400 of them. Some had heart attacks, or collapsed from the heat. Some of them died. We do not know how many.",
+  "The council panicked, and did the opposite. They banned music, and dancing. They took the dancers in carts to a shrine in the hills, and gave each of them a pair of red shoes. Slowly, by September, it stopped. “NOBODY is to hum!” “Oh, thank goodness.”",
+  "Why did it happen? Maybe it was mould on the bread. Most historians think that it was stress. They were starving and ill, and they believed that a saint could curse you with dancing. Sometimes a mind breaks under too much, and the body joins in. “It was not a party.” “Those poor people.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Dancing plague of 1518, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+  },
+  {
+   "label": "Dancing mania, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dancing_mania"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Dozens of people cannot stop dancing. What do the doctors order?",
+  "options": [
+   "Bed rest",
+   "More dancing, and a band",
+   "Soup"
+  ],
+  "answer": 1,
+  "explain": "It went badly."
+ },
+ "recap": [
+  "It had happened before. In 1374 it spread to lots of towns along the River Rhine.",
+  "We know a lot about it, because the town council, the doctors and the priests all wrote it down.",
+  "The red shoes may be where the idea came from for a famous story by Hans Christian Andersen. Nobody can prove it."
+ ],
+ "note": "This is in the town's own records. Experts still argue about why it happened, and how many people died. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who started it?",
+   "options": [
+    "A king",
+    "Frau Troffea",
+    "A band"
+   ],
+   "answer": 1,
+   "explain": "There was no music."
+  },
+  {
+   "q": "What did the doctors say that it was?",
+   "options": [
+    "Hot blood",
+    "A cold",
+    "Bad shoes"
+   ],
+   "answer": 0,
+   "explain": "They were sure."
+  },
+  {
+   "q": "What did the council build?",
+   "options": [
+    "A hospital",
+    "A wall",
+    "A stage"
+   ],
+   "answer": 2,
+   "explain": "With a band."
+  },
+  {
+   "q": "How many people were dancing in the end?",
+   "options": [
+    "About 400",
+    "Two",
+    "A million"
+   ],
+   "answer": 0,
+   "explain": "In August."
+  },
+  {
+   "q": "What do most historians think now?",
+   "options": [
+    "It was aliens",
+    "It was terrible stress",
+    "It was a joke"
+   ],
+   "answer": 1,
+   "explain": "They were hungry, ill and scared."
+  }
+ ]
+}

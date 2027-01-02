@@ -1,0 +1,110 @@
+{
+ "title": "He Quit for Cabbages",
+ "background": "#e8f2e0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE QUIT FOR CABBAGES. The Roman Empire, AD 284. In the last 50 years it has had more than 20 emperors. Almost all of them were murdered. Now a tough soldier called Diocletian gets the job. Nobody gives him long. “I give him a week.” “I heard that.”",
+  "He had one very clever idea. The empire was too big for one man. So he cut it in half, and got a partner. Then they each got a junior partner. Four emperors, and everybody gets a corner. “You do that side.” “Deal!”",
+  "Not everything worked. Prices were crazy, so he made a law that set the top price for everything: eggs, haircuts, a lion. If you charged more, you could be killed. So people just stopped selling things. “How much is an egg?” “What egg? I see no egg.”",
+  "He also started the last and worst attack on the Christians in the empire. Churches were knocked down, and books were burned. Thousands of people are thought to have been killed.",
+  "Then, in AD 305, he was ill and tired. He did something that no emperor of Rome had ever done. He stood up in front of the army, with tears in his eyes. He took off his purple cloak. And he retired. “That is it. I am done.” “You can DO that?”",
+  "He moved to a palace by the sea in Croatia. He grew vegetables. Meanwhile, the other emperors started a massive fight. They came and begged him to come back. “We NEED you!” “Shh. You will upset them.”",
+  "If you could see the cabbages that I have grown with my own hands, he told them, you would not ask me that. His palace is still there. It was so big that the middle of the city of Split is built inside it. “LOOK at the SIZE of it!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Diocletian, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diocletian"
+  },
+  {
+   "label": "Tetrarchy, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tetrarchy"
+  },
+  {
+   "label": "Diocletian's Palace, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diocletian%27s_Palace"
+  },
+  {
+   "label": "Edict on Maximum Prices, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edict_on_Maximum_Prices"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "They beg him to be emperor again. What does he say?",
+  "options": [
+   "Yes!",
+   "Look at my cabbages",
+   "How much?"
+  ],
+  "answer": 1,
+  "explain": "They really were good cabbages."
+ },
+ "recap": [
+  "About 3,000 people live and work inside the walls of his old palace today.",
+  "His rule by four emperors is called the Tetrarchy. There is a statue of them all hugging, in Venice. One of them has a missing foot. The foot was found in Istanbul.",
+  "The price list still exists, carved in stone. A lion cost up to 150,000 coins."
+ ],
+ "note": "The cabbage line comes from an ancient writer. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the big problem when he started?",
+   "options": [
+    "Emperors kept being murdered",
+    "There was no bread",
+    "It was too cold"
+   ],
+   "answer": 0,
+   "explain": "More than 20 of them in 50 years."
+  },
+  {
+   "q": "What was his clever idea?",
+   "options": [
+    "To move to Egypt",
+    "To share the job",
+    "To stop wearing togas"
+   ],
+   "answer": 1,
+   "explain": "Four emperors, four corners."
+  },
+  {
+   "q": "What happened when he fixed the prices?",
+   "options": [
+    "Everybody got rich",
+    "Nothing",
+    "People stopped selling things"
+   ],
+   "answer": 2,
+   "explain": "What egg?"
+  },
+  {
+   "q": "What did he do that was new?",
+   "options": [
+    "He retired",
+    "He danced",
+    "He won"
+   ],
+   "answer": 0,
+   "explain": "Nobody had ever done it."
+  },
+  {
+   "q": "What was he so proud of?",
+   "options": [
+    "His army",
+    "His cabbages",
+    "His hat"
+   ],
+   "answer": 1,
+   "explain": "Grown with his own hands."
+  }
+ ]
+}

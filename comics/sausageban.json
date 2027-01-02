@@ -1,0 +1,110 @@
+{
+ "title": "Sausages vs Zeppelins",
+ "background": "#f6e6da",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SAUSAGES VS ZEPPELINS. Germany, 1915. The scariest weapon in the world is the Zeppelin. It is a giant airship, longer than a football pitch, and it is filled with gas. It can fly all the way to London, and drop bombs. “We have a secret. It is made of COWS.” “Sir?”",
+  "To hold the gas, you needed bags that did not leak. The best stuff in the world for that was the outside skin of a cow's guts. It was thin, light and very strong. Gold workers had used it for hundreds of years. “It is PERFECT.” “It smells like a butcher.”",
+  "But one cow only gives you one small sheet. To make a single Zeppelin, you needed the guts of around 250,000 cows. “A QUARTER OF A MILLION?” “For one, yes. How many did you want?”",
+  "There was another problem. What do Germans put in cow guts? Sausages. There were not enough guts for both. So the government chose the Zeppelins. “SAUSAGES ARE BANNED!” “WHAT ARE WE FIGHTING FOR?”",
+  "It was forbidden in Germany, in Austria, in Poland and in the parts of France that they had taken. Inspectors were sent to the butchers, to make sure that nobody was making one in secret. “What is behind your BACK?” “...A candle.”",
+  "Zeppelins killed about 550 people in Britain. Then somebody invented a bullet that set fire to the gas. After that, the crews hardly ever came home. They were very brave, and very young.",
+  "By 1917 the big raids were nearly over. The airships had cost a fortune, and planes were taking over. The sausages came back. They have never been banned since. “I missed you SO much.” “He is talking to a sausage.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Attack of the Zeppelins, University of Cambridge",
+   "url": "https://www.eng.cam.ac.uk/node/174"
+  },
+  {
+   "label": "Goldbeater's skin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Goldbeater%27s_skin"
+  },
+  {
+   "label": "Zeppelin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zeppelin"
+  },
+  {
+   "label": "The bombing of Britain, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/German_bombing_of_Britain,_1914–1918"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "They need cow guts for the airships. What has to be banned?",
+  "options": [
+   "Milk",
+   "Sausages",
+   "Shoes"
+  ],
+  "answer": 1,
+  "explain": "It was a dark time."
+ },
+ "recap": [
+  "The stuff is called goldbeater's skin. You could stick two sheets together just by making them wet, and the join did not leak.",
+  "The British learned how to do it from one family in London, the Weinlings, who had kept it a secret.",
+  "The gas was hydrogen. It is lighter than air, and it burns very, very well."
+ ],
+ "note": "The ban and the cows come from a study by scientists and museums. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was a Zeppelin?",
+   "options": [
+    "A giant airship",
+    "A kind of cheese",
+    "A band"
+   ],
+   "answer": 0,
+   "explain": "Well, later it was."
+  },
+  {
+   "q": "What were the gas bags made of?",
+   "options": [
+    "Paper",
+    "Cow guts",
+    "Silk"
+   ],
+   "answer": 1,
+   "explain": "It did not leak."
+  },
+  {
+   "q": "How many cows did it take?",
+   "options": [
+    "One",
+    "About 100",
+    "About 250,000"
+   ],
+   "answer": 2,
+   "explain": "For a single airship."
+  },
+  {
+   "q": "Why were sausages banned?",
+   "options": [
+    "There was not enough gut for both",
+    "They were too tasty",
+    "They exploded"
+   ],
+   "answer": 0,
+   "explain": "The government picked the Zeppelins."
+  },
+  {
+   "q": "What ended the big raids?",
+   "options": [
+    "Rain",
+    "Bullets that set fire to the gas",
+    "A sausage strike"
+   ],
+   "answer": 1,
+   "explain": "They were terrifying to be in."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "title": "Sergeant Stubby, Good Boy",
+ "background": "#f2e8da",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SERGEANT STUBBY, GOOD BOY. Connecticut, 1917. Soldiers are training on a sports field at Yale. A stray dog with hardly any tail walks in, and decides to stay. Private Robert Conroy calls him Stubby. “Who is a good boy?” “He is. Obviously.”",
+  "Dogs were not allowed on the ship to France. Conroy hid him in his overcoat. An officer found him. Stubby sat up, and did the trick that they had taught him. He put his paw over one eye. He saluted. “Is that DOG...” “Saluting you, sir!”",
+  "He was in the trenches for 18 months, and in 17 battles. He could hear shells before the men could. When his ears went down, everybody else went down as well. “His EARS! Get DOWN!” “GOOD DOG!”",
+  "Once he was gassed, and nearly died. After that he could smell it long before anybody else. One morning, when everyone was asleep, he ran up and down barking, and biting people until they woke up and put their masks on. “Ow! What the hell, Stubby?” “GAS! MASKS ON!”",
+  "He found a German, hiding in the bushes, who was drawing a map of the American trenches. The man tried to be nice to him. Stubby bit him on the bottom, and held on until the soldiers came. “NEIN! BAD DOG! BAD DOG!” “GOOD dog.”",
+  "French women made him a little coat for his medals. He went home a hero. He met three presidents, led parades, and stayed in posh hotels that did not allow dogs. “It is an honour, Sergeant.” “He likes chicken, Mr. President.”",
+  "He became the mascot of Georgetown University, and played with the ball at half time. He died in 1926, asleep in Conroy's arms. The New York Times gave him half a page. That was more than most generals got. “He was the best of us.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Sergeant Stubby, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sergeant_Stubby"
+  },
+  {
+   "label": "The 102nd Infantry Regiment, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/102nd_Infantry_Regiment_(United_States)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Stubby has found a German spy in the bushes. What does he do?",
+  "options": [
+   "Licks him",
+   "Bites him on the bottom",
+   "Shakes hands"
+  ],
+  "answer": 1,
+  "explain": "And would not let go."
+ },
+ "recap": [
+  "You can still see him, in his coat with all of his medals, at the Smithsonian museum in Washington.",
+  "Nobody is sure what breed he was. They called him a bull terrier, \"more or less\".",
+  "He was never officially a sergeant. Everybody just said that he was, and nobody was going to argue."
+ ],
+ "note": "Stubby is real. Some of the stories come from newspapers of the time, and may be a bit bigger than what happened. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where did Stubby come from?",
+   "options": [
+    "He was a stray, at Yale",
+    "France",
+    "A pet shop"
+   ],
+   "answer": 0,
+   "explain": "He just walked in."
+  },
+  {
+   "q": "What trick saved him on the ship?",
+   "options": [
+    "He sang",
+    "He saluted",
+    "He played dead"
+   ],
+   "answer": 1,
+   "explain": "With his paw."
+  },
+  {
+   "q": "How did he help in the trenches?",
+   "options": [
+    "He cooked",
+    "He drove",
+    "He heard shells and smelled gas first"
+   ],
+   "answer": 2,
+   "explain": "He saved a lot of men."
+  },
+  {
+   "q": "What did he catch?",
+   "options": [
+    "A spy",
+    "A cold",
+    "A rabbit"
+   ],
+   "answer": 0,
+   "explain": "By the seat of his trousers."
+  },
+  {
+   "q": "Where is he now?",
+   "options": [
+    "On a farm",
+    "In a museum",
+    "At Yale"
+   ],
+   "answer": 1,
+   "explain": "In his little coat."
+  }
+ ]
+}

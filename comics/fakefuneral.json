@@ -1,0 +1,106 @@
+{
+ "title": "The Corpse Sat Up",
+ "background": "#eaf2e0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE CORPSE SAT UP. The Mediterranean, about 860. A Viking called Hastein has a dream. He wants to capture the greatest city on Earth: Rome. He sails for months. And then, there it is. White walls. Towers. “ROME! It is BEAUTIFUL!”",
+  "But the walls were too strong. So he made a plan. His men went to the gate, looking very sad. Our leader is dying, they said. He wants to become a Christian before he dies. “He is ever so sorry about the looting.” “Well... that is nice.”",
+  "So they let him in. Hastein was carried into the church on a stretcher, groaning. They baptised him. Then they carried him out again. He was acting his heart out. “Oh, I see a light...” “Poor man.”",
+  "That night, he \"died\". Crying very loudly, the Vikings came back to the gate. He wanted to be buried in your lovely church, they said. He has left you lots of gold. “WAAAAH! He was so YOUNG!” “Did you say... gold?”",
+  "The whole town turned out for the funeral. They carried in the coffin. The bishop began to pray. And the lid came off. “Jesus, Mary and-” “SURPRISE!”",
+  "He jumped out with a sword in his hand. His men pulled swords out from under their cloaks. They killed the bishop, and took the town.",
+  "Hastein stood in the main square. I have conquered ROME, he shouted. Somebody had to tell him. This was not Rome. It was Luna, a much smaller town, about 300 kilometres away. “What do you mean, \"LUNA\"?” “I SAID we should ask somebody.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Hastein, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hastein"
+  },
+  {
+   "label": "Luni, or Luna, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Luni,_Italy"
+  },
+  {
+   "label": "Björn Ironside, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Björn_Ironside"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The coffin is in the church. The bishop starts to pray. What happens?",
+  "options": [
+   "Everybody cries",
+   "The dead Viking jumps out",
+   "It rains"
+  ],
+  "answer": 1,
+  "explain": "He felt much better."
+ },
+ "recap": [
+  "Almost the same trick is told about several other Vikings, so it may just be a good story that got passed around.",
+  "On the way home they lost about 40 ships in a fight near Gibraltar.",
+  "His friend on the trip was Björn Ironside. They say that he was a son of Ragnar Lothbrok."
+ ],
+ "note": "The trip was real. The trick comes from a monk, Dudo, who wrote about 150 years later and loved a good story. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Which city did Hastein want?",
+   "options": [
+    "Paris",
+    "Rome",
+    "London"
+   ],
+   "answer": 1,
+   "explain": "The biggest prize of all."
+  },
+  {
+   "q": "What did his men say was wrong with him?",
+   "options": [
+    "He was dying",
+    "He was hungry",
+    "He was shy"
+   ],
+   "answer": 0,
+   "explain": "He did a lot of groaning."
+  },
+  {
+   "q": "How did he get in with a sword?",
+   "options": [
+    "He climbed",
+    "He dug",
+    "In a coffin"
+   ],
+   "answer": 2,
+   "explain": "At his own funeral."
+  },
+  {
+   "q": "What had he really captured?",
+   "options": [
+    "Luna",
+    "Rome",
+    "Venice"
+   ],
+   "answer": 0,
+   "explain": "It had nice white walls too."
+  },
+  {
+   "q": "Why are historians not sure about it?",
+   "options": [
+    "It is too short",
+    "The same story is told about other people",
+    "It was in code"
+   ],
+   "answer": 1,
+   "explain": "It was a popular one."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "The Man Nobody Could Beat",
+ "background": "#ececec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MAN NOBODY COULD BEAT. Chess started in India, and went to Persia. When you had trapped the king, you said \"shah mat\": the king is stuck. Checkmate. Then the Arabs got hold of it. They went completely mad for it. “Shah mat.” “Best of three?”",
+  "They say that in 813 the caliph al-Amin was playing chess when a messenger ran in. Baghdad was surrounded. The enemy was breaking in. Be patient, said the caliph. I can see checkmate in a few moves. He lost the city, and his life.",
+  "About 905, the caliph's favourite player was al-Mawardi. Nobody could beat him. Then a new man turned up, called as-Suli. The caliph cheered for his friend. It did not help. As-Suli destroyed him. “Shah mat. Again.” “HOW?”",
+  "The caliph looked at his old favourite. His name was Mawardi, and \"ma ward\" is Arabic for rose water. Your rose water, he told him, has turned into pee. It was not a kind court. “Ha! Get it?” “Yes, sire. Very good, sire.”",
+  "As-Suli could play without looking at the board, while he chatted to his friends. He wrote books about how to play. For about 600 years, if somebody was very good at chess, people said: he plays like as-Suli. “Horse to the left. How is your mum?” “She is... wait, WHAT?”",
+  "He left a puzzle. It had just a few pieces on the board. White to play and win. It is very old, he wrote. I do not know anyone who could solve it, unless I had taught them. He gave the first move, and nothing else. “Good luck.”",
+  "People tried for a THOUSAND years. Nobody could do it. In the 1980s a Russian grandmaster, Yuri Averbakh, finally cracked it. The answer has more than 20 perfect moves. As-Suli had done it in his head. “I GOT it! I actually GOT it!” “Took you long enough.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "As-Suli, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Abu_Bakr_bin_Yahya_al-Suli"
+  },
+  {
+   "label": "Shatranj, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shatranj"
+  },
+  {
+   "label": "Al-Amin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Al-Amin"
+  },
+  {
+   "label": "Yuri Averbakh, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yuri_Averbakh"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "He leaves a puzzle, and only tells us the first move. How long does it take the world to solve it?",
+  "options": [
+   "A week",
+   "About 1,000 years",
+   "Ten minutes"
+  ],
+  "answer": 1,
+  "explain": "He had done it in his head."
+ },
+ "recap": [
+  "The \"rook\" comes from \"rukh\", the Persian word for a chariot.",
+  "In those days the queen was a man, the king's adviser, and he could only move one square. She got her powers in Spain, in the 1400s.",
+  "As-Suli had to run away from Baghdad when he was old, after he upset the wrong person. He died poor, in Basra."
+ ],
+ "note": "The rose water joke is in an old book. The story about al-Amin may be too neat to be true. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What does \"checkmate\" come from?",
+   "options": [
+    "Shah mat: the king is stuck",
+    "A man called Jack Mate",
+    "Chocolate"
+   ],
+   "answer": 0,
+   "explain": "It is Persian."
+  },
+  {
+   "q": "What was al-Amin doing when his city fell?",
+   "options": [
+    "Sleeping",
+    "Playing chess",
+    "Eating"
+   ],
+   "answer": 1,
+   "explain": "So the story goes."
+  },
+  {
+   "q": "What could as-Suli do?",
+   "options": [
+    "Juggle",
+    "Sing",
+    "Play without looking at the board"
+   ],
+   "answer": 2,
+   "explain": "While he was chatting."
+  },
+  {
+   "q": "What did he leave behind?",
+   "options": [
+    "A very hard puzzle",
+    "A cake",
+    "A bill"
+   ],
+   "answer": 0,
+   "explain": "Good luck."
+  },
+  {
+   "q": "Who cracked it?",
+   "options": [
+    "A computer",
+    "A Russian grandmaster",
+    "A cat"
+   ],
+   "answer": 1,
+   "explain": "In the 1980s."
+  }
+ ]
+}

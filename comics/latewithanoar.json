@@ -1,0 +1,106 @@
+{
+ "title": "Late, With an Oar",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: LATE, WITH AN OAR. Japan, 1612. This is Miyamoto Musashi. He won his first fight when he was 13. He has had about 60. He has never lost. He also hardly ever has a bath. These facts may be connected. “Next.” “What is that SMELL?”",
+  "Today he is fighting Kojiro. Kojiro is brilliant. He has a very, very long sword, called the Drying Pole. He has a cut so fast that it could hit a swallow. They will meet on an island, at eight. “Eight o'clock. Sharp.” “Yes, sir.”",
+  "At eight, Musashi was asleep. They woke him up. He had breakfast. He had a wash, for once. He was in NO hurry at all. “You are LATE!” “Is there any more rice?”",
+  "In the boat, he picked up an old oar. He got out his knife. All the way across, he carved it into a huge wooden sword. It was even longer than the Drying Pole. By a bit. “That is my OAR.” “Was.”",
+  "He was about three hours late. Kojiro was FURIOUS. He pulled out his sword, and threw the case into the sea. Musashi said: \"You have lost already. A winner would want that back.\" “WHERE HAVE YOU BEEN?” “That was a nice case.”",
+  "They ran at each other. Kojiro's sword cut the cloth on Musashi's head. The oar came down. It was over in a second. Musashi bowed, got back in the boat, and never killed a man in a duel again.",
+  "He became a painter. He was really good. At the end, he went to live in a cave, and wrote a book about fighting, called The Book of Five Rings. People in offices read it now. He would have hated offices. “Do nothing that is of no use.” “Is that about emails?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Miyamoto Musashi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Miyamoto_Musashi"
+  },
+  {
+   "label": "Sasaki Kojirō, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sasaki_Kojirō"
+  },
+  {
+   "label": "The Book of Five Rings, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Book_of_Five_Rings"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Musashi is late for the biggest fight of his life. What does he do in the boat?",
+  "options": [
+   "He sleeps",
+   "He carves an oar into a sword",
+   "He learns to swim"
+  ],
+  "answer": 1,
+  "explain": "That WAS my oar."
+ },
+ "recap": [
+  "The island is now called Ganryu-jima. You can go there by boat, and see statues of the two of them.",
+  "He fought with two swords at once: a long one and a short one.",
+  "His paintings of birds are now treasures of Japan."
+ ],
+ "note": "Musashi, the duel and the book are real. The best bits, like the oar and being late, come from books written 100 years later. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How old was Musashi in his first fight?",
+   "options": [
+    "13",
+    "30",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "And he won."
+  },
+  {
+   "q": "What was Kojiro's sword called?",
+   "options": [
+    "The Needle",
+    "The Drying Pole",
+    "Steve"
+   ],
+   "answer": 1,
+   "explain": "It was very long."
+  },
+  {
+   "q": "What was Musashi's sword made from?",
+   "options": [
+    "Gold",
+    "A table",
+    "An oar"
+   ],
+   "answer": 2,
+   "explain": "By a bit."
+  },
+  {
+   "q": "How late was he?",
+   "options": [
+    "About three hours",
+    "Three days",
+    "He was early"
+   ],
+   "answer": 0,
+   "explain": "Where have you been?"
+  },
+  {
+   "q": "What did he do in the cave?",
+   "options": [
+    "Kept bats",
+    "Wrote a book",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explain": "The Book of Five Rings."
+  }
+ ]
+}

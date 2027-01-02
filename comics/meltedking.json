@@ -1,0 +1,98 @@
+{
+ "title": "42,088 Bullets",
+ "background": "#f4ecd0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: 42,088 BULLETS. New York, 9 July 1776. In the middle of a park there is a gold statue of King George III on a horse, dressed as a Roman. It is brand new. It weighs about two tons. “Magnificent, isn't it?” “It looks heavy.”",
+  "That evening Washington had the Declaration of Independence read out loud to his soldiers. It is basically a long list of everything that the king had done wrong. “And ANOTHER thing!” “YEAH!”",
+  "When it was over, a crowd marched down Broadway to the park. They had ropes. “Evening, George.” “PULL!”",
+  "The king came down. They cut off his head, and chopped off his nose. They wanted to put the head on a spike. But some people who still liked the king dug it up, and sneaked it off to London. “I have got his NOSE!” “That was not very TIDY, men.”",
+  "And then somebody had a brilliant idea. Under the gold, the statue was made of lead. Do you know what else is made of lead? “Pipes?” “Think ANGRIER.”",
+  "They took the bits to Connecticut by ship and ox cart. Women and children there melted the king, and made him into musket balls. Exactly 42,088 of them. They kept a list of who had made how many. “I am winning!” “Mind the king, he is hot.”",
+  "Then they loaded him into their guns, and shot him at his own soldiers. One man joked that the redcoats would have \"melted Majesty\" fired at them. Bits of the horse still turn up. Its tail is in a museum. “We are being shot at with the KING?” “Long may he... duck!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Bowling Green, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bowling_Green_(New_York_City)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "They have two tons of king. What do they turn him into?",
+  "options": [
+   "A new statue",
+   "Bullets",
+   "A bath"
+  ],
+  "answer": 1,
+  "explain": "42,088 of them."
+ },
+ "recap": [
+  "A family in Connecticut had hidden pieces of the horse. Somebody found a chunk in a swamp in 1972, with a metal detector.",
+  "Washington told the men off for being so disorderly. But he agreed with the idea.",
+  "The empty stone base stood in the park until 1818. The iron fence is still there. The crowd had sawn the little crowns off the top."
+ ],
+ "note": "The statue, the head and the number of bullets are real. \"Melted Majesty\" is from a letter written at the time. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the statue made of?",
+   "options": [
+    "Chocolate",
+    "Lead, with gold on top",
+    "Marble"
+   ],
+   "answer": 1,
+   "explain": "Which was very handy."
+  },
+  {
+   "q": "What made the crowd pull it down?",
+   "options": [
+    "They heard the Declaration read out",
+    "It was in the way",
+    "A storm"
+   ],
+   "answer": 0,
+   "explain": "It is a long list of complaints."
+  },
+  {
+   "q": "Who made the bullets?",
+   "options": [
+    "Robots",
+    "Soldiers",
+    "Mostly women and children"
+   ],
+   "answer": 2,
+   "explain": "They kept a list."
+  },
+  {
+   "q": "How many did they make?",
+   "options": [
+    "7",
+    "42,088",
+    "A million"
+   ],
+   "answer": 1,
+   "explain": "Somebody counted."
+  },
+  {
+   "q": "What part of the horse is in a museum?",
+   "options": [
+    "Its tail",
+    "Its teeth",
+    "Its saddle bag"
+   ],
+   "answer": 0,
+   "explain": "In New York."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "He Sent His Enemy Some Fruit",
+ "background": "#e4eaf6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE SENT HIS ENEMY SOME FRUIT. The Holy Land, 1187. Christians from Europe have held Jerusalem for 88 years. When they took it, they killed almost everybody inside. Now there is a new leader on the other side. His name is Saladin. “It is time.”",
+  "He won a giant battle in the heat at Hattin. Then he surrounded Jerusalem. Everybody remembered what had happened last time. They were sure that he would do the same to them. “What will he DO to us?” “What did WE do to THEM?”",
+  "He did not. He let people buy their freedom, and walk out. When many poor people could not pay, he and his brother let thousands go for free. Others were sold as slaves. But there was no slaughter. Nobody in Europe could believe it. “Open the gate. Let them go.” “We are going to be broke, sire.”",
+  "Europe sent three kings to get it back. One of them was Richard the Lionheart of England. He and Saladin fought each other for more than a year. They were the two best generals in the world. And they got a bit obsessed with each other. “Where IS he?”",
+  "Richard fell ill. He had a terrible fever, and he was craving fruit. So Saladin sent him some. Peaches and pears. And snow, from the top of a mountain, to make his drinks cold. “He sent me... PEACHES?” “He says, get well soon.”",
+  "In a battle at Jaffa, Richard was on foot. People say that Saladin's side sent him two horses, in the middle of the fighting. A king should not have to walk. “Is this a TRICK?”",
+  "It was not all nice. Both of them had killed prisoners. In 1192 they made a deal: Saladin kept Jerusalem, and anybody could visit it. They never met. Saladin died a few months later. He had given so much away that there was not enough left to pay for his funeral."
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Saladin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Saladin"
+  },
+  {
+   "label": "Siege of Jerusalem, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1187)"
+  },
+  {
+   "label": "Richard the Lionheart, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Richard_I_of_England"
+  },
+  {
+   "label": "Battle of Hattin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Hattin"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "His worst enemy has a terrible fever. What does Saladin do?",
+  "options": [
+   "He attacks",
+   "He sends him fruit and snow",
+   "He laughs"
+  ],
+  "answer": 1,
+  "explain": "Get well soon."
+ },
+ "recap": [
+  "In Europe he became so famous for being fair that Dante put him in the nicest part of Hell, with the great Greeks.",
+  "Saladin was not an Arab. He was a Kurd, from Tikrit in Iraq.",
+  "Richard suggested that his own sister should marry Saladin's brother, and that they should share Jerusalem. She was not pleased."
+ ],
+ "note": "The fruit, the snow and the marriage plan are in the writings of people who were there. The horses may be a legend. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What city did Saladin take back?",
+   "options": [
+    "Cairo",
+    "Jerusalem",
+    "Paris"
+   ],
+   "answer": 1,
+   "explain": "In 1187."
+  },
+  {
+   "q": "What surprised Europe?",
+   "options": [
+    "He did not kill everybody",
+    "He sang",
+    "He left"
+   ],
+   "answer": 0,
+   "explain": "They had done much worse."
+  },
+  {
+   "q": "Who was his great enemy?",
+   "options": [
+    "Napoleon",
+    "King Arthur",
+    "Richard the Lionheart"
+   ],
+   "answer": 2,
+   "explain": "They were a bit obsessed."
+  },
+  {
+   "q": "What did he send when Richard was ill?",
+   "options": [
+    "Fruit and snow",
+    "A doctor's bill",
+    "Flowers"
+   ],
+   "answer": 0,
+   "explain": "For cold drinks."
+  },
+  {
+   "q": "Did they ever meet?",
+   "options": [
+    "Every day",
+    "No",
+    "Once, at a party"
+   ],
+   "answer": 1,
+   "explain": "They only sent messages."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "He Would Not Touch the Floor",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE WOULD NOT TOUCH THE FLOOR. 1793. A big British ship arrives in China. On board is Lord Macartney. He has 600 boxes of presents, 84 people, a hot-air balloon, and a very bad Chinese phrase book. Britain wants to buy more tea. “They will LOVE us.” “How do you say \"hello\"?”",
+  "The Chinese wrote a sign on his boats. He thought that it said: \"Ambassador from England\". It said: \"Bringing tribute to the emperor\". In other words: here come some people with our rent. “How NICE of them!” “Do not tell him.”",
+  "Then there was a problem. When you meet the emperor, you kowtow. You kneel down three times, and each time you put your head on the floor three times. Lord Macartney said no. He only kneels to his king. On ONE knee. “It is NINE little bumps!” “One. Knee.”",
+  "They argued about it for weeks. About his KNEES. They said that maybe his trousers were too tight. He said that he would do it if a Chinese lord would do it to a picture of King George. That was not popular. “There he is. Go on.” “To a PICTURE?!”",
+  "The emperor was called Qianlong. He was 82. He was the richest man on Earth. In the end he let him do the one knee. He was quite nice about it. He chatted to the only one of them who could speak Chinese: a boy of 12 called George. He gave him his own purse. “What a clever boy.” “Thank you, Your Majesty.”",
+  "Then he looked at the presents. Clocks. Telescopes. A model of the whole solar system. He wrote a letter to King George. It says, more or less: we have got everything already. I do not need your stuff. But thank you for trying. Now go home, and behave. “Put it in the cupboard.” “With the other clocks.”",
+  "They went home with nothing. But the British had been taking notes: on the forts, on the ships, on the old guns. Macartney said that China was like a big old warship, which only looked scary. About 47 years later, Britain came back. It was not with a balloon. “He should have bought a clock.” “You should have bent your knees.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Macartney Embassy, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Macartney_Embassy"
+  },
+  {
+   "label": "Qianlong Emperor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Qianlong_Emperor"
+  },
+  {
+   "label": "Sir George Staunton, 2nd Baronet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sir_George_Staunton,_2nd_Baronet"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "To meet the emperor, you put your head on the floor nine times. What does Lord Macartney say?",
+  "options": [
+   "Yes",
+   "One knee",
+   "He faints"
+  ],
+  "answer": 1,
+  "explain": "They argued for weeks."
+ },
+ "recap": [
+  "The boy, George Staunton, had learned Chinese on the ship. He grew up to be a great expert on China.",
+  "When people opened the store rooms in 1860, a lot of the presents were still there. They had never been used.",
+  "They never did fly the balloon."
+ ],
+ "note": "The sign, the knees, the boy and the letter are all real. The letter is in our words. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Britain want?",
+   "options": [
+    "More trade",
+    "A panda",
+    "A war"
+   ],
+   "answer": 0,
+   "explain": "Mostly tea."
+  },
+  {
+   "q": "What did the sign on the boats really say?",
+   "options": [
+    "\"Welcome\"",
+    "\"Bringing tribute\"",
+    "\"Free cake\""
+   ],
+   "answer": 1,
+   "explain": "Do not tell him."
+  },
+  {
+   "q": "What is a kowtow?",
+   "options": [
+    "A noodle",
+    "A kind of boat",
+    "Kneeling and touching the floor with your head"
+   ],
+   "answer": 2,
+   "explain": "Nine little bumps."
+  },
+  {
+   "q": "Who could speak Chinese?",
+   "options": [
+    "A boy of 12",
+    "Lord Macartney",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "He got a purse."
+  },
+  {
+   "q": "What did the emperor say about the presents?",
+   "options": [
+    "More, please!",
+    "We do not need your stuff",
+    "How much?"
+   ],
+   "answer": 1,
+   "explain": "Put it in the cupboard."
+  }
+ ]
+}

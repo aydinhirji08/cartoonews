@@ -1,0 +1,110 @@
+{
+ "title": "Twenty Seats, No Doors",
+ "background": "#e6f0ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: TWENTY SEATS, NO DOORS. Rome, about AD 150. Welcome to the public toilet. It is a long stone bench with holes in it. There are no doors. There are no walls. Your knee is touching a stranger's knee. “Morning!” “Oh no. He is a talker.”",
+  "Romans went to chat. They did business while they did their business. One poet made fun of a man who sat in there all day, hoping that somebody would invite him to dinner. “Got any plans tonight?” “I am having a POO, Vacerra.”",
+  "There was no paper. There was a sponge, on a stick. You washed yourself with it, and rinsed it in a little channel of water by your feet. And then... you put it back. For the next person. “For the NEXT person?” “Sharing is caring.”",
+  "It could be dangerous. Rats and other things lived in the sewer, and they came up to bite. Gas could build up as well, and then catch fire. People painted lucky goddesses on the wall to keep them safe. “Something is WARM.” “Do not look down.”",
+  "Out in the street, it was worse. People who lived in tall blocks of flats had no toilet. So they had a pot. And they had a window. “Look OUT!” “NOT the good toga!”",
+  "But underneath was something amazing. The Cloaca Maxima, the Greatest Sewer, was a tunnel big enough to take a boat through. Parts of it are about 2,500 years old. Some of it still works. “I am so proud of this.”",
+  "They even had a goddess of the sewer. Her name was Cloacina. Doctors now think that all that sharing gave them a lot of worms. So, they had running water, and they still had worms. It was the sponge. “It was the sponge.” “It was the sponge.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Sanitation in ancient Rome, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sanitation_in_ancient_Rome"
+  },
+  {
+   "label": "Xylospongium, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Xylospongium"
+  },
+  {
+   "label": "Cloaca Maxima, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cloaca_Maxima"
+  },
+  {
+   "label": "Cloacina, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cloacina"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "There is no toilet paper. What do they use?",
+  "options": [
+   "Leaves",
+   "A sponge on a stick, which everybody shares",
+   "Nothing"
+  ],
+  "answer": 1,
+  "explain": "Please rinse after use."
+ },
+ "recap": [
+  "Rome got its water from 11 aqueducts. Every day they brought in enough to fill hundreds of swimming pools.",
+  "Historians argue about the sponge. Some now think that it was really a toilet brush. Let us hope so.",
+  "Tall blocks of flats were called insulae. The top floor was the cheapest, because it was the worst place to be in a fire."
+ ],
+ "note": "The dialogue is invented. Vacerra is a real name from a rude poem by Martial.",
+ "quiz": [
+  {
+   "q": "What did the public toilets not have?",
+   "options": [
+    "Seats",
+    "Doors",
+    "Water"
+   ],
+   "answer": 1,
+   "explain": "You got to know people."
+  },
+  {
+   "q": "Why did one man sit there all day?",
+   "options": [
+    "He was hoping to be asked to dinner",
+    "He was ill",
+    "He lost his shoes"
+   ],
+   "answer": 0,
+   "explain": "A poet wrote a joke about it."
+  },
+  {
+   "q": "What could come up out of the hole?",
+   "options": [
+    "Money",
+    "Fish and chips",
+    "Rats, and sometimes fire"
+   ],
+   "answer": 2,
+   "explain": "So they painted lucky goddesses."
+  },
+  {
+   "q": "What was the Cloaca Maxima?",
+   "options": [
+    "A huge sewer",
+    "A big bath",
+    "A racehorse"
+   ],
+   "answer": 0,
+   "explain": "You could take a boat down it."
+  },
+  {
+   "q": "What did Romans have a lot of, in the end?",
+   "options": [
+    "Soap",
+    "Worms",
+    "Doors"
+   ],
+   "answer": 1,
+   "explain": "It was the sponge."
+  }
+ ]
+}

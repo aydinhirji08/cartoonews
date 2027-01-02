@@ -1,0 +1,106 @@
+{
+ "title": "A Serious Letter About Farts",
+ "background": "#eef0d8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: A SERIOUS LETTER ABOUT FARTS. Paris, about 1781. Benjamin Franklin is the American ambassador, and one of the most famous scientists on Earth. He has just read the questions that a grand European academy wants answered. “These are so BORING.” “They are very important, monsieur.”",
+  "The academy said that it only cared about \"utility\", which means being useful. So Franklin sat down, and wrote a letter with a truly useful idea. It was about farts. “This will change the WORLD.”",
+  "\"It is universally well known,\" he wrote, \"that in digesting our common Food\" we all make \"a great Quantity of Wind\". And letting it out near other people is rude, because of the smell. “Agreed so far?” “...Yes?”",
+  "So polite people hold it in. That hurts, he said, and it can make you ill. If it did not stink, nobody would mind it any more than blowing your nose. “I have been holding one since BREAKFAST.” “So have I.”",
+  "He had noticed that asparagus makes your wee smell awful, and a drop of turpentine makes it smell of violets. So why should science not invent a pill to make farts smell like perfume? “Rose! Lemon! Something for the LADIES!” “Mon DIEU.”",
+  "Just think, he said, of a host who asks his guests which wine they would like, and which smell. Next to that, he said, all of the other discoveries of science are \"scarcely worth a FART-HING\". “I will have the violet, please.” “Excellent choice, madame.”",
+  "He was clever enough not to send it to the academy. He printed it himself, for his friends. It was left out of his collected works for years. We still have no pill. “He is on the HUNDRED dollar bill!” “As he should be.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Fart Proudly, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fart_Proudly"
+  },
+  {
+   "label": "Benjamin Franklin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Benjamin_Franklin"
+  },
+  {
+   "label": "Silence Dogood, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Silence_Dogood"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Franklin wants scientists to do something useful. What does he ask them to fix?",
+  "options": [
+   "The weather",
+   "The smell of farts",
+   "The price of bread"
+  ],
+  "answer": 1,
+  "explain": "He was completely serious. Not."
+ },
+ "recap": [
+  "He sent a copy to Richard Price, a friend in London, and said that Dr Priestley might like it, because he was an expert on gas. Priestley had discovered oxygen.",
+  "At 16 he had secretly written letters to his brother's newspaper, pretending to be a middle-aged widow called Silence Dogood. Men wrote in, and asked to marry her.",
+  "He also made a list of more than 200 ways to say that somebody is drunk."
+ ],
+ "note": "The lines in quote marks are from Franklin's letter. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Franklin's job in Paris?",
+   "options": [
+    "Ambassador",
+    "Cook",
+    "Plumber"
+   ],
+   "answer": 0,
+   "explain": "For the new United States."
+  },
+  {
+   "q": "What annoyed him about the academy?",
+   "options": [
+    "Their hats",
+    "Their questions were not useful at all",
+    "They were French"
+   ],
+   "answer": 1,
+   "explain": "So he had a better one."
+  },
+  {
+   "q": "What did he want a pill to do?",
+   "options": [
+    "Cure hiccups",
+    "Make you taller",
+    "Make farts smell nice"
+   ],
+   "answer": 2,
+   "explain": "Like perfume."
+  },
+  {
+   "q": "What did he do with the letter?",
+   "options": [
+    "He printed it for his friends",
+    "He sent it to the king",
+    "He ate it"
+   ],
+   "answer": 0,
+   "explain": "They loved it."
+  },
+  {
+   "q": "What is the joke at the end?",
+   "options": [
+    "\"Farthing\" is an old coin with \"fart\" in it",
+    "He fell over",
+    "There is no joke"
+   ],
+   "answer": 0,
+   "explain": "He had been saving it up."
+  }
+ ]
+}

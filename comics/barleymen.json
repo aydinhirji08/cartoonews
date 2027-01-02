@@ -1,0 +1,102 @@
+{
+ "title": "Fat, Famous and Full of Beans",
+ "background": "#f6e8d6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: FAT, FAMOUS AND FULL OF BEANS. Rome, about AD 180. This is what you think a gladiator looks like: all muscle, no fat, always angry, and dead by lunchtime. Let us ask one. “GRRRRR!” “Hi. I am Marcus.”",
+  "People called them \"the barley men\". Scientists tested the bones from a gladiator graveyard in Turkey. They ate hardly any meat. It was barley and beans. Every. Single. Day. “Beans again?” “Beans again!”",
+  "It was on purpose. A layer of fat stops a shallow cut from reaching anything important. So you could bleed a lot, look amazing, and be fine. It was very good showbusiness. “This belly? This is ARMOUR.” “It is wobbling.”",
+  "After training, they had a sports drink. It was ashes from the fire mixed with vinegar. It sounds disgusting. But the bones show that it worked. It was full of calcium. “It tastes like a burned shoe.” “Drink it. Doctor's orders.”",
+  "They cost a fortune to train, and had some of the best doctors in Rome. Nobody wanted to lose one. Most fights had a referee. Early on, perhaps nine out of ten men lived through a fight. “BREAK! Tie your sandal!” “Thanks, ref.”",
+  "But it was still a cruel sport. Most of them were slaves, or prisoners. They had not chosen it. Many were dead before they were 30. All of that was for a crowd having a nice day out.",
+  "They were superstars. Kids had clay gladiator toys. People bought their sweat in little pots. They scraped it off with the dirt and oil, and some women are said to have used it as face cream. “Is this really HIS?” “Fresh this morning.”"
+ ],
+ "sources": "Medical University of Vienna, Wikipedia",
+ "links": [
+  {
+   "label": "Gladiator, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gladiator"
+  },
+  {
+   "label": "Roman gladiators ate a mostly vegetarian diet, Medical University of Vienna",
+   "url": "https://www.meduniwien.ac.at/web/en/about-us/news/detail/anthropology-unlocks-clues-about-roman-gladiators-eating-habits/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "What did gladiators mostly eat?",
+  "options": [
+   "Raw meat",
+   "Beans and barley",
+   "Each other"
+  ],
+  "answer": 1,
+  "explain": "They were nearly vegetarian."
+ },
+ "recap": [
+  "There were women gladiators too. A stone carving shows two of them, Amazon and Achillia. They both fought so well that they were both set free.",
+  "The famous thumbs up and thumbs down are mostly from a painting made in 1872. We do not know exactly which way the thumb went.",
+  "If you won enough fights, you could be given a wooden sword, the rudis. It meant that you were free."
+ ],
+ "note": "The diet comes from a study of bones found at Ephesus. The sweat comes from Roman writers. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was their nickname?",
+   "options": [
+    "The barley men",
+    "The lions",
+    "The beef boys"
+   ],
+   "answer": 0,
+   "explain": "You are what you eat."
+  },
+  {
+   "q": "Why did they want to be a bit fat?",
+   "options": [
+    "To keep warm",
+    "It protected them from cuts",
+    "To float"
+   ],
+   "answer": 1,
+   "explain": "And it looked dramatic."
+  },
+  {
+   "q": "What was in their sports drink?",
+   "options": [
+    "Milk",
+    "Blood",
+    "Ashes and vinegar"
+   ],
+   "answer": 2,
+   "explain": "It was good for the bones."
+  },
+  {
+   "q": "What did a fight usually have?",
+   "options": [
+    "A referee",
+    "A lion",
+    "Music lessons"
+   ],
+   "answer": 0,
+   "explain": "There were real rules."
+  },
+  {
+   "q": "What did some people buy?",
+   "options": [
+    "Their shoes",
+    "Their sweat",
+    "Their beans"
+   ],
+   "answer": 1,
+   "explain": "In little pots."
+  }
+ ]
+}

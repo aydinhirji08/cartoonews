@@ -1,0 +1,106 @@
+{
+ "title": "The Emperor Who Fought Ostriches",
+ "background": "#f8efd6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE EMPEROR WHO FOUGHT OSTRICHES. Rome, AD 190. Commodus is the emperor. His father was wise and serious, and wrote a famous book about being good. Commodus thinks that he is Hercules. “I AM Hercules.” “Your dad was nicer.”",
+  "He really did. He walked round with a lion skin and a club. He had statues made. He named all of the months after himself. Then he named ROME after himself: Commodiana. “Happy 3rd of Commodus!” “I miss August.”",
+  "Worst of all, he wanted to be a gladiator. An emperor in the arena was like a king in a mud wrestling match. He won every fight. His opponents only got wooden swords, and they were not idiots. “FIGHT ME!” “Oh no. I have fallen over.”",
+  "Then he brought in the ostriches. He shot at them with special arrows, with tips shaped like a half moon. He took their heads off. The bodies kept running about. “What did the OSTRICH do?”",
+  "He cut off one head, and walked over to where the senators were sitting. He held it up in one hand, and his sword in the other. He did not speak. He just grinned. You are next. “...” “Do NOT laugh. Do NOT laugh.”",
+  "It was the scariest and the funniest thing that they had ever seen. One senator, Cassius Dio, was about to burst out laughing. That meant death. So he pulled the leaves off his crown, and chewed them. “Mmf. Mmmmf.” “Mmf. Good leaves.”",
+  "Soon his own people had had enough. On the last night of AD 192, they poisoned him. He was sick, and it did not work. So they sent in his wrestling coach. After that, the months got their real names back."
+ ],
+ "sources": "Cassius Dio, Wikipedia",
+ "links": [
+  {
+   "label": "Commodus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Commodus"
+  },
+  {
+   "label": "Cassius Dio, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cassius_Dio"
+  },
+  {
+   "label": "Marcus Aurelius, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The emperor is waving an ostrich head at you. You are about to laugh. What do you do?",
+  "options": [
+   "Laugh",
+   "Chew the leaves off your crown",
+   "Run"
+  ],
+  "answer": 1,
+  "explain": "It saved his life."
+ },
+ "recap": [
+  "His father was Marcus Aurelius. People still read his book, \"Meditations\".",
+  "He charged the city a million sesterces every time he fought. That was for a fight that he could not lose.",
+  "The film \"Gladiator\" is about him. In real life he was not killed in the arena. But he did love being in it."
+ ],
+ "note": "The ostrich story is from Cassius Dio, who was sitting there. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who did Commodus think he was?",
+   "options": [
+    "Hercules",
+    "Caesar",
+    "An ostrich"
+   ],
+   "answer": 0,
+   "explain": "He had the lion skin and everything."
+  },
+  {
+   "q": "What did he name after himself?",
+   "options": [
+    "A cheese",
+    "The months, and Rome",
+    "A star"
+   ],
+   "answer": 1,
+   "explain": "Happy 3rd of Commodus."
+  },
+  {
+   "q": "Why did he win every fight?",
+   "options": [
+    "He was the best",
+    "He was lucky",
+    "The others had wooden swords"
+   ],
+   "answer": 2,
+   "explain": "And nobody wanted to beat him."
+  },
+  {
+   "q": "How do we know about the ostrich head?",
+   "options": [
+    "A senator who was there wrote it down",
+    "There is a photo",
+    "An ostrich told us"
+   ],
+   "answer": 0,
+   "explain": "Cassius Dio, with a mouth full of leaves."
+  },
+  {
+   "q": "What did Dio chew?",
+   "options": [
+    "Gum",
+    "Laurel leaves",
+    "His sleeve"
+   ],
+   "answer": 1,
+   "explain": "So that nobody would see him laugh."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "Worth a Thousand Men",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WORTH A THOUSAND MEN. Japan, about 1180. Two big families are fighting over the whole country. In the middle of it is a woman called Tomoe Gozen. She has long hair, a huge bow, and no fear at all. “Who is THAT?” “Your problem.”",
+  "An old book says that she could handle any wild horse. She could ride it down any cliff. With a sword she was \"a match for any demon or god\". That is a good review. “DOWN the cliff!” “I am going round.”",
+  "She rode for a general called Yoshinaka. When he needed somebody to go in first, he sent her. In one battle, people said, she beat seven men. In another she led 1,000. “How was work?” “Busy.”",
+  "Yoshinaka took the capital. Then he got greedy, and his own cousins turned on him. By the winter of 1184 his army was down to five people. She was one of the five. “It is over, Tomoe.” “Not yet.”",
+  "He told her to go. He said that he would be ashamed to die next to a woman. What a thing to say. She sat on her horse, and looked at him for a long time. “Go. Please.” “One more. So that you can WATCH.”",
+  "Thirty horsemen rode up. She went straight at the biggest one, and dragged him out of his saddle. He did not get up. Then she threw off her armour, and rode away. Yoshinaka was killed that day.",
+  "Nobody knows what happened to her. Some say that she became a nun, and lived to be 91. Some say that she walked into the sea. People argue about whether she was real at all. Ask a Japanese kid. She was REAL. “I am TOMOE!” “Put the broom down.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Tomoe Gozen, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tomoe_Gozen"
+  },
+  {
+   "label": "The Tale of the Heike, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Tale_of_the_Heike"
+  },
+  {
+   "label": "Minamoto no Yoshinaka, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Minamoto_no_Yoshinaka"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Yoshinaka tells Tomoe to leave. What does she do?",
+  "options": [
+   "She leaves at once",
+   "She wants one more fight first",
+   "She cries"
+  ],
+  "answer": 1,
+  "explain": "So that he can watch."
+ },
+ "recap": [
+  "Her story is in \"The Tale of the Heike\", which was sung by blind musicians with lutes.",
+  "Women in samurai families learned to fight. Many used a long blade on a pole, called a naginata.",
+  "In Kyoto, a woman still plays her every October, in a huge parade."
+ ],
+ "note": "This comes from The Tale of the Heike, which mixes real people with good stories. Yoshinaka was real. Historians are not sure about Tomoe. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Tomoe Gozen?",
+   "options": [
+    "A cook",
+    "A warrior",
+    "A poet"
+   ],
+   "answer": 1,
+   "explain": "Worth a thousand men."
+  },
+  {
+   "q": "What could she ride down?",
+   "options": [
+    "A cliff",
+    "Some stairs",
+    "A rainbow"
+   ],
+   "answer": 0,
+   "explain": "I am going round."
+  },
+  {
+   "q": "How many were left at the end?",
+   "options": [
+    "5,000",
+    "500",
+    "5"
+   ],
+   "answer": 2,
+   "explain": "And she was one of them."
+  },
+  {
+   "q": "What did she do before she left?",
+   "options": [
+    "Wrote a poem",
+    "Won one last fight",
+    "Had lunch"
+   ],
+   "answer": 1,
+   "explain": "Watch this."
+  },
+  {
+   "q": "Do we know what happened to her?",
+   "options": [
+    "No, there are different stories",
+    "Yes, she became queen",
+    "Yes, she moved to France"
+   ],
+   "answer": 0,
+   "explain": "Maybe a nun. Maybe not."
+  }
+ ]
+}

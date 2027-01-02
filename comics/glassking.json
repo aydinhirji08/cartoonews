@@ -1,0 +1,110 @@
+{
+ "title": "The King Who Was Made of Glass",
+ "background": "#e6f0f6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE KING WHO WAS MADE OF GLASS. France, 1392. Charles VI is 23. He is kind, strong and popular. People call him \"the Beloved\". Nobody has any idea of what is about to happen to him. Neither does he. “Good morning, everyone!” “Good morning, sire!”",
+  "It was a very hot August day, and he was riding through a forest. A servant dropped a spear. It clanged on somebody's helmet. Something broke in the king's mind. He thought that his own men were attacking him. He killed at least one of them before they could stop him.",
+  "When he woke up, he could not believe what they told him. He got better. Then it came back. It came and went for 30 years. Sometimes he did not know his own name. Sometimes he did not know his own wife. “Who is that lady? She keeps looking at me.” “It is me, Charles.”",
+  "And there were times when he was sure that he was made of glass. He sat as still as he could. He wrapped himself in blankets. He had iron rods sewn into his clothes. He was terrified that if somebody touched him, he would shatter. “Please. Do not come close.” “I will stay right here.”",
+  "Doctors tried all sorts of things. None of it helped. What helped was people who were gentle. A young woman called Odette stayed with him for many years. She played cards with him. He liked that. “Your turn.” “...I have got a good one.”",
+  "His relatives fought over who would rule for him. It became a civil war. Then the English came. In 1420 he was made to sign away France to Henry V, and to cut off his own son. He may not have known what he was signing.",
+  "Other people had the same fear, for about 200 years: scholars, princes, ordinary men. Glass was new, and precious, and easy to break. When he died, the poor of Paris cried in the streets. They still called him the Beloved. “He was always kind to us.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Charles VI of France, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charles_VI_of_France"
+  },
+  {
+   "label": "Glass delusion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Glass_delusion"
+  },
+  {
+   "label": "Odette de Champdivers, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Odette_de_Champdivers"
+  },
+  {
+   "label": "Bal des Ardents, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bal_des_Ardents"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The king is afraid that he is made of glass. What helps him most?",
+  "options": [
+   "Shouting at him",
+   "Somebody who is gentle",
+   "A bath"
+  ],
+  "answer": 1,
+  "explain": "They played cards."
+ },
+ "recap": [
+  "We do not know what illness he had. Nobody can be sure, after 600 years.",
+  "In 1393 a party went horribly wrong: dancers in costumes caught fire. The king was one of them. His young aunt saved him, by throwing her big skirt over him.",
+  "His son, who had been cut off, got his crown back. It was with help from a teenage girl called Joan. You will meet her in chapter 3."
+ ],
+ "note": "The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did people call him at first?",
+   "options": [
+    "The Glass",
+    "The Beloved",
+    "The Bad"
+   ],
+   "answer": 1,
+   "explain": "They never stopped."
+  },
+  {
+   "q": "What did he sometimes believe?",
+   "options": [
+    "That he was made of glass",
+    "That he was a bird",
+    "That he was the pope"
+   ],
+   "answer": 0,
+   "explain": "He was so frightened."
+  },
+  {
+   "q": "What did he have sewn into his clothes?",
+   "options": [
+    "Gold",
+    "Feathers",
+    "Iron rods"
+   ],
+   "answer": 2,
+   "explain": "So that he would not break."
+  },
+  {
+   "q": "What did Odette do?",
+   "options": [
+    "She played cards with him",
+    "She sent him away",
+    "She laughed"
+   ],
+   "answer": 0,
+   "explain": "For years."
+  },
+  {
+   "q": "What happened to France?",
+   "options": [
+    "It got richer",
+    "There was a civil war, and then the English came",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explain": "Nobody was really in charge."
+  }
+ ]
+}

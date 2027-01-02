@@ -1,0 +1,106 @@
+{
+ "title": "The Train with the Chalk Line",
+ "background": "#f0e4de",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE TRAIN WITH THE CHALK LINE. Zurich, Switzerland, spring 1917. There has been a revolution in Russia, and the tsar is out. Vladimir Lenin has been waiting for it for 20 years. He is 47, he lives above a sausage factory, and he is stuck. “I am MISSING it!” “Is that smell sausages?”",
+  "Germany was at war with Russia. But it thought: if this man gets home, he will cause so much trouble that Russia will have to give up. So it offered him a train. He was an enemy. They gave him a lift. “He is like a germ in a bottle.” “And we are going to POST it?”",
+  "There were 32 of them. To make it look as if they had not been helped by Germany, they pretended that the train was not in Germany. Somebody drew a line on the floor with chalk. On this side: Russia. On that side: Germany. “Can I step over it?” “NO. That is ABROAD.”",
+  "Lenin could not stand smoke. He said that you could only smoke in the toilet. Then there was a huge queue, and a fight between the people who wanted to smoke, and the people who just wanted to go. “I NEED to GO!” “I need to SMOKE!”",
+  "So the man who wanted to run the biggest country on Earth cut up some paper, and made toilet tickets. First class was for going. Second class was for smoking. “Everybody is EQUAL.” “Except in the queue.”",
+  "In Stockholm his friends looked at his boots, and took him shopping. They bought him some shoes and some trousers. He complained. He was going home to start a revolution, he said, not to open a clothes shop. “Lift your arms.” “This is HUMILIATING.”",
+  "Seven months later he was in charge of Russia. It did leave the war. It also fell into a civil war, and millions of people died. One year later there was a revolution in Germany too. The germ had got out of the bottle. “We thought that we were being clever.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Vladimir Lenin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vladimir_Lenin"
+  },
+  {
+   "label": "April Theses, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/April_Theses"
+  },
+  {
+   "label": "Russian Revolution, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Russian_Revolution"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "There is a fight about the toilet on the train. How does Lenin solve it?",
+  "options": [
+   "He wins it",
+   "He makes tickets",
+   "He jumps out"
+  ],
+  "answer": 1,
+  "explain": "First class and second class."
+ },
+ "recap": [
+  "Winston Churchill wrote later that the Germans had sent Lenin to Russia \"like a plague bacillus\", which is a kind of germ.",
+  "Only some of the doors were really sealed. Two German officers sat behind the chalk line.",
+  "When he got to Petrograd there was a band, a crowd and a searchlight. He climbed on an armoured car, and made a speech."
+ ],
+ "note": "The line, the tickets and the trousers all come from people who were on the train. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Germany help Lenin?",
+   "options": [
+    "They hoped that he would take Russia out of the war",
+    "They liked him",
+    "By mistake"
+   ],
+   "answer": 0,
+   "explain": "It worked. Sort of."
+  },
+  {
+   "q": "What was the chalk line for?",
+   "options": [
+    "A game",
+    "To pretend that one side was not Germany",
+    "To stop mice"
+   ],
+   "answer": 1,
+   "explain": "Very silly. Very serious."
+  },
+  {
+   "q": "What did Lenin hate?",
+   "options": [
+    "Trains",
+    "Snow",
+    "Smoke"
+   ],
+   "answer": 2,
+   "explain": "So people had to smoke in the toilet."
+  },
+  {
+   "q": "What did his friends buy him in Stockholm?",
+   "options": [
+    "Shoes and trousers",
+    "A hat with feathers",
+    "A dog"
+   ],
+   "answer": 0,
+   "explain": "He did not want them."
+  },
+  {
+   "q": "What happened in the end?",
+   "options": [
+    "He went back to Switzerland",
+    "He took over Russia",
+    "He opened a shop"
+   ],
+   "answer": 1,
+   "explain": "In November 1917."
+  }
+ ]
+}

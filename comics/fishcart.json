@@ -1,0 +1,106 @@
+{
+ "title": "The Emperor Is Fine",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE EMPEROR IS FINE. China, 221 BC. There used to be seven countries here. Now there is one, and it is his. He makes up a new title for himself: First Emperor. He has one Chinese money, one writing, and one size of cart. “ONE.” “One what, sire?”",
+  "He was tough. He had old books burned. He made hundreds of thousands of people work on his walls and his tomb. And there was one thing that he was scared of: dying. “There must be a PILL.” “I will ask around.”",
+  "He sent a man called Xu Fu to find the magic island where nobody dies. He gave him ships, and 3,000 boys and girls. Xu Fu said that there was a big fish in the way. He sailed off again. He never came back. “Bye, sire. Back soon.”",
+  "His doctors had another idea: mercury. It is a metal, but it is runny, and shiny. Surely it is magic? It is poison. He may have been taking it for years. It may be what killed him. “Drink your shiny.” “It tastes of SPOONS.”",
+  "In 210 BC he died on a trip, two months from home. His top men were terrified. If people found out, there would be a war. So they told nobody. They sent food to his cart. They nodded at the curtains. “He says YES.” “He is very quiet today.”",
+  "It was summer. It was HOT. There was a smell. So they put a cart of rotten fish in front of him, and another one behind. Problem solved. “What IS that?” “Fish! It is just fish!”",
+  "They got away with it. They wrote a fake letter from him, and got his eldest son killed. They put the silly one on the throne. It all fell apart in three years. But the country stayed in one piece, more or less, for 2,000 years. “It was going so WELL.” “I still smell of fish.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Qin Shi Huang, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
+  },
+  {
+   "label": "Xu Fu, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Xu_Fu"
+  },
+  {
+   "label": "Sima Qian, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sima_Qian"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The emperor is dead in the cart. It is hot. How do they hide the smell?",
+  "options": [
+   "Flowers",
+   "Rotten fish",
+   "Soap"
+  ],
+  "answer": 1,
+  "explain": "It is just fish!"
+ },
+ "recap": [
+  "People have tested the soil at his tomb. It has far too much mercury in it. An old book says that there were whole rivers of it down there.",
+  "Nobody has opened the tomb. It is too risky.",
+  "Some people think that Xu Fu got to Japan, and stayed. Fair enough."
+ ],
+ "note": "This was written down about 100 years later by a historian called Sima Qian, who did not like him. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the First Emperor afraid of?",
+   "options": [
+    "Cats",
+    "Dying",
+    "Spoons"
+   ],
+   "answer": 1,
+   "explain": "There must be a pill."
+  },
+  {
+   "q": "What did Xu Fu go to look for?",
+   "options": [
+    "A magic island",
+    "A fish shop",
+    "His mum"
+   ],
+   "answer": 0,
+   "explain": "Back soon."
+  },
+  {
+   "q": "What was in the \"magic\" drink?",
+   "options": [
+    "Milk",
+    "Sugar",
+    "Mercury"
+   ],
+   "answer": 2,
+   "explain": "It is poison."
+  },
+  {
+   "q": "What hid the smell?",
+   "options": [
+    "Fish",
+    "Roses",
+    "A strong wind"
+   ],
+   "answer": 0,
+   "explain": "In front and behind."
+  },
+  {
+   "q": "What did he leave behind?",
+   "options": [
+    "Nothing",
+    "One big country",
+    "A boat"
+   ],
+   "answer": 1,
+   "explain": "More or less."
+  }
+ ]
+}

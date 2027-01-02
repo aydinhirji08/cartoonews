@@ -1,0 +1,106 @@
+{
+ "title": "The Hill That Nobody Could Take",
+ "background": "#f0e8e4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE HILL THAT NOBODY COULD TAKE. Vimy Ridge, France, winter 1917. The Germans are on top of a long hill. You can see everything from up there. The French have tried to take it. So have the British. Well over 100,000 men have been killed or wounded on it. “And now it is our turn.”",
+  "For the first time, all four Canadian divisions would fight together. They were farmers, clerks, fishermen, loggers. About half of them had been born in Britain. They were from everywhere. They did not feel like one army yet. “Where are you from?” “Moose Jaw.”",
+  "They did something new. They built a full-size copy of the hill out of tape and flags, and practised on it for weeks. Normally only officers got maps. This time, they gave out 40,000 of them. Everybody had to know the plan. “Even ME, sir?” “If I get hit, you are in charge.”",
+  "Under the ground they dug kilometres of tunnels, with lights, water, a railway and hospitals. The night before, thousands of men stood in there, packed together. Some of them carved maple leaves and names in the chalk. They are still there. “Cut it deep. So that it lasts.”",
+  "Easter Monday, 9 April, 5.30 in the morning. It was sleeting. Nearly a thousand guns fired at once. The men walked behind a wall of explosions, which moved forward every three minutes. They had to keep exactly to time. They called it the Vimy Glide. “Three minutes. Walk. Three minutes. Walk.”",
+  "By the afternoon they had most of the ridge. It took four days to get all of it. 3,598 Canadians were killed, and about 7,000 were wounded. It was the worst few days that Canada had ever had.",
+  "They had done it together, with a plan that everybody understood. People said that a country was born that day. Some historians think that this is too simple. But the two white towers on the hill have 11,285 names on them. “Is one of them ours?” “Somewhere. Let us look.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Battle of Vimy Ridge, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Vimy_Ridge"
+  },
+  {
+   "label": "Canadian National Vimy Memorial, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Canadian_National_Vimy_Memorial"
+  },
+  {
+   "label": "Canadian Corps, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Canadian_Corps"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Normally only officers get maps. What do the Canadians do?",
+  "options": [
+   "They sell them",
+   "They give them to everybody",
+   "They lose them"
+  ],
+  "answer": 1,
+  "explain": "40,000 of them."
+ },
+ "recap": [
+  "The land was given to Canada by France, for ever. Sheep cut the grass, because there are still unexploded shells in the ground.",
+  "The names on the memorial belong to Canadians who died in France, and have no known grave.",
+  "Quebec felt very differently about the war. Later in 1917 the country was split over making men join the army."
+ ],
+ "note": "This one is mostly serious. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was the hill so important?",
+   "options": [
+    "You could see everything from it",
+    "It had gold in it",
+    "It was pretty"
+   ],
+   "answer": 0,
+   "explain": "For miles around."
+  },
+  {
+   "q": "How did they practise?",
+   "options": [
+    "In their heads",
+    "On a full-size copy made of tape",
+    "On a beach"
+   ],
+   "answer": 1,
+   "explain": "For weeks."
+  },
+  {
+   "q": "What was the \"Vimy Glide\"?",
+   "options": [
+    "A dance",
+    "A plane",
+    "Walking just behind the explosions"
+   ],
+   "answer": 2,
+   "explain": "At an exact speed."
+  },
+  {
+   "q": "What did they carve in the tunnels?",
+   "options": [
+    "Names and maple leaves",
+    "A chess board",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "You can still see them."
+  },
+  {
+   "q": "What is on the memorial?",
+   "options": [
+    "A cannon",
+    "11,285 names",
+    "A clock"
+   ],
+   "answer": 1,
+   "explain": "Men with no known grave."
+  }
+ ]
+}

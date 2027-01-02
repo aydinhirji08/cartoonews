@@ -1,0 +1,106 @@
+{
+ "title": "The War About a Bucket",
+ "background": "#f8ecd6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WAR ABOUT A BUCKET. Italy, 1325. Modena and Bologna are neighbours, and they hate each other. One supports the emperor, and the other supports the pope. They have been pinching each other's land for 300 years. “Your city SMELLS.” “Your MUM smells.”",
+  "The story goes that one night, some soldiers from Modena sneaked into Bologna. They could have taken anything. They took a bucket. It was an oak bucket, from the well in the middle of town. “Hee hee hee.” “WHY the bucket?”",
+  "Bologna was furious. It was not about the bucket. It was about the PRINCIPLE. Give it back, they said. No, said Modena. They hung it up where everybody could see it. “GIVE US OUR BUCKET!” “WHAT bucket?”",
+  "So Bologna got an army together. They had about 32,000 men. The pope himself had declared a holy war on Modena's boss. Modena had 7,000. It was going to be over by lunchtime. “32,000 of us. For a bucket.” “We could just give it BACK.”",
+  "On 15 November, at Zappolino, they fought for about two hours. Around 2,000 men died. It was one of the biggest battles of the Middle Ages.",
+  "Modena WON. The 7,000 chased the 32,000 all the way home to the gates of Bologna. They smashed up some castles. Then they held a big sports day outside the walls, just to be annoying. “Who wants a RACE?” “Please go away.”",
+  "The bucket is still there. It is in the town hall in Modena, and there is a copy in the bell tower. 700 years have gone by. They have never given it back. “It is a very nice bucket.” “Do NOT lean on it.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "War of the Bucket, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/War_of_the_Bucket"
+  },
+  {
+   "label": "Battle of Zappolino, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Zappolino"
+  },
+  {
+   "label": "Guelphs and Ghibellines, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Guelphs_and_Ghibellines"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The soldiers sneak into the enemy city at night. What do they steal?",
+  "options": [
+   "The crown",
+   "A bucket",
+   "A horse"
+  ],
+  "answer": 1,
+  "explain": "From the well."
+ },
+ "recap": [
+  "Three hundred years later a poet, Tassoni, wrote a very silly long poem about it. In his version the whole war is about the bucket.",
+  "Historians think that they really took the bucket AFTER the battle, as a trophy. The real reasons were land and power.",
+  "Both cities are very friendly now. They mostly argue about who makes the best pasta."
+ ],
+ "note": "The war is real. The bucket was probably taken at the end of it, and not at the start. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the two cities disagree about?",
+   "options": [
+    "The pope and the emperor",
+    "Pizza",
+    "The weather"
+   ],
+   "answer": 0,
+   "explain": "And land."
+  },
+  {
+   "q": "What was the famous prize?",
+   "options": [
+    "A cup",
+    "A bucket",
+    "A flag"
+   ],
+   "answer": 1,
+   "explain": "Made of oak."
+  },
+  {
+   "q": "How many men did Modena have?",
+   "options": [
+    "32,000",
+    "70",
+    "7,000"
+   ],
+   "answer": 2,
+   "explain": "Against 32,000."
+  },
+  {
+   "q": "Who won?",
+   "options": [
+    "Modena",
+    "Bologna",
+    "The bucket"
+   ],
+   "answer": 0,
+   "explain": "Nobody saw it coming."
+  },
+  {
+   "q": "Where is the bucket now?",
+   "options": [
+    "It was lost",
+    "Still in Modena",
+    "In Bologna"
+   ],
+   "answer": 1,
+   "explain": "They never gave it back."
+  }
+ ]
+}

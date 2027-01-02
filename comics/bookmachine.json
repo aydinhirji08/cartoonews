@@ -1,0 +1,106 @@
+{
+ "title": "He Changed the World, And Lost His Shop",
+ "background": "#ececec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE CHANGED THE WORLD, AND LOST HIS SHOP. Germany, 1439. Johannes Gutenberg is a goldsmith with big ideas. His first one is magic mirrors for pilgrims. Half of Europe is coming to a festival next year. He borrows a lot of money, and makes thousands of them. “We are going to be RICH.” “What if they cancel it?”",
+  "They cancelled it. There was plague. It was put off for a year. He was in a room full of mirrors, and he owed money to everybody. So he told his partners that he had another idea. It was a secret. We know that it had something to do with LEAD. “It had better not be mirrors.” “It is NOT mirrors.”",
+  "In those days you had to copy a book by hand. One Bible took a monk more than a year. Gutenberg made little metal letters. You could put them together, print a page, and then use them again. He worked on it for about ten years. “My hand hurts.” “I can fix that.”",
+  "He needed a new ink that would stick to metal. He needed a press, like the ones that squashed grapes. It all had to work together. In about 1455 it did. He printed 180 Bibles, with 1,282 pages each, in the time that it took a monk to make one. “180! In THREE years!” “...I am out of a job.”",
+  "Then his partner, Fust, took him to court. He had lent him a fortune, and he wanted it back. Now. Just as the Bibles were ready to sell. Gutenberg lost. Fust took the press, the letters AND the Bibles. He took his best worker too. “MINE, I think.” “But I INVENTED it!”",
+  "Everybody else got rich. In 50 years there were print shops in more than 200 cities, and about 20 million books. Ideas could not be stopped any more. New science, new religion, new rude jokes: you could not burn them all. There were too many. “I have got THREE books!” “Who NEEDS three books?”",
+  "He never put his name on the Bible. He died in 1468, and nobody knows exactly where his grave is. There are 49 of those Bibles left. The last time that a full one was sold was in 1978. Today it might cost more than 30 million dollars. “And I owed HOW much?” “Please do not touch the glass.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Johannes Gutenberg, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Johannes_Gutenberg"
+  },
+  {
+   "label": "Gutenberg Bible, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gutenberg_Bible"
+  },
+  {
+   "label": "Movable type, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Movable_type"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Gutenberg has made thousands of mirrors for a festival next year. What happens?",
+  "options": [
+   "He sells them all",
+   "The festival is put off, because of plague",
+   "They melt"
+  ],
+  "answer": 1,
+  "explain": "So he had another idea."
+ },
+ "recap": [
+  "Printing with movable letters was invented in China by Bi Sheng, 400 years earlier. Korea had metal letters before Gutenberg as well.",
+  "Each Bible in the expensive version used the skins of about 170 calves.",
+  "In the end, the archbishop gave him a pension: some cloth, some corn, and about 2,000 litres of wine a year. Tax free."
+ ],
+ "note": "The mirrors, the secret and the court case are all in old legal papers. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was his first big idea?",
+   "options": [
+    "Magic mirrors",
+    "Magic beans",
+    "Shoes"
+   ],
+   "answer": 0,
+   "explain": "For pilgrims."
+  },
+  {
+   "q": "What was clever about his letters?",
+   "options": [
+    "They were gold",
+    "You could use them again and again",
+    "They could talk"
+   ],
+   "answer": 1,
+   "explain": "In any order."
+  },
+  {
+   "q": "How many Bibles did he print?",
+   "options": [
+    "One",
+    "Two million",
+    "About 180"
+   ],
+   "answer": 2,
+   "explain": "With 1,282 pages each."
+  },
+  {
+   "q": "Who took his press?",
+   "options": [
+    "His partner, Fust",
+    "The pope",
+    "A monk"
+   ],
+   "answer": 0,
+   "explain": "In court."
+  },
+  {
+   "q": "What could nobody stop after that?",
+   "options": [
+    "Rain",
+    "Ideas",
+    "Mirrors"
+   ],
+   "answer": 1,
+   "explain": "There were too many books to burn."
+  }
+ ]
+}

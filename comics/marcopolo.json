@@ -1,0 +1,110 @@
+{
+ "title": "A Million Lies",
+ "background": "#fbeadc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: A MILLION LIES. Venice, 1271. Marco Polo is 17. He has only just met his dad. His dad went off on a business trip before he was born, and was away for 15 years. Now he is going again. Marco, do you want to come? “To CHINA?”",
+  "They walked and rode for more than three years. He got ill, and it took him a year to get better. They crossed a desert where, he said, you could hear voices calling your name at night. He loved it. “Are we there yet?” “Ask me again in a YEAR.”",
+  "They got to the court of Kublai Khan. He ruled the biggest empire in the world. He liked this chatty boy, and his stories. He gave him a job, and sent him everywhere. Marco stayed for 17 years. “Tell me the one about the boats again.” “So there is this canal...”",
+  "He saw paper money. He saw black stones that you could burn. He saw a city with 12,000 bridges, and hot baths for everyone. He saw a \"unicorn\". It was ugly, he said, and it liked mud. It was a rhino. “They said that it would be PRETTIER.”",
+  "In 1295 they came home. They had been gone for 24 years. Their family did not know them. They would not let them in. So, the story goes, they ripped open their dirty old coats, and out fell rubies, diamonds and emeralds. “Uncle MARCO! Come IN!” “Oh, NOW you know me.”",
+  "Then there was a war with Genoa, and he was thrown in prison. In his cell there was a man called Rustichello. He wrote books about King Arthur. Marco was bored. He started talking. He did not stop for months. “...so then the Khan says to ME...” “Slow DOWN. I have only got one pen.”",
+  "It was a best-seller. Hardly anybody believed it. They called him \"Marco Millions\", because of all his big numbers. When he was dying, they say, his friends begged him to admit that he had made it up. I have not told you HALF of what I saw, he said. “Not even half.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Marco Polo, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marco_Polo"
+  },
+  {
+   "label": "The Travels of Marco Polo, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo"
+  },
+  {
+   "label": "Rustichello da Pisa, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rustichello_da_Pisa"
+  },
+  {
+   "label": "Kublai Khan, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kublai_Khan"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Marco has heard about unicorns. What does he actually see?",
+  "options": [
+   "A white horse",
+   "A rhino",
+   "A goat"
+  ],
+  "answer": 1,
+  "explain": "It liked mud."
+ },
+ "recap": [
+  "Columbus had his own copy of the book. He wrote notes all over it. Then he sailed off to find China, and bumped into America.",
+  "Marco did not bring pasta to Italy. They already had it. It is a myth from an American pasta magazine, in 1929.",
+  "He never mentions tea, or the Great Wall. So some people wonder if he really went. Most experts think that he did. The Great Wall that we see today was built later."
+ ],
+ "note": "The jewels in the coats, and his last words, are family stories that were written down much later. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How old was he when he left?",
+   "options": [
+    "7",
+    "17",
+    "70"
+   ],
+   "answer": 1,
+   "explain": "With a dad that he had just met."
+  },
+  {
+   "q": "Who gave him a job?",
+   "options": [
+    "Kublai Khan",
+    "King Arthur",
+    "The pope"
+   ],
+   "answer": 0,
+   "explain": "He liked the stories."
+  },
+  {
+   "q": "What was the \"unicorn\"?",
+   "options": [
+    "A fish",
+    "A horse",
+    "A rhino"
+   ],
+   "answer": 2,
+   "explain": "They said that it would be prettier."
+  },
+  {
+   "q": "Where did he tell his story?",
+   "options": [
+    "In prison",
+    "At a party",
+    "On a ship"
+   ],
+   "answer": 0,
+   "explain": "To a man who wrote about King Arthur."
+  },
+  {
+   "q": "What did he say when he was dying?",
+   "options": [
+    "I made it up",
+    "I have not told half of what I saw",
+    "Where is my coat?"
+   ],
+   "answer": 1,
+   "explain": "Not even half."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "The Battle of the Bees",
+ "background": "#fbeec8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BATTLE OF THE BEES. East Africa, November 1914. The British want to take the German port of Tanga, in what is now Tanzania. They have 8,000 men. The Germans have about 1,000. The British send a polite message, to say that they are coming. “It is only fair.” “Thank you. We will get READY.”",
+  "The soldiers from India had been on a boat for a month, and were seasick. Nobody had checked the beach. They landed in a swamp, in the dark, and walked into a jungle. “Sir, are we lost?” “Not lost. Exploring.”",
+  "The German commander, von Lettow-Vorbeck, had gone for a ride round town on a bicycle the night before, to have a look. He hid his men and his machine guns. Most of his soldiers were Africans, called askari. They were excellent. “Wait for it.” “Waiting, sir.”",
+  "Then the shooting started. The bullets hit some beehives in the trees. They were huge. They were full. And they were FURIOUS. “What is that humming noise?” “I thought that it was you.”",
+  "Millions of bees went for both sides. But most of them went for the British. Men threw down their guns, and ran for the sea. One signaller was stung over 300 times. “RUN! RUN FOR THE BOATS!” “THEY ARE IN MY TROUSERS!”",
+  "The British left behind so many guns, and so many bullets, that the Germans used them for the next year. Newspapers said that the Germans had trained the bees. They had not. It was everybody's first time. “Trained bees?” “Let them think it, sir.”",
+  "The war in East Africa went on for four years. There were hardly any roads, so about a million African men were made to carry everything on their backs. Around 100,000 of them died. Most of their names were never written down. “Remember them as well.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Battle of Tanga, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tanga"
+  },
+  {
+   "label": "Paul von Lettow-Vorbeck, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Paul_von_Lettow-Vorbeck"
+  },
+  {
+   "label": "Carrier Corps, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carrier_Corps"
+  },
+  {
+   "label": "The East African campaign, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The bullets have hit something in the trees. What comes out?",
+  "options": [
+   "Monkeys",
+   "Millions of angry bees",
+   "Coconuts"
+  ],
+  "answer": 1,
+  "explain": "They were not on anybody's side."
+ },
+ "recap": [
+  "Von Lettow-Vorbeck never lost a big battle in Africa. He gave up two weeks after the war ended, because nobody had told him.",
+  "The British official history describes the bees. It calls the whole attack one of the most notable failures in British military history.",
+  "Nairobi has a monument to the African soldiers and carriers, and a part of the city called Kariakor, after the Carrier Corps."
+ ],
+ "note": "The bees, the bicycle and the warning are in the records. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How did the Germans know that the British were coming?",
+   "options": [
+    "The British told them",
+    "A parrot",
+    "They guessed"
+   ],
+   "answer": 0,
+   "explain": "It was good manners."
+  },
+  {
+   "q": "How did the German commander check the town?",
+   "options": [
+    "By balloon",
+    "On a bicycle",
+    "In disguise as a tree"
+   ],
+   "answer": 1,
+   "explain": "On his own, at night."
+  },
+  {
+   "q": "What made the bees angry?",
+   "options": [
+    "Singing",
+    "Bad honey",
+    "Bullets hitting their hives"
+   ],
+   "answer": 2,
+   "explain": "Fair enough."
+  },
+  {
+   "q": "What did the British leave behind?",
+   "options": [
+    "A huge amount of guns and bullets",
+    "A cake",
+    "A flag"
+   ],
+   "answer": 0,
+   "explain": "The Germans were very grateful."
+  },
+  {
+   "q": "Who suffered most in this war?",
+   "options": [
+    "The bees",
+    "The African carriers",
+    "The generals"
+   ],
+   "answer": 1,
+   "explain": "About 100,000 of them died."
+  }
+ ]
+}

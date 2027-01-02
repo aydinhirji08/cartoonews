@@ -1,0 +1,106 @@
+{
+ "title": "A Steam Train, In a Tunnel",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: A STEAM TRAIN, IN A TUNNEL. London, 1860. The streets are jammed. Carts, cabs, cows. It takes longer to cross London than to get here from Brighton. There is horse poo up to your ankles. A lawyer called Charles Pearson has an idea. He says: go UNDER it. “Trains. In DRAINS.” “Have you been drinking?”",
+  "People laughed at him for 20 years. One preacher said that it would disturb the DEVIL. Then they dug a huge trench right along the road, put a roof on it, and put the road back on top. A sewer burst, and filled it with poo. They started again. “That is NOT water.” “Keep digging.”",
+  "On 10 January 1863 it opened. It was the first underground railway in the world. There was just one little problem. There were no electric trains. They were STEAM trains. In a tunnel. With coal fires. “Progress! *cough*” “I have gone BLACK.”",
+  "It was like sitting in a chimney. The company said that the smoke was GOOD for your chest. It sent people with coughs there on purpose. The staff asked if they could grow beards, to filter the air. “Breathe it IN!” “Is my beard working?”",
+  "And they LOVED it. 38,000 people went on it on the first day. They had to run extra trains. In the first year it was nine and a half million. You sat on soft seats, with gas lamps. You got there in 18 minutes. “18 MINUTES!” “AGAIN!”",
+  "They had to let the steam out somewhere. In one posh street, they knocked down two houses to make a hole. The neighbours were cross. So they built a pretend front, with pretend windows and a pretend door. It is still there. People still get pizza sent there, as a joke. “Nobody is answering.” “It is five feet thick, sir.”",
+  "Charles Pearson never saw it. He died four months before it opened. They had offered him money. He said no: I am the servant of the city. Today it has 272 stations, and about three million people use it every day. Nobody ever looks at anybody. “Thank you, Charles.” “Shh. We do not TALK on here.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Metropolitan Railway, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Metropolitan_Railway"
+  },
+  {
+   "label": "London Underground, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/London_Underground"
+  },
+  {
+   "label": "Charles Pearson, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charles_Pearson"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The tunnels are full of smoke. What does the railway company say?",
+  "options": [
+   "\"Sorry\"",
+   "\"It is good for your chest\"",
+   "\"Hold your breath\""
+  ],
+  "answer": 1,
+  "explain": "Is my beard working?"
+ },
+ "recap": [
+  "The fake houses are at 23 and 24 Leinster Gardens.",
+  "Electric trains came in 1890.",
+  "There is a special mosquito that lives in the Tube. It bites."
+ ],
+ "note": "The smoke, the beards, the sewer and the fake houses are all real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who thought of it?",
+   "options": [
+    "Charles Pearson",
+    "The Queen",
+    "A mole"
+   ],
+   "answer": 0,
+   "explain": "Trains in drains."
+  },
+  {
+   "q": "What did the first trains run on?",
+   "options": [
+    "Electricity",
+    "Steam",
+    "Horses"
+   ],
+   "answer": 1,
+   "explain": "In a tunnel."
+  },
+  {
+   "q": "Why did staff want beards?",
+   "options": [
+    "To be warm",
+    "For fun",
+    "To filter the smoke"
+   ],
+   "answer": 2,
+   "explain": "Is it working?"
+  },
+  {
+   "q": "What is strange about two houses in Leinster Gardens?",
+   "options": [
+    "They are not real",
+    "They are haunted",
+    "They move"
+   ],
+   "answer": 0,
+   "explain": "Just a front."
+  },
+  {
+   "q": "How many people came on the first day?",
+   "options": [
+    "Ten",
+    "38,000",
+    "A million"
+   ],
+   "answer": 1,
+   "explain": "They loved it."
+  }
+ ]
+}

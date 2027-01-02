@@ -1,0 +1,106 @@
+{
+ "title": "He Danced 160 Kilometres",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE DANCED 160 KILOMETRES. London, 1600. This is Will Kempe. He is the funniest man in England. He was in Shakespeare's company. He played the fools. But he kept adding his own jokes. Shakespeare was not happy. They have... stopped working together. “And THEN the pig said...” “That is not in the SCRIPT, Will.”",
+  "So he made a bet. He would dance, a proper morris dance, with bells on his legs, all the way from London to Norwich. That is about 177 kilometres. It was February. “Jingle jingle.” “In the SNOW?”",
+  "Off he went. A man with a drum came along, and one to check that he did not cheat. Huge crowds ran after him. At one place they gave him so much beer that he had to have a little lie-down. “I am just resting my bells.” “He is a LEGEND.”",
+  "Near Chelmsford a big strong butcher said that he would dance with him. He gave up after half a mile. I would not do it for 100 pounds, he puffed. A young woman laughed at him. Give ME the bells, she said. “I am going to be SICK.” “Lend me a skirt pin.”",
+  "She tucked up her skirt, tied the bells on, and danced a whole mile with him. She did not even puff. He never found out her name. In his book he calls her his \"merry Maid Marian\". “Jingle jingle jingle!” “She is BETTER than me!”",
+  "The roads were awful. At one giant puddle two lads tried to follow him. One of them got stuck in the mud, up to his waist. Kempe did not stop. He nearly fell in himself, and lost a shoe or two. “HELP!” “Cannot stop! DANCING!”",
+  "It took him nine days of dancing, and about four weeks with the rests. In Norwich the mayor gave him five pounds, and 40 shillings a year for life. He jumped over the churchyard wall. They hung up his shoes in the town hall. \"Nine days' wonder\", he called it. “Speech!” “Ow.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "William Kempe, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/William_Kempe"
+  },
+  {
+   "label": "Morris dance, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Morris_dance"
+  },
+  {
+   "label": "Lord Chamberlain's Men, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lord_Chamberlain%27s_Men"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "A strong butcher gives up after half a mile. Who dances next?",
+  "options": [
+   "A horse",
+   "A young woman who laughed at him",
+   "The mayor"
+  ],
+  "answer": 1,
+  "explain": "Give me the bells."
+ },
+ "recap": [
+  "He wrote a book about it, because people said that he had made it up.",
+  "Norwich has a path named after him, and wooden statues of him.",
+  "His next idea was to dance over the Alps to Italy. He may have tried."
+ ],
+ "note": "This is all from his own book, and he did like to show off. Nobody knows exactly why he left Shakespeare. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Kempe do before?",
+   "options": [
+    "He was a comic actor",
+    "He was a butcher",
+    "He was a mayor"
+   ],
+   "answer": 0,
+   "explain": "With Shakespeare."
+  },
+  {
+   "q": "What was on his legs?",
+   "options": [
+    "Springs",
+    "Bells",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explain": "Jingle jingle."
+  },
+  {
+   "q": "What happened to the butcher?",
+   "options": [
+    "He won",
+    "He fell in a hole",
+    "He gave up after half a mile"
+   ],
+   "answer": 2,
+   "explain": "I am going to be sick."
+  },
+  {
+   "q": "How many days did he dance?",
+   "options": [
+    "Nine",
+    "90",
+    "One"
+   ],
+   "answer": 0,
+   "explain": "With rests."
+  },
+  {
+   "q": "What did Norwich hang up?",
+   "options": [
+    "His hat",
+    "His shoes",
+    "Him"
+   ],
+   "answer": 1,
+   "explain": "In the town hall."
+  }
+ ]
+}

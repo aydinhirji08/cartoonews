@@ -1,0 +1,98 @@
+{
+ "title": "199 Years to Build a Mistake",
+ "background": "#e6f2f6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: 199 YEARS TO BUILD A MISTAKE. Pisa, Italy, 1173. The city is rich, and it wants to show off. It is going to build the best bell tower in the world. In white marble. Nobody has checked the ground. The ground is basically soup. “It will stand for EVER!” “Is it meant to squelch?”",
+  "The base is only three metres deep. By 1178 they had got to the third floor. Somebody stood back, and tilted his head. Hmm. “Is it me, or...?” “It is not you.”",
+  "Then there was a war. So they stopped. For nearly 100 YEARS. This was the best thing that could have happened. The soup had time to set. If they had just carried on, the whole thing would have fallen over. “We are at WAR! Leave it!” “Oh no. What a shame.”",
+  "In 1272 a new builder had a go. He had a clever idea. To hide the lean, he made the next floors taller on one side than on the other. So now it was wonky AND bent, like a banana. And it sank some more. “NOBODY will notice.” “My EYES hurt.”",
+  "More wars. More stops. It was finished in 1372, 199 years after they had started. It was 56 metres tall. It was leaning like a drunk uncle at a wedding. They put in seven very heavy bells. Yes. On top. “Do NOT ring them too hard.”",
+  "Mussolini thought that it was embarrassing. In 1934 he had holes drilled, and poured in 80 tons of concrete, to fix it. It sank FASTER. In the Second World War, an American sergeant was sent to blow it up, if there were Germans in it. He thought that it was too pretty. “I am not blowing that up.”",
+  "In 1990 it was shut. It was about to fall. Engineers took a bit of earth out from under the high side, one spoon at a time. It worked. It moved back by 45 centimetres. They COULD have made it straight. Everybody shouted: NO! DON'T YOU DARE! “But that is the POINT of it!” “Hold my arm up. Is it straight?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Leaning Tower of Pisa, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The tower is leaning. How does the new builder try to hide it?",
+  "options": [
+   "He paints it",
+   "He makes one side of the next floors taller",
+   "He plants a tree"
+  ],
+  "answer": 1,
+  "explain": "So now it is bent like a banana."
+ },
+ "recap": [
+  "The soft ground that made it lean has also saved it from at least four big earthquakes. It does not shake like the rest of the town.",
+  "It should be safe for about 200 or 300 years.",
+  "There are two other leaning towers in Pisa. Nobody takes photos with them."
+ ],
+ "note": "The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was wrong with the ground?",
+   "options": [
+    "It was too soft",
+    "It was too hot",
+    "It was too high"
+   ],
+   "answer": 0,
+   "explain": "Basically soup."
+  },
+  {
+   "q": "Why was the war lucky?",
+   "options": [
+    "They won a prize",
+    "The ground had time to get firmer",
+    "The builders got better"
+   ],
+   "answer": 1,
+   "explain": "Nearly 100 years."
+  },
+  {
+   "q": "How long did it take to finish?",
+   "options": [
+    "A year",
+    "19 years",
+    "199 years"
+   ],
+   "answer": 2,
+   "explain": "To build a mistake."
+  },
+  {
+   "q": "What did Mussolini's concrete do?",
+   "options": [
+    "It made it sink faster",
+    "It fixed it",
+    "It turned it pink"
+   ],
+   "answer": 0,
+   "explain": "Well done."
+  },
+  {
+   "q": "Why did they not make it straight?",
+   "options": [
+    "They could not",
+    "Everybody loves it wonky",
+    "They forgot"
+   ],
+   "answer": 1,
+   "explain": "That is the point of it."
+  }
+ ]
+}

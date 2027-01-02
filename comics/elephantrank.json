@@ -1,0 +1,106 @@
+{
+ "title": "The Elephant Who Outranked You",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE ELEPHANT WHO OUTRANKED YOU. Nagasaki, Japan, 1728. The shogun has asked for an elephant. So a ship has come from Vietnam, with two of them. Nobody knows what to do next. “What does it EAT?” “Everything.”",
+  "The girl elephant died after a few months. People had been giving her too many sweets. But the boy, who was seven, was fine. He had to get to the shogun. It was 1,400 kilometres. On foot. “I only gave her ONE.” “Nobody feed him.”",
+  "Orders went ahead. Sweep the road. Tie up the cows. No bells. No dogs. No standing and pointing. Have ready: 100 kilos of leaves, 100 kilos of straw, and 50 steamed buns with no filling. “No FILLING?” “He is very clear about it.”",
+  "In Kyoto the emperor wanted to see him. But nobody can meet the emperor if they have no rank. So they gave the elephant one. He was now a lord, of the junior fourth rank. That was higher than most of the people in the room. “It BOWED!” “It outranks ME.”",
+  "The emperor wrote him a poem. Everybody went elephant mad. There were elephant books, elephant toys and elephant hats. At the mountains, he got tired, and would not move. They gave him a rest, and more buns. “Elephant hat?” “...Go on, then.”",
+  "After 74 days he got to Edo. The shogun loved him, and had him round to the castle, lots of times. Then the bill came in. He ate a LOT of buns. “Who is a big boy?” “Sire, about the buns...”",
+  "After about 12 years they gave him to a farmer. He did not look after him well, and the elephant died when he was 21. People were sorry. They still celebrate the day he arrived. 28 April is Elephant Day in Japan. “He should have had a friend.” “He should.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Tokugawa Yoshimune, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_Yoshimune"
+  },
+  {
+   "label": "Edo, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edo"
+  },
+  {
+   "label": "Kyōhō, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kyōhō"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The elephant cannot meet the emperor unless he is important. What do they do?",
+  "options": [
+   "Send him home",
+   "Make him a lord",
+   "Paint him gold"
+  ],
+  "answer": 1,
+  "explain": "It outranks me."
+ },
+ "recap": [
+  "The rank was \"junior fourth\". Many lords never got that high.",
+  "He walked about 20 kilometres a day.",
+  "When he had to cross a river, they tied about 30 boats together to make a bridge."
+ ],
+ "note": "The rank, the poem and the buns are all in the records. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where did the elephant come from?",
+   "options": [
+    "Vietnam",
+    "Canada",
+    "Egypt"
+   ],
+   "answer": 0,
+   "explain": "By ship."
+  },
+  {
+   "q": "How did he get to Edo?",
+   "options": [
+    "By boat",
+    "He walked",
+    "In a box"
+   ],
+   "answer": 1,
+   "explain": "1,400 kilometres."
+  },
+  {
+   "q": "What did he want with no filling?",
+   "options": [
+    "Pies",
+    "Socks",
+    "Steamed buns"
+   ],
+   "answer": 2,
+   "explain": "He is very clear about it."
+  },
+  {
+   "q": "What did the emperor give him?",
+   "options": [
+    "A poem",
+    "A hat",
+    "A bath"
+   ],
+   "answer": 0,
+   "explain": "And a rank."
+  },
+  {
+   "q": "When is Elephant Day in Japan?",
+   "options": [
+    "1 April",
+    "28 April",
+    "Every day"
+   ],
+   "answer": 1,
+   "explain": "The day he arrived in Kyoto."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "The Man Who Made You Wear a Mask",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MAN WHO MADE YOU WEAR A MASK. Harbin, in the far north of China, December 1910. It is minus 20. People are coughing. Then they are dead. It takes about a day or two. Nobody who gets it lives. Nobody knows what it is.",
+  "The government sends a doctor. He is 31. He is called Wu Lien-teh. He is from Malaya. He went to Cambridge. He speaks better English than Chinese. He has got a microscope, and one student. “Is this ALL of you?” “It is a good microscope.”",
+  "Everybody knew that plague came from rats and fleas. He looked. It was plague. But there were no sick rats. It was in the lungs. He said something that nobody had said before. It is in people's BREATH. “It is in the AIR.” “Rubbish.”",
+  "So he made a mask. It was cheap: cotton, and gauze, and a knot at the back. He told everybody to wear one. A famous French doctor laughed at him. He went into a ward without one. He said that he was not going to be told what to do. A few days later he was dead.",
+  "Now they listened. He closed the railway. It was New Year, and everybody wanted to go home. He turned 120 train carriages into hospital rooms. He had police stop people from leaving. They were all in masks. Does this remind you of anything? “How LONG for?” “Until it stops.”",
+  "There was one more thing. Thousands of bodies lay outside, in the frozen ground. Nobody could bury them. People thought that it was wrong to burn the dead. He asked the emperor. The emperor said yes. They were burned at the end of January. By March it had stopped. About 60,000 people had died. It could have been millions.",
+  "He was the first Malayan ever put up for a Nobel Prize. He set up hospitals all over China. His mask turned into the N95, more or less. In 2020 everybody in the world had one in their pocket. Hardly anybody knew his name. “Thank you, Dr Wu.” “Over your NOSE, please.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Wu Lien-teh, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wu_Lien-teh"
+  },
+  {
+   "label": "Manchurian plague, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Manchurian_plague"
+  },
+  {
+   "label": "N95 respirator, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/N95_respirator"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Everybody thinks that plague comes from rats. What does Dr Wu find out?",
+  "options": [
+   "It is in the soup",
+   "It is in the air that people breathe",
+   "It is magic"
+  ],
+  "answer": 1,
+  "explain": "Rubbish, they said."
+ },
+ "recap": [
+  "Google put him on its front page on his birthday, in 2021.",
+  "In 1911 he ran the first big international science meeting in China. It was all about the plague.",
+  "In Penang, where he was born, there is a road named after him."
+ ],
+ "note": "All of this is well recorded, in his own book as well. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How cold was it in Harbin?",
+   "options": [
+    "Minus 20",
+    "Plus 30",
+    "Just right"
+   ],
+   "answer": 0,
+   "explain": "In December."
+  },
+  {
+   "q": "What did everybody think spread plague?",
+   "options": [
+    "Cats",
+    "Rats and fleas",
+    "Music"
+   ],
+   "answer": 1,
+   "explain": "Not this time."
+  },
+  {
+   "q": "What was his mask made of?",
+   "options": [
+    "Gold",
+    "Paper",
+    "Cotton and gauze"
+   ],
+   "answer": 2,
+   "explain": "With a knot."
+  },
+  {
+   "q": "What did he use for hospital rooms?",
+   "options": [
+    "Train carriages",
+    "Tents",
+    "Boats"
+   ],
+   "answer": 0,
+   "explain": "120 of them."
+  },
+  {
+   "q": "Why did he close the railway?",
+   "options": [
+    "It was broken",
+    "So that it would not spread",
+    "To save money"
+   ],
+   "answer": 1,
+   "explain": "Until it stops."
+  }
+ ]
+}

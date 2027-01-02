@@ -1,0 +1,106 @@
+{
+ "title": "What Was in His Mouth",
+ "background": "#e6eaee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WHAT WAS IN HIS MOUTH. New York, 30 April 1789. George Washington is about to become the first president. He is 57 years old. He has one tooth left. “Mmph.” “Are you all right, sir?”",
+  "His false teeth were not made of wood. That is a myth. They were made of lead, brass, hippo ivory, the teeth of cows and horses, and the teeth of other people. “HIPPO?” “It is the last part that matters.”",
+  "They were held together by strong metal springs. If he relaxed, his mouth flew open. He had to clench his jaw all day long. That is why he looks so grumpy in every picture. “Thish ish my HAPPY fashe.” “Oh, you poor man.”",
+  "Now the other part. In May 1784 his account book says that he paid \"Negroes for 9 Teeth\". They were people who were enslaved on his own farm. The price was 122 shillings. Their names were not written down. “We had names.”",
+  "We do not know whether those nine teeth ended up in his mouth. We do not know if anybody really had a choice. You could sell teeth in those days, if you were poor. But these people could not say no to him, even on a good day. “Who do you say no to, if they own you?”",
+  "He had been pulling out his own teeth, and paying dentists, since he was 24. He was ashamed of it. He hardly ever spoke in public. His second big speech was only 135 words long. It is still the shortest ever. “Thank you. Goodbye.” “Was that IT?”",
+  "One set of his teeth is still on show at his house, Mount Vernon. People come to laugh at them. Then they read the card next to it. It is good to know both. “I thought that it was just a funny story.” “It is a true one.”"
+ ],
+ "sources": "Mount Vernon, JSTOR Daily, Wikipedia",
+ "links": [
+  {
+   "label": "Washington's teeth: questions and answers, Mount Vernon",
+   "url": "https://www.mountvernon.org/george-washington/health/teeth/"
+  },
+  {
+   "label": "Were George Washington's Teeth Taken from Enslaved People?, JSTOR Daily",
+   "url": "https://daily.jstor.org/were-george-washingtons-teeth-taken-from-enslaved-people"
+  },
+  {
+   "label": "George Washington's teeth, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/George_Washington%27s_teeth"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "What were George Washington's false teeth NOT made of?",
+  "options": [
+   "Hippo ivory",
+   "Wood",
+   "Other people's teeth"
+  ],
+  "answer": 1,
+  "explain": "That bit is a myth."
+ },
+ "recap": [
+  "In his will, Washington said that the 123 people he owned himself should be freed after his wife died. She freed them early. More than 150 others belonged to her first husband's family, and stayed enslaved.",
+  "Ivory stains and cracks, and ends up looking a bit like wood. That may be where the myth comes from.",
+  "The record of the nine teeth is in the accounts that his farm manager kept."
+ ],
+ "note": "The panels about the nine teeth are serious. The record is real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How many real teeth did he have when he became president?",
+   "options": [
+    "One",
+    "Thirty-two",
+    "None"
+   ],
+   "answer": 0,
+   "explain": "He lost that one later."
+  },
+  {
+   "q": "What is a myth about his false teeth?",
+   "options": [
+    "That they hurt",
+    "That they were wooden",
+    "That they had springs"
+   ],
+   "answer": 1,
+   "explain": "They never were."
+  },
+  {
+   "q": "What does his account book say?",
+   "options": [
+    "He paid for a new hat",
+    "He owed money",
+    "He paid enslaved people for nine teeth"
+   ],
+   "answer": 2,
+   "explain": "In 1784."
+  },
+  {
+   "q": "What do we not know?",
+   "options": [
+    "If those teeth were used for him",
+    "When he was born",
+    "Where he lived"
+   ],
+   "answer": 0,
+   "explain": "The book does not say."
+  },
+  {
+   "q": "Why did he look so grumpy in pictures?",
+   "options": [
+    "He hated artists",
+    "He had to hold his teeth shut",
+    "He was hungry"
+   ],
+   "answer": 1,
+   "explain": "They had springs in them."
+  }
+ ]
+}

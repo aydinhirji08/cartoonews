@@ -1,0 +1,106 @@
+{
+ "title": "The Dog Who Went Down with the Ship",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE DOG WHO WENT DOWN WITH THE SHIP. Portsmouth, England, 19 July 1545. This is the Mary Rose. She is Henry VIII's favourite warship. She is 34 years old. She has about 90 guns, 500 men, and one small brown dog, who catches the rats. “Who is a good boy?” “There is one in the biscuits.”",
+  "The French have come, with more than 200 ships. Henry is watching from the castle. He is having lunch. The Mary Rose sails out, and fires all of the guns on one side. Then she starts to turn. “That is MY ship!” “Lovely, sire.”",
+  "A gust of wind hit her. She leaned over. The gun doors on the low side were still open. The sea came in. The captain shouted across to another ship: \"I have the sort of men that I cannot rule!\" “SHUT THE DOORS!” “Which ones?!”",
+  "It took a few minutes. There were nets over the decks, to keep the French out. They kept the men in. Fewer than 40 out of 500 got away. Henry saw it all. He could hear them. So could the captain's wife, who was standing next to him.",
+  "She lay in the mud for 437 years. Then, in 1982, they lifted half of her out of the sea. About 60 million people watched it on TV. The lifting frame slipped, with a CRUNCH. Everybody screamed. She was fine. “WHAT was THAT?!” “I cannot LOOK.”",
+  "The mud had kept everything. There were 19,000 things. Bows. Shoes. A wallet. Dice. A surgeon's chest. Combs, with 500-year-old lice still in them. And by the door of the carpenter's cabin was a little skeleton. “It is a dog.” “He stayed.”",
+  "They have named him Hatch. He was about two years old, and part terrier. He is in the museum in Portsmouth, next to the ship. He had hardly any bones from walks. He had lived at sea. He was good at his job. “Good boy, Hatch.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Mary Rose, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mary_Rose"
+  },
+  {
+   "label": "Battle of the Solent, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Solent"
+  },
+  {
+   "label": "Portsmouth, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Portsmouth"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "They find a small skeleton by the carpenter's door. Who is it?",
+  "options": [
+   "A rat",
+   "The ship's dog",
+   "A child"
+  ],
+  "answer": 1,
+  "explain": "They named him Hatch."
+ },
+ "recap": [
+  "About one in three of the crew may have come from outside England. One had grown up in North Africa or Spain.",
+  "The archers had bent backs, from pulling such strong bows.",
+  "They sprayed the ship with water and wax for 30 years, so that she would not crumble."
+ ],
+ "note": "The sinking, the finds and the dog are real. Experts still argue about exactly why she went down. The dialogue is mostly invented.",
+ "quiz": [
+  {
+   "q": "Whose favourite ship was the Mary Rose?",
+   "options": [
+    "Henry VIII's",
+    "The king of France's",
+    "Hatch's"
+   ],
+   "answer": 0,
+   "explain": "He saw it sink."
+  },
+  {
+   "q": "How did the water get in?",
+   "options": [
+    "Through the roof",
+    "Through the open gun doors",
+    "A whale"
+   ],
+   "answer": 1,
+   "explain": "When she leaned over."
+  },
+  {
+   "q": "When was she lifted out?",
+   "options": [
+    "1545",
+    "1745",
+    "1982"
+   ],
+   "answer": 2,
+   "explain": "On live TV."
+  },
+  {
+   "q": "What was still in the combs?",
+   "options": [
+    "Lice",
+    "Gold",
+    "Hair gel"
+   ],
+   "answer": 0,
+   "explain": "500 years old."
+  },
+  {
+   "q": "What was Hatch's job?",
+   "options": [
+    "Catching rats",
+    "Cooking",
+    "Steering"
+   ],
+   "answer": 0,
+   "explain": "Good boy."
+  }
+ ]
+}

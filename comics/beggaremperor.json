@@ -1,0 +1,106 @@
+{
+ "title": "From Beggar to Emperor",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: FROM BEGGAR TO EMPEROR. China, 1344. There is no rain. There are locusts. There is plague. In a few weeks, a boy of 16 called Zhu loses his father, his mother and his brother. He has nothing. He does not even have anywhere to bury them.",
+  "A temple took him in. Then it ran out of food as well. So they gave him a bowl, and sent him out to beg. He walked for three years. He met everybody that China had forgotten about. “Anything? Please?” “Half a bun.”",
+  "The Mongol rulers were falling apart. Rebels wore red scarves. Zhu joined them. He was clever, and brave, and he had a very big chin. In a few years he was not just one of them. He was in charge. “Who is next?” “You were a MONK in May.”",
+  "In 1363 his last big rival came at him with huge tower ships, chained together. Zhu had small ones. But he had fire. He sent in boats full of gunpowder. It was one of the biggest sea battles ever. It was on a LAKE. “Why are they TIED?” “Thank you, lads!”",
+  "In 1368 he was emperor. He called his dynasty Ming: \"bright\". It lasted for 276 years. He worked every day until midnight. In eight days he once read 1,660 letters. He wanted farmers to have land, and bad officials to be very, very sorry. “NEXT letter.” “It is three in the morning.”",
+  "And he trusted nobody. He thought that everybody was laughing at him because he had been poor. He started to have people killed: friends, generals, and then their families, and then anybody who knew them. It was tens of thousands of people.",
+  "His wife, Empress Ma, was the only one who could say no to him. She had once burned her own skin by hiding hot cakes in her shirt for him, when they were poor. When she was dying, she would not see a doctor. She knew that he would kill the doctor if it did not work. “Listen to people.” “...I will try.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Hongwu Emperor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hongwu_Emperor"
+  },
+  {
+   "label": "Battle of Lake Poyang, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Lake_Poyang"
+  },
+  {
+   "label": "Empress Ma, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Empress_Ma_(Hongwu)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The beggar is emperor now. How does he spend his evenings?",
+  "options": [
+   "Dancing",
+   "Reading letters until midnight",
+   "Fishing"
+  ],
+  "answer": 1,
+  "explain": "Next letter."
+ },
+ "recap": [
+  "There are two kinds of portrait of him. In one he is handsome. In the other he has a chin like a shovel. Nobody knows which is right.",
+  "He sent out a rule book to every village. People had to own a copy.",
+  "He had 26 sons. That went about as well as you would think."
+ ],
+ "note": "His life is well recorded. The hot cakes and the doctor are famous stories about his wife. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Zhu when he was young?",
+   "options": [
+    "A prince",
+    "A beggar",
+    "A chef"
+   ],
+   "answer": 1,
+   "explain": "Half a bun."
+  },
+  {
+   "q": "What did the rebels wear?",
+   "options": [
+    "Red scarves",
+    "Blue hats",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "The Red Turbans."
+  },
+  {
+   "q": "What was wrong with his rival's ships?",
+   "options": [
+    "They were made of paper",
+    "They were pink",
+    "They were chained together"
+   ],
+   "answer": 2,
+   "explain": "Thank you, lads."
+  },
+  {
+   "q": "What does \"Ming\" mean?",
+   "options": [
+    "Bright",
+    "Big",
+    "Angry"
+   ],
+   "answer": 0,
+   "explain": "It lasted for 276 years."
+  },
+  {
+   "q": "Who could say no to him?",
+   "options": [
+    "His horse",
+    "His wife",
+    "His mum"
+   ],
+   "answer": 1,
+   "explain": "Empress Ma."
+  }
+ ]
+}

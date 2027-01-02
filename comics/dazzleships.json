@@ -1,0 +1,102 @@
+{
+ "title": "How to Hide a Ship: Paint It Like a Zebra",
+ "background": "#f4e4ec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HOW TO HIDE A SHIP: PAINT IT LIKE A ZEBRA. The Atlantic, 1917. German submarines are sinking British ships faster than anybody can build them. Every week dozens of them go down. They need a way to hide. “Can we paint them blue?” “The sea keeps changing colour.”",
+  "An artist called Norman Wilkinson had an idea on a cold train. You cannot hide a ship. So do the opposite. Paint it with mad stripes and zigzags, so that it is impossible to understand. “Make it SCREAM.” “Have you been drinking?”",
+  "A submarine captain looked through his periscope for a few seconds. He had to guess how fast you were going, and which way. Then he had to aim at where you WOULD be. With the stripes, he could not even tell which end was the front. “It is going left. No. Right. No...” “I have got a headache.”",
+  "They set up a studio in an art school. About twenty young women painted little wooden ships in crazy patterns. Then they looked at them through a periscope, on a turntable. No two ships were allowed to be the same. “More pink.” “MORE pink.”",
+  "King George came to have a look. He had been in the navy for years. They asked him which way the model was going. \"South by west,\" he said. It was going east-southeast. “It is WHAT?” “Thank you, Your Majesty.”",
+  "By the end of the war more than 2,000 ships had been dazzled. Harbours looked like a modern art show. Sailors had mixed feelings. “My mum saw us coming in.” “What did she say?”",
+  "Did it work? We are still not sure. The numbers do not prove it. But the crews loved it. They felt as if somebody was looking after them. And you could not say that it was boring. “Can I have my BIKE like that?” “You would never see it coming.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Dazzle camouflage, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dazzle_camouflage"
+  },
+  {
+   "label": "Norman Wilkinson, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Norman_Wilkinson_(artist)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The sea keeps changing colour, so you cannot hide a ship. What did they do?",
+  "options": [
+   "Nothing",
+   "Painted it with crazy stripes",
+   "Made it invisible"
+  ],
+  "answer": 1,
+  "explain": "To confuse the enemy."
+ },
+ "recap": [
+  "Pablo Picasso is said to have seen a striped cannon in Paris, and claimed that his own kind of art had invented it.",
+  "A modern study tested it again, and found that it may have helped a bit, by making ships look as if they were turning.",
+  "The United States did it as well. They called it \"razzle dazzle\"."
+ ],
+ "note": "The king's wrong answer comes from Wilkinson's own story. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was sinking the ships?",
+   "options": [
+    "Submarines",
+    "Whales",
+    "Icebergs"
+   ],
+   "answer": 0,
+   "explain": "German U-boats."
+  },
+  {
+   "q": "What did the stripes do?",
+   "options": [
+    "They made ships faster",
+    "They made it hard to see where a ship was going",
+    "They scared fish"
+   ],
+   "answer": 1,
+   "explain": "So the torpedo missed."
+  },
+  {
+   "q": "Who painted the models?",
+   "options": [
+    "Sailors",
+    "The king",
+    "Women from an art school"
+   ],
+   "answer": 2,
+   "explain": "On a turntable."
+  },
+  {
+   "q": "How did the king do in the test?",
+   "options": [
+    "He got it completely wrong",
+    "He got it right",
+    "He refused"
+   ],
+   "answer": 0,
+   "explain": "And he was a navy man."
+  },
+  {
+   "q": "Did it really work?",
+   "options": [
+    "Yes, for certain",
+    "Nobody is quite sure",
+    "No, never"
+   ],
+   "answer": 1,
+   "explain": "But the crews liked it."
+  }
+ ]
+}

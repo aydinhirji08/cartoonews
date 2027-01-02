@@ -1,0 +1,106 @@
+{
+ "title": "The Funniest Newspaper in Hell",
+ "background": "#ecefe0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE FUNNIEST NEWSPAPER IN HELL. Ypres, Belgium, February 1916. The British soldiers cannot say \"Ypres\", so they call it \"Wipers\". The whole town has been bombed flat. In the ruins, Captain Fred Roberts finds something amazing. “It is a PRINTING PRESS!” “Does it make tea?”",
+  "One of his sergeants had been a printer before the war. They dragged it into a cellar full of rats, and got it working. Then they started a newspaper, with shells falling all around them. “What shall we put in it, sir?” “Jokes.”",
+  "It was called \"The Wipers Times\". It had fake adverts in it. One said that there was a nice house to let, with lovely views, and that it was \"well ventilated\". It was a house with no roof, in the middle of a battlefield. “\"Ideal for a small family.\"” “\"Gas laid on.\"”",
+  "Another one asked: \"Are you a victim to Optimism?\" Do you wake up in the morning, and feel that all is going well for the Allies? Do you believe our newspapers? Then you are ill. We can cure you. “It is ME. I have got it.” “Two days in the trenches should do it.”",
+  "They laughed at generals who had never been near the front. They laughed at war reporters. They laughed at themselves. One general wanted to shut it down. Another one said no: it was keeping the men alive. “This is about ME!” “Surely not, sir.”",
+  "They had too many poems. Everybody at the front was writing them. They had to print a warning, and ask people to please stop, or to send in some normal sentences as well. “Roses are red, this trench is-” “NO.”",
+  "They made 23 issues, in three years. Roberts won a medal for bravery. After the war he tried to get a job at a real newspaper. They offered him the crossword. “The CROSSWORD?” “Four letters, sir. Begins with \"S\".”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The Wipers Times, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Wipers_Times"
+  },
+  {
+   "label": "Ypres, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ypres"
+  },
+  {
+   "label": "Battle of the Somme, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Somme"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "They have found a printing press in a ruined town. What kind of newspaper do they make?",
+  "options": [
+   "Serious war news",
+   "A joke newspaper",
+   "A cookbook"
+  ],
+  "answer": 1,
+  "explain": "With fake adverts."
+ },
+ "recap": [
+  "They had no letter \"e\" or \"y\" to spare, so they could only print one page at a time.",
+  "The name changed whenever they moved: the \"New Church Times\", the \"Kemmel Times\", the \"Somme Times\" and, at the end, the \"Better Times\".",
+  "Roberts got an old friend, Jack Pearson, to help. They both survived."
+ ],
+ "note": "The paper, the adverts and the crossword are real. We have shortened the adverts. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What does \"Wipers\" mean?",
+   "options": [
+    "Ypres, said badly",
+    "Window cleaners",
+    "Socks"
+   ],
+   "answer": 0,
+   "explain": "British soldiers could not say it."
+  },
+  {
+   "q": "Where did they print the paper?",
+   "options": [
+    "In London",
+    "In a cellar full of rats",
+    "On a boat"
+   ],
+   "answer": 1,
+   "explain": "While being bombed."
+  },
+  {
+   "q": "What was the cure for \"optimism\"?",
+   "options": [
+    "Tea",
+    "Sleep",
+    "Two days in the trenches"
+   ],
+   "answer": 2,
+   "explain": "It worked every time."
+  },
+  {
+   "q": "What did they get too much of?",
+   "options": [
+    "Poems",
+    "Money",
+    "Cheese"
+   ],
+   "answer": 0,
+   "explain": "Everybody was writing them."
+  },
+  {
+   "q": "What job was Roberts offered later?",
+   "options": [
+    "King",
+    "Writing the crossword",
+    "Weather man"
+   ],
+   "answer": 1,
+   "explain": "He was not happy."
+  }
+ ]
+}

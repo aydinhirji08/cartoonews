@@ -1,0 +1,106 @@
+{
+ "title": "Where Is My Reward?",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WHERE IS MY REWARD?. Kyushu, Japan, 1274. The Mongols are landing. This is Takezaki Suenaga. He is a samurai. He has five men, no money, and a big mouth. He wants to go FIRST. “ME! ME FIRST!” “Could we wait for the army?”",
+  "He charged straight at the Mongols, with about five men. They shot his horse. They shot him. A friend had to come and save him. He thought that it went really well. “Did you SEE that?” “I saw you fall off.”",
+  "Samurai got land for being brave. So he waited for his reward. And waited. Nothing came. The government had won no land. There was nothing to give. “Where is my STUFF?” “It was a draw, really.”",
+  "So he sold his horse, and went 1,000 kilometres to see the boss in person. It took about two months. Nobody would let him in. He would NOT go home. “I can wait.” “He has been here all week.”",
+  "In the end, an important man came out to listen. \"Did you kill anybody?\" No. \"Were you badly hurt?\" A bit. \"So what DID you do?\" I was FIRST. “Is that it?” “FIRST. Write it down.”",
+  "It worked. They were so surprised that they gave him some land and a horse. He was one of about 120 people who got anything. He cried with joy. “I KNEW it!” “Please go home now.”",
+  "And then, to make sure that nobody EVER forgot, he had it all painted, on two long scrolls. They are still here. They are the best pictures that we have of the whole war. He is in nearly all of them. “Make me taller.” “Again?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Takezaki Suenaga, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Takezaki_Suenaga"
+  },
+  {
+   "label": "Mōko Shūrai Ekotoba, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mōko_Shūrai_Ekotoba"
+  },
+  {
+   "label": "Battle of Bun'ei, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bun%27ei"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "They ask Suenaga what he did in the battle. What does he say?",
+  "options": [
+   "I won it",
+   "I was first",
+   "I hid"
+  ],
+  "answer": 1,
+  "explain": "Write it down."
+ },
+ "recap": [
+  "In the pictures he is pale and bleeding, and bombs are going off. He did not hide the bad bits.",
+  "He fought again in 1281. He had lost his helmet, so he tied his shin guards to his head.",
+  "The scrolls are now in Japan's museum of imperial treasures."
+ ],
+ "note": "The trip, the questions and the scrolls are all real. He tells the story himself on the scrolls. The dialogue is shortened and made modern.",
+ "quiz": [
+  {
+   "q": "What did Suenaga want to be?",
+   "options": [
+    "Emperor",
+    "First",
+    "A painter"
+   ],
+   "answer": 1,
+   "explain": "Me! Me first!"
+  },
+  {
+   "q": "Why was there no reward?",
+   "options": [
+    "They had won no land",
+    "They forgot",
+    "He had lost"
+   ],
+   "answer": 0,
+   "explain": "Nothing to give."
+  },
+  {
+   "q": "What did he sell to pay for the trip?",
+   "options": [
+    "His house",
+    "His brother",
+    "His horse"
+   ],
+   "answer": 2,
+   "explain": "Then he got a new one."
+  },
+  {
+   "q": "What did he get in the end?",
+   "options": [
+    "Land and a horse",
+    "Nothing",
+    "A medal"
+   ],
+   "answer": 0,
+   "explain": "Please go home now."
+  },
+  {
+   "q": "How do we know all of this?",
+   "options": [
+    "A song",
+    "He had it painted",
+    "A Mongol told us"
+   ],
+   "answer": 1,
+   "explain": "He is in nearly all of it."
+  }
+ ]
+}

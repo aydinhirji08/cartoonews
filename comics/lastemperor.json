@@ -1,0 +1,106 @@
+{
+ "title": "The Last One Was a Kid",
+ "background": "#eaeaf2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE LAST ONE WAS A KID. Ravenna, Italy, AD 475. There is a new emperor. He has the biggest name in history: Romulus, like the man who started Rome, and Augustus, like the first emperor. He is about 14. “It is a bit heavy.” “Stand up straight, sire.”",
+  "It was not his idea. His dad, Orestes, was the general, and ran everything. Before that he had been a secretary. For Attila the Hun. It was an interesting family. “Sit there. Say nothing.” “Yes, Dad.”",
+  "There was not much left to rule. Britain was gone. Spain and Africa were gone. Most of France was gone. People made fun of his name. They called him Augustulus. It means \"little emperor\". “Ooh, look, it is Mini Augustus!” “I can hear you.”",
+  "The army was mostly Germans by now. They wanted land to live on. His father said no. So they picked their own leader, a big man with a moustache, called Odoacer. His father was killed.",
+  "In September AD 476, Odoacer walked into the palace. The boy must have known what happened to old emperors. But Odoacer looked at him, and felt sorry for him. “Are you going to kill me?” “How old are you?”",
+  "He sent him to live with his family, in a big villa by the sea near Naples. He even gave him money, every year: 6,000 gold coins. It was the best ending that any emperor had had in ages. “I get to KEEP the beach?”",
+  "Odoacer did not bother to be emperor. He put the crown and the cloak in a box, and posted them to the other emperor, in Constantinople. We do not need these any more. That was it. That was the fall of Rome. “Is that... it?” “That is it. Good game.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Romulus Augustulus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Romulus_Augustulus"
+  },
+  {
+   "label": "Odoacer, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Odoacer"
+  },
+  {
+   "label": "Fall of the Western Roman Empire, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The new boss has caught the boy emperor. What does he do with him?",
+  "options": [
+   "Puts him in prison",
+   "Sends him to live by the sea, with pocket money",
+   "Makes him a cook"
+  ],
+  "answer": 1,
+  "explain": "6,000 gold coins a year."
+ },
+ "recap": [
+  "The eastern half of the empire carried on for almost another 1,000 years. They called themselves Romans the whole time.",
+  "We do not know when Romulus died. He may still have been alive 30 years later.",
+  "So Rome began and ended with a Romulus. The first one is probably made up. The last one was real, and he was a kid."
+ ],
+ "note": "Some historians say that the western empire really ended in 480, when another emperor, Julius Nepos, died. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How old was the last emperor, about?",
+   "options": [
+    "4",
+    "14",
+    "84"
+   ],
+   "answer": 1,
+   "explain": "And his dad was in charge."
+  },
+  {
+   "q": "What does \"Augustulus\" mean?",
+   "options": [
+    "Little emperor",
+    "Big nose",
+    "August"
+   ],
+   "answer": 0,
+   "explain": "It was a joke about him."
+  },
+  {
+   "q": "Who did his father use to work for?",
+   "options": [
+    "Caesar",
+    "Cleopatra",
+    "Attila the Hun"
+   ],
+   "answer": 2,
+   "explain": "He was his secretary."
+  },
+  {
+   "q": "What did Odoacer do with the crown?",
+   "options": [
+    "He posted it to the other emperor",
+    "He wore it",
+    "He sold it"
+   ],
+   "answer": 0,
+   "explain": "He did not need it."
+  },
+  {
+   "q": "What happened to the other half of the empire?",
+   "options": [
+    "It fell on the same day",
+    "It went on for almost 1,000 years",
+    "It moved to Spain"
+   ],
+   "answer": 1,
+   "explain": "In Constantinople."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "200 Tools, And He Drew All of Them",
+ "background": "#e2f2ea",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: 200 TOOLS, AND HE DREW ALL OF THEM. Near Córdoba, about the year 1000. Somebody is going to cut you open. There is no proper painkiller. The man with the knife has never seen a picture of what is inside you. But today is your lucky day. It is al-Zahrawi. “Good morning!” “Is it?”",
+  "Most doctors thought that surgery was a job for barbers and butchers. Al-Zahrawi had seen what they did. One man had cut into a swelling without knowing what was under it. It was a big blood vessel. So he wrote a book. “I just... had a go.” “You HAD A GO?”",
+  "It took him 50 years, and had 30 volumes. The last one was just surgery. He drew about 200 tools: knives, hooks, saws, scissors, needles and spoons. He had invented many of them himself. Nobody had ever drawn them before. “What is THAT one for?” “You do not want to know.”",
+  "His best trick was the thread. If you sew somebody up inside, how do you get the stitches out later? You do not. He used thread made from animal gut. The body just melts it away. Surgeons used it for the next 1,000 years. “It disappears.” “INSIDE me?!”",
+  "He fixed broken bones with plaster. He took out bad tonsils. He made false teeth out of ox bone, and tied loose ones in with gold wire. And he said, always, to think about the patient first, whether they were rich or poor. “How do I look?” “A bit like an ox.”",
+  "In the 1100s his book was put into Latin. For 500 years it was THE book for surgeons in Europe. One of the most famous, Guy de Chauliac, quoted him more than 200 times. “As the great Albucasis says...” “It is al-ZAHRAWI.”",
+  "Look at the tools on a tray in a hospital today. He would know them. He would also be very, very jealous of the painkillers. So next time that you go to the dentist, think of 1,000 years ago, and say thank you. “You will not feel a thing.” “They do not feel it?! AT ALL?!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Al-Zahrawi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Al-Zahrawi"
+  },
+  {
+   "label": "Kitab al-Tasrif, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Al-Tasrif"
+  },
+  {
+   "label": "Catgut suture, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Catgut_suture"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "He has sewn up the inside of a patient. How does he get the stitches out?",
+  "options": [
+   "With a hook",
+   "He does not. They melt away.",
+   "He asks them to jump"
+  ],
+  "answer": 1,
+  "explain": "The thread was made from animal gut."
+ },
+ "recap": [
+  "The street where he lived in Córdoba still has a sign with his name on it.",
+  "He was also one of the first to describe haemophilia. He noticed that it ran in families.",
+  "He had a fake knife, with the blade hidden, so that nervous patients would not see it."
+ ],
+ "note": "The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did doctors think of surgery?",
+   "options": [
+    "It was for butchers and barbers",
+    "It was fun",
+    "It was magic"
+   ],
+   "answer": 0,
+   "explain": "He changed their minds."
+  },
+  {
+   "q": "What was new about his book?",
+   "options": [
+    "It was pink",
+    "It had drawings of the tools",
+    "It was tiny"
+   ],
+   "answer": 1,
+   "explain": "About 200 of them."
+  },
+  {
+   "q": "What was his special thread made of?",
+   "options": [
+    "Gold",
+    "Spaghetti",
+    "Animal gut"
+   ],
+   "answer": 2,
+   "explain": "So it melted."
+  },
+  {
+   "q": "What were his false teeth made of?",
+   "options": [
+    "Ox bone",
+    "Wood",
+    "Cheese"
+   ],
+   "answer": 0,
+   "explain": "Tied in with gold."
+  },
+  {
+   "q": "What did Europe call him?",
+   "options": [
+    "Bob",
+    "Albucasis",
+    "The Ox"
+   ],
+   "answer": 1,
+   "explain": "Close enough."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "1,000 Tonnes of Nothing",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: 1,000 TONNES OF NOTHING. The Arctic, 1576. Martin Frobisher is looking for a short cut to China. He sails into a bay, in what is now Canada. He is sure that this is it. It is not. It is a bay. He names it after himself. “China is JUST round here.” “Those are icebergs, sir.”",
+  "He met some Inuit. At first they traded. Then five of his men rowed off, and did not come back. He was sure that they had been taken. He grabbed a man, kayak and all, and took him to London. The man died there within two weeks. We do not know his name.",
+  "Somebody had also picked up a black stone. It was as big as a loaf. A lady put it on the fire, and it sparkled. Three experts said: that is just a rock. The fourth one was Italian. He said: GOLD! “GOLD!” “It is from the COAL box.”",
+  "\"How did you do that?\" they asked him. \"You have to know how to please nature,\" he said. That should have been a clue. Everybody went mad. The queen put money in. In 1578 he went back, with 15 ships, and 400 men. It was the biggest Arctic trip ever. “How much gold?” “ALL OF IT!”",
+  "They dug. In the snow. With frozen fingers. They filled the ships with more than 1,000 tonnes of black rock. A storm sank the ship with their house on it. But it did not matter. They were RICH. “My hands have gone BLUE.” “Blue GOLD hands.”",
+  "Back in England they built a huge new oven to melt it. They heated it. They hit it. They added things. They tried for FIVE YEARS. There was no gold in it. None. It was hornblende. It is a rock. It is quite a nice one. “Turn it UP!” “It IS up.”",
+  "The man who had raised the money went to prison. They used the rock to mend roads in Kent. There is a wall made of it in Dartford. You can go and touch it. It is the most expensive wall in England. And Frobisher Bay is still on the map. China is still not there. “It IS sparkly!” “That is what WE said.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Martin Frobisher, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Martin_Frobisher"
+  },
+  {
+   "label": "Frobisher Bay, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Frobisher_Bay"
+  },
+  {
+   "label": "Kodlunarn Island, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kodlunarn_Island"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "They have brought home 1,000 tonnes of \"gold\". What is it really?",
+  "options": [
+   "Silver",
+   "Just rock",
+   "Cheese"
+  ],
+  "answer": 1,
+  "explain": "It is quite a nice one."
+ },
+ "recap": [
+  "Inuit told the story of Frobisher's lost men for 300 years. In their version, the men were left behind, built a boat, and tried to get home.",
+  "Their holes are still there. People called the place \"Kodlunarn\": White Man's Island.",
+  "The town on the bay is Iqaluit, the capital of Nunavut."
+ ],
+ "note": "The rock, the oven, the wall and the quotes are real. In 1577 he took three more Inuit to England, and they died, too. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Frobisher looking for?",
+   "options": [
+    "A short cut to China",
+    "A lost dog",
+    "Penguins"
+   ],
+   "answer": 0,
+   "explain": "It is just round here."
+  },
+  {
+   "q": "How many experts said that it was just a rock?",
+   "options": [
+    "None",
+    "Three",
+    "A hundred"
+   ],
+   "answer": 1,
+   "explain": "They went with the fourth."
+  },
+  {
+   "q": "How much did they dig up?",
+   "options": [
+    "One bucket",
+    "A tonne",
+    "More than 1,000 tonnes"
+   ],
+   "answer": 2,
+   "explain": "In the snow."
+  },
+  {
+   "q": "What did they use it for in the end?",
+   "options": [
+    "Mending roads",
+    "Rings",
+    "Soup"
+   ],
+   "answer": 0,
+   "explain": "And a wall."
+  },
+  {
+   "q": "What is on the bay now?",
+   "options": [
+    "China",
+    "The capital of Nunavut",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explain": "Iqaluit."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "The Emperor Who Made Chairs",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE EMPEROR WHO MADE CHAIRS. China, 1620. The emperor has died, after one month in the job. His son is 15. Nobody has taught him very much. Nobody has asked him what he likes. He likes wood. “Is this door OAK?” “Sire, there is a crown.”",
+  "He was brilliant at it. He made a folding bed, so that it was easier to move. He made tiny palaces, with doors that opened. He made a table with a fountain, where little balls danced on the water. “Pass me the small saw.” “There is a WAR, sire.”",
+  "He did it all himself. He sent his servants out to sell a few of his things in the market, in secret. He did not tell people who made them. He just wanted to know if they would sell. They did. “A lovely piece. Who made it?” “Er. A... local man.”",
+  "A man called Wei had noticed something. When the boy was sawing, he did not listen. So Wei always brought the important papers at just that moment. \"You deal with it,\" said the emperor. So Wei did. “Sign here. Or shall I?” “Mm. Glue.”",
+  "So Wei ran China. He put his enemies in prison. Good men who spoke up were tortured, and killed. He had temples built to himself, while he was still alive. In the north, the army was losing.",
+  "In 1625 the emperor went out in a little boat. It tipped over. He never got well again. He died when he was 21. His brother took over, and got rid of Wei. But it was too late. The Ming dynasty fell 17 years later. “He was just a kid.” “Nobody asked him.”",
+  "People call him the worst emperor of the Ming. That may be true. But just imagine if he had been born in the house next door to the palace. There would be a shop. There would be a queue outside. And everybody would have a really good chair. “It folds.” “I will take SIX.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Tianqi Emperor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tianqi_Emperor"
+  },
+  {
+   "label": "Wei Zhongxian, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wei_Zhongxian"
+  },
+  {
+   "label": "Ming dynasty, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ming_dynasty"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Wei wants to run the country. When does he bring the papers?",
+  "options": [
+   "At breakfast",
+   "When the emperor is busy sawing",
+   "At night"
+  ],
+  "answer": 1,
+  "explain": "Mm. Glue."
+ },
+ "recap": [
+  "None of his furniture is known for sure to have survived. That is a real shame.",
+  "He is called the Tianqi emperor. Tianqi means \"opened by heaven\".",
+  "A huge explosion hit Beijing in 1626. Nobody is completely sure what it was. It was probably the gunpowder store."
+ ],
+ "note": "The woodwork, Wei and the boat are all in records from the time. His enemies wrote some of them. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the emperor love?",
+   "options": [
+    "War",
+    "Making things from wood",
+    "Cats"
+   ],
+   "answer": 1,
+   "explain": "Is this door oak?"
+  },
+  {
+   "q": "What could his bed do?",
+   "options": [
+    "Fold up",
+    "Fly",
+    "Sing"
+   ],
+   "answer": 0,
+   "explain": "Easier to move."
+  },
+  {
+   "q": "How did he find out if his things were good?",
+   "options": [
+    "He asked his mum",
+    "A prize",
+    "He had them sold in secret"
+   ],
+   "answer": 2,
+   "explain": "A local man."
+  },
+  {
+   "q": "Who really ran China?",
+   "options": [
+    "Wei",
+    "His brother",
+    "A carpenter"
+   ],
+   "answer": 0,
+   "explain": "Sign here."
+  },
+  {
+   "q": "How old was he when he died?",
+   "options": [
+    "81",
+    "21",
+    "12"
+   ],
+   "answer": 1,
+   "explain": "After the boat."
+  }
+ ]
+}

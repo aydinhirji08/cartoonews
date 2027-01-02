@@ -1,0 +1,110 @@
+{
+ "title": "The Statue of a Leg",
+ "background": "#f2e4de",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE STATUE OF A LEG. Saratoga, New York, October 1777. General Benedict Arnold is the best fighter that America has. He has just been told to stay in his tent. He hates his boss, and his boss hates him. “Stay out of the battle.” “We will see.”",
+  "He jumped on a horse, and galloped right into the middle of it. He led the charge that won the battle. It was the win that made France join the war on America's side. “COME ON, boys!” “He is not even supposed to BE here!”",
+  "He was shot in the leg, the same one that had been hit before. Then his horse fell on it. The doctors wanted to cut it off. He would not let them. It healed five centimetres shorter. “I wish it had been my HEART.” “Hold still, sir.”",
+  "His boss got a gold medal. Arnold got a limp, and a pile of bills. He married Peggy Shippen, who was 18, and had friends on the British side. He began to think about who would pay him better. “They owe me THOUSANDS.” “I know someone who pays.”",
+  "In 1780 he offered to sell the British the fort at West Point, for £20,000. His contact was Major John André. Then André was stopped on the road. The plans were in his sock. “What is in your SOCK, sir?” “...My foot?”",
+  "Arnold heard about it at breakfast. He kissed his wife goodbye, and ran for a British ship. He got part of the money. André was hanged as a spy. Even the Americans who did it felt sorry for him. “Arnold has betrayed us. Whom can we trust now?”",
+  "At Saratoga there is a monument to \"the most brilliant soldier\" of the army. It is a carving of a boot. It does not say his name anywhere. It is there for the leg. “Where is the rest of him?” “That was the good bit.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Benedict Arnold, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Benedict_Arnold"
+  },
+  {
+   "label": "John André, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_André"
+  },
+  {
+   "label": "Battles of Saratoga, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battles_of_Saratoga"
+  },
+  {
+   "label": "Boot Monument, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Boot_Monument"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "Arnold has been caught out. How did the Americans learn about his plan?",
+  "options": [
+   "He told them",
+   "The papers were hidden in a man's sock",
+   "A dog found it"
+  ],
+  "answer": 1,
+  "explain": "Always check the socks."
+ },
+ "recap": [
+  "In America, \"a Benedict Arnold\" still means a traitor.",
+  "A story says that he asked a prisoner what the Americans would do if they caught him. Cut off your leg and bury it with honour, the man said, and hang the rest of you.",
+  "He moved to London, where people did not trust him either."
+ ],
+ "note": "Washington's line is as people remembered it. So is \"I wish it had been my heart\", slightly changed. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Arnold do at Saratoga?",
+   "options": [
+    "He won the battle, against orders",
+    "He hid",
+    "He had a nap"
+   ],
+   "answer": 0,
+   "explain": "He was very brave."
+  },
+  {
+   "q": "Why did that win matter so much?",
+   "options": [
+    "It ended the war",
+    "France joined in",
+    "There was cake"
+   ],
+   "answer": 1,
+   "explain": "It changed everything."
+  },
+  {
+   "q": "What did he try to sell to the British?",
+   "options": [
+    "A horse",
+    "His leg",
+    "The fort at West Point"
+   ],
+   "answer": 2,
+   "explain": "For £20,000."
+  },
+  {
+   "q": "Where were the plans hidden?",
+   "options": [
+    "In a sock",
+    "In a pie",
+    "In a tree"
+   ],
+   "answer": 0,
+   "explain": "On Major André."
+  },
+  {
+   "q": "What is on his monument?",
+   "options": [
+    "His face",
+    "A boot, and no name",
+    "A horse"
+   ],
+   "answer": 1,
+   "explain": "Just the leg."
+  }
+ ]
+}

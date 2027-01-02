@@ -1,0 +1,106 @@
+{
+ "title": "The Man Who Helped Drake Rob Spain",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MAN WHO HELPED DRAKE ROB SPAIN. Panama, 1572. Some English pirates are robbing a Spanish town, at three in the morning. It is not going well. A man runs out of the dark, and shouts: is this Captain Drake's boat? People shoot at him. He keeps coming. “Let me ON!” “Who are YOU?”",
+  "His name was Diego. The Spanish had made him a slave. He knew everything: where they kept the silver, and how many guards there were. And he knew some people in the hills who hated the Spanish even more than Drake did. “You need my friends.” “Do I?”",
+  "They were called the Cimarrons. They were Africans who had got away, and built their own towns in the jungle. They had been fighting the Spanish for years. Diego set up a meeting. They took Drake up a hill, and showed him a tree with steps cut in it. “Up there.” “What is up there?”",
+  "From the top you could see two oceans at once. The Atlantic was behind them. In front was the Pacific. No English captain had ever seen it. Drake said that he would sail on it one day. Then they went down, and robbed a train of mules, carrying tonnes of silver. They had to bury half of it. They could not carry it. “I am going THERE.” “Silver first.”",
+  "Diego went to England with him, as a free man, with wages. In 1577 they set off again. This time it was a secret: right round the world. Diego spoke Spanish and English. Drake could not have done it without him. They robbed the whole coast of South America. One ship had 26 tonnes of silver. “ENGLISH?! HERE?!” “Good evening.”",
+  "On an island off Chile they were attacked. Diego was hit by arrows, more than 20 of them, they said. He lived for about another year. He died near the Moluccas, on the other side of the world. He had gone further than almost anybody alive.",
+  "Drake got home in 1580, with a ship full of treasure. He was the first captain to go all the way round, and live. The queen made him a knight. He also traded in slaves when he was young. Both things are true. Everybody knows his name. Now you know Diego's, too. “Why is there no statue of HIM?” “Good question.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Francis Drake, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Francis_Drake"
+  },
+  {
+   "label": "Cimarron people, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cimarron_people_(Panama)"
+  },
+  {
+   "label": "Golden Hind, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Golden_Hind"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Diego's friends show Drake a tall tree with steps. What can he see from the top?",
+  "options": [
+   "A castle",
+   "Two oceans",
+   "His house"
+  ],
+  "answer": 1,
+  "explain": "I am going there."
+ },
+ "recap": [
+  "The queen's share of Drake's treasure was more than her income for a whole year.",
+  "His ship was called the Golden Hind. There is a copy of it in London.",
+  "The Cimarrons made the Spanish sign a peace treaty in the end. They got their own free towns."
+ ],
+ "note": "Diego, the Cimarrons and the tree are all in English reports from the time. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What had the Spanish done to Diego?",
+   "options": [
+    "Made him a slave",
+    "Given him a boat",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "So he ran."
+  },
+  {
+   "q": "Who were the Cimarrons?",
+   "options": [
+    "Spanish soldiers",
+    "Africans who had escaped",
+    "Monkeys"
+   ],
+   "answer": 1,
+   "explain": "With their own towns."
+  },
+  {
+   "q": "What did they have to bury?",
+   "options": [
+    "A sword",
+    "A dog",
+    "Half of the silver"
+   ],
+   "answer": 2,
+   "explain": "They could not carry it."
+  },
+  {
+   "q": "Why was Diego so useful on the big trip?",
+   "options": [
+    "He spoke Spanish and English",
+    "He could fly",
+    "He was a chef"
+   ],
+   "answer": 0,
+   "explain": "Good evening."
+  },
+  {
+   "q": "What did Drake get when he came home?",
+   "options": [
+    "A telling-off",
+    "He was made a knight",
+    "A pie"
+   ],
+   "answer": 1,
+   "explain": "In 1581."
+  }
+ ]
+}

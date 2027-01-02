@@ -1,0 +1,106 @@
+{
+ "title": "Eight Months Pregnant, With a Sword",
+ "background": "#fae6de",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: EIGHT MONTHS PREGNANT, WITH A SWORD. Vinland, North America, about 1010. Some Vikings are trying to live here. Leif's sister has come too. Her name is Freydis. She is very pregnant, and not in the mood. “Lovely place for a walk!” “My feet are the size of SHEEP.”",
+  "People already lived there. At first, they traded. The locals gave them furs. They loved the red cloth, and they loved the milk. It was going really well. “Red, please.” “MILK! They like the MILK!”",
+  "Then a Viking bull ran out of the woods, bellowing. Nobody there had ever seen a cow. They ran for their lives. When they came back, they brought an army. “WHAT THE HELL IS THAT?” “It is only Gerald!”",
+  "The locals had a big dark ball on a pole. They threw it, and it landed with a horrible noise. The Vikings had no idea what it was. The brave, fierce Vikings turned round, and ran. “RUN!” “WHAT IS IT? I DO NOT KNOW! RUN!”",
+  "Freydis came out of her hut. She saw them all running past. She could not keep up. She was furious. She shouted that if SHE had a weapon, she would fight better than any of them. “COWARDS! COME BACK HERE!” “Sorry! Cannot stop!”",
+  "So she picked up a sword from the ground. The locals were coming right at her. She turned to face them. She pulled her top open, slapped the flat of the sword against her bare chest, and screamed. “COME ON THEN!”",
+  "They looked at her. They looked at each other. They got back in their boats, and left. The Vikings came back, and said well done. They all went home to Greenland soon after that. There were too many people here already, and there was only one Freydis. “Nope. Nope nope nope.” “That is what I THOUGHT.”"
+ ],
+ "sources": "The Saga of Erik the Red, Wikipedia",
+ "links": [
+  {
+   "label": "Freydis, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Freydís_Eiríksdóttir"
+  },
+  {
+   "label": "Saga of Erik the Red, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Saga_of_Erik_the_Red"
+  },
+  {
+   "label": "Vinland, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vinland"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The warriors are all running away. Freydis is eight months pregnant. What does she do?",
+  "options": [
+   "She hides",
+   "She picks up a sword, and screams",
+   "She has a nap"
+  ],
+  "answer": 1,
+  "explain": "It worked."
+ },
+ "recap": [
+  "Nobody is sure which people the Vikings met. They may have been the ancestors of the Beothuk or the Mi'kmaq.",
+  "There is another saga in which Freydis is a villain, and has a lot of people killed. The two stories do not agree at all.",
+  "The mystery weapon may have been a big stone in a leather bag. The Algonquin had a weapon like that."
+ ],
+ "note": "This is from the Saga of Erik the Red. The dialogue is invented, and so is the name Gerald.",
+ "quiz": [
+  {
+   "q": "What did the locals like to trade for?",
+   "options": [
+    "Books",
+    "Red cloth and milk",
+    "Hats"
+   ],
+   "answer": 1,
+   "explain": "It went well, for a while."
+  },
+  {
+   "q": "What scared them away the first time?",
+   "options": [
+    "A bull",
+    "A storm",
+    "A song"
+   ],
+   "answer": 0,
+   "explain": "It was only Gerald."
+  },
+  {
+   "q": "What did the Viking men do?",
+   "options": [
+    "They fought",
+    "They hid",
+    "They ran"
+   ],
+   "answer": 2,
+   "explain": "All of them."
+  },
+  {
+   "q": "What did Freydis do?",
+   "options": [
+    "She fought back on her own",
+    "She ran too",
+    "She cried"
+   ],
+   "answer": 0,
+   "explain": "With a sword and a scream."
+  },
+  {
+   "q": "Why did the Vikings leave in the end?",
+   "options": [
+    "They were bored",
+    "There were too few of them",
+    "They ran out of cows"
+   ],
+   "answer": 1,
+   "explain": "People already lived there."
+  }
+ ]
+}

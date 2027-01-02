@@ -1,0 +1,110 @@
+{
+ "title": "Corporal Jackie Was a Baboon",
+ "background": "#f2ecd4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: CORPORAL JACKIE WAS A BABOON. South Africa, 1915. Albert Marr is joining the army. He has one question. Can he bring his baboon? “He is called Jackie.” “...Can he march?”",
+  "He could. They gave him a uniform, with a cap and buttons, a badge and his own pay book. When an officer walked past, Jackie stood up straight, and saluted. “Did he just SALUTE me?” “He is very polite, sir.”",
+  "He ate with a knife and fork. He lit cigarettes for the men. At night he was the best guard in the whole army, because he could hear and smell the enemy long before anybody else. “Got a light, Jackie?” “Cheers, mate.”",
+  "In Egypt in 1916, Albert was shot in the shoulder. Jackie stayed next to him, and licked the wound until the stretcher came. Nobody could get him to leave. “Good lad. I am all right.”",
+  "They were in the trenches in Belgium in April 1918, when shells began to fall. Jackie was seen trying to build a little wall of stones around himself. He was hit in the arm and the leg. “HELP him! Please!”",
+  "A doctor said that he would try. He had never done it before. He took the leg off, with chloroform. He did not think that the baboon would live. He did. He got a medal, and became a corporal. “He was a very good patient.” “Well done, Corporal.”",
+  "They sailed home together in 1919. Jackie had his own discharge papers. He lived on Albert's farm until he died, in 1921. Albert lived to be 84. They had gone through the whole war side by side. “Best soldier I ever met.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Corporal Jackie, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Corporal_Jackie"
+  },
+  {
+   "label": "Jackie, the Baboon Mascot of 3 SAI, South African Military History Society",
+   "url": "https://www.samilitaryhistory.org/vol162sr.html"
+  },
+  {
+   "label": "Jack, the railway baboon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jack_(baboon)"
+  },
+  {
+   "label": "South African Overseas Expeditionary Force, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/South_African_Overseas_Expeditionary_Force"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Albert's baboon is allowed to join the army. What does he do when an officer walks past?",
+  "options": [
+   "Bites him",
+   "Salutes",
+   "Steals his hat"
+  ],
+  "answer": 1,
+  "explain": "Perfect manners."
+ },
+ "recap": [
+  "Jackie was with the 3rd South African Infantry Regiment.",
+  "He and Albert raised money for wounded soldiers in London. It was half a crown to shake his hand, and five shillings for a kiss.",
+  "Another South African baboon, called Jack, had worked on the railways in the 1880s. He changed the signals, and never made a mistake."
+ ],
+ "note": "Jackie is real. Some of the stories about him come from one old article, so the details may have grown a bit. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Jackie?",
+   "options": [
+    "A baboon",
+    "A dog",
+    "A small man"
+   ],
+   "answer": 0,
+   "explain": "In a uniform."
+  },
+  {
+   "q": "Why was he a good guard?",
+   "options": [
+    "He never slept",
+    "He could hear and smell better than people",
+    "He had a big gun"
+   ],
+   "answer": 1,
+   "explain": "Much better."
+  },
+  {
+   "q": "What did he do when Albert was shot?",
+   "options": [
+    "He ran off",
+    "He laughed",
+    "He stayed and licked the wound"
+   ],
+   "answer": 2,
+   "explain": "He would not leave."
+  },
+  {
+   "q": "What did he get after he was hurt?",
+   "options": [
+    "A medal and a promotion",
+    "A banana",
+    "A wooden horse"
+   ],
+   "answer": 0,
+   "explain": "Corporal Jackie."
+  },
+  {
+   "q": "Where did he live after the war?",
+   "options": [
+    "In a zoo",
+    "On Albert's farm",
+    "In London"
+   ],
+   "answer": 1,
+   "explain": "They went home together."
+  }
+ ]
+}

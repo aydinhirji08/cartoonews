@@ -1,0 +1,106 @@
+{
+ "title": "He Wrote to the Queen",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE WROTE TO THE QUEEN. China, 1830s. Britain is mad about tea. China only wants silver for it. So British traders find something else to sell: opium. It is a drug, and you cannot stop. It is against the law in China. They sell it anyway. “Psst.” “We SAID no.”",
+  "It went everywhere. Farmers, soldiers, and even people at the palace could not do without it. There were millions of them. Families lost everything.",
+  "The emperor sent for his most honest man. He was called Lin Zexu. He could not be bought. People called him \"Lin the Clear Sky\". He had a beard, a plan, and a lot of chemicals. “Fix it. Please.” “Yes, sire.”",
+  "First, he wrote to Queen Victoria. She was 20. Your own country does not allow opium, he said. So why do you send it to us? Where is your conscience? It was a very good letter. She never got it. Nobody would take it. “\"Let us be sensible about this.\"” “I did not see that.”",
+  "So he took it. All of it. 20,000 chests: more than 1,000 tonnes. In June 1839 he mixed it with salt and lime, in big pits by the sea. It took 500 men 23 days. Then he let the tide wash it away. He wrote a poem, to say sorry to the sea. “Sorry, fish.” “It STINKS.”",
+  "Britain sent warships. They had steam engines and new guns. China had old forts. It lost. Thousands of people were killed. It had to pay for the drugs, open its ports, and hand over an island called Hong Kong. In London a young MP stood up and said: I do not know of a more unjust war.",
+  "They blamed Lin. They sent him to the far end of the country. He dug canals there, and people loved him. There is a statue of him in New York. In China they teach every child about that war. In Britain, most people have never heard of it. “We did WHAT?” “Ask your teacher.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Lin Zexu, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lin_Zexu"
+  },
+  {
+   "label": "First Opium War, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Opium_War"
+  },
+  {
+   "label": "Destruction of opium at Humen, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Destruction_of_opium_at_Humen"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Lin wants Britain to stop sending drugs. What does he try first?",
+  "options": [
+   "A war",
+   "A letter to the queen",
+   "A wall"
+  ],
+  "answer": 1,
+  "explain": "She never got it."
+ },
+ "recap": [
+  "26 June is now the UN's day against drugs. It is about the time that he finished destroying them.",
+  "Lin got one thing wrong: in Britain, opium was still legal. Britain gave Hong Kong back in 1997.",
+  "The MP was William Gladstone. Later he was prime minister four times."
+ ],
+ "note": "The letter, the pits and the poem are real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Britain want from China?",
+   "options": [
+    "Tea",
+    "Snow",
+    "Cheese"
+   ],
+   "answer": 0,
+   "explain": "It was mad about it."
+  },
+  {
+   "q": "What did the traders sell?",
+   "options": [
+    "Clocks",
+    "A drug called opium",
+    "Umbrellas"
+   ],
+   "answer": 1,
+   "explain": "It was against the law."
+  },
+  {
+   "q": "Who got Lin's letter?",
+   "options": [
+    "Queen Victoria",
+    "The Pope",
+    "Nobody"
+   ],
+   "answer": 2,
+   "explain": "Nobody would take it."
+  },
+  {
+   "q": "How did he get rid of the opium?",
+   "options": [
+    "With salt, lime and the sea",
+    "He sold it",
+    "He ate it"
+   ],
+   "answer": 0,
+   "explain": "Sorry, fish."
+  },
+  {
+   "q": "What did Britain get after the war?",
+   "options": [
+    "Nothing",
+    "Hong Kong",
+    "A panda"
+   ],
+   "answer": 1,
+   "explain": "Until 1997."
+  }
+ ]
+}

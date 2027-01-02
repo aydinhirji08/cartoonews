@@ -1,0 +1,106 @@
+{
+ "title": "The Great Fart War",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE GREAT FART WAR. Japan, about 1700. Somebody rich has ordered a painted scroll. It is ten metres long. It took weeks. Every inch is lovely. It shows people attacking each other with farts. “Is it finished?” “I am so sorry, my lord.”",
+  "It is called He-gassen: the fart battle. Two men bend over. Two others hold up paper fans, as shields. The fans do not help. “FIRE!” “Not the good FAN!”",
+  "In one bit, a man farts a hole right through a wooden board. In another, a horse gets hit. The horse looks very disappointed. “Behold!” “That was my table.”",
+  "Then somebody has an idea. They catch the farts in big bags. They tie up the top. They save them for later. This is what we call strategy. “How many bags?” “All of them.”",
+  "In the big finish, they open all of the bags at once. People, hats and trees fly across the page. Nobody wins. Everybody loses. “RUN!” “It is in my HAIR!”",
+  "Why paint it? Nobody left a note. Some people think that it made fun of politics. Some think that it was about foreigners. Some think that farts are funny. “It is about POWER.” “It is about BUMS.”",
+  "A few of these scrolls are still around. One is at a university in Tokyo. Clever people went to school for years, and now they look after it. Somebody has to. “Do not touch it.” “Does it smell?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "He-gassen, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/He-gassen"
+  },
+  {
+   "label": "Edo period, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edo_period"
+  },
+  {
+   "label": "Emakimono, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Emakimono"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The fart fighters want to win. What do they do?",
+  "options": [
+   "They say sorry",
+   "They save farts in bags",
+   "They eat less"
+  ],
+  "answer": 1,
+  "explain": "For later."
+ },
+ "recap": [
+  "He-gassen means \"fart battle\". There are several old versions.",
+  "The best-known one was painted in the Edo period, when Japan was at peace. People had time.",
+  "An older version may go back hundreds of years more."
+ ],
+ "note": "The scroll is real, and so are the bags, the fans and the poor horse. The dialogue is invented, but only just.",
+ "quiz": [
+  {
+   "q": "What is He-gassen?",
+   "options": [
+    "A castle",
+    "A scroll about a fart war",
+    "A kind of soup"
+   ],
+   "answer": 1,
+   "explain": "Ten metres of it."
+  },
+  {
+   "q": "What did they hold up as shields?",
+   "options": [
+    "Fans",
+    "Cats",
+    "Doors"
+   ],
+   "answer": 0,
+   "explain": "It did not help."
+  },
+  {
+   "q": "What did they put the farts in?",
+   "options": [
+    "Boxes",
+    "Teapots",
+    "Bags"
+   ],
+   "answer": 2,
+   "explain": "And saved them."
+  },
+  {
+   "q": "Who knows for sure why it was made?",
+   "options": [
+    "The emperor",
+    "Nobody",
+    "The horse"
+   ],
+   "answer": 1,
+   "explain": "Nobody left a note."
+  },
+  {
+   "q": "Where is one of them now?",
+   "options": [
+    "At a university in Tokyo",
+    "On the moon",
+    "In a toilet"
+   ],
+   "answer": 0,
+   "explain": "Clever people look after it."
+  }
+ ]
+}

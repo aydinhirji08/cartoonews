@@ -1,0 +1,110 @@
+{
+ "title": "700 Years in the Wrong Library",
+ "background": "#fae4e4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: 700 YEARS IN THE WRONG LIBRARY. Cairo, 1242. Ibn al-Nafis is 29. He is a doctor, and he is reading a famous old book about the heart. It says that blood goes from one side to the other, through tiny holes in the middle. He puts the book down. “There are no holes.” “You cannot say THAT!”",
+  "The book was by Galen, a Greek. He had been dead for a thousand years, and nobody argued with him. Everybody said that the holes were there. If you could not see them, it was because they were so small. “They are INVISIBLE.” “How convenient.”",
+  "There are no holes, he wrote, because the wall is solid. So how does blood get across? It goes OUT of the heart, and through the LUNGS. It picks up air. And then it comes back in on the other side. It is a loop. “It goes the long way ROUND!”",
+  "He was right. It was one of the biggest discoveries in the history of medicine. He put it in a book. Hardly anyone read that part. He went back to work, became the top doctor in Egypt, and left his house and his library to a hospital. “I have solved the HEART!” “That is nice. Can you look at my toe?”",
+  "About 300 years later, in Europe, people worked it out again. In 1628 William Harvey, in England, showed how the whole thing goes round. He became very, very famous. Nobody mentioned Ibn al-Nafis. Nobody knew. “It was all ME.” “Ahem.”",
+  "In 1924, a young Egyptian doctor was studying in Germany. In a library in Berlin he picked up an old handwritten book in Arabic. He read one page. Then he read it again. He showed it to his teachers. They did not believe him. “It is ALL HERE. In 1242!” “Is that a joke?”",
+  "It was not a joke. It had been sitting on a shelf for nearly 700 years. Now he is in all the books. He said once that he would not have written anything if he had not been sure that it would last for 10,000 years. So far, so good. “Only 9,200 to go.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Ibn al-Nafis, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ibn_al-Nafis"
+  },
+  {
+   "label": "Pulmonary circulation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pulmonary_circulation"
+  },
+  {
+   "label": "William Harvey, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/William_Harvey"
+  },
+  {
+   "label": "Galen, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Galen"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Galen said that blood goes through holes in the heart. What does Ibn al-Nafis say?",
+  "options": [
+   "The holes are big",
+   "There are no holes. It goes through the lungs.",
+   "There is no blood"
+  ],
+  "answer": 1,
+  "explain": "It goes the long way round."
+ },
+ "recap": [
+  "He wrote so fast that, when his pen got blunt, he threw it away and grabbed another one, so that he would not have to stop.",
+  "He also wrote a novel about a boy who grows up alone on an island, and works out the whole universe by himself.",
+  "The Egyptian doctor who found him was called Muhyo al-Deen Altatawi."
+ ],
+ "note": "The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Galen say was in the heart?",
+   "options": [
+    "Tiny holes",
+    "A clock",
+    "Air"
+   ],
+   "answer": 0,
+   "explain": "Invisible ones."
+  },
+  {
+   "q": "Where does blood really go?",
+   "options": [
+    "To the feet",
+    "Through the lungs",
+    "Nowhere"
+   ],
+   "answer": 1,
+   "explain": "It picks up air."
+  },
+  {
+   "q": "Who got famous for it in Europe?",
+   "options": [
+    "Newton",
+    "Shakespeare",
+    "William Harvey"
+   ],
+   "answer": 2,
+   "explain": "In 1628."
+  },
+  {
+   "q": "Where was the book found?",
+   "options": [
+    "In a library in Berlin",
+    "In a tomb",
+    "Under a bed"
+   ],
+   "answer": 0,
+   "explain": "In 1924."
+  },
+  {
+   "q": "How long had it been waiting?",
+   "options": [
+    "A week",
+    "Nearly 700 years",
+    "10,000 years"
+   ],
+   "answer": 1,
+   "explain": "In the wrong library."
+  }
+ ]
+}

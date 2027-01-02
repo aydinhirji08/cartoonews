@@ -1,0 +1,106 @@
+{
+ "title": "The Wallpaper That Killed You",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WALLPAPER THAT KILLED YOU. London, 1860. Look at this LOVELY green room. Everybody has one. Green walls, green curtains, green sofa. It is the colour of the year. It is called Scheele's Green. It is made of arsenic. “Is it not GORGEOUS?” “I feel a bit sick.”",
+  "Arsenic is a poison. People knew that. You bought it to kill rats. But in wallpaper? Nobody is going to EAT wallpaper, said the wallpaper makers. Which was true. Mostly. “Do not lick it.” “...How much?”",
+  "But it came off as dust. And when the walls were damp, mould grew on the paste, and turned it into a gas. People got headaches, and sores. They went to the seaside, and felt better. Then they came home. “It must be the WEATHER.” “I was fine in Brighton.”",
+  "In 1862 four children from one family in Limehouse died. The doctor thought that it was a throat infection. Then somebody tested their bedroom wall. It was bright green.",
+  "It was everywhere. There was green on cakes, and sweets, and toys. Ladies had green leaves on their hats. A doctor worked out that one ball gown had enough arsenic in it to kill 200 people. She DANCED in that. “May I have this dance?” “Get AWAY from me!”",
+  "The most famous wallpaper man was William Morris. He made beautiful patterns. His family also got rich from the biggest arsenic mine in the world. He said that the doctors were being silly. They were \"bitten by the witch fever\". “It is only LEAVES.” “It is only ARSENIC.”",
+  "Queen Victoria did not laugh. A guest said that he had been ill in the green room. She had ALL of the green wallpaper in the palace torn off. Britain never banned it. People just stopped buying it. Your walls are fine. Probably. Do not lick them. “ALL of it. Today.” “Yes, ma'am. With gloves.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Scheele's green, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Scheele%27s_green"
+  },
+  {
+   "label": "William Morris, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/William_Morris"
+  },
+  {
+   "label": "1858 Bradford sweets poisoning, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1858_Bradford_sweets_poisoning"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "A beautiful green ball gown has arsenic in it. It is enough to kill how many people?",
+  "options": [
+   "None",
+   "Two",
+   "About 200"
+  ],
+  "answer": 2,
+  "explain": "She danced in that."
+ },
+ "recap": [
+  "Napoleon had green wallpaper when he died. Some people blamed it. It was probably not that.",
+  "In 1858 a Bradford sweet seller mixed arsenic into peppermints by mistake. About 20 people died.",
+  "Libraries still have green Victorian books that you should only touch with gloves on."
+ ],
+ "note": "The mine, the quote, the gown and the Queen are all real. Experts still argue about how much the gas did. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What made the green so bright?",
+   "options": [
+    "Grass",
+    "Arsenic",
+    "Frogs"
+   ],
+   "answer": 1,
+   "explain": "It is a poison."
+  },
+  {
+   "q": "What did the makers say?",
+   "options": [
+    "Nobody eats wallpaper",
+    "Sorry",
+    "Buy blue"
+   ],
+   "answer": 0,
+   "explain": "Mostly true."
+  },
+  {
+   "q": "When did people feel better?",
+   "options": [
+    "At midnight",
+    "After cake",
+    "When they went on holiday"
+   ],
+   "answer": 2,
+   "explain": "I was fine in Brighton."
+  },
+  {
+   "q": "Who owned a share of an arsenic mine?",
+   "options": [
+    "William Morris",
+    "The Queen",
+    "A rat"
+   ],
+   "answer": 0,
+   "explain": "It is only leaves."
+  },
+  {
+   "q": "What did Queen Victoria do?",
+   "options": [
+    "Bought more",
+    "Tore it all down",
+    "Painted it pink"
+   ],
+   "answer": 1,
+   "explain": "All of it. Today."
+  }
+ ]
+}

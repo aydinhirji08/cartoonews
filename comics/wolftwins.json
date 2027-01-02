@@ -1,0 +1,106 @@
+{
+ "title": "Raised By Wolves",
+ "background": "#fbeed8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: RAISED BY WOLVES. This is the story that the Romans told about themselves. Two baby boys, Romulus and Remus, are left by the River Tiber to die. A wolf finds them. She feeds them. “Mum?” “She is a bit hairy.”",
+  "A shepherd took them home and brought them up. They grew into big, loud, angry young men who fought everybody. Then they found out that their grandfather was a king. “We are PRINCES?” “That explains your attitude.”",
+  "They decided to build a city of their own. Where? Romulus liked the Palatine Hill. Remus liked the Aventine Hill. They let the birds decide. “MY hill.” “MY hill!”",
+  "Remus saw six vultures first. Then Romulus saw twelve. Remus said that he won, because he was first. Romulus said that he won, because he had more. “SIX! First!” “TWELVE! Ha!”",
+  "Romulus started to build a wall. Remus made fun of it, and jumped over it. In the story, that is when his brother killed him.",
+  "Romulus named the city after himself. The Romans even had a birthday for it: 21 April, 753 BC. They had a city, but almost nobody to live in it. “It needs people.” “And a toilet.”",
+  "So he let in anyone. Runaways, criminals, people in debt. No questions. The Romans were weirdly proud of that. The most powerful city on Earth said that it was started by a wolf boy and a gang of crooks. “I stole a cow.” “Welcome to Rome!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Romulus and Remus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Romulus_and_Remus"
+  },
+  {
+   "label": "Founding of Rome, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Founding_of_Rome"
+  },
+  {
+   "label": "Capitoline Wolf, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Capitoline_Wolf"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Remus sees 6 birds first. Romulus sees 12. Who wins?",
+  "options": [
+   "Remus",
+   "Romulus",
+   "They both say they won"
+  ],
+  "answer": 2,
+  "explain": "This is how wars start."
+ },
+ "recap": [
+  "There is no proof that the twins were real. People really did live on that hill at about that time, though.",
+  "Roman soldiers carried pictures of the wolf and the twins. It is still the badge of the football club AS Roma.",
+  "Romans still celebrate the city's birthday every 21 April."
+ ],
+ "note": "This is a legend, not history. The Romans wrote it down hundreds of years later. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who fed the twins in the story?",
+   "options": [
+    "A bear",
+    "A wolf",
+    "A cook"
+   ],
+   "answer": 1,
+   "explain": "She is still the symbol of Rome."
+  },
+  {
+   "q": "How did they try to pick a hill?",
+   "options": [
+    "By counting birds",
+    "By a race",
+    "By asking Mum"
+   ],
+   "answer": 0,
+   "explain": "It did not help."
+  },
+  {
+   "q": "What did Remus do to the wall?",
+   "options": [
+    "He painted it",
+    "He ate it",
+    "He jumped over it"
+   ],
+   "answer": 2,
+   "explain": "It was the last joke he made."
+  },
+  {
+   "q": "What year was Rome started, in the story?",
+   "options": [
+    "753 BC",
+    "1066",
+    "44 BC"
+   ],
+   "answer": 0,
+   "explain": "On 21 April."
+  },
+  {
+   "q": "Who did Romulus let into his city?",
+   "options": [
+    "Only princes",
+    "Anybody at all",
+    "Only wolves"
+   ],
+   "answer": 1,
+   "explain": "Crooks too."
+  }
+ ]
+}

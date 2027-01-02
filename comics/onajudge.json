@@ -1,0 +1,106 @@
+{
+ "title": "I Am Free Now",
+ "background": "#e4ecf0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: I AM FREE NOW. Philadelphia, 1796. Ona Judge is about 22. She sews beautifully. She dresses the president's wife, and brushes her hair. She has never been paid. She belongs to the Washingtons. “The blue one today, Oney.” “Yes, ma'am.”",
+  "In Pennsylvania, the law said that enslaved people went free if they lived there for six months. So the Washingtons sent theirs out of the state every few months, to start the clock again. He asked for it to be kept secret. “I would not like the public to know.” “...I see, sir.”",
+  "Then Martha told her that she was going to be a present. She would be given to a granddaughter with a terrible temper. Ona knew that if she went back to Virginia, she would never be free. “I made up my mind that day.”",
+  "On 21 May, as the family packed to leave, she packed as well. Free black friends had already hidden her things. While the Washingtons were eating their dinner, she walked out of the front door. “Do not look back.”",
+  "She got on a ship to New Hampshire, and never told anybody the captain's name. Washington put an advert in the paper: 10 dollars for her return. He could not believe it. He thought that somebody must have tricked her. “But we treated her so well.” “Did you, sir?”",
+  "He sent men to get her, twice. The second time she was married, with a baby. Come back, the man said, and they will free you. She said: \"I am free now, and choose to remain so.\" Then a friend warned her, and she hid. “They would forgive you.” “For what?”",
+  "She was poor, and she worked hard. By law she could have been taken back at any moment of her life. At over 70, a reporter asked her if she was sorry that she had left. \"No,\" she said. \"I am free.\" “I learned to read, too.”"
+ ],
+ "sources": "Mount Vernon, National Park Service, Wikipedia",
+ "links": [
+  {
+   "label": "Ona Judge, Mount Vernon",
+   "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/ona-judge"
+  },
+  {
+   "label": "Ona Judge, National Park Service",
+   "url": "https://www.nps.gov/articles/independence-oneyjudge.htm"
+  },
+  {
+   "label": "Ona Judge, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ona_Judge"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The family is packing to go back to Virginia. What does Ona do during dinner?",
+  "options": [
+   "She serves the soup",
+   "She walks out and never comes back",
+   "She falls asleep"
+  ],
+  "answer": 1,
+  "explain": "Her things were already hidden."
+ },
+ "recap": [
+  "Nobody in the Washington family ever freed her. In law she was a runaway until she died, in 1848.",
+  "We know all of this because she told it herself, to two newspapers, in the 1840s.",
+  "Her words in those interviews are some of the only ones we have from anybody who was enslaved at Mount Vernon."
+ ],
+ "note": "This is a serious one. The lines in quote marks are from her interviews. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Ona's work?",
+   "options": [
+    "She looked after Martha Washington's clothes and hair",
+    "She was a cook",
+    "She was a spy"
+   ],
+   "answer": 0,
+   "explain": "Without any pay."
+  },
+  {
+   "q": "How did the Washingtons get round the law?",
+   "options": [
+    "They ignored it",
+    "They moved people out of the state every few months",
+    "They paid a fine"
+   ],
+   "answer": 1,
+   "explain": "And asked for it to be kept quiet."
+  },
+  {
+   "q": "What made her decide to leave?",
+   "options": [
+    "She was bored",
+    "She wanted to travel",
+    "She was going to be given away"
+   ],
+   "answer": 2,
+   "explain": "To a granddaughter."
+  },
+  {
+   "q": "What did she say when they asked her to come back?",
+   "options": [
+    "\"I am free now, and choose to remain so\"",
+    "\"How much?\"",
+    "\"Maybe later\""
+   ],
+   "answer": 0,
+   "explain": "She meant it."
+  },
+  {
+   "q": "What was she asked when she was old?",
+   "options": [
+    "Her age",
+    "If she was sorry that she had left",
+    "For a recipe"
+   ],
+   "answer": 1,
+   "explain": "She was not."
+  }
+ ]
+}

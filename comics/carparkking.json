@@ -1,0 +1,110 @@
+{
+ "title": "The King Under the Car Park",
+ "background": "#e6eee6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE KING UNDER THE CAR PARK. England, 22 August 1485. King Richard III is at the battle of Bosworth. He has got a bad name. His two young nephews went into the Tower of London, and nobody has seen them since. Now Henry Tudor has come for his crown. “It is MINE.” “Sire, half the army is just... watching.”",
+  "He saw Henry across the field, and charged straight at him. He nearly got there. Then his horse got stuck in the mud. He fought on foot, with his enemies all round him. He was 32. He was the last king of England to die in battle.",
+  "They tied him to a horse, and took him to Leicester. Some monks buried him in a hurry, in a grave that was too short. Fifty years later their church was pulled down. Somebody said that the bones had been thrown in the river. That was that.",
+  "The Tudors were in charge now. They told everybody how awful he had been. Shakespeare wrote a play with him as a monster, with a hump, and a bad arm. For 500 years that is how people saw him. Was it true? Nobody could check. “Give him a bigger HUMP.” “Did he not build libraries?”",
+  "In 2004 a writer, Philippa Langley, stood in a council car park in Leicester. She got goosebumps. She was sure that he was under her feet. Somebody had painted a letter R on the ground. It just meant \"reserved\". She took seven years to raise the money. “Excuse me. That is my SPACE.”",
+  "They started to dig on 25 August 2012. They found a leg bone on the FIRST DAY, close to the letter R. It was a man in his thirties. His back was curved. There were sword cuts on his head. Everybody went very quiet.",
+  "They needed DNA. They found a 17-times great-nephew of his sister. He was a Canadian, and he made furniture in London. It matched. He even made the coffin. There was no hump: just a bend in his back. In 2015 the king got a proper funeral. He had been parked on for years. “Did he ever get a TICKET?” “Shhh. Be respectful.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Richard III, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Richard_III_of_England"
+  },
+  {
+   "label": "How they found him, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England"
+  },
+  {
+   "label": "Philippa Langley, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Philippa_Langley"
+  },
+  {
+   "label": "Battle of Bosworth Field, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bosworth_Field"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Philippa gets goosebumps in a car park. What letter is painted on the ground?",
+  "options": [
+   "K for king",
+   "R",
+   "X"
+  ],
+  "answer": 1,
+  "explain": "It only meant \"reserved\"."
+ },
+ "recap": [
+  "\"My kingdom for a horse!\" is from Shakespeare. Richard never said it, as far as we know.",
+  "Tests on his bones showed that, when he was king, he drank about a bottle of wine a day, and ate a lot of swan.",
+  "Nobody knows what happened to the two princes in the Tower. In 1674 some children's bones were found under a staircase there."
+ ],
+ "note": "The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How did Richard die?",
+   "options": [
+    "In bed",
+    "In battle",
+    "In a car"
+   ],
+   "answer": 1,
+   "explain": "The last English king who did."
+  },
+  {
+   "q": "Who made him look like a monster?",
+   "options": [
+    "The Tudors, and Shakespeare",
+    "The French",
+    "His horse"
+   ],
+   "answer": 0,
+   "explain": "Give him a bigger hump."
+  },
+  {
+   "q": "When did they find the first bone?",
+   "options": [
+    "After ten years",
+    "After a month",
+    "On the first day"
+   ],
+   "answer": 2,
+   "explain": "Near the letter R."
+  },
+  {
+   "q": "How did they prove that it was him?",
+   "options": [
+    "With DNA from a relative",
+    "He had a name badge",
+    "They guessed"
+   ],
+   "answer": 0,
+   "explain": "From a Canadian furniture maker."
+  },
+  {
+   "q": "What was true about his back?",
+   "options": [
+    "It had a hump",
+    "It was curved",
+    "It was made of iron"
+   ],
+   "answer": 1,
+   "explain": "No hump."
+  }
+ ]
+}

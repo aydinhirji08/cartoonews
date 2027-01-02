@@ -1,0 +1,110 @@
+{
+ "title": "The Wonder of the World",
+ "background": "#e4f2e8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WONDER OF THE WORLD. Sicily, about 1230. Frederick II is an emperor. He speaks six languages. He has a zoo. He goes on trips with a marching band, an elephant, lions, leopards and a library. People call him \"the Wonder of the World\". The pope calls him other things. “Mind the leopard.” “He is the ANTICHRIST.”",
+  "He had questions. He sent them to professors, and to scholars in Egypt and Spain. How big is the sky? Why does the sea taste of salt? What is holding up the Earth? How far away is Hell, exactly? He wanted a number. “In KILOMETRES.” “...I will look into it, sire.”",
+  "He had promised to go on a crusade. He kept putting it off. The pope threw him out of the church for being late. So he went. Then the pope threw him out AGAIN, for going while he was thrown out. “You are BANNED!” “I am ALREADY banned.”",
+  "He got to the Holy Land in 1228. Everybody was ready for a bloodbath. But he could speak Arabic. He and the sultan of Egypt, al-Kamil, had been writing letters for years, about maths and falcons. They liked each other. “So. About that triangle.” “YES! I have been thinking about it!”",
+  "They talked for five months. In the end, the sultan just gave him Jerusalem, for ten years. Christians could have their holy places, and Muslims kept theirs. Nobody died. It was the most successful crusade ever. Both sides were absolutely FURIOUS. “You did not even FIGHT?” “No. You are welcome.”",
+  "He did tests. He covered the eyes of a vulture, to find out if it used its nose. He wrote a giant book about falcons that experts still admire today. Aristotle says this, he wrote. But I have LOOKED, and he is wrong. “Aristotle never owned a falcon.”",
+  "He had a dark side. He was cruel to rebels, and his enemies told terrible stories about him. When he died, in 1250, lots of people would not believe it. They said that he was asleep under a mountain. He did have one question that nobody could answer. How far IS it to Hell?"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Frederick II, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Frederick_II,_Holy_Roman_Emperor"
+  },
+  {
+   "label": "Sixth Crusade, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sixth_Crusade"
+  },
+  {
+   "label": "Al-Kamil, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Al-Kamil"
+  },
+  {
+   "label": "His book about falcons, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/De_arte_venandi_cum_avibus"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Frederick has got to the Holy Land. How does he get Jerusalem?",
+  "options": [
+   "With a giant army",
+   "He talks to the sultan, until they agree",
+   "He buys it"
+  ],
+  "answer": 1,
+  "explain": "They had been penfriends."
+ },
+ "recap": [
+  "The peace lasted for the ten years that they had agreed.",
+  "He made one of the first laws in Europe that said doctors had to be trained, and pass an exam.",
+  "He lost his crown in 1248, when he went out hunting, and the people of Parma raided his camp. They took his zoo too."
+ ],
+ "note": "The questions really are in a letter of his. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did people call him?",
+   "options": [
+    "Fred",
+    "The Wonder of the World",
+    "The Lion"
+   ],
+   "answer": 1,
+   "explain": "The pope called him other things."
+  },
+  {
+   "q": "How many times was he thrown out of the church?",
+   "options": [
+    "More than once",
+    "Never",
+    "Every day"
+   ],
+   "answer": 0,
+   "explain": "I am already banned."
+  },
+  {
+   "q": "How did he and the sultan become friends?",
+   "options": [
+    "At school",
+    "At a wedding",
+    "They wrote to each other about maths"
+   ],
+   "answer": 2,
+   "explain": "And falcons."
+  },
+  {
+   "q": "What was odd about his crusade?",
+   "options": [
+    "Nobody died in battle",
+    "It was in winter",
+    "It was all singing"
+   ],
+   "answer": 0,
+   "explain": "Everybody was furious."
+  },
+  {
+   "q": "What did he write a book about?",
+   "options": [
+    "Hell",
+    "Falcons",
+    "Soup"
+   ],
+   "answer": 1,
+   "explain": "And he told Aristotle that he was wrong."
+  }
+ ]
+}

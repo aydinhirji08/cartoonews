@@ -1,0 +1,110 @@
+{
+ "title": "Dear Nicky, Love Willy",
+ "background": "#e6ecf4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: DEAR NICKY, LOVE WILLY. Summer 1914. Britain, Germany and Russia are about to go to war. The king, the kaiser and the tsar are all cousins. They have been on holiday together. They call each other Georgie, Willy and Nicky. “I am the OLDEST.” “Here we go.”",
+  "George and Nicky looked so much alike that they could have been twins. At a wedding, people kept congratulating the wrong one. They once swapped uniforms for a photo. “Evening, George.” “Evening, Nicky.”",
+  "Willy was the difficult one. His left arm did not work properly, and he was always trying to prove something. He slapped a king on the bottom in public. He loved uniforms so much that he had a special one for eating plum pudding. “Do you like my HAT?” “Yes, Willy.”",
+  "As the armies got ready, Willy and Nicky sent each other telegrams in the middle of the night, in English. Please stop, they both said. They signed them \"Your very sincere and devoted friend and cousin\". It is all still there. “\"Stop your army. Love, Willy.\"” “\"No, YOU stop. Love, Nicky.\"”",
+  "Nicky actually did stop his army. For one night. Then his generals begged him to start again. The plans had been made years before, with thousands of trains. Once it had begun, nobody knew how to turn it off. “Can we only do HALF a war?” “The trains do not work like that, sir.”",
+  "On 1 August Germany declared war on Russia. On the 4th, Britain declared war on Germany. Millions of men who had never met a king put on their boots. “What are they fighting about?”",
+  "By the end, two of the three had lost their jobs. Willy ran away to Holland, and chopped down trees. Nicky and his children were shot in 1918. George could have let them come to Britain. He had been too afraid to. He kept it quiet. “I should have said yes.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The Willy-Nicky telegrams, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Willy–Nicky_correspondence"
+  },
+  {
+   "label": "George V, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/George_V"
+  },
+  {
+   "label": "Wilhelm II, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wilhelm_II"
+  },
+  {
+   "label": "Nicholas II, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nicholas_II"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The kaiser and the tsar are about to go to war with each other. What do they do at night?",
+  "options": [
+   "Sleep",
+   "Send each other friendly telegrams",
+   "Play chess"
+  ],
+  "answer": 1,
+  "explain": "Signed Willy and Nicky."
+ },
+ "recap": [
+  "George was also worried about having a German surname: Saxe-Coburg and Gotha. In 1917 he changed it to Windsor.",
+  "When Willy heard about that, he is said to have joked that he was off to see \"The Merry Wives of Saxe-Coburg-Gotha\".",
+  "Queen Victoria was the grandmother of George and Willy, and of Nicky's wife."
+ ],
+ "note": "The telegrams are real, and ours are much shorter. Nicky and George were first cousins, and so were George and Willy. Willy and Nicky were third cousins. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How were the three rulers related?",
+   "options": [
+    "They were cousins",
+    "They were brothers",
+    "They were not"
+   ],
+   "answer": 0,
+   "explain": "One big unhappy family."
+  },
+  {
+   "q": "Which two looked like twins?",
+   "options": [
+    "Willy and George",
+    "George and Nicky",
+    "Nobody"
+   ],
+   "answer": 1,
+   "explain": "Even servants got it wrong."
+  },
+  {
+   "q": "What was odd about the telegrams?",
+   "options": [
+    "They were in code",
+    "They rhymed",
+    "They were friendly, and in English"
+   ],
+   "answer": 2,
+   "explain": "On the edge of a world war."
+  },
+  {
+   "q": "Why was it so hard to stop?",
+   "options": [
+    "The plans depended on thousands of trains",
+    "Nobody had a phone",
+    "They were asleep"
+   ],
+   "answer": 0,
+   "explain": "And nobody had a plan B."
+  },
+  {
+   "q": "What did George change in 1917?",
+   "options": [
+    "His hat",
+    "His surname",
+    "His cousin"
+   ],
+   "answer": 1,
+   "explain": "To Windsor."
+  }
+ ]
+}

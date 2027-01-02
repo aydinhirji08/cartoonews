@@ -1,0 +1,106 @@
+{
+ "title": "The Worst Jobs in London",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WORST JOBS IN LONDON. London, 1850. A man called Henry Mayhew walks about, and asks poor people a question that nobody has ever asked them: what do you DO all day? He writes it all down. He gets some amazing answers. “And what do you do?” “Dog poo.”",
+  "She was a \"pure finder\". She picked up dog poo with one glove on. (Some of them took the glove off. It is easier to wash a hand than a glove.) She sold it by the bucket. They used it to make leather soft. For your gloves. And your Bible. “The WHITE ones are best.” “...I see.”",
+  "This is a mudlark. He is nine. When the tide goes out, he walks into the river, with no shoes, and looks for coal, nails and rope. He made about a penny a day. One of them told Mayhew that he had heard of Jesus, but he did not know much about it. “I got three nails today.” “Good lad.”",
+  "This is a tosher. He goes down into the SEWERS, with a lamp and a big pole. He looks for coins. He could earn more than a clerk in an office. There were rats, and bad gas, and sometimes the tide came in. “I found a spoon!” “What is that ON the spoon?”",
+  "This is a knocker-upper. There were no cheap alarm clocks. So for a few pence she came to your street at four in the morning, and tapped on the bedroom window with a long stick. Later on, Mary Smith used a pea shooter. “WAKE UP, FRED!” “Who wakes YOU up?”",
+  "This is a leech collector. She walks into a pond with bare legs, and waits. When the leeches have bitten on, she walks out, and sells them to a doctor. There were not many left by now. Everybody had used them. “I feel a bit dizzy.” “I will take twelve.”",
+  "Mayhew filled four fat books with them. Rat catchers, toy makers, a man who sold hot eels. Nobody had ever thought that they were interesting. He let them talk. Dickens read it. So next time you meet somebody, ask them what they do. And then LISTEN. “What do YOU do?” “Emails.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "London Labour and the London Poor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/London_Labour_and_the_London_Poor"
+  },
+  {
+   "label": "Mudlark, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mudlark"
+  },
+  {
+   "label": "Knocker-uppers, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Knocker-up"
+  }
+ ],
+ "guess": {
+  "beforePanel": 1,
+  "q": "Mayhew asks a lady what her job is. What does she collect?",
+  "options": [
+   "Stamps",
+   "Dog poo",
+   "Flowers"
+  ],
+  "answer": 1,
+  "explain": "The white ones are best."
+ },
+ "recap": [
+  "\"Pure\" was called that because it was used to clean leather.",
+  "Toshers said that the sewer had a queen of the rats, who could turn into a girl.",
+  "The last knocker-uppers in England stopped in the 1970s."
+ ],
+ "note": "The jobs are all real, and most of them are in Mayhew's books. Mary Smith and her pea shooter came a bit later. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was dog poo used for?",
+   "options": [
+    "Making leather soft",
+    "Paint",
+    "Pies"
+   ],
+   "answer": 0,
+   "explain": "For your gloves."
+  },
+  {
+   "q": "Who looked for things in the river mud?",
+   "options": [
+    "Toshers",
+    "Mudlarks",
+    "Ducks"
+   ],
+   "answer": 1,
+   "explain": "With no shoes."
+  },
+  {
+   "q": "What did a knocker-upper do?",
+   "options": [
+    "Fight",
+    "Build walls",
+    "Wake people up"
+   ],
+   "answer": 2,
+   "explain": "With a stick or a pea shooter."
+  },
+  {
+   "q": "How did you catch leeches?",
+   "options": [
+    "With your own legs",
+    "With cheese",
+    "With a net"
+   ],
+   "answer": 0,
+   "explain": "I feel a bit dizzy."
+  },
+  {
+   "q": "What did Mayhew do that was new?",
+   "options": [
+    "He listened to poor people",
+    "He sold eels",
+    "He caught rats"
+   ],
+   "answer": 0,
+   "explain": "And he wrote it down."
+  }
+ ]
+}

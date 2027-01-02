@@ -1,0 +1,110 @@
+{
+ "title": "Halfdan Was Here",
+ "background": "#eceaf6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HALFDAN WAS HERE. Constantinople, about 900 years ago or more. This is the biggest, holiest church in the world: Hagia Sophia. Up on the balcony, a Viking guard called Halfdan is bored stiff. “O holy mystery...” “How long IS this?”",
+  "Halfdan was a long way from home. Emperors here hired Vikings as bodyguards, because they were huge, and did not care about local politics. So he had to go to church. And he had a knife. “Scratch. Scratch. Scratch.” “What are you DOING?”",
+  "He carved some runes into the white marble. Most of it has worn away. But you can still read the name, and it probably said what it always says. Halfdan carved these runes. Halfdan was here. “There. Now I am famous.”",
+  "They did it everywhere. In the 1100s, in Scotland, some Vikings broke into an ancient tomb called Maeshowe, to get out of a snowstorm. It was already 4,000 years old. They were stuck there for days. “I spy, with my little eye...” “Is it a wall AGAIN?”",
+  "They covered it in writing. \"Ingigerth is the most beautiful of women.\" Next to that one is a drawing of a dog, dribbling. \"Tholfir carved these runes high up.\" That one is really high up. That is the joke. “Lift me up!” “This is NOT worth it.”",
+  "There is also: \"These runes were carved by the best rune-writer in the western ocean.\" And some which are much too rude for us to tell you. These were the fierce warriors that Europe was so scared of. “Hee hee. I wrote BUM.” “Classic.”",
+  "Empires have fallen. Hagia Sophia has been a church, a mosque, a museum, and now a mosque again. Halfdan's scratches are still there, under a sheet of plastic. He was bored for one afternoon, and he will live for ever. “It says... \"Halfdan\".” “Good for him.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Runic inscriptions in Hagia Sophia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Runic_inscriptions_in_Hagia_Sophia"
+  },
+  {
+   "label": "Maeshowe, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maeshowe"
+  },
+  {
+   "label": "Varangian Guard, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Varangian_Guard"
+  },
+  {
+   "label": "Piraeus Lion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Piraeus_Lion"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Halfdan is stuck in a very long church service. What does he do?",
+  "options": [
+   "Sings along",
+   "Scratches his name on the balcony",
+   "Falls asleep"
+  ],
+  "answer": 1,
+  "explain": "You can still see it."
+ },
+ "recap": [
+  "Nobody noticed that they were runes until 1964.",
+  "Maeshowe has one of the biggest collections of runes in the world: about 30 messages.",
+  "A famous stone lion in Venice has runes on its shoulders. Vikings carved them when it stood in Greece."
+ ],
+ "note": "The runes are real, and we give what they say in our own words. The rude one about \"bum\" is ours. The real ones are worse.",
+ "quiz": [
+  {
+   "q": "Why was a Viking in Constantinople?",
+   "options": [
+    "He was lost",
+    "He was a bodyguard",
+    "He was a priest"
+   ],
+   "answer": 1,
+   "explain": "Emperors paid them well."
+  },
+  {
+   "q": "What did Halfdan carve?",
+   "options": [
+    "His name",
+    "A map",
+    "A boat"
+   ],
+   "answer": 0,
+   "explain": "Like people do."
+  },
+  {
+   "q": "Why did Vikings break into Maeshowe?",
+   "options": [
+    "To sleep",
+    "To eat",
+    "To get out of a snowstorm"
+   ],
+   "answer": 2,
+   "explain": "They got very bored."
+  },
+  {
+   "q": "What was next to the note about Ingigerth?",
+   "options": [
+    "A dog that is dribbling",
+    "A heart",
+    "A phone number"
+   ],
+   "answer": 0,
+   "explain": "So romantic."
+  },
+  {
+   "q": "What is the joke in \"Tholfir carved these high up\"?",
+   "options": [
+    "He was short",
+    "They really are high up",
+    "He was lying"
+   ],
+   "answer": 1,
+   "explain": "Somebody had to lift him."
+  }
+ ]
+}

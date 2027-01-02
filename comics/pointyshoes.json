@@ -1,0 +1,106 @@
+{
+ "title": "Shoes That Could Poke Your Eye Out",
+ "background": "#f2e6f8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SHOES THAT COULD POKE YOUR EYE OUT. London, about 1390. It is all about the shoes. They have long, LONG points on the front. They are called crakows, because they come from Kraków, in Poland. The longer your toes, the richer you are. “Look at ME.” “Where do your feet END?”",
+  "Some of them stuck out by 10 centimetres. People said that others were so long that you had to tie the ends to your knees with a little silver chain. They stuffed them with moss, to keep them stiff. You could not run, work or kneel. That was the POINT. “I have got PEOPLE for running.”",
+  "The church hated them. You cannot kneel down to pray with a canoe on each foot. Priests said that they were the claws of the Devil. Some people even said that the Black Death was a punishment for silly shoes. “It was the SHOES!” “Was it?”",
+  "At the battle of Sempach, in 1386, a lot of Austrian knights had to get off their horses, and fight on foot. Their pointed shoes got in the way. So they stopped, and chopped the ends off. People say that there was a heap of toes as big as a haystack. “HOLD ON! I am just doing my SHOES!” “...We can wait.”",
+  "In 1463 the king of England made a law. If you were not a lord, your points could not be longer than two inches. Otherwise, you paid a fine. There were actual shoe police. Shoemakers were not allowed to sell long ones, \"even if they were paid double\". “Measure it.” “It is just my FOOT, officer.”",
+  "In 2021, scientists in Cambridge looked at 177 skeletons from the Middle Ages. Before the shoes, about 6 per cent of people had bunions. After the shoes, it was 27 per cent. The richest people had the worst feet. So did the priests. Aha. “The PRIESTS were wearing them too!” “No comment.”",
+  "Then, in about 1480, everybody got bored of it. The new fashion was for WIDE shoes. They got wider and wider, until there had to be a law about that as well. You are allowed to laugh at them. But first, show us your shoes. “I have been in heels since SIX.” “Told you.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Crakows, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Crakow_(shoe)"
+  },
+  {
+   "label": "Battle of Sempach, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Sempach"
+  },
+  {
+   "label": "Sumptuary law, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sumptuary_law"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Knights with very pointy shoes have to fight on foot. What do they do first?",
+  "options": [
+   "They take a nap",
+   "They chop off the toes of their shoes",
+   "They ask for slippers"
+  ],
+  "answer": 1,
+  "explain": "Hold on!"
+ },
+ "recap": [
+  "Crakows are also called poulaines, which is French for \"Polish\".",
+  "Archaeologists have found them in the mud by the Thames, still full of moss.",
+  "A monk said that one fashion was so tight that men needed two people to help them to get their trousers on."
+ ],
+ "note": "The law, the skeletons and the moss are all real. The heap of toes and the knee chains may be exaggerated: nobody has ever found a chain. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why are they called crakows?",
+   "options": [
+    "From the city of Kraków",
+    "They cracked",
+    "From crocodiles"
+   ],
+   "answer": 0,
+   "explain": "In Poland."
+  },
+  {
+   "q": "What did they stuff the ends with?",
+   "options": [
+    "Cheese",
+    "Moss",
+    "Money"
+   ],
+   "answer": 1,
+   "explain": "To keep them stiff."
+  },
+  {
+   "q": "Why did the church hate them?",
+   "options": [
+    "They were smelly",
+    "They were loud",
+    "You could not kneel in them"
+   ],
+   "answer": 2,
+   "explain": "A canoe on each foot."
+  },
+  {
+   "q": "What did the law of 1463 say?",
+   "options": [
+    "No points longer than two inches",
+    "No shoes at all",
+    "Only red shoes"
+   ],
+   "answer": 0,
+   "explain": "Unless you were a lord."
+  },
+  {
+   "q": "What did the skeletons show?",
+   "options": [
+    "Big noses",
+    "Lots of bunions",
+    "Extra toes"
+   ],
+   "answer": 1,
+   "explain": "The rich were the worst."
+  }
+ ]
+}

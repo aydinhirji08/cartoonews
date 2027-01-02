@@ -1,0 +1,106 @@
+{
+ "title": "The Doctor Will Taste Your Wee Now",
+ "background": "#fbf4d0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE DOCTOR WILL TASTE YOUR WEE NOW. Europe, about 1350. You do not feel well. You go to the doctor. He does not look at you. He does not ask how you feel. He holds out a glass bottle. You know what to do. “Fill this, please.” “From over HERE?”",
+  "He has a chart: the wee wheel. It has about 20 colours, from \"clear as water\" to \"black as ink\". In between you have \"like raw gold\", \"like a cooked liver\", and \"like camel's hair\". Each one is a different illness. “Hmm. I am getting... camel.” “Is that BAD?”",
+  "He holds it up to the light. He shakes it. He smells it. And then, yes, he has a sip. If it is sweet, that is a real sign of a real illness. We call it diabetes. So he was sometimes right. It was still disgusting. “Sluuurp. Mmm. Fruity.” “I want my mum.”",
+  "If you were rich, you could send your wee by messenger. There are stories of people who tried to trick the doctor. A duke sent in a servant's wee, and said that it was his. God is about to do a miracle, the doctor wrote back. The duke is going to have a baby. “I am WHAT?” “Um. About that.”",
+  "Next, the cure. Doctors thought that your body had four juices: blood, phlegm, yellow bile and black bile. You were ill because you had too much of one. So they took some out. They used leeches, or a knife. “You have got too much BLOOD.” “I am quite ATTACHED to it!”",
+  "Other cures: put a live pigeon on your feet. Rub a dead mouse on your sore tooth. Eat a powdered mummy. For a headache, tie a rope round your head. Really, the best thing was to stay well away from doctors. “Did the pigeon help?” “It helped the PIGEON.”",
+  "But some of it worked. They used willow bark for pain. We make aspirin from nearly the same stuff. An old English recipe for a sore eye has garlic, onion, wine and bile from a cow. In 2015 scientists tried it. It killed a superbug that our drugs could not. “It WORKS!” “You should try the pigeon.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Uroscopy, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Uroscopy"
+  },
+  {
+   "label": "Humorism, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Humorism"
+  },
+  {
+   "label": "Bald's eyesalve, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bald%27s_eyesalve"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The doctor looks at your wee, and shakes it. What does he do next?",
+  "options": [
+   "Throws it away",
+   "Tastes it",
+   "Waters a plant"
+  ],
+  "answer": 1,
+  "explain": "Fruity."
+ },
+ "recap": [
+  "The glass bottle was called a matula. It was so normal that it was the sign of a doctor, like a stethoscope today.",
+  "\"Having a sense of humour\" comes from those four juices. They were called the humours.",
+  "Leeches are back. Surgeons use them today to keep the blood moving after they sew a finger back on."
+ ],
+ "note": "The duke and the servant is a famous old story, told about more than one doctor. Please do not do any of this at home. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the wee wheel?",
+   "options": [
+    "A cart",
+    "A chart of colours",
+    "A game"
+   ],
+   "answer": 1,
+   "explain": "About 20 of them."
+  },
+  {
+   "q": "What did sweet wee mean?",
+   "options": [
+    "Diabetes",
+    "Love",
+    "Too many pies"
+   ],
+   "answer": 0,
+   "explain": "They were right about that."
+  },
+  {
+   "q": "How did the doctor find the duke out?",
+   "options": [
+    "He guessed",
+    "He followed him",
+    "He said that the duke was pregnant"
+   ],
+   "answer": 2,
+   "explain": "It was a servant's."
+  },
+  {
+   "q": "How many juices were in the body?",
+   "options": [
+    "Four",
+    "Forty",
+    "One"
+   ],
+   "answer": 0,
+   "explain": "The four humours."
+  },
+  {
+   "q": "What did the old eye recipe do in 2015?",
+   "options": [
+    "It exploded",
+    "It killed a superbug",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explain": "Garlic, onion, wine and cow bile."
+  }
+ ]
+}

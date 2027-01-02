@@ -1,0 +1,106 @@
+{
+ "title": "Beat Me, And I Will Marry You",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: BEAT ME, AND I WILL MARRY YOU. Central Asia, about 1280. This is Khutulun. Her great-great-grandfather was Genghis Khan. She has 14 brothers. She can beat all of them. Her dad wants to know when she will get married. “Any nice boys?” “Define \"nice\".”",
+  "She made a deal. Any man can have a go. If he beats me at wrestling, I will marry him. If I beat him, he gives me 100 horses. Her dad thought about it. He said: that seems fair. “Who is first?” “Form a line, lads!”",
+  "They came. They lost. They came. They lost. People say that she won 10,000 horses. That is a hundred men, and a very, very big problem with poo. “NEXT!” “Ow. Ow. Ow.”",
+  "One day a prince came. He was rich, and handsome, and strong. He bet 1,000 horses. Her mum and dad begged her: PLEASE. Just this once. Could you lose? “He has such nice HAIR.” “No.”",
+  "The whole camp came to watch. It was a long fight. They pushed. They pulled. Then she threw him, flat on his back. He was so embarrassed that he left that night. He did not take his horses. “Oh, for heaven's SAKE.” “1,000. Count them.”",
+  "She rode to war next to her father. Marco Polo wrote about it. She would gallop into the enemy, grab a man, as a hawk grabs a chicken, and carry him back. As a present, for Dad. “I got you this one.” “Hello, sir.”",
+  "Her dad wanted her to rule after him. Her brothers said no. She did marry in the end. Nobody agrees who he was. And when Mongol men wrestle today, they wear a jacket with no front. People say that it is so that nobody will be beaten by a woman again. “It is just to CHECK.” “Cowards.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Khutulun, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Khutulun"
+  },
+  {
+   "label": "Kaidu, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kaidu"
+  },
+  {
+   "label": "Mongolian wrestling, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mongolian_wrestling"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "A handsome prince bets 1,000 horses. Her parents beg her to lose. What does she do?",
+  "options": [
+   "She lets him win",
+   "She beats him",
+   "She runs away"
+  ],
+  "answer": 1,
+  "explain": "Count them."
+ },
+ "recap": [
+  "An opera called \"Turandot\" may be based on her. In the opera she asks riddles. Real life was better.",
+  "Her name means something like \"Moonlight\".",
+  "Wrestling, riding and archery are still the three big sports of Mongolia."
+ ],
+ "note": "Khutulun was real. The wrestling comes from Marco Polo, who liked a good story, and 10,000 may just mean \"lots\". The jacket story is a tradition. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did a man have to do to marry Khutulun?",
+   "options": [
+    "Beat her at wrestling",
+    "Cook for her",
+    "Write a poem"
+   ],
+   "answer": 0,
+   "explain": "Form a line."
+  },
+  {
+   "q": "What did he pay if he lost?",
+   "options": [
+    "A coin",
+    "100 horses",
+    "His hat"
+   ],
+   "answer": 1,
+   "explain": "It adds up."
+  },
+  {
+   "q": "How many horses did she win, people say?",
+   "options": [
+    "Ten",
+    "None",
+    "10,000"
+   ],
+   "answer": 2,
+   "explain": "And a lot of poo."
+  },
+  {
+   "q": "Who wrote about her in battle?",
+   "options": [
+    "Marco Polo",
+    "Shakespeare",
+    "Her mum"
+   ],
+   "answer": 0,
+   "explain": "As a hawk grabs a chicken."
+  },
+  {
+   "q": "What do Mongol wrestlers wear now?",
+   "options": [
+    "A hat with bells",
+    "A jacket with no front",
+    "Armour"
+   ],
+   "answer": 1,
+   "explain": "Just to check."
+  }
+ ]
+}

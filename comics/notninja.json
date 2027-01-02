@@ -1,0 +1,106 @@
+{
+ "title": "Ninjas Did Not Wear Black",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: NINJAS DID NOT WEAR BLACK. Close your eyes, and think of a ninja. Black suit. Black mask. Throwing stars. Running across the roof. Nearly all of that is wrong. Sorry. “What? All of it?” “But my PYJAMAS!”",
+  "A real ninja was a spy. A spy in a black suit is a rubbish spy. So they dressed up as farmers, or monks, or men with a monkey. Nobody looks twice at a man with a monkey. “Just a farmer. Farming.” “Carry on.”",
+  "If they did sneak about at night, they wore dark blue. Black is too dark. It makes a hole in the night. Blue looks like a shadow. “I am the night.” “Hello, Kenji.”",
+  "So where does the black suit come from? The theatre. In plays, the people who move the furniture wear black, so that you can ignore them. Everybody does. “Do not mind me.” “Mind who?”",
+  "Then somebody had a brilliant idea. In the middle of the play, one of the furniture people pulls out a sword, and kills the hero. The crowd SCREAMED. And now every ninja wears black. “SURPRISE!” “The CHAIR guy?!”",
+  "Real ninja had real books. They tell you how to get into a castle, how to read the stars, and how to guess what time it is from a cat's eyes. And: do not eat garlic. They will smell you. “What time is it?” “Ask the cat.”",
+  "In 2012 the last expert in one ninja school said that he would not teach anybody else. There is no place for it now, he said. Or that is what he WANTS us to think. “So they are all gone?” “Just a farmer. Farming.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Ninja, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ninja"
+  },
+  {
+   "label": "Kuroko, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kuroko"
+  },
+  {
+   "label": "Bansenshūkai, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bansenshūkai"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Where does the black ninja suit come from?",
+  "options": [
+   "The theatre",
+   "The army",
+   "A shop"
+  ],
+  "answer": 0,
+  "explain": "Blame the furniture people."
+ },
+ "recap": [
+  "\"Ninja\" is a newer word. At the time they were mostly called \"shinobi\".",
+  "The most famous ones came from two places called Iga and Koga.",
+  "Hattori Hanzo was real. He was a samurai who led men from Iga."
+ ],
+ "note": "The disguises, the garlic and the cat are all in old ninja books. Historians think that the black suit came from the theatre. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was a ninja, really?",
+   "options": [
+    "A dancer",
+    "A spy",
+    "A chef"
+   ],
+   "answer": 1,
+   "explain": "Just a farmer. Farming."
+  },
+  {
+   "q": "What colour was better at night?",
+   "options": [
+    "White",
+    "Pink",
+    "Dark blue"
+   ],
+   "answer": 2,
+   "explain": "Black is too dark."
+  },
+  {
+   "q": "Who wore black in the theatre?",
+   "options": [
+    "People who moved the furniture",
+    "The king",
+    "The crowd"
+   ],
+   "answer": 0,
+   "explain": "Do not mind me."
+  },
+  {
+   "q": "What should a ninja not eat?",
+   "options": [
+    "Rice",
+    "Garlic",
+    "Apples"
+   ],
+   "answer": 1,
+   "explain": "They will smell you."
+  },
+  {
+   "q": "How could you tell the time?",
+   "options": [
+    "From a cat's eyes",
+    "From a fish",
+    "From your feet"
+   ],
+   "answer": 0,
+   "explain": "Ask the cat."
+  }
+ ]
+}

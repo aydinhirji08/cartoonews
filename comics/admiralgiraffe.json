@@ -1,0 +1,106 @@
+{
+ "title": "The Admiral and the Giraffe",
+ "background": "#e2ebf6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE ADMIRAL AND THE GIRAFFE. China, 1405. The biggest wooden ships that anybody has ever seen are leaving port. There are more than 300 of them, and 27,000 men. In charge is a very tall, very loud man called Zheng He. “HOIST THE SAILS!”",
+  "He was born a Muslim boy in the mountains, called Ma He. His father and his grandfather had both been to Mecca. When he was ten, the Chinese army came. They killed his father, and took him to be a servant. They made sure that he could never have children.",
+  "He was given to a prince. He grew up huge, clever and brave. The prince became the emperor, and never forgot who had helped him. He gave him a new name, and the greatest fleet on Earth. “Go and show them how great we are.” “ALL of them?”",
+  "In the next 28 years he made seven giant trips: Vietnam, Java, Sri Lanka, India, Arabia, East Africa. He mostly came to trade, and to show off. In Sri Lanka he put up a stone with thanks to the Buddha, Allah and a Hindu god. He was being polite to everybody. “We come with PRESENTS!” “How many of you ARE there?”",
+  "In 1414 a king in Bengal sent a present for the emperor. It had come from Africa. It had a very long neck. Nobody in China had ever seen one. They had to get it on a boat. “Is it... meant to be like that?” “Mind the ceiling.”",
+  "In China there was a magic animal, the qilin. It was only meant to appear when the ruler was perfect. This one had a weird neck, and it was gentle. So they told the emperor that it was a qilin. He was very modest about it. “So I AM perfect?” “That is what it says, sire.”",
+  "He died in 1433. The new rulers hated all of it. It was too expensive. They let the ships rot, and the records got lost, or burned. China turned its back on the sea. 65 years later the Portuguese turned up in India, with four little boats. “FOUR? I had 300.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Zheng He, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zheng_He"
+  },
+  {
+   "label": "Ming treasure voyages, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ming_treasure_voyages"
+  },
+  {
+   "label": "Qilin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Qilin"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "A giraffe arrives in China. What do they tell the emperor it is?",
+  "options": [
+   "A tall cow",
+   "A magic animal that only comes to perfect rulers",
+   "A tree"
+  ],
+  "answer": 1,
+  "explain": "He was very modest about it."
+ },
+ "recap": [
+  "If the old books are right, his biggest ships were over 120 metres long. Columbus's was about 19. Many experts think that the number is too big.",
+  "There is a lovely old painting of the giraffe, with its keeper.",
+  "Some people in Southeast Asia still honour him. They call him San Bao, the Three Jewels."
+ ],
+ "note": "The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How many men were on his first trip?",
+   "options": [
+    "27",
+    "270",
+    "27,000"
+   ],
+   "answer": 2,
+   "explain": "On more than 300 ships."
+  },
+  {
+   "q": "What had happened to him as a boy?",
+   "options": [
+    "An army took him away",
+    "He ran off to sea",
+    "He won a race"
+   ],
+   "answer": 0,
+   "explain": "He was about ten."
+  },
+  {
+   "q": "Why did he put up a stone with three thank-yous?",
+   "options": [
+    "He could not decide",
+    "To be polite to every religion there",
+    "He lost a bet"
+   ],
+   "answer": 1,
+   "explain": "Everybody was happy."
+  },
+  {
+   "q": "What came as a present in 1414?",
+   "options": [
+    "A giraffe",
+    "A penguin",
+    "A clock"
+   ],
+   "answer": 0,
+   "explain": "Mind the ceiling."
+  },
+  {
+   "q": "What did China do with the fleet?",
+   "options": [
+    "Sold it",
+    "Let it rot",
+    "Painted it"
+   ],
+   "answer": 1,
+   "explain": "It was too expensive."
+  }
+ ]
+}

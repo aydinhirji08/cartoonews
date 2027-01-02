@@ -1,0 +1,106 @@
+{
+ "title": "The First Person to Wipe",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE FIRST PERSON TO WIPE. China, 2,000 years ago. What do you use when you go to the toilet? A stick. A flat one. You wash it, and you put it back. Archaeologists have found bundles of them. They still had... evidence. “Is this one clean?” “Define clean.”",
+  "In about 105, a man at the palace called Cai Lun showed the emperor something new. It was made of bark, old rags and fishing nets. It was paper. People had made rough paper before. His was good. “You can WRITE on it!” “Or...”",
+  "Nobody said it out loud for 400 years. Then, in 589, a scholar called Yan wrote this down: if there are wise words on a piece of paper, I do not dare to use it on the toilet. So we know EXACTLY what everybody else was doing. “Not Confucius. NOT Confucius.” “It was all that I had.”",
+  "In 851, a visitor from the Middle East was shocked. These people are not careful about being clean, he wrote. They do not wash with water. They only wipe with PAPER. “PAPER?!” “It is very good paper.”",
+  "By 1393 the palace was getting through 720,000 sheets a year. They were as big as a tea towel. The royal family had their own: 15,000 special sheets, extra soft, and it SMELLED nice. “It is PERFUMED.” “I know, sire. I carry it.”",
+  "Meanwhile, in Europe, kings were using wool, lace, or a servant. Everybody else used leaves, moss, or a corn cob. One French writer tried everything. He said that the best thing was the neck of a goose. A live one. “It has to be a CALM goose.” “Honk.”",
+  "Toilet paper did not really catch on in the West until 1857. That is more than 1,200 years late. So next time that you are on the toilet, take a moment. Somebody in China was very clever, and somebody else was very careful. “Thank you, Mr Cai.” “Hurry UP.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Toilet paper, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Toilet_paper"
+  },
+  {
+   "label": "Cai Lun, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cai_Lun"
+  },
+  {
+   "label": "Yan Zhitui, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yan_Zhitui"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The emperor's toilet paper is special. Why?",
+  "options": [
+   "It is gold",
+   "It is soft and smells nice",
+   "It sings"
+  ],
+  "answer": 1,
+  "explain": "I know, sire. I carry it."
+ },
+ "recap": [
+  "The washing stick was called a \"chou mu\". Ancient Rome had a sponge on a stick.",
+  "The goose joke is from Rabelais, who wrote it in the 1530s.",
+  "The first American toilet paper had the seller's name on every sheet. Think about that."
+ ],
+ "note": "The sticks, the scholar, the visitor and the perfumed sheets are all real. The goose was a joke. We hope. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did people use before paper?",
+   "options": [
+    "A flat stick",
+    "A cat",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "Define clean."
+  },
+  {
+   "q": "What was Cai Lun's paper made of?",
+   "options": [
+    "Gold",
+    "Bark, rags and fishing nets",
+    "Cheese"
+   ],
+   "answer": 1,
+   "explain": "You can write on it."
+  },
+  {
+   "q": "What would Yan never use on the toilet?",
+   "options": [
+    "His hand",
+    "A goose",
+    "Paper with wise words on"
+   ],
+   "answer": 2,
+   "explain": "Not Confucius."
+  },
+  {
+   "q": "What did the visitor think was strange?",
+   "options": [
+    "Wiping with paper",
+    "The food",
+    "The hats"
+   ],
+   "answer": 0,
+   "explain": "Paper?!"
+  },
+  {
+   "q": "What did the French writer like best?",
+   "options": [
+    "Silk",
+    "A goose's neck",
+    "Moss"
+   ],
+   "answer": 1,
+   "explain": "A calm one."
+  }
+ ]
+}

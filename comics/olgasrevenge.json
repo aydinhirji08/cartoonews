@@ -1,0 +1,110 @@
+{
+ "title": "Do Not Propose to Olga",
+ "background": "#f6e2e4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: DO NOT PROPOSE TO OLGA. Kiev, 945. The Vikings who came down the rivers run a country here now. Prince Igor went to collect a tax from a tribe called the Drevlians. Then he went back, and asked for more. They killed him. “Thank you for telling me.”",
+  "His wife, Olga, was left with a three-year-old boy. The Drevlians had an idea. They sent 20 men in a boat to see her. We have killed your husband, they said. So you should marry our prince. He is very nice. “He has got all his own teeth!” “How INTERESTING.”",
+  "What an honour, said Olga. Tomorrow, my people will carry you to me in your boat, so that everybody can see how important you are. They sat in it with their hands on their hips, feeling great. “We are VERY important.” “Yes. Just this way.”",
+  "They were carried into her yard, and dropped into a deep pit, which had been dug overnight. It was filled in. She sent for their best nobles, and offered them a bath. She locked the door of the bath house, and burned it down.",
+  "She went to hold a funeral for her husband, and invited the Drevlians. When they were drunk, her soldiers killed them. Then she came back with an army. For a year, she could not get into their city.",
+  "She asked them for a small gift, so that they could make peace: three pigeons and three sparrows from every house. They were so happy. Her soldiers tied something burning to each bird, and let them go. The birds flew home.",
+  "She ruled for her son for about 15 years. She was very good at it. She fixed the tax that had got Igor killed. She became a Christian. And today she is a saint. Really. Saint Olga. Nobody has ever proposed to her since. “So, about the pit...” “I said that I was sorry.”"
+ ],
+ "sources": "The Primary Chronicle, Wikipedia",
+ "links": [
+  {
+   "label": "Olga of Kiev, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Olga_of_Kiev"
+  },
+  {
+   "label": "Igor of Kiev, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Igor_of_Kiev"
+  },
+  {
+   "label": "Drevlians, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Drevlians"
+  },
+  {
+   "label": "Primary Chronicle, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Primary_Chronicle"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "They killed her husband, and now they want her to marry their prince. What does Olga say?",
+  "options": [
+   "No!",
+   "How interesting",
+   "Yes, please!"
+  ],
+  "answer": 1,
+  "explain": "Uh-oh."
+ },
+ "recap": [
+  "Her name is the Slavic version of the Viking name Helga. Igor is Ingvar.",
+  "When the emperor in Constantinople wanted to marry her, the story goes, she asked him to be her godfather first. Then it was not allowed. He said: \"You have tricked me, Olga.\"",
+  "Her grandson Vladimir made the whole country Christian. He is a saint as well."
+ ],
+ "note": "Igor's death is history. The revenge is from a chronicle written about 170 years later, and is probably mostly legend. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was Igor killed?",
+   "options": [
+    "He was greedy about a tax",
+    "He lost a game",
+    "He was a spy"
+   ],
+   "answer": 0,
+   "explain": "He went back for more."
+  },
+  {
+   "q": "What did they ask Olga to do?",
+   "options": [
+    "Pay them",
+    "Marry their prince",
+    "Leave"
+   ],
+   "answer": 1,
+   "explain": "It was very bad timing."
+  },
+  {
+   "q": "How did they get carried to her?",
+   "options": [
+    "On horses",
+    "On a carpet",
+    "In their boat"
+   ],
+   "answer": 2,
+   "explain": "They were feeling very important."
+  },
+  {
+   "q": "What did she ask each house for?",
+   "options": [
+    "Some birds",
+    "Gold",
+    "Bread"
+   ],
+   "answer": 0,
+   "explain": "It did not seem like much."
+  },
+  {
+   "q": "What is she today?",
+   "options": [
+    "A cartoon",
+    "A saint",
+    "Forgotten"
+   ],
+   "answer": 1,
+   "explain": "Saint Olga of Kiev."
+  }
+ ]
+}

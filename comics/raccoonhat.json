@@ -1,0 +1,110 @@
+{
+ "title": "The Old Man in the Fur Hat",
+ "background": "#eee6f4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE OLD MAN IN THE FUR HAT. Paris, December 1776. America is losing the war, and it is broke. It sends a 70-year-old man to beg France for help. He has a skin problem on his head, so he cannot wear a wig. “It itches.” “What is that ANIMAL?”",
+  "So he wore a big fur hat. The French thought that he had walked straight out of the American forest. He had really lived in London for years. He did not correct them. “Did you wrestle a BEAR for it?” “If you like.”",
+  "He became the biggest celebrity in Paris. His face was on rings, snuff boxes, clocks and fans. Ladies had their hair done in the shape of his hat. “It is called the \"Franklin\".” “It is looking at me.”",
+  "One lady at court would not stop talking about him. King Louis XVI got so sick of it that he sent her a present: a fancy chamber pot, with Franklin's face at the bottom. “Now you can see him every night.” “SIRE!”",
+  "He flirted with everybody. He played chess until late at night in Madame Brillon's bathroom, while she was in the bath. The bath had a wooden lid on it, so that was all right. “You are keeping me up, Papa.” “Check.”",
+  "John Adams came to help, and was horrified. Franklin got up late, and went out to dinner six nights a week. But that was the job. People liked him, so France signed. “When do you actually WORK?” “I am working now. Pass the cake.”",
+  "France sent ships, soldiers, guns and over a billion livres. It won the war for America. It also left France broke. Within six years of the peace, there was a revolution there, and then the king lost his head. “We gave them everything we had.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Benjamin Franklin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Benjamin_Franklin"
+  },
+  {
+   "label": "Franco-American alliance, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Franco-American_alliance"
+  },
+  {
+   "label": "Madame Brillon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Anne_Louise_Brillon_de_Jouy"
+  },
+  {
+   "label": "Edward Bancroft, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edward_Bancroft"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The king is sick of a lady who never stops talking about Franklin. What does he give her?",
+  "options": [
+   "A fur hat",
+   "A chamber pot with his face in it",
+   "A turkey"
+  ],
+  "answer": 1,
+  "explain": "To be used daily."
+ },
+ "recap": [
+  "Franklin wrote to his daughter that his face was now \"as well known as that of the moon\".",
+  "His secretary in Paris, Edward Bancroft, was a British spy the whole time. Nobody found out for about a hundred years.",
+  "He proposed to a rich widow, Madame Helvetius. She said no."
+ ],
+ "note": "The pot, the hat and the chess are all in letters and memoirs of the time. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did he wear a fur hat?",
+   "options": [
+    "His head itched, and he could not wear a wig",
+    "He was a hunter",
+    "He had lost a bet"
+   ],
+   "answer": 0,
+   "explain": "The French thought that it was wonderful."
+  },
+  {
+   "q": "What did the French think he was?",
+   "options": [
+    "A pirate",
+    "A wise man from the forest",
+    "A bear"
+   ],
+   "answer": 1,
+   "explain": "He let them."
+  },
+  {
+   "q": "Where did he play chess?",
+   "options": [
+    "On a horse",
+    "In prison",
+    "In a lady's bathroom"
+   ],
+   "answer": 2,
+   "explain": "The bath had a lid."
+  },
+  {
+   "q": "What did John Adams think of him?",
+   "options": [
+    "He was lazy",
+    "He was a genius",
+    "He was too short"
+   ],
+   "answer": 0,
+   "explain": "It was his way of working."
+  },
+  {
+   "q": "What did helping America do to France?",
+   "options": [
+    "It made it rich",
+    "It left it broke",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explain": "And that helped to start a revolution."
+  }
+ ]
+}

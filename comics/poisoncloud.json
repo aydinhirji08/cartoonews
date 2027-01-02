@@ -1,0 +1,110 @@
+{
+ "title": "The Yellow Cloud",
+ "background": "#eeeed4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE YELLOW CLOUD. Ypres, Belgium, 22 April 1915. It is a lovely spring evening. The French army has soldiers from Algeria in this part of the line. Next to them are the Canadians, who have only just arrived. “Quiet tonight.” “Too quiet.”",
+  "At five o'clock they saw a yellow-green cloud, rolling slowly along the ground towards them. They thought that it was smoke, to hide an attack. It was chlorine. The Germans had opened nearly 6,000 metal bottles of it. “What is that smell?”",
+  "It burned their eyes and filled their lungs. More than a thousand men died, most of them in the first few minutes. Everybody who could still run, ran. There was now a hole in the line, six kilometres wide.",
+  "The Canadians moved over to fill it. They had no masks. A few men with some chemistry worked out what the gas was. Wet a cloth, they said, and breathe through it. If you do not have any water, use your own pee. “Are you serious?” “Do it. NOW.”",
+  "Two days later the gas came straight at them. They held on, with wet rags over their faces. One in three of the Canadians at Ypres was killed, wounded or captured. The line did not break. “We stayed.”",
+  "The man behind it was a German chemist, Fritz Haber. He had also found a way to make fertiliser out of air, which feeds about half the world today. He won the Nobel Prize. One man did both of those things. “A scientist belongs to his country in war.”",
+  "Soon both sides were using gas. Proper masks came within months. In 1925 most countries promised to ban it. That promise has been broken, but it has mostly held, because of what people saw that evening. “They could not stop coughing. Some of them never did.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Second Battle of Ypres, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Ypres"
+  },
+  {
+   "label": "Chemical weapons in World War I, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chemical_weapons_in_World_War_I"
+  },
+  {
+   "label": "Fritz Haber, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fritz_Haber"
+  },
+  {
+   "label": "Geneva Protocol, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Geneva_Protocol"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "There is gas, and they have no masks. What do they breathe through?",
+  "options": [
+   "Nothing",
+   "A wet cloth, even one wet with pee",
+   "A straw"
+  ],
+  "answer": 1,
+  "explain": "It saved some of them."
+ },
+ "recap": [
+  "Dogs, horses and mules were given gas masks as well.",
+  "It was not really the first time that gas had been used in the war, but it was the first time that it had worked on such a scale.",
+  "By the end of the war gas had killed about 90,000 people, and hurt more than a million."
+ ],
+ "note": "This is a serious one. Haber said something close to the line in panel 6. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the yellow cloud?",
+   "options": [
+    "Fog",
+    "Chlorine gas",
+    "Dust"
+   ],
+   "answer": 1,
+   "explain": "From nearly 6,000 metal bottles."
+  },
+  {
+   "q": "Who was hit first?",
+   "options": [
+    "Soldiers from France and Algeria",
+    "The Canadians",
+    "The Germans"
+   ],
+   "answer": 0,
+   "explain": "They had no warning."
+  },
+  {
+   "q": "What did the Canadians do?",
+   "options": [
+    "They ran",
+    "They went home",
+    "They moved in to fill the gap"
+   ],
+   "answer": 2,
+   "explain": "With rags over their faces."
+  },
+  {
+   "q": "What else did Fritz Haber invent?",
+   "options": [
+    "A way to make fertiliser",
+    "The bicycle",
+    "Chocolate"
+   ],
+   "answer": 0,
+   "explain": "It feeds billions of people."
+  },
+  {
+   "q": "What happened in 1925?",
+   "options": [
+    "Gas was sold in shops",
+    "Most countries agreed to ban it",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explain": "The Geneva Protocol."
+  }
+ ]
+}

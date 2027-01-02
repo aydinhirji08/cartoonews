@@ -1,0 +1,110 @@
+{
+ "title": "Thor Wears the Dress",
+ "background": "#fbe6ec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THOR WEARS THE DRESS. This is a story that Vikings told each other for fun. Thor, the strongest god, wakes up. His magic hammer is gone. A giant called Thrym has stolen it. He will give it back on one condition. “WHERE IS MY HAMMER?” “You are not going to like this.”",
+  "Thrym wanted to marry Freya, the most beautiful goddess of all. They asked her. She snorted so hard that the whole hall shook, and her necklace burst. “So, how do you feel about giants?” “GET. OUT.”",
+  "The gods had a meeting. The wise god Heimdall had an idea. Let us put THOR in the wedding dress. Big veil. Keys on his belt. Nice round stones on his chest. “Oh, YES. Oh, PLEASE.” “They will say that I am not a real MAN!”",
+  "But without the hammer, the giants would take over the world. So Thor put on the dress. Loki came too, dressed as the bridesmaid. He was loving every second of it. “I hate this.” “You look GORGEOUS.”",
+  "At the wedding dinner, the bride ate a whole ox, eight salmon, and all of the little cakes for the ladies. She drank three barrels of mead. The groom was amazed. “I never saw a girl eat like THAT!” “She was too excited to eat all week!”",
+  "Then he lifted the veil for a kiss. Two eyes, burning like fire, looked back at him. He jumped the whole length of the hall. She has not SLEPT, said Loki quickly. She has missed you. “Her EYES!” “Hello, darling.”",
+  "Bring the hammer, to bless the bride! They put it in her lap. Thor laughed out loud. It was the last wedding that Thrym ever had. Then Thor went home, and nobody ever mentioned it again. Except in this poem, which everybody knew. “MINE.” “Are you keeping the shoes?”"
+ ],
+ "sources": "The Poetic Edda, Wikipedia",
+ "links": [
+  {
+   "label": "Thrymskvida, the poem, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Þrymskviða"
+  },
+  {
+   "label": "Thor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thor"
+  },
+  {
+   "label": "Loki, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Loki"
+  },
+  {
+   "label": "Mjölnir, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mjölnir"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The bride eats an ox and eight salmon. What does Loki say?",
+  "options": [
+   "She is Thor",
+   "She has been too excited to eat",
+   "She likes fish"
+  ],
+  "answer": 1,
+  "explain": "He was very quick."
+ },
+ "recap": [
+  "The poem is called Thrymskvida. It was written down in Iceland in the 1200s.",
+  "Lots of Vikings wore a little silver hammer on a chain. Some moulds could make hammers AND Christian crosses, so the shop did not lose any customers.",
+  "Thor pulled his chariot with two goats. He could eat them for dinner, and bring them back to life in the morning."
+ ],
+ "note": "This is a myth. We follow the old poem quite closely, but the jokes are ours.",
+ "quiz": [
+  {
+   "q": "What did the giant steal?",
+   "options": [
+    "Thor's hammer",
+    "Thor's goat",
+    "Thor's dress"
+   ],
+   "answer": 0,
+   "explain": "It was called Mjölnir."
+  },
+  {
+   "q": "Who did he want to marry?",
+   "options": [
+    "Loki",
+    "Freya",
+    "A salmon"
+   ],
+   "answer": 1,
+   "explain": "She said no. Loudly."
+  },
+  {
+   "q": "Who went as the bridesmaid?",
+   "options": [
+    "Odin",
+    "Heimdall",
+    "Loki"
+   ],
+   "answer": 2,
+   "explain": "He had a lovely time."
+  },
+  {
+   "q": "What nearly gave Thor away?",
+   "options": [
+    "How much he ate, and his eyes",
+    "His singing",
+    "His shoes"
+   ],
+   "answer": 0,
+   "explain": "A whole ox."
+  },
+  {
+   "q": "Where did they put the hammer?",
+   "options": [
+    "On the cake",
+    "In the bride's lap",
+    "Under the table"
+   ],
+   "answer": 1,
+   "explain": "Big mistake."
+  }
+ ]
+}

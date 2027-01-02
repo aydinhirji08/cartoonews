@@ -1,0 +1,106 @@
+{
+ "title": "The Rant That Broke an Empire",
+ "background": "#f4e8dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE RANT THAT BROKE AN EMPIRE. Philadelphia, November 1774. A 37-year-old Englishman is carried off a ship on a stretcher. He has been sacked twice, his business is bust, and he nearly died of fever on the way. “Hello, America.” “Is he dead?”",
+  "His name was Thomas Paine. He had one thing going for him: a letter from Benjamin Franklin, whom he had met in London. He got a job writing for a magazine. It turned out that he could write like a flamethrower. “Who can I upset first?” “Maybe start small.”",
+  "In January 1776 even the angriest Americans were still saying how much they loved the king. Paine thought that this was stupid. He wrote 47 pages, and called it \"Common Sense\". “He is just some BLOKE! In a HAT!” “You cannot SAY that!”",
+  "He said that it made no sense for an island to rule a whole continent. And the first king, he said, was probably just the worst bully in a gang of robbers. “Keep reading. KEEP READING.” “He said \"ruffian\"!”",
+  "He did not use any fancy words or Latin. People read it out loud in pubs, in churches and in army camps. It may have sold 100,000 copies in a country of two and a half million people. “He is right, you know.” “I usually am.”",
+  "Six months later America declared independence. He gave his share of the money to buy mittens for the soldiers. Then he joined the army, and wrote some more by the campfire. “Mittens?” “It is COLD out there.”",
+  "He fell out with almost everybody in the end, and only six people came to his funeral. Ten years later a fan dug up his bones, to give him a better grave in England. Then he lost them. “His words are still here.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Common Sense, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Common_Sense"
+  },
+  {
+   "label": "Thomas Paine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Paine"
+  },
+  {
+   "label": "William Cobbett, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/William_Cobbett"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Everybody is still being nice about the king. What does Paine write?",
+  "options": [
+   "A love letter",
+   "A book saying that kings are a stupid idea",
+   "A cookbook"
+  ],
+  "answer": 1,
+  "explain": "In plain words."
+ },
+ "recap": [
+  "Two of the six people at his funeral were black men. Paine had written against slavery when most of the famous founders kept quiet.",
+  "He also helped with the French Revolution, and very nearly had his head cut off by it.",
+  "Washington had his words read out to the army just before it crossed the Delaware: \"These are the times that try men's souls.\""
+ ],
+ "note": "Paine's arguments are real, but shortened. The number of copies is argued about. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Paine like when he got to America?",
+   "options": [
+    "Ill, broke and jobless",
+    "A rich lord",
+    "A famous general"
+   ],
+   "answer": 0,
+   "explain": "He came off the ship on a stretcher."
+  },
+  {
+   "q": "What was his book called?",
+   "options": [
+    "King Kong",
+    "Common Sense",
+    "Mittens"
+   ],
+   "answer": 1,
+   "explain": "47 pages."
+  },
+  {
+   "q": "Why could everyone understand it?",
+   "options": [
+    "It had pictures",
+    "It was very short",
+    "It was written in plain words"
+   ],
+   "answer": 2,
+   "explain": "No Latin at all."
+  },
+  {
+   "q": "What did he buy with the money?",
+   "options": [
+    "Mittens for soldiers",
+    "A castle",
+    "A hat"
+   ],
+   "answer": 0,
+   "explain": "It was cold."
+  },
+  {
+   "q": "What happened to his bones?",
+   "options": [
+    "They are in a museum",
+    "They were lost",
+    "They were sold for soup"
+   ],
+   "answer": 1,
+   "explain": "Nobody knows where they are."
+  }
+ ]
+}

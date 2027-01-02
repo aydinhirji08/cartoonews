@@ -1,0 +1,106 @@
+{
+ "title": "How to Find an Island with a Bird",
+ "background": "#e6eef6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HOW TO FIND AN ISLAND WITH A BIRD. The middle of the North Atlantic, about 868. Floki is looking for a big island that somebody once saw by accident. There is no map. There is no compass. He has brought three ravens. “Trust me.”",
+  "He let the first one go. It flew up, looked around, and flew straight back home, behind them. So that was where the nearest land was. “Hmm. Not yet.” “I miss home too.”",
+  "A few days later he let out the second one. It went up, had a look, did not like what it saw, and came back to the ship. There was no land anywhere. At all. “That is a bad sign.” “That is a GREAT sign.”",
+  "The third raven flew up, and went straight ahead. It did not come back. Floki turned the ship, and followed it. And there was land. “FOLLOW THAT BIRD!”",
+  "It was gorgeous. There were so many fish that they spent the whole summer fishing. They had a lovely time. They forgot just one thing. They had not made any hay. Then the winter came. “This place is paradise!” “What will the cows eat?”",
+  "All of the cows died. It was freezing. In the spring Floki climbed a mountain, and looked down. He saw a fjord full of ice. He was in a VERY bad mood. “SCREW this place. ICE-LAND!” “Is that the name, or...?”",
+  "So that is how the nicest green island in the north got the worst advert in history. He went home and told everybody that it was horrible. One of his friends said that butter dripped from the grass. And Floki? He moved back there, and stayed for life. “Fine. It is quite nice.” “Told you. BUTTER.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Raven-Floki, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hrafna-Flóki_Vilgerðarson"
+  },
+  {
+   "label": "Settlement of Iceland, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Settlement_of_Iceland"
+  },
+  {
+   "label": "Names of Iceland, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Names_of_Iceland"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The third raven flies away, and does not come back. What does that mean?",
+  "options": [
+   "It is lost",
+   "It has found land",
+   "It is angry"
+  ],
+  "answer": 1,
+  "explain": "So follow it!"
+ },
+ "recap": [
+  "He is known as Raven-Floki. His friend who said the thing about the butter got a nickname too: Thorolf Butter.",
+  "Iceland has no native mosquitoes that bite people, or at least it did not until a few were found there in 2025.",
+  "Vikings probably also used the sun, the stars, whales, and the colour of the water to find their way."
+ ],
+ "note": "This is from the Icelandic Book of Settlements. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Floki use to find land?",
+   "options": [
+    "A map",
+    "Three ravens",
+    "A dog"
+   ],
+   "answer": 1,
+   "explain": "They can see further than you can."
+  },
+  {
+   "q": "Why was it good when the second one came back?",
+   "options": [
+    "It was hungry",
+    "It knew a song",
+    "It meant they were far from any land"
+   ],
+   "answer": 2,
+   "explain": "So they were nearly halfway."
+  },
+  {
+   "q": "What did they forget to do?",
+   "options": [
+    "Make hay for the cows",
+    "Fish",
+    "Sing"
+   ],
+   "answer": 0,
+   "explain": "It was a lovely summer."
+  },
+  {
+   "q": "Why did he call it Iceland?",
+   "options": [
+    "He saw a fjord full of ice",
+    "He liked ice",
+    "It was a joke"
+   ],
+   "answer": 0,
+   "explain": "And he was in a bad mood."
+  },
+  {
+   "q": "What did he do in the end?",
+   "options": [
+    "He never went back",
+    "He moved there",
+    "He sold it"
+   ],
+   "answer": 1,
+   "explain": "It was quite nice after all."
+  }
+ ]
+}

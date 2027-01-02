@@ -1,0 +1,110 @@
+{
+ "title": "The Boy Who Wrote It Down",
+ "background": "#eee8e6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BOY WHO WROTE IT DOWN. The Bay of Naples, AD 79. Pliny is 17. He is staying with his mum and his uncle, who runs the navy. Across the water there is a big green mountain, with vines growing on it. Nobody knows that it is a volcano. “What a strange cloud.” “It looks like a tree.”",
+  "It went up for kilometres, flat at the top, like a pine tree. His uncle loved science. He asked for a boat, to look closer. He asked Pliny if he wanted to come. Pliny said no. He had homework. “Coming, lad?” “I have got to study.”",
+  "Then a letter came from a friend, trapped under the mountain. So his uncle changed the plan. He took out the big ships, to rescue as many people as he could. Hot ash was falling on the deck. “Sir, we should turn BACK!” “Fortune helps the brave.”",
+  "In Pompeii, ash and stones fell for hours, until the roofs broke. Many people got away. Others stayed inside, or came back for something. Early the next morning, a wave of burning gas and ash came down the mountain.",
+  "His uncle died on the beach. Across the bay, the day turned black. \"Not like a night with no moon,\" Pliny wrote, \"but like a room with the lamp put out.\" He held his mother's hand. He would not leave her. “Go. You are young. Run.” “Not without you.”",
+  "When the sun came back, everything was covered in ash, like snow. Two whole towns, Pompeii and Herculaneum, were gone. About 2,000 people or more had died. In time, people even forgot where they were.",
+  "Years later, a friend asked Pliny what had happened. He wrote it all down. It was so exact that scientists still use his name for this kind of volcano. And under the ash, the towns were waiting: the bread, the beds, the rude jokes on the walls. “I remember every minute.”"
+ ],
+ "sources": "Pliny the Younger, Wikipedia",
+ "links": [
+  {
+   "label": "Eruption of Mount Vesuvius in 79 AD, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+  },
+  {
+   "label": "Pliny the Younger, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pliny_the_Younger"
+  },
+  {
+   "label": "Pliny the Elder, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pliny_the_Elder"
+  },
+  {
+   "label": "Pompeii, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pompeii"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The friends across the bay are trapped. What does his uncle do?",
+  "options": [
+   "Goes home",
+   "Takes the navy to rescue them",
+   "Writes a letter"
+  ],
+  "answer": 1,
+  "explain": "He had only wanted a look."
+ },
+ "recap": [
+  "His uncle, Pliny the Elder, wrote an encyclopedia of everything, in 37 books. We still have it.",
+  "They found 81 loaves of bread in one Pompeii oven. They had been in there for more than 1,800 years.",
+  "The shapes of people in the ash are made by pouring plaster into the gaps that they left behind. They were real people, so visitors are asked to be respectful."
+ ],
+ "note": "This is from two letters that Pliny wrote to the historian Tacitus. The quotes in the captions, and his uncle's line about fortune, are from them. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Pliny think that the cloud looked like?",
+   "options": [
+    "A horse",
+    "A tree",
+    "A hat"
+   ],
+   "answer": 1,
+   "explain": "A tall pine, flat at the top."
+  },
+  {
+   "q": "Why did he not go with his uncle?",
+   "options": [
+    "He had studying to do",
+    "He was asleep",
+    "He was angry"
+   ],
+   "answer": 0,
+   "explain": "It saved his life."
+  },
+  {
+   "q": "What did his uncle try to do?",
+   "options": [
+    "Sell fish",
+    "Put out the volcano",
+    "Rescue people"
+   ],
+   "answer": 2,
+   "explain": "With the big ships."
+  },
+  {
+   "q": "What happened to Pompeii?",
+   "options": [
+    "It was buried",
+    "It sank",
+    "It moved"
+   ],
+   "answer": 0,
+   "explain": "For about 1,700 years."
+  },
+  {
+   "q": "Why is his letter so important?",
+   "options": [
+    "It was funny",
+    "It tells us exactly what happened",
+    "It was long"
+   ],
+   "answer": 1,
+   "explain": "Scientists still use it."
+  }
+ ]
+}

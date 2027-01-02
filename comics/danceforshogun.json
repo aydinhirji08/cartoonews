@@ -1,0 +1,106 @@
+{
+ "title": "Dance for the Shogun",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: DANCE FOR THE SHOGUN. Nagasaki, Japan, 1690. Japan is shut. If you leave, and come back, they kill you. But there is one tiny island, made by hand, where a few Dutch traders can live. It is not much bigger than a football pitch. “I have been round it.” “Twice. Today.”",
+  "They are not allowed to leave. They are not allowed to pray. There is a wall with spikes. They are allowed cows, and a billiard table. They were probably the first people to play it in Japan. “Your go.” “It is always my go.”",
+  "Once a year they had to go to Edo, 1,000 kilometres away, to say thank you to the shogun. It took about three months. Everybody stared at them the whole way. “Look at his NOSE!” “I can HEAR you.”",
+  "The Dutch boss had to crawl in on his hands and knees, bow, and crawl out backwards, like a crab. Nobody said a word. That was it. Three months. For THAT. “Crawl. Crawl. Crawl.” “Next.”",
+  "But the shogun was watching, from behind a screen. He was called Tsunayoshi, and he was curious. Take off your coat, he said. Walk. Now talk in Dutch. Now dance. Now sing. Now pretend to be drunk. “Do it AGAIN!” “I am a DOCTOR.”",
+  "The doctor was a German, called Engelbert Kaempfer. He danced. He sang a love song that he had written himself. The shogun asked who it was about. It went on for hours. He wrote it all down. “La la laaa, my darling...” “Ha ha ha!”",
+  "It was not all silly. Through that one little island, Japan learned about maps, clocks, medicine and telescopes. It lasted for over 200 years. And the shogun got his show. “So THAT is how the heart works.” “I can also juggle.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Dejima, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dejima"
+  },
+  {
+   "label": "Engelbert Kaempfer, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Engelbert_Kaempfer"
+  },
+  {
+   "label": "Tokugawa Tsunayoshi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_Tsunayoshi"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The Dutch have come 1,000 kilometres. What does the shogun want them to do?",
+  "options": [
+   "Fight",
+   "Dance and sing",
+   "Pay"
+  ],
+  "answer": 1,
+  "explain": "Do it again!"
+ },
+ "recap": [
+  "The island was called Dejima. It was shaped like a fan.",
+  "Japanese scholars called what they learned there \"Dutch studies\".",
+  "It has been rebuilt. You can walk round it. It does not take long."
+ ],
+ "note": "Dr Kaempfer wrote it all in his book, including the song. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who was allowed to stay on the tiny island?",
+   "options": [
+    "The Dutch",
+    "The Spanish",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "And some cows."
+  },
+  {
+   "q": "How long did the trip to the shogun take?",
+   "options": [
+    "A day",
+    "A week",
+    "About three months"
+   ],
+   "answer": 2,
+   "explain": "For five minutes of bowing."
+  },
+  {
+   "q": "How did the Dutch boss go in?",
+   "options": [
+    "On a horse",
+    "On his hands and knees",
+    "Dancing"
+   ],
+   "answer": 1,
+   "explain": "And out like a crab."
+  },
+  {
+   "q": "Who sang a love song?",
+   "options": [
+    "Dr Kaempfer",
+    "The shogun",
+    "A cow"
+   ],
+   "answer": 0,
+   "explain": "He wrote it himself."
+  },
+  {
+   "q": "What did Japan learn from the Dutch?",
+   "options": [
+    "How to make cheese",
+    "Science and medicine",
+    "Football"
+   ],
+   "answer": 1,
+   "explain": "Over 200 years of it."
+  }
+ ]
+}

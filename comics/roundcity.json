@@ -1,0 +1,106 @@
+{
+ "title": "He Drew a City with Fire",
+ "background": "#f8eed6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE DREW A CITY WITH FIRE. Iraq, 762. Caliph al-Mansur is the new boss of a giant empire. He wants a new capital. He walks up and down the River Tigris, looking for the perfect spot. He even sleeps there for a night, to check for mosquitoes. “Not one bite!” “Lucky you, sire.”",
+  "He wanted it to be a perfect circle. Nobody had ever built a big city like that. So, before they dug anything, he had the whole plan drawn on the ground, full size, in lines of ash. “A bit rounder.” “It is two KILOMETRES wide, sire.”",
+  "Then he wanted to SEE it. They put cotton seeds soaked in oil along the lines, and set fire to them. He stood there, and watched his city glowing in the dark, before there was one single brick. “Now THAT is a city.”",
+  "100,000 workers built it in about four years. There were four gates, and each was strong enough to stop an army. Inside were gardens and a palace with a green dome. He called it the City of Peace. Everybody else called it Baghdad. “My BACK.” “Now do the curtains.”",
+  "It grew like mad. In 50 years it was one of the biggest cities in the world, with maybe a million people. You could buy silk from China, fur from Russia, ivory from Africa, and ice in July. “I only came for onions.” “May I interest you in a leopard?”",
+  "And books. Paper had just arrived from China. It was cheap. There were 100 bookshops in one street. Scholars of every religion worked together, putting the wisdom of the whole world into Arabic: Greek, Persian, Indian. “Aristotle! In PAPERBACK!” “Two for one.”",
+  "In 1258 the Mongols came. They destroyed it. Survivors said that the river ran black with the ink from the books. But by then, the ideas had already got out. They were in Cairo, in Spain, and in Italy. You cannot burn those."
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Round City of Baghdad, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Round_City_of_Baghdad"
+  },
+  {
+   "label": "Al-Mansur, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Al-Mansur"
+  },
+  {
+   "label": "The siege of Baghdad, 1258, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The city is only a drawing on the ground. How does the caliph get to see it?",
+  "options": [
+   "From a balloon",
+   "He sets fire to the lines at night",
+   "He uses a mirror"
+  ],
+  "answer": 1,
+  "explain": "It must have looked amazing."
+ },
+ "recap": [
+  "Nothing is left of the round city above the ground. It is somewhere under modern Baghdad.",
+  "People who wrote books were paid very well. A story says that one translator got the weight of each book in gold.",
+  "The stories of the Thousand and One Nights are partly set in Baghdad."
+ ],
+ "note": "The drawing in fire is from the historian al-Tabari. The river of ink is a famous saying, and may not be exactly true. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What shape was the city?",
+   "options": [
+    "A star",
+    "A circle",
+    "A square"
+   ],
+   "answer": 1,
+   "explain": "It was about two kilometres wide."
+  },
+  {
+   "q": "How was the plan drawn?",
+   "options": [
+    "In ash",
+    "In jam",
+    "On paper"
+   ],
+   "answer": 0,
+   "explain": "On the ground, full size."
+  },
+  {
+   "q": "What did he do to make it glow?",
+   "options": [
+    "He used lamps",
+    "He used the moon",
+    "He burned oily seeds along the lines"
+   ],
+   "answer": 2,
+   "explain": "His whole city, in fire."
+  },
+  {
+   "q": "What made books so cheap?",
+   "options": [
+    "Paper from China",
+    "Lazy writers",
+    "A sale"
+   ],
+   "answer": 0,
+   "explain": "It was much cheaper than animal skin."
+  },
+  {
+   "q": "What happened in 1258?",
+   "options": [
+    "A flood",
+    "The Mongols destroyed it",
+    "It was moved"
+   ],
+   "answer": 1,
+   "explain": "But the ideas had got out."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "The War on the Sea",
+ "background": "#e2f0f4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WAR ON THE SEA. Rome, AD 37. The new emperor is 24. His real name is Gaius. But he grew up in army camps, in tiny soldier boots, so everybody calls him \"Little Boots\". In Latin, that is Caligula. “Do not call me that.” “Yes, Little B- yes, sir.”",
+  "At first everybody loved him. Then he got very ill. When he got better he was different. Or so they say: nearly everything we have was written by people who hated him. “Feeling better, sire?” “I am a GOD.”",
+  "In AD 40 he wanted a big win. He marched his army all the way to the edge of France. Across the water was Britain. No emperor had ever taken it. “To GLORY!” “To... the beach?”",
+  "He lined them all up on the sand, facing the waves, with catapults and everything. The soldiers stared at the sea. The sea did not do anything. “Who are we fighting?” “Water?”",
+  "Then he gave his famous order. Pick up seashells. Fill your helmets with them. They were treasure, he said, that the ocean now owed to Rome. “GATHER THE SEASHELLS!” “What the hell?”",
+  "So thousands of the hardest soldiers in the world went paddling. Then he gave every man some money, built a lighthouse, and told them that they had won. “I got a pink one!” “My dad was at a REAL war.”",
+  "Why? Maybe he was mad. Maybe the army had refused to cross, and he was making fun of them. Maybe it is a mistake, because one army word for \"shells\" also meant \"huts\". Nobody knows. “How was the war, sire?” “I beat the SEA.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Caligula, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Caligula"
+  },
+  {
+   "label": "Suetonius, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Suetonius"
+  },
+  {
+   "label": "Roman conquest of Britain, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Roman_conquest_of_Britain"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The army is lined up on a beach, ready to fight. What does Caligula order?",
+  "options": [
+   "Swim to Britain",
+   "Pick up seashells",
+   "Build a sandcastle"
+  ],
+  "answer": 1,
+  "explain": "Into your helmets, please."
+ },
+ "recap": [
+  "He was killed by his own guards after less than four years. He was 28.",
+  "Britain was invaded three years later, by the next emperor, Claudius.",
+  "He is said to have loved his horse so much that he wanted to make it a consul. That one is in the next comic."
+ ],
+ "note": "The shells come from Roman writers such as Suetonius. Historians still argue about what really happened. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What does \"Caligula\" mean?",
+   "options": [
+    "Little boots",
+    "Big nose",
+    "Lion"
+   ],
+   "answer": 0,
+   "explain": "He hated it."
+  },
+  {
+   "q": "Where did he take his army?",
+   "options": [
+    "To a desert",
+    "To a beach",
+    "To a volcano"
+   ],
+   "answer": 1,
+   "explain": "Opposite Britain."
+  },
+  {
+   "q": "What did he tell them to collect?",
+   "options": [
+    "Wood",
+    "Gold",
+    "Seashells"
+   ],
+   "answer": 2,
+   "explain": "In their helmets."
+  },
+  {
+   "q": "Why should we be careful with this story?",
+   "options": [
+    "His enemies wrote it",
+    "It was in code",
+    "It is a poem"
+   ],
+   "answer": 0,
+   "explain": "They hated him."
+  },
+  {
+   "q": "Who did invade Britain?",
+   "options": [
+    "Caligula",
+    "Claudius",
+    "Nobody"
+   ],
+   "answer": 1,
+   "explain": "In AD 43."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "title": "The Last Real Viking, Part One",
+ "background": "#efe4f4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE LAST REAL VIKING, PART ONE. Norway, 1030. Harald is 15. His brother the king has just been killed in battle, and Harald is hurt. He hides in a farmhouse, and then he runs. He makes up a poem on the way. He will be back, he says. “You will ALL know my name.”",
+  "He went all the way to Constantinople, the richest city in the world. The emperor there had a bodyguard of Vikings, because Vikings were enormous, and did not know anybody. Harald was about two metres tall. He got the job. “You are hired.” “Where is the gold?”",
+  "They were known as the emperor's wine-bags, because of how much they drank. They had a strange custom. When an emperor died, they were allowed to run into the treasury, and take as much gold as they could carry. “How many pockets have you got?” “ALL of them.”",
+  "In Sicily, he could not get into a town. So, the story goes, his men caught the birds that nested in the roofs. They tied burning sticks to them, and let them go. They flew home. The roofs were made of straw. “Home you go!” “That is really mean.”",
+  "Then he was thrown in prison. People said that he had stolen from the emperor. People also said that it was about a lady. He got out just in time for a giant riot, and the emperor got the worst of it. “I did not do it. I did a BIT of it.”",
+  "He had to get out of the city. But there was a huge iron chain across the harbour. He told everybody to run to the back of the ship, so the front went up on to the chain. Then he shouted: now run to the FRONT! “RUN! THE OTHER WAY!”",
+  "It tipped over, slid down, and they were free. He sailed home with so much gold that people had never seen anything like it. His nephew was king of Norway now. Harald bought half of the job. Turn to \"Seven Feet of England\" for what he did next. “I have come for my brother's chair.” “...Would you like a cushion?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Harald Hardrada, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Harald_Hardrada"
+  },
+  {
+   "label": "Varangian Guard, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Varangian_Guard"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "There is an iron chain across the harbour. How does his ship get over it?",
+  "options": [
+   "It jumps",
+   "Everybody runs to the back, and then to the front",
+   "They cut it"
+  ],
+  "answer": 1,
+  "explain": "Like a seesaw."
+ },
+ "recap": [
+  "They were called the Varangian Guard. They carried huge axes.",
+  "After 1066 lots of English soldiers joined it too, because they did not want to live under the Normans.",
+  "He may have fought in 18 battles, in Sicily, Bulgaria and the Holy Land, before he was 30."
+ ],
+ "note": "Harald and the guard are real. The birds, the chain and the lady come from sagas, and the birds are told about other people too. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did emperors like Viking guards?",
+   "options": [
+    "They were cheap",
+    "They were huge, and had no friends there",
+    "They could cook"
+   ],
+   "answer": 1,
+   "explain": "So nobody could turn them."
+  },
+  {
+   "q": "What could they do when an emperor died?",
+   "options": [
+    "Take gold from the treasury",
+    "Go home",
+    "Sing"
+   ],
+   "answer": 0,
+   "explain": "As much as they could carry."
+  },
+  {
+   "q": "What did he use to burn the town, in the story?",
+   "options": [
+    "Dragons",
+    "Arrows",
+    "Birds"
+   ],
+   "answer": 2,
+   "explain": "They flew home to the roofs."
+  },
+  {
+   "q": "How did he get over the chain?",
+   "options": [
+    "By tipping the ship",
+    "By flying",
+    "He asked nicely"
+   ],
+   "answer": 0,
+   "explain": "Back, and then front."
+  },
+  {
+   "q": "What did he become?",
+   "options": [
+    "A monk",
+    "King of Norway",
+    "A baker"
+   ],
+   "answer": 1,
+   "explain": "First half of it, and then all of it."
+  }
+ ]
+}

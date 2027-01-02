@@ -1,0 +1,106 @@
+{
+ "title": "Saved By a Goose",
+ "background": "#f8ecd4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SAVED BY A GOOSE. Rome, about 390 BC. An army of Gauls has smashed the Roman army and taken the city. The last Romans are stuck on top of a steep hill, the Capitol. With some geese. “I am so hungry.” “Do NOT eat the geese.”",
+  "The geese belonged to the goddess Juno, so they were holy. The Romans were starving. But nobody dared to eat one. The geese were quite smug about it. “It is LOOKING at me.” “It knows.”",
+  "One dark night, the Gauls found a secret way up the cliff. They climbed in total silence, passing their weapons up to each other. “Shhh.” “We are SO good at this.”",
+  "The guards were asleep. Worse, the guard dogs were asleep too. Not one of them barked. The first Gaul got to the top. “Zzzzz.” “Zzz... cheese... zzz.”",
+  "HONK. HONK HONK HONK. The holy geese went absolutely mental. “SHIT! GEESE!”",
+  "An ex-consul, Marcus Manlius, jumped out of bed, grabbed his shield, and bashed the first Gaul back over the edge. Then the rest of the Romans woke up. “GET OFF MY HILL!” “HEY!”",
+  "The hill was saved. The Gauls were paid in gold to go away. And every year after that, Rome had a parade. A goose was carried round on a purple cushion. The dogs were punished. “Our hero!” “I still want to eat it.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Battle of the Allia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Allia"
+  },
+  {
+   "label": "Marcus Manlius Capitolinus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marcus_Manlius_Capitolinus"
+  },
+  {
+   "label": "Brennus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Brennus_(leader_of_the_Senones)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The guards are asleep. The dogs are asleep. Who wakes up?",
+  "options": [
+   "The cook",
+   "The geese",
+   "The moon"
+  ],
+  "answer": 1,
+  "explain": "HONK."
+ },
+ "recap": [
+  "Geese really are good guards. They have been used at whisky warehouses in Scotland and police stations in China.",
+  "When the gold was weighed, the Romans said that the scales were wrong. The Gaul leader threw his sword on the pile, and said \"Vae victis\": tough luck to the losers.",
+  "Rome was not taken by an enemy again for 800 years."
+ ],
+ "note": "The Gauls really did take Rome. The geese come from Roman writers who lived hundreds of years later, so they may be a legend. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did nobody eat the geese?",
+   "options": [
+    "They tasted bad",
+    "They were holy",
+    "They were fast"
+   ],
+   "answer": 1,
+   "explain": "They belonged to Juno."
+  },
+  {
+   "q": "How did the Gauls get up?",
+   "options": [
+    "They climbed a cliff at night",
+    "In a lift",
+    "By the stairs"
+   ],
+   "answer": 0,
+   "explain": "Very, very quietly."
+  },
+  {
+   "q": "Who was asleep?",
+   "options": [
+    "The geese",
+    "The guards and the dogs",
+    "The Gauls"
+   ],
+   "answer": 1,
+   "explain": "Everybody who had the job."
+  },
+  {
+   "q": "What did the Gauls want in the end?",
+   "options": [
+    "Gold",
+    "Eggs",
+    "A hug"
+   ],
+   "answer": 0,
+   "explain": "Lots of it."
+  },
+  {
+   "q": "How did Rome say thank you?",
+   "options": [
+    "It ate a goose",
+    "It sang",
+    "A goose got carried in a parade"
+   ],
+   "answer": 2,
+   "explain": "On a purple cushion."
+  }
+ ]
+}

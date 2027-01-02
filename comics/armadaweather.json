@@ -1,0 +1,106 @@
+{
+ "title": "The Worst Holiday Spain Ever Had",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WORST HOLIDAY SPAIN EVER HAD. Spain, 1588. King Philip has had enough of England. He puts together 130 ships, and 30,000 men. It is called the Invincible Armada. In charge is the Duke of Medina Sidonia. He has written to the king: please not me. I get seasick. “I really do.” “You will be FINE.”",
+  "The story goes that the English captain, Francis Drake, was playing bowls in Plymouth when they came. There is time to finish the game, he said, and beat the Spanish, too. It sounds cool. It was also low tide. They could not go anywhere. “My turn.” “Can you SEE them?!”",
+  "They sailed up the Channel in a huge half-moon. For a week the two sides shot at each other. They hardly hit anything. The English ran out of cannonballs. They picked up Spanish ones, and fired them back. “Return to sender!” “We have got SIX left.”",
+  "On the night of 7 August the Spanish stopped at Calais. The English took eight old ships, filled them with tar, and set them on FIRE. Then they let the wind push them. The Spanish panicked. They cut their ropes, and ran. “FIRE! FIRE!” “Mind your beards.”",
+  "Now they had no anchors, and the wind was blowing them north. They could not turn round. So they had to go home the long way: all round the top of SCOTLAND. They had no maps of it. They threw the horses into the sea, to save water. “Is that... an iceberg?” “It is Aberdeen.”",
+  "It was the worst summer for storms that anybody could remember. Ships were smashed on the rocks of Ireland. Thousands drowned, or were killed on the beach. About 130 ships had left. Dozens of them never came home. Nor did thousands of men. Their families waited for years.",
+  "The English said that God had blown, and they were scattered. They put it on a medal. The queen got a wonderful speech out of it. Her own sailors did not get paid, and lots of them died of illness in the street. But nobody puts THAT on a medal. And the Duke was right. He WAS seasick. “I have the heart of a KING!” “Have you got our wages?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Spanish Armada, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spanish_Armada"
+  },
+  {
+   "label": "The Duke of Medina Sidonia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alonso_Pérez_de_Guzmán,_7th_Duke_of_Medina_Sidonia"
+  },
+  {
+   "label": "Speech to the Troops at Tilbury, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Speech_to_the_Troops_at_Tilbury"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The Spanish ships cannot turn round. How do they get home?",
+  "options": [
+   "They walk",
+   "All the way round Scotland",
+   "They take a train"
+  ],
+  "answer": 1,
+  "explain": "It is Aberdeen."
+ },
+ "recap": [
+  "The queen gave her famous speech at Tilbury after most of the danger was over.",
+  "The next year England sent its own armada to Spain. It went nearly as badly. It is not in many English books.",
+  "Spanish gold from one wreck, the Girona, is in a museum in Belfast."
+ ],
+ "note": "The letter, the fire ships and the storms are real. The game of bowls was first written down many years later. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was wrong with the Duke?",
+   "options": [
+    "He got seasick",
+    "He could not count",
+    "He was a cat"
+   ],
+   "answer": 0,
+   "explain": "I really do."
+  },
+  {
+   "q": "What did the English do when they ran out of cannonballs?",
+   "options": [
+    "Went home",
+    "Fired the Spanish ones back",
+    "Threw bread"
+   ],
+   "answer": 1,
+   "explain": "Return to sender."
+  },
+  {
+   "q": "What did they send into Calais at night?",
+   "options": [
+    "A letter",
+    "A whale",
+    "Burning ships"
+   ],
+   "answer": 2,
+   "explain": "Mind your beards."
+  },
+  {
+   "q": "What did most of the damage?",
+   "options": [
+    "The weather",
+    "The queen",
+    "Drake's bowls"
+   ],
+   "answer": 0,
+   "explain": "The worst summer."
+  },
+  {
+   "q": "What did the English sailors not get?",
+   "options": [
+    "Wet",
+    "Paid",
+    "Tired"
+   ],
+   "answer": 1,
+   "explain": "Have you got our wages?"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "Four Black Ships and a Tiny Train",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: FOUR BLACK SHIPS AND A TINY TRAIN. Japan, 8 July 1853. Japan has been shut for more than 200 years. Then four black ships come into the bay. They have no wind. They are moving anyway. They are on FIRE. “DRAGONS!” “Dragons with a flag.”",
+  "They were American. Two had steam engines, and they towed the other two. The boss was Commodore Perry. He had a letter from his president. He would only give it to somebody important. And he had very, very big guns. So that was nice and clear. “I have a letter.” “You have 61 CANNONS.”",
+  "The shogun was ill. Nobody knew what to do. So the government did a mad thing. It wrote to ALL of the lords and asked: any ideas? One man said that they should sneak on board, have a party, and stab everybody. “Any others?” “Could we just... wait?”",
+  "Perry said that he would be back in a year. He came back in six months, with even more ships. This time, both sides had brought presents. “Surprise!” “You said a YEAR.”",
+  "The Americans had brought a train. A real steam train, a quarter of the normal size. It was too small to get into. So a samurai climbed up onto the ROOF, and rode it round and round, with his robes flying, at 30 kilometres an hour. “WHEEEEE!” “...He likes it.”",
+  "The Japanese had brought sumo wrestlers. They picked up bags of rice, two at a time, as if they were cushions. One of them let Perry poke him in the tummy. Then the Americans gave everybody whiskey, and it got loud. “Poke it.” “It is like a WALL.”",
+  "They signed. Japan was open. It was not really a choice, and people were furious. In 15 years there was no shogun any more. In 50, Japan had trains, factories, and a navy that beat Russia's. It had learned very fast. “Mine is a REAL train.” “I liked the roof.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Perry Expedition, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Perry_Expedition"
+  },
+  {
+   "label": "Matthew C. Perry, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Matthew_C._Perry"
+  },
+  {
+   "label": "Convention of Kanagawa, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Convention_of_Kanagawa"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The Americans give Japan a tiny steam train. It is too small to sit in. What happens?",
+  "options": [
+   "They throw it away",
+   "A samurai rides on the roof",
+   "A cat drives it"
+  ],
+  "answer": 1,
+  "explain": "Wheee!"
+ },
+ "recap": [
+  "The Americans also brought a telegraph, clocks, maps and 100 gallons of whiskey.",
+  "At the party a drunk Japanese official hugged Perry, and squashed his new epaulettes. \"He can kiss me,\" said Perry, \"if he will only sign the treaty.\"",
+  "The song \"Auld Lang Syne\" came to Japan later. Shops play it when they want you to go home."
+ ],
+ "note": "The train, the sumo and the party are all in the Americans' own reports. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did people think that the black ships were?",
+   "options": [
+    "Whales",
+    "Islands",
+    "Dragons"
+   ],
+   "answer": 2,
+   "explain": "With a flag."
+  },
+  {
+   "q": "What did Perry bring?",
+   "options": [
+    "A letter and a lot of cannons",
+    "A cake",
+    "His mum"
+   ],
+   "answer": 0,
+   "explain": "Nice and clear."
+  },
+  {
+   "q": "What did the samurai ride?",
+   "options": [
+    "A horse",
+    "A tiny train",
+    "A whale"
+   ],
+   "answer": 1,
+   "explain": "On the roof."
+  },
+  {
+   "q": "What did the Japanese show the Americans?",
+   "options": [
+    "Sumo wrestlers",
+    "Penguins",
+    "Football"
+   ],
+   "answer": 0,
+   "explain": "Poke it."
+  },
+  {
+   "q": "What happened to the shogun in the next 15 years?",
+   "options": [
+    "He got a train",
+    "There was no shogun any more",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explain": "It changed very fast."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "Four Husbands and a Lot of Windows",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: FOUR HUSBANDS AND A LOT OF WINDOWS. Derbyshire, England, about 1530. This is Bess. She is from a small farm. She has three sisters, a brother, and no money at all. By the time that she has finished, she will be the richest woman in England. After the queen. “How?” “Watch me.”",
+  "Husband number one: Robert. She was about 16. He was even younger. He died in a year and a half. His family would not give her the money that she was owed. She took them to court. She was a teenager. She WON. “She has brought her own LAWYER.” “Page four, please.”",
+  "Husband number two: William Cavendish. He was rich, and twice her age, and he let her do the accounts. They got married at two in the morning. They had eight children. She started to build a house, at a place called Chatsworth. He died, and left her with a big debt. “How big?” “The king has noticed it. THAT big.”",
+  "Husband number three: William St Loe. He was captain of the queen's guard. He adored her. He paid off the debt. He wrote her silly letters. His brother hated her so much that he may have tried to poison them both. When he died, he left her EVERYTHING. “For my own sweet Bess.” “He was a good one.”",
+  "Husband number four: the Earl of Shrewsbury. He was the richest lord in the land. Then the queen gave them a job: to look after Mary Queen of Scots, in their house. For 15 YEARS. They had to pay for her food. It wrecked everything. “She wants ANOTHER cushion.” “They ALL want something.”",
+  "They had the worst break-up in England. He told everybody that she was a wicked witch. The queen herself tried to fix it. When he died, she was 62. She was free. And now she had ALL of the money. She rolled up her sleeves. “Get me an architect.” “Yes, my lady.”",
+  "She built Hardwick Hall. Glass cost a fortune, so she used MORE of it than anybody. \"Hardwick Hall, more glass than wall,\" people said. On the roof she put her own initials, as tall as a person. You can see them for miles. She lived to be about 80. “She put her NAME on it.” “I paid for it.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Bess of Hardwick, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bess_of_Hardwick"
+  },
+  {
+   "label": "Hardwick Hall, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hardwick_Hall"
+  },
+  {
+   "label": "Chatsworth House, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chatsworth_House"
+  }
+ ],
+ "guess": {
+  "beforePanel": 7,
+  "q": "Bess builds a new house. What does she put on the roof?",
+  "options": [
+   "A garden",
+   "Her own initials",
+   "A cannon"
+  ],
+  "answer": 1,
+  "explain": "I paid for it."
+ },
+ "recap": [
+  "Her granddaughter, Arbella, was nearly queen of England.",
+  "A story said that she would not die as long as she kept on building. One winter it was so cold that the builders had to stop. And that was that.",
+  "Her great-great-great-great-great-granddaughter... and so on... is still in the royal family today."
+ ],
+ "note": "The husbands, the court case, the glass and the initials are all real. Her birthday is not known exactly. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Bess start with?",
+   "options": [
+    "A castle",
+    "Nothing",
+    "A bank"
+   ],
+   "answer": 1,
+   "explain": "Watch me."
+  },
+  {
+   "q": "What did she do when her first husband's family would not pay?",
+   "options": [
+    "She took them to court",
+    "She cried",
+    "She burned their house"
+   ],
+   "answer": 0,
+   "explain": "And she won."
+  },
+  {
+   "q": "Who did they have to look after for 15 years?",
+   "options": [
+    "A dragon",
+    "The queen's dog",
+    "Mary Queen of Scots"
+   ],
+   "answer": 2,
+   "explain": "Another cushion."
+  },
+  {
+   "q": "What is Hardwick Hall famous for?",
+   "options": [
+    "Its glass",
+    "Its ghosts",
+    "Its smell"
+   ],
+   "answer": 0,
+   "explain": "More glass than wall."
+  },
+  {
+   "q": "What is on the roof?",
+   "options": [
+    "A flag",
+    "The letters ES",
+    "A chicken"
+   ],
+   "answer": 1,
+   "explain": "Elizabeth Shrewsbury."
+  }
+ ]
+}

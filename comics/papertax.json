@@ -1,0 +1,110 @@
+{
+ "title": "A Tax on Everything Flat",
+ "background": "#e8eef0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: A TAX ON EVERYTHING FLAT. London, 1765. Britain has just won a very expensive war in America against the French, and it is broke. Parliament thinks that the Americans should help to pay. “How much do we owe?” “Would you like to sit down, sire?”",
+  "So they made the Stamp Act. Every bit of paper in the colonies now needed an official stamp, and you had to pay for it. Newspapers. Wills. Diplomas. Even playing cards. “They are taxing POKER?” “Now it is PERSONAL.”",
+  "The money was not really the point. The point was that nobody had asked them. Americans had no seats in Parliament. \"No taxation without representation\" became the slogan. “We did not VOTE for this!” “We did not vote for ANY of it!”",
+  "In Boston, a crowd hung up a dummy of the man who was supposed to sell the stamps, Andrew Oliver. Then they knocked down his office. He resigned the next day. “It looks just like you!” “I QUIT.”",
+  "It happened in every colony. By the day the law was meant to start, almost all of the stamp men had quit. There was nobody left to sell the stamps. “Who do I buy a stamp from?” “Good luck with that, love.”",
+  "Women stopped buying British cloth, and made their own. Shops in London lost a fortune. In 1766 Parliament gave up, and cancelled the tax. “Fine. FINE.” “One more thing, sire...”",
+  "But on the very same day, they passed another law. It said that Britain could make any law it liked for America, whenever it wanted. Most people were too busy dancing to read it. “We WON!” “Has anybody read page two?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Stamp Act 1765, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stamp_Act_1765"
+  },
+  {
+   "label": "Andrew Oliver, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Andrew_Oliver"
+  },
+  {
+   "label": "Declaratory Act, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Declaratory_Act"
+  },
+  {
+   "label": "Sons of Liberty, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sons_of_Liberty"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The tax starts tomorrow. Why can nobody buy a stamp?",
+  "options": [
+   "They are too ugly",
+   "The people selling them have all quit",
+   "It is a holiday"
+  ],
+  "answer": 1,
+  "explain": "Crowds had scared them off."
+ },
+ "recap": [
+  "A group of protesters called themselves the Sons of Liberty. The women who made cloth were the Daughters of Liberty.",
+  "People in Britain paid the same kind of stamp tax, and usually a much bigger one.",
+  "Nine of the colonies met in New York to complain together. It was the first time that they had worked as a team."
+ ],
+ "note": "The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Britain want the money?",
+   "options": [
+    "To pay for a war",
+    "To buy a boat",
+    "For a party"
+   ],
+   "answer": 0,
+   "explain": "It had been very expensive."
+  },
+  {
+   "q": "What did you need a stamp for?",
+   "options": [
+    "Only letters",
+    "Nearly everything made of paper",
+    "Shoes"
+   ],
+   "answer": 1,
+   "explain": "Even playing cards."
+  },
+  {
+   "q": "Why were people so angry?",
+   "options": [
+    "The stamps were blue",
+    "Nobody likes paper",
+    "They had no vote in Parliament"
+   ],
+   "answer": 2,
+   "explain": "No taxation without representation."
+  },
+  {
+   "q": "What happened to the men selling the stamps?",
+   "options": [
+    "They quit",
+    "They got rich",
+    "They became kings"
+   ],
+   "answer": 0,
+   "explain": "One after another."
+  },
+  {
+   "q": "What was the sneaky second law?",
+   "options": [
+    "Britain could make any law it liked for America",
+    "No dancing",
+    "Free stamps"
+   ],
+   "answer": 0,
+   "explain": "It was called the Declaratory Act."
+  }
+ ]
+}

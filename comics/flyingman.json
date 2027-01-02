@@ -1,0 +1,106 @@
+{
+ "title": "He Forgot the Tail",
+ "background": "#fae6de",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE FORGOT THE TAIL. Córdoba, in Spain, about 875. It is the biggest, brightest city in Europe. Abbas ibn Firnas is a poet, a musician and an inventor. He is about 65. He has been watching birds. His friends are worried. “How hard can it be?” “Abbas. No.”",
+  "He could make glass out of sand. He made a clock that ran on water. In his house he built a room where you could see stars, clouds and lightning on the ceiling. Nobody ever knew how the thunder worked. “Is it going to RAIN?” “Only if I press this.”",
+  "He made himself a pair of wings. He covered his body with feathers. Then he told everybody in town to come and watch. If you are going to do it, do it in front of a crowd. “You look like a chicken.” “Thank you.”",
+  "He climbed up to a high place. He said goodbye to everybody. He said that if it went well, he would be back soon. And then the 65-year-old man covered in feathers jumped. “ABBAS!”",
+  "He FLEW. He went out over the valley, and he stayed up. People at the time said so. He glided, and turned. He was up there for a good while. A poet wrote that he was faster than a phoenix. “He is DOING it!” “Go ON, Grandad!”",
+  "Then it was time to land. He had not thought about that bit. Birds use their tail to slow down. He did not HAVE a tail. He hit the ground backside first. CRUNCH. “MY ARSE! The TAIL! I forgot the TAIL!”",
+  "His back never got better. But he lived for about 12 more years, and told everybody about the tail. An airport in Baghdad was named after him. So was a bridge in Córdoba, and a crater on the Moon. He got there in the end. “I told you. With a TAIL.”"
+ ],
+ "sources": "University of North Carolina, Wikipedia",
+ "links": [
+  {
+   "label": "Abbas ibn Firnas, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Abbas_ibn_Firnas"
+  },
+  {
+   "label": "Early flying machines, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Early_flying_machines"
+  },
+  {
+   "label": "Flight of fancy, University of North Carolina",
+   "url": "https://unc.edu/?p=51021"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "He is flying! Now he has to land. What has he forgotten?",
+  "options": [
+   "His hat",
+   "A tail",
+   "His lunch"
+  ],
+  "answer": 1,
+  "explain": "Birds use it to slow down."
+ },
+ "recap": [
+  "This was about 1,000 years before the Wright brothers.",
+  "In 2019 or so, a team at the University of North Carolina built a model of his wings, to test if it could have worked.",
+  "The airport was the old military one. Baghdad's main airport has his statue on the road outside."
+ ],
+ "note": "The flight is in an old court history of Córdoba, and in a longer version written about 700 years later. A poem from his own time mentions it too. We cannot be sure how far he got. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How old was he when he flew?",
+   "options": [
+    "About 15",
+    "About 30",
+    "About 65"
+   ],
+   "answer": 2,
+   "explain": "Never too late."
+  },
+  {
+   "q": "What was special about a room in his house?",
+   "options": [
+    "You could see stars and lightning in it",
+    "It was upside down",
+    "It was made of cake"
+   ],
+   "answer": 0,
+   "explain": "With thunder."
+  },
+  {
+   "q": "What did he cover himself in?",
+   "options": [
+    "Honey",
+    "Feathers",
+    "Gold"
+   ],
+   "answer": 1,
+   "explain": "You look like a chicken."
+  },
+  {
+   "q": "What went wrong?",
+   "options": [
+    "The landing",
+    "The take-off",
+    "The weather"
+   ],
+   "answer": 0,
+   "explain": "Backside first."
+  },
+  {
+   "q": "What is named after him on the Moon?",
+   "options": [
+    "A flag",
+    "A crater",
+    "A café"
+   ],
+   "answer": 1,
+   "explain": "He got there in the end."
+  }
+ ]
+}

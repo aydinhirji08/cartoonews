@@ -1,0 +1,106 @@
+{
+ "title": "Remember the Ladies",
+ "background": "#f4e6ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: REMEMBER THE LADIES. Massachusetts, March 1776. John Adams is away in Philadelphia, inventing a country. His wife, Abigail, is running the farm, the money and four children, in the middle of a war. “I have also got the flu.” “A cow is in the kitchen!”",
+  "She was one of the smartest people in America, and she had never been sent to school. She wrote to him. Since you are making new laws, she said, \"Remember the Ladies\". “While I have your attention.”",
+  "Do not give husbands unlimited power, she told him. \"All Men would be tyrants if they could.\" If you forget about us, she said, we will start a rebellion of our own. “And I know where you sleep.”",
+  "John wrote back. He said: \"I cannot but laugh.\" “Ha ha! My funny wife.” “John. John, no.”",
+  "A married woman could not own property, sign a contract or keep her own wages. Everything belonged to her husband. Abigail did not think that it was funny. “What did he say?” “He LAUGHED.”",
+  "So she went ahead on her own. She bought and sold things, and invested her \"pocket money\", as she called it, in government bonds. She was much better at it than John, who kept buying land. “Where did this money come from?” “What money?”",
+  "By law she could not make a will. She made one anyway. She left nearly everything to the women in the family. John did not have to obey it. He did. American women got the vote in 1920. “She remembered us.” “She was right.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Abigail Adams, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Abigail_Adams"
+  },
+  {
+   "label": "Coverture, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coverture"
+  },
+  {
+   "label": "John Adams, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Adams"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "She asks him to remember women in the new laws. How does he answer?",
+  "options": [
+   "He agrees at once",
+   "He laughs",
+   "He faints"
+  ],
+  "answer": 1,
+  "explain": "It was not his finest moment."
+ },
+ "recap": [
+  "More than 1,100 of their letters to each other have survived. He often called her \"my dearest friend\".",
+  "She also hated slavery, and told John so. She sent a young black servant called James to school, and stood up to the neighbour who complained.",
+  "She was the wife of one president and the mother of another."
+ ],
+ "note": "The lines in quote marks are from their real letters, with modern spelling. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Abigail doing while John was away?",
+   "options": [
+    "Running everything",
+    "Waiting at the window",
+    "Sailing"
+   ],
+   "answer": 0,
+   "explain": "The farm, the money and the children."
+  },
+  {
+   "q": "What did she ask him to remember?",
+   "options": [
+    "His hat",
+    "The ladies",
+    "Her birthday"
+   ],
+   "answer": 1,
+   "explain": "In the new laws."
+  },
+  {
+   "q": "What did she say women would do if they were forgotten?",
+   "options": [
+    "Cry",
+    "Move to France",
+    "Start a rebellion"
+   ],
+   "answer": 2,
+   "explain": "She meant it, a bit."
+  },
+  {
+   "q": "What was she secretly good at?",
+   "options": [
+    "Investing money",
+    "Juggling",
+    "Poker"
+   ],
+   "answer": 0,
+   "explain": "Much better than John."
+  },
+  {
+   "q": "What was odd about her will?",
+   "options": [
+    "It was a song",
+    "It was not legal for a wife to make one",
+    "It was blank"
+   ],
+   "answer": 1,
+   "explain": "John respected it anyway."
+  }
+ ]
+}

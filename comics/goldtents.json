@@ -1,0 +1,106 @@
+{
+ "title": "The Most Expensive Sleepover Ever",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MOST EXPENSIVE SLEEPOVER EVER. France, June 1520. Henry VIII of England and Francis I of France hate each other. They are both tall, young and very, very vain. They have decided to be best friends. For two and a half weeks. “What a tiny beard.” “What a big... hat.”",
+  "The tents were made of gold cloth. That is why it is called the Field of the Cloth of Gold. Henry built a whole PALACE, just for the party. It had brick at the bottom, and painted canvas on top. It had real glass. “It is only temporary.” “It cost a YEAR's money.”",
+  "There were 6,000 people on each side. They ate 2,200 sheep. A fountain ran with red wine, for free. There are paintings of it. In one corner somebody is being sick. “I love France.” “I do NOT feel well.”",
+  "There was one rule: the two kings must NOT compete. So they did sports that did not count. Then Henry had some wine. He grabbed Francis by the collar. \"Come,\" he said. \"You shall wrestle with me.\" “Just for FUN.” “If you insist.”",
+  "Francis picked him up, and threw him flat on his back. In front of both of their wives. There was a very, very long silence. It is not in any of the English reports. The French wrote it down. “Oh! Pardon!” “I SLIPPED.”",
+  "One morning Francis turned up in Henry's tent, and woke him up. I am your servant, he said. He warmed his shirt for him. It was either very friendly, or very creepy. Then it blew a gale, and the tents fell down. “Good MORNING!” “How did you get IN?”",
+  "At the end they built a chapel together, to peace, and friendship for ever. They kissed. They cried. About two years later they were at war. “I never liked him.” “2,200 SHEEP, sire.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Field of the Cloth of Gold, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Field_of_the_Cloth_of_Gold"
+  },
+  {
+   "label": "Francis I of France, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Francis_I_of_France"
+  },
+  {
+   "label": "Henry VIII, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Henry_VIII"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The kings must not compete. Henry says: wrestle with me. What happens?",
+  "options": [
+   "Henry wins",
+   "Francis throws him on his back",
+   "They hug"
+  ],
+  "answer": 1,
+  "explain": "I slipped."
+ },
+ "recap": [
+  "They also saw what looked like a dragon in the sky. It was probably a big kite or a firework.",
+  "Both of them had promised not to shave until they met. Henry's wife made him break it.",
+  "They brought two monkeys covered in gold leaf. They belonged to the Turkish sultan, or so somebody wrote."
+ ],
+ "note": "The palace, the sheep, the shirt and the wrestling are all in reports from the time. The dialogue is mostly invented.",
+ "quiz": [
+  {
+   "q": "What were the tents made of?",
+   "options": [
+    "Gold cloth",
+    "Cheese",
+    "Paper"
+   ],
+   "answer": 0,
+   "explain": "Hence the name."
+  },
+  {
+   "q": "What came out of the fountain?",
+   "options": [
+    "Milk",
+    "Wine",
+    "Sheep"
+   ],
+   "answer": 1,
+   "explain": "For free."
+  },
+  {
+   "q": "What was the one rule?",
+   "options": [
+    "No hats",
+    "No singing",
+    "The kings must not compete"
+   ],
+   "answer": 2,
+   "explain": "It did not last."
+  },
+  {
+   "q": "Who won the wrestling?",
+   "options": [
+    "Francis",
+    "Henry",
+    "A monkey"
+   ],
+   "answer": 0,
+   "explain": "Oh! Pardon!"
+  },
+  {
+   "q": "What happened about two years later?",
+   "options": [
+    "Another party",
+    "A war",
+    "They got married"
+   ],
+   "answer": 1,
+   "explain": "I never liked him."
+  }
+ ]
+}

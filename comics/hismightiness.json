@@ -1,0 +1,106 @@
+{
+ "title": "His High Mightiness",
+ "background": "#e8e8f2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HIS HIGH MIGHTINESS. New York, spring 1789. America has its first president. There is just one tiny problem. Nobody has ever had a president before. What on earth are you supposed to call him? “How about \"Your Majesty\"?” “We just had a WAR about that.”",
+  "Vice President John Adams thought that it was very important. \"President\", he said, sounded like the boss of a cricket club. Foreigners would laugh at us. “Fire companies have PRESIDENTS!” “So do cricket clubs. They are nice.”",
+  "So the Senate set up a committee. They thought about it for weeks. Ideas included \"His Elective Majesty\", \"His Mightiness\", and \"His Excellency\". “\"His High Mightiness\"!” “Please, no.”",
+  "The winner was: \"His Highness the President of the United States of America, and Protector of the Rights of the Same\". “What if there is a FIRE?” “Your Highness the President of the United St- RUN!”",
+  "The House of Representatives thought that it was hilarious. They said no. \"Mr. President\" will do, they said. It is the one that we still use. “Two words. Done.” “Thank God.”",
+  "The senators got their own back on Adams. He was a bit round. So they gave him a title as well. Behind his back, they called him \"His Rotundity\". “All rise for His ROTUNDITY!” “I heard that.”",
+  "Washington had not even wanted the job. He had to borrow money to get to his own party. He said that he felt like a criminal on the way to his execution. He did it for eight years. Then he did something that kings never do. He went home. “Goodbye.” “He can just LEAVE?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Mr. President, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mr._President_(title)"
+  },
+  {
+   "label": "First inauguration of George Washington, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_inauguration_of_George_Washington"
+  },
+  {
+   "label": "William Maclay, who wrote the diary, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/William_Maclay_(Pennsylvania_senator)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The Senate has thought about it for weeks. What do they want to call Washington?",
+  "options": [
+   "George",
+   "His Highness the President... and Protector of the Rights of the Same",
+   "Boss"
+  ],
+  "answer": 1,
+  "explain": "It did not catch on."
+ },
+ "recap": [
+  "George III is supposed to have said that if Washington really gave up power, he would be the greatest man in the world.",
+  "He was so nervous at his first speech that his hands shook. One senator said that he had looked calmer facing cannons.",
+  "\"Mr. President\" has been used for every president since."
+ ],
+ "note": "The titles and the nickname are in a senator's diary. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the problem?",
+   "options": [
+    "Nobody knew what to call the president",
+    "There were two presidents",
+    "He was lost"
+   ],
+   "answer": 0,
+   "explain": "It had never happened before."
+  },
+  {
+   "q": "Who wanted a grand title?",
+   "options": [
+    "Washington",
+    "John Adams",
+    "Franklin"
+   ],
+   "answer": 1,
+   "explain": "He went on about it for weeks."
+  },
+  {
+   "q": "What did they end up with?",
+   "options": [
+    "King George",
+    "Dude",
+    "Mr. President"
+   ],
+   "answer": 2,
+   "explain": "Short and simple."
+  },
+  {
+   "q": "What was Adams's nickname?",
+   "options": [
+    "His Rotundity",
+    "Slim",
+    "His Tallness"
+   ],
+   "answer": 0,
+   "explain": "He was a bit round."
+  },
+  {
+   "q": "What surprised the world about Washington?",
+   "options": [
+    "His hat",
+    "He gave up power and went home",
+    "He could juggle"
+   ],
+   "answer": 1,
+   "explain": "Kings do not do that."
+  }
+ ]
+}

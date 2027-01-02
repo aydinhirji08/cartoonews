@@ -1,0 +1,106 @@
+{
+ "title": "How to Move a 300-Tonne Rock",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HOW TO MOVE A 300-TONNE ROCK. Beijing, China, 1406. The emperor wants a new house. It will have 980 buildings. It will take a million workers. And he wants a big piece of stone outside, with dragons on it. In ONE piece. “About that big.” “That is as big as a SHIP.”",
+  "They found one. It weighed about 300 tonnes: as much as 50 elephants. It was 70 kilometres away. They had wheels. They had had wheels for 3,000 years. The wheels took one look at it, and broke. “That was our LAST cart.” “Try pushing.”",
+  "So they waited. For winter. In January it is well below zero in Beijing. Every 500 metres, along the whole road, they dug a well. Then they poured water on the ground. And it froze. “Now it is a SLIDE.” “...Oh, that is CLEVER.”",
+  "They put it on a wooden sledge. They poured more water in front, to make it slippery. Scientists have worked it out. To pull one big stone on the bare ground, you would need about 1,500 men. On wet ice, you need about 50. “PULL!” “It is MOVING!”",
+  "They did it like this for 150 years. One trip took 28 days. That is about eight centimetres a second. You could walk next to it, have a nap, and catch up. But it did not stop. “Are we nearly there yet?” “No. It is Tuesday.”",
+  "The palace was called the Forbidden City. If you went in without being asked, you could be killed. Everything faced south. The roofs were yellow. There was hardly a tree, in case somebody hid behind it. “Cosy.” “I have been lost for two DAYS.”",
+  "24 emperors lived there. Now it is a museum, and about 15 million people a year walk right in. The stone is still there, on the steps at the back. It has got dragons and clouds on it. You are not allowed to slide down it. “I was only ASKING.” “Everybody asks.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Forbidden City, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Forbidden_City"
+  },
+  {
+   "label": "Yongle Emperor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yongle_Emperor"
+  },
+  {
+   "label": "Beijing, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Beijing"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The stone is too heavy for wheels. What do they wait for?",
+  "options": [
+   "An elephant",
+   "Winter",
+   "A crane"
+  ],
+  "answer": 1,
+  "explain": "Now it is a slide."
+ },
+ "recap": [
+  "People say that it has 9,999 and a half rooms. Only heaven could have 10,000. It is really about 8,700.",
+  "The outside of the huge wooden halls has hardly any nails.",
+  "Lots of cats live there. Their great-great-grandparents caught the emperor's mice."
+ ],
+ "note": "The ice road is from an old document, about a smaller stone that was moved in 1557. Scientists checked the maths in 2013. They think that the giant one was moved in the same way. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How much did the stone weigh?",
+   "options": [
+    "About 300 tonnes",
+    "Three kilos",
+    "As much as a cat"
+   ],
+   "answer": 0,
+   "explain": "50 elephants."
+  },
+  {
+   "q": "What did they pour on the road?",
+   "options": [
+    "Oil",
+    "Water",
+    "Soup"
+   ],
+   "answer": 1,
+   "explain": "And it froze."
+  },
+  {
+   "q": "How many men could pull it on wet ice?",
+   "options": [
+    "1,500",
+    "A million",
+    "About 50"
+   ],
+   "answer": 2,
+   "explain": "Physics!"
+  },
+  {
+   "q": "What was the palace called?",
+   "options": [
+    "The Forbidden City",
+    "The Ice House",
+    "Bob"
+   ],
+   "answer": 0,
+   "explain": "You could not just walk in."
+  },
+  {
+   "q": "What are you not allowed to do today?",
+   "options": [
+    "Look",
+    "Slide down the stone",
+    "Breathe"
+   ],
+   "answer": 1,
+   "explain": "Everybody asks."
+  }
+ ]
+}

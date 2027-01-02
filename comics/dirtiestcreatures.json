@@ -1,0 +1,106 @@
+{
+ "title": "One Star: Dirty, But Gorgeous",
+ "background": "#f8efd8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ONE STAR: DIRTY, BUT GORGEOUS. Baghdad, 921. This is the cleanest, cleverest city in the world. Ahmad ibn Fadlan is a very well-mannered religious man. His boss, the caliph, sends him on a trip to the far north. He packs a notebook. “How bad can it be?”",
+  "It was VERY bad. It was so cold that his beard froze solid after a wash, and he had to thaw it by a fire. He wore so many clothes that he could not get on to his camel by himself. “I cannot bend my arms.” “Left foot first, sir.”",
+  "Then, by the River Volga, he met some Vikings. They were traders, called the Rus. He wrote that he had never seen more perfect bodies. They were as tall as palm trees, and covered in dark green tattoos, right up to the neck. “Goodness ME.” “Hello, little man.”",
+  "And then he watched them wash. A girl brought in a bowl of water. The boss washed his face and hair in it. He combed his hair into it. He blew his nose in it. He spat in it. “Lovely and fresh.” “Well, that is not so b-”",
+  "She took the SAME bowl to the next man. He did the same. Then the next. And the next. It went round the whole house. It was the same water. “Your turn!” “Oh God. Oh GOD. NO.”",
+  "\"They are the dirtiest of all God's creatures,\" he wrote. He was horrified by the drinking, too, and what they got up to in front of everybody. But he kept on watching, and he wrote down everything. “Note: they have done it AGAIN.” “What is he writing?”",
+  "He also watched the funeral of a chief. They burned him in his ship. A slave girl was killed to go with him. Ibn Fadlan wrote it down exactly, and did not look away. Without him, we would not know how they said goodbye."
+ ],
+ "sources": "Ibn Fadlan, Wikipedia",
+ "links": [
+  {
+   "label": "Ahmad ibn Fadlan, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ahmad_ibn_Fadlan"
+  },
+  {
+   "label": "The Rus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rus%27_people"
+  },
+  {
+   "label": "Volga trade route, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Volga_trade_route"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The first man blows his nose into the bowl of water. Who gets it next?",
+  "options": [
+   "The dog",
+   "Nobody",
+   "The next man, to wash his face"
+  ],
+  "answer": 2,
+  "explain": "And then the one after that."
+ },
+ "recap": [
+  "\"The 13th Warrior\", with Antonio Banderas, is a film very loosely based on him.",
+  "The name \"Russia\" comes from the Rus.",
+  "In 1923 a much better copy of his book was found in a library in Iran."
+ ],
+ "note": "The line in quote marks is from his book. Other people said that Vikings were very clean: see \"The Cleanest Men in England\". The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where did Ibn Fadlan come from?",
+   "options": [
+    "Baghdad",
+    "York",
+    "Iceland"
+   ],
+   "answer": 0,
+   "explain": "It had lots of baths."
+  },
+  {
+   "q": "What did he think when he saw them?",
+   "options": [
+    "They were short",
+    "They were beautiful",
+    "They were shy"
+   ],
+   "answer": 1,
+   "explain": "As tall as palm trees."
+  },
+  {
+   "q": "What was wrong with the bowl?",
+   "options": [
+    "It was too small",
+    "It was hot",
+    "Everybody used the same water"
+   ],
+   "answer": 2,
+   "explain": "After the nose bit, too."
+  },
+  {
+   "q": "What did he do about it?",
+   "options": [
+    "He wrote it all down",
+    "He left",
+    "He had a wash"
+   ],
+   "answer": 0,
+   "explain": "Every disgusting detail."
+  },
+  {
+   "q": "Why is he so important?",
+   "options": [
+    "He was a king",
+    "He really saw them, and wrote about it",
+    "He could sing"
+   ],
+   "answer": 1,
+   "explain": "Hardly anybody else did."
+  }
+ ]
+}

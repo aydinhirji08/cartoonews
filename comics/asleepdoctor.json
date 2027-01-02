@@ -1,0 +1,106 @@
+{
+ "title": "The Medicine and the Wife",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MEDICINE AND THE WIFE. Japan, about 1785. This is Hanaoka Seishu. He is a country doctor. Surgery hurts so much that people would rather die. He wants to find a way to make them sleep through it. “Will it hurt?” “Yes. I am sorry.”",
+  "He knew that an old Chinese doctor was said to have done it, 1,600 years before. But the recipe was lost. So he started to pick plants. Some of them were deadly. “This one is pretty.” “That one is POISON.”",
+  "He mixed, and boiled, and tested it on animals, for about 20 years. At last, it worked. But nobody knew what it would do to a person. He could not ask anybody to try it. “I cannot ask.” “You do not have to.”",
+  "His mother and his wife, Kae, both said: try it on me. He said no. They would not give up. So he did. And it worked. They slept for hours. They tried again, and again, to get the dose right. “Again.” “Again.”",
+  "There was a price. Kae went blind. His mother died, and some people said that it was because of the drug.",
+  "On 13 October 1804, a woman of 60 came in, with breast cancer. She drank it. She slept. He took out the lump. She woke up, and had felt nothing. It was the first time that we know of, anywhere in the world. America got there about 40 years later. “Have you started?” “I have finished.”",
+  "More than 1,000 students came to learn from him. They had to promise to keep the recipe secret. So for a long time the rest of the world had no idea. Now the flower is on the badge of Japan's society of anaesthetists. Kae is in a famous novel. “Did it help them?” “Thousands of them.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Hanaoka Seishū, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hanaoka_Seishū"
+  },
+  {
+   "label": "History of general anesthesia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_general_anesthesia"
+  },
+  {
+   "label": "Datura metel, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Datura_metel"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The patient wakes up. What has happened?",
+  "options": [
+   "Nothing yet",
+   "The operation is finished",
+   "It is raining"
+  ],
+  "answer": 1,
+  "explain": "She felt nothing."
+ },
+ "recap": [
+  "The main plant was datura, or \"thorn apple\". It is very poisonous. Never touch it.",
+  "The first public operation with ether was in Boston, in 1846.",
+  "The recipe was called \"tsusensan\"."
+ ],
+ "note": "The operation and the date are well recorded. The story of his wife and mother comes from family tradition and a famous novel, so some details may have grown. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Hanaoka want to make?",
+   "options": [
+    "A faster horse",
+    "A medicine that makes you sleep",
+    "A cake"
+   ],
+   "answer": 1,
+   "explain": "So that surgery would not hurt."
+  },
+  {
+   "q": "How long did it take him?",
+   "options": [
+    "About 20 years",
+    "A week",
+    "A day"
+   ],
+   "answer": 0,
+   "explain": "He mixed, and boiled, and tested."
+  },
+  {
+   "q": "Who tried it first?",
+   "options": [
+    "The shogun",
+    "A monk",
+    "His wife and his mother"
+   ],
+   "answer": 2,
+   "explain": "They would not give up."
+  },
+  {
+   "q": "What happened to Kae?",
+   "options": [
+    "She went blind",
+    "She became a doctor",
+    "She moved"
+   ],
+   "answer": 0,
+   "explain": "There was a price."
+  },
+  {
+   "q": "When was the big operation?",
+   "options": [
+    "1804",
+    "1504",
+    "2004"
+   ],
+   "answer": 0,
+   "explain": "40 years before America."
+  }
+ ]
+}

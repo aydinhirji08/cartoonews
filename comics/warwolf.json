@@ -1,0 +1,106 @@
+{
+ "title": "He Would Not Let Them Surrender",
+ "background": "#e8ecf0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE WOULD NOT LET THEM SURRENDER. Stirling, Scotland, 1304. It is the last castle that is still holding out against King Edward I of England. There are about 30 men in it. Edward has an army, and a new toy. “You are going to LOVE this.” “Is it a horse, sire?”",
+  "He had about a dozen catapults already. He wanted a better one. Five master carpenters and 50 men worked on it for months. It may have been the biggest catapult that anyone ever built. It had a name: the War Wolf. “Where does this bit go?” “It is going to be so BIG.”",
+  "It was so scary that, before they had even finished it, the Scots gave up. They came out, and offered to surrender. It was over. Edward had won the whole war. He looked at the War Wolf. He looked at the Scots. “We surrender.” “But... I have not USED it yet.”",
+  "So he said NO. He sent them back inside. Nobody was allowed to surrender until he had tried out his catapult. “Go back IN!” “Are you SERIOUS?”",
+  "He had a special window put in a house in the town, so that the queen and her ladies could watch. They brought snacks, probably. It was like going to the cinema, if the film was a building falling down. “Is it starting?” “Shh! Budge up.”",
+  "THWUMP. It threw a rock as heavy as two grown men. It went right through the wall, and knocked down a whole section. Edward was delighted. NOW you can surrender, he said. “Did you SEE that?” “We were IN there.”",
+  "They came out with ropes round their necks, and dirt on their heads. He let nearly all of them live. Ten years later, just down the road at Bannockburn, the Scots smashed the army of Edward's son. He did not have a wolf. “Nice catapult. Where is it now?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Warwolf, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Warwolf"
+  },
+  {
+   "label": "Edward I, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edward_I_of_England"
+  },
+  {
+   "label": "Battle of Bannockburn, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bannockburn"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The Scots have surrendered. What does King Edward say?",
+  "options": [
+   "Well done",
+   "Go back in. I have not used my catapult yet.",
+   "Who wants cake?"
+  ],
+  "answer": 1,
+  "explain": "It was very, very big."
+ },
+ "recap": [
+  "The bill for the carpenters still exists. Master James of St George, who built the king's great castles in Wales, was there too.",
+  "Edward ordered lead to be taken off the roofs of churches nearby, to make the weights.",
+  "He was nicknamed \"Longshanks\", because of his very long legs."
+ ],
+ "note": "This is from letters and records of the time. The dialogue is invented, and so are the snacks.",
+ "quiz": [
+  {
+   "q": "What was the War Wolf?",
+   "options": [
+    "A dog",
+    "A giant catapult",
+    "A ship"
+   ],
+   "answer": 1,
+   "explain": "Maybe the biggest ever."
+  },
+  {
+   "q": "What happened before it was even finished?",
+   "options": [
+    "The Scots gave up",
+    "It broke",
+    "It rained"
+   ],
+   "answer": 0,
+   "explain": "They had seen enough."
+  },
+  {
+   "q": "What did Edward say to that?",
+   "options": [
+    "Thank you",
+    "Well done",
+    "No"
+   ],
+   "answer": 2,
+   "explain": "Go back in."
+  },
+  {
+   "q": "Who came to watch?",
+   "options": [
+    "The queen",
+    "The pope",
+    "A wolf"
+   ],
+   "answer": 0,
+   "explain": "She had her own window."
+  },
+  {
+   "q": "What happened ten years later?",
+   "options": [
+    "Another catapult",
+    "The Scots won at Bannockburn",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explain": "Against his son."
+  }
+ ]
+}

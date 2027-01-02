@@ -1,0 +1,106 @@
+{
+ "title": "The World's Worst Exam",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WORLD'S WORST EXAM. China, about 1000. Do you want a good job? Any job with the emperor? You have to pass an exam. It is open to nearly every man in the country. About one in 100 passes. It lasts for three DAYS. “I have only got ONE brain.” “Your cousin passed.”",
+  "They lock you in a box. It is about as big as a wardrobe. You have two boards: a table and a seat. At night you put them together, and that is your bed. You bring your own pot. For... everything. “It is raining on my essay.” “Two more days.”",
+  "You have to know about 400,000 characters by heart. All the old books. Boys started when they were about five. One slip of the brush, one blot, and you are out. Your name goes on the wall. The wall of shame. “The Master said...” “AGAIN.”",
+  "So of course, people cheated. There is a vest from the 1800s with tens of thousands of tiny characters on it. They wrote in their socks. They hid a book as big as a matchbox. They paid a clever man to go in for them. “Why are you reading your PANTS?” “They are very good pants.”",
+  "The judges were not allowed to see your name. They were not even allowed to see your HANDWRITING. A clerk copied out every single paper in red ink first. That was about 1,000 years ago. It is fairer than some schools now. “Only 9,000 left to copy.” “My hand has died.”",
+  "Some men tried all their lives. There was a special prize for anybody who was still trying at 80. One man passed when he was 73, and the emperor gave him a wife. \"How old are you?\" she asked. He said: \"Fifty years ago, I was 23.\" “I DID IT!” “Congratulations, Grandad.”",
+  "It went on for about 1,300 years. Britain copied the idea for its own government jobs, and so did everybody else. So now you know who to blame. They stopped it in 1905. In China there is still a huge exam every June. Traffic stops for it. “I blame the emperor.” “Nice pants.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Imperial examination, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Imperial_examination"
+  },
+  {
+   "label": "Gaokao, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gaokao"
+  },
+  {
+   "label": "Zhuangyuan, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zhuangyuan"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "A man is cheating in the exam. Where has he written the answers?",
+  "options": [
+   "On the ceiling",
+   "On his clothes",
+   "On a duck"
+  ],
+  "answer": 1,
+  "explain": "They are very good pants."
+ },
+ "recap": [
+  "If a man died in the exam, they wrapped him in a mat, and passed him over the wall. The gate had to stay shut.",
+  "The man who came top in the whole country got a parade. Everybody wanted him to marry their daughter.",
+  "Women were not allowed to take it."
+ ],
+ "note": "The boxes, the copying, the cheating vest and the prize are real. The story of the man of 71 is an old joke that may be true. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did you get if you passed?",
+   "options": [
+    "A horse",
+    "A job with the emperor",
+    "A sandwich"
+   ],
+   "answer": 1,
+   "explain": "One in 100 did."
+  },
+  {
+   "q": "Where did you sit for three days?",
+   "options": [
+    "In a tiny box",
+    "In a garden",
+    "On a horse"
+   ],
+   "answer": 0,
+   "explain": "Bring your own pot."
+  },
+  {
+   "q": "What did a clerk do with every paper?",
+   "options": [
+    "Ate it",
+    "Burned it",
+    "Copied it out"
+   ],
+   "answer": 2,
+   "explain": "So that nobody knew your handwriting."
+  },
+  {
+   "q": "What could you get for still trying at 80?",
+   "options": [
+    "A prize",
+    "A slap",
+    "A pony"
+   ],
+   "answer": 0,
+   "explain": "Congratulations, Grandad."
+  },
+  {
+   "q": "Who copied the idea?",
+   "options": [
+    "Nobody",
+    "Britain",
+    "Penguins"
+   ],
+   "answer": 1,
+   "explain": "And then everybody."
+  }
+ ]
+}

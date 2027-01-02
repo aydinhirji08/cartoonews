@@ -1,0 +1,106 @@
+{
+ "title": "He Picked His Daughter",
+ "background": "#fae2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE PICKED HIS DAUGHTER. Delhi, 1230s. Sultan Iltutmish was once a slave. Now he rules north India. He has lots of sons. When he goes off to war, he leaves one person in charge. It is his daughter, Razia. “You have got the keys.” “Go. I have got this.”",
+  "His nobles were shocked. You have SONS, they said. My sons are only interested in having a good time, he told them. You will find, after I am dead, that not one of them is better at this than she is. “But she is a GIRL!” “And they are idiots.”",
+  "He died in 1236. The nobles ignored him, and picked a son. He drank, gave parties, and rode round town on an elephant, throwing gold at people. His mother ran the country, and she had people killed. It lasted about six months. “Who wants GOLD?” “Oh, no.”",
+  "So Razia put on red. In those days, that was what you wore to ask for justice. She stood in front of the people, and said: give me a chance. If I am no good, get rid of me. The crowd roared. They put her on the throne. “Let me PROVE it!” “RAZIA! RAZIA!”",
+  "She was good. She built schools and roads. She rode at the front of her army. She stopped wearing a veil at court, and wore a man's coat and hat instead. And she would not be called \"Sultana\". That is for a sultan's wife. She was the SULTAN. “Good morning, Sulta-” “Think VERY carefully.”",
+  "The nobles could not stand it. Above all, they hated that she gave a top job to Yaqut, an African man who had been a slave. They said that the two of them were in love. In 1240 they rebelled. They killed Yaqut, and locked her up. Later that year, she was killed too.",
+  "She ruled for less than four years. A historian of the time listed everything that she had been: wise, fair, generous, and great in war. She had every quality that a king needs, he wrote. Then he asked what good it was, since she was not born a man. “I still did the job.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Razia Sultana, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Razia_Sultana"
+  },
+  {
+   "label": "Iltutmish, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Iltutmish"
+  },
+  {
+   "label": "Delhi Sultanate, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Delhi_Sultanate"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The prince has made a mess of it. How does Razia get the throne?",
+  "options": [
+   "She sneaks in",
+   "She asks the people, in front of everybody",
+   "She wins it at cards"
+  ],
+  "answer": 1,
+  "explain": "In red."
+ },
+ "recap": [
+  "Her coins called her \"Pillar of Women, Queen of the Times\".",
+  "Delhi did not have another woman in charge of the whole country until Indira Gandhi, more than 700 years later.",
+  "Nobody is quite sure where she is buried. A small, quiet grave in the back streets of Old Delhi is said to be hers."
+ ],
+ "note": "What her father and the historian say is from a book by Minhaj-i-Siraj, who knew her, in our words. The red dress is from Ibn Battuta. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What had her father been before he was sultan?",
+   "options": [
+    "A slave",
+    "A farmer",
+    "A cook"
+   ],
+   "answer": 0,
+   "explain": "He had worked his way up."
+  },
+  {
+   "q": "What did he say about his sons?",
+   "options": [
+    "They were brilliant",
+    "They only wanted a good time",
+    "They were too short"
+   ],
+   "answer": 1,
+   "explain": "And he was right."
+  },
+  {
+   "q": "Why did she wear red?",
+   "options": [
+    "It was her favourite",
+    "It was hot",
+    "It meant that you were asking for justice"
+   ],
+   "answer": 2,
+   "explain": "In front of the whole city."
+  },
+  {
+   "q": "What did she want to be called?",
+   "options": [
+    "Sultan",
+    "Sultana",
+    "Razzie"
+   ],
+   "answer": 0,
+   "explain": "Sultana is for a wife."
+  },
+  {
+   "q": "What did the historian say about her?",
+   "options": [
+    "She was lazy",
+    "She had every quality of a king",
+    "She was rude"
+   ],
+   "answer": 1,
+   "explain": "And then he spoiled it."
+  }
+ ]
+}

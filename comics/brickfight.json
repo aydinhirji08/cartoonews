@@ -1,0 +1,110 @@
+{
+ "title": "Dogfight with a Brick",
+ "background": "#e2eef6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: DOGFIGHT WITH A BRICK. August 1914. Planes are only ten years old. They are made of wood, cloth and string. The armies use them to have a look at each other. When two enemy pilots pass in the air, they wave. “Morning!” “Guten Morgen!”",
+  "That did not last. Somebody threw something. Then somebody threw something back. Pilots began to take up bricks, and bits of chain, and hoped to drop them through the other man's propeller. “Have a BRICK, Fritz!” “That is NOT FAIR!”",
+  "Then it was pistols, and rifles. Try to hit a moving plane with a pistol, from another moving plane, while you are flying it. One Russian tried to catch a German with a hook on a rope. “Hold STILL!” “No!”",
+  "They needed machine guns. But there was a propeller in the way. If you fired straight ahead, you shot your own plane down. Some people really did. “Did I get him?” “You got US, sir.”",
+  "A Frenchman put metal plates on his propeller, so that the bullets just bounced off. Then a Dutchman, Anthony Fokker, made a gun that only fired when there was a gap. Suddenly planes were deadly. “It counts the BLADES.” “Mein Gott.”",
+  "In the spring of 1917 a new British pilot could expect to live for about three weeks. They had no parachutes. The generals said that parachutes might make them give up too easily. “We asked for them.”",
+  "The best known of them all was the Red Baron, who shot down 80 planes. When he was killed, in April 1918, his enemies gave him a full military funeral. Three and a half years earlier, they would have waved. “He was 25.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Aviation in World War I, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aviation_in_World_War_I"
+  },
+  {
+   "label": "Synchronization gear, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Synchronization_gear"
+  },
+  {
+   "label": "Anthony Fokker, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Anthony_Fokker"
+  },
+  {
+   "label": "Manfred von Richthofen, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Manfred_von_Richthofen"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Planes have no guns yet. What do pilots throw at each other?",
+  "options": [
+   "Cakes",
+   "Bricks",
+   "Shoes"
+  ],
+  "answer": 1,
+  "explain": "They were aiming for the propeller."
+ },
+ "recap": [
+  "The planes moved at about 110 kilometres an hour. You could be overtaken by a modern car.",
+  "Many pilots drank brandy, or swallowed oil from the engine by accident. The oil gave them terrible diarrhoea.",
+  "A pilot who shot down five planes was called an \"ace\". It was the French who started it."
+ ],
+ "note": "The bricks, the hook and the waving are all in memoirs. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did pilots do at first when they met?",
+   "options": [
+    "They waved",
+    "They raced",
+    "They hid"
+   ],
+   "answer": 0,
+   "explain": "It was very friendly."
+  },
+  {
+   "q": "What went wrong if you fired straight ahead?",
+   "options": [
+    "Nothing",
+    "You shot your own propeller",
+    "It was too loud"
+   ],
+   "answer": 1,
+   "explain": "Oops."
+  },
+  {
+   "q": "What did Fokker's gun do?",
+   "options": [
+    "It shot bricks",
+    "It played music",
+    "It fired between the blades"
+   ],
+   "answer": 2,
+   "explain": "It was called an interrupter gear."
+  },
+  {
+   "q": "Why did British pilots have no parachutes?",
+   "options": [
+    "The generals thought that they might jump too soon",
+    "They were too heavy for birds",
+    "Nobody had invented them"
+   ],
+   "answer": 0,
+   "explain": "People in balloons had them."
+  },
+  {
+   "q": "What happened to the Red Baron?",
+   "options": [
+    "He became a baker",
+    "His enemies gave him a proper funeral",
+    "He is still flying"
+   ],
+   "answer": 1,
+   "explain": "With full honours."
+  }
+ ]
+}

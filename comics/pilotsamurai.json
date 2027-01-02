@@ -1,0 +1,106 @@
+{
+ "title": "The English Samurai",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE ENGLISH SAMURAI. Japan, April 1600. A wreck of a ship drifts in. Five ships had left Holland, two years ago. This is the only one. Of about 100 men, 24 are alive, and only six can stand up. One is English. “Is this... China?” “No.”",
+  "His name was Will Adams. He was from Kent. The Portuguese were there already. They said: these men are pirates. Please nail them to something. “PIRATES!” “Sailors! Sick sailors!”",
+  "The big boss sent for him. His name was Ieyasu. He asked questions until midnight. How did you get here? What do you believe? Do you have wars in your country? Show me on a map. “You came THAT way?” “It was not my idea.”",
+  "Ieyasu put him in prison for six weeks, just in case. Then he told the Portuguese: these men have done nothing to me, or to my country. So I am not going to kill them for YOU. “No.” “Not even a LITTLE?”",
+  "Build me a ship, said Ieyasu. I am a sailor, not a carpenter, said Will. Build it anyway. So he did. It was a good one. He taught the boss some maths, as well. They were friends. “It FLOATS!” “You sound surprised.”",
+  "He wanted to go home. He had a wife and a daughter in Kent. Ieyasu said no. He gave him a house, about 90 servants, two swords, and a new name: Miura Anjin, the Pilot. Will Adams was a samurai. “Dear Mary. You will never guess.”",
+  "Years later he was allowed to leave. He had a new family by then. He stayed. He sent money home to the old one. When he died, in 1620, he left half to each. There is still a party for him every year. “Anjin-san!” “More tea? Go on, then.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "William Adams, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/William_Adams_(samurai)"
+  },
+  {
+   "label": "Tokugawa Ieyasu, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_Ieyasu"
+  },
+  {
+   "label": "Shōgun, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shōgun_(novel)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Ieyasu wants a ship. Will says that he is not a carpenter. Then what?",
+  "options": [
+   "He builds it anyway",
+   "He swims home",
+   "He cries"
+  ],
+  "answer": 0,
+  "explain": "And it floats."
+ },
+ "recap": [
+  "The book and TV series \"Shogun\" are based on him.",
+  "When an English ship came at last, in 1613, the captain was shocked. Will had turned Japanese.",
+  "Men like him wrote to a wife they never saw again. Some of his letters still exist."
+ ],
+ "note": "This comes from his own letters. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where was Will Adams from?",
+   "options": [
+    "Kent, England",
+    "Spain",
+    "Kyoto"
+   ],
+   "answer": 0,
+   "explain": "A long way away."
+  },
+  {
+   "q": "Who said that he was a pirate?",
+   "options": [
+    "The Dutch",
+    "The Portuguese",
+    "His wife"
+   ],
+   "answer": 1,
+   "explain": "Please nail him to something."
+  },
+  {
+   "q": "What did Ieyasu ask him to build?",
+   "options": [
+    "A castle",
+    "A clock",
+    "A ship"
+   ],
+   "answer": 2,
+   "explain": "It floats!"
+  },
+  {
+   "q": "What did he get?",
+   "options": [
+    "Two swords and a new name",
+    "A crown",
+    "A cow"
+   ],
+   "answer": 0,
+   "explain": "The Pilot."
+  },
+  {
+   "q": "What did he do with his money when he died?",
+   "options": [
+    "Buried it",
+    "Split it between both families",
+    "Gave it to the shogun"
+   ],
+   "answer": 1,
+   "explain": "Half to each."
+  }
+ ]
+}

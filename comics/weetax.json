@@ -1,0 +1,106 @@
+{
+ "title": "Money Does Not Stink",
+ "background": "#fbf6d0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: MONEY DOES NOT STINK. Rome, about AD 70. There have been four emperors in one year. The last one left standing is Vespasian, a tough old soldier. He looks in the safe. It is empty. “Where is all the money?” “Nero built a lake.”",
+  "He needed something new to tax. Everybody does it. Everybody has to do it. And it was worth a surprising amount of money. Wee. “We will tax the WEE.” “I am sorry, the WHAT?”",
+  "In Rome, pee was useful. It has ammonia in it. People used it to clean wool and to make leather. There were pots in the street that anybody could use. Then businesses collected them. “Do not mind me.” “That is my front door.”",
+  "Laundries were full of it. People stood in big tubs of old wee and water all day, and stamped on other people's clothes. So yes: that clean, white toga had been through a LOT. “So fresh! What do you use?” “Do not ask.”",
+  "So Vespasian taxed the people who collected it. He made a fortune. Everybody thought that it was disgusting. His own son, Titus, came to complain. “Dad, it is GROSS!” “Sit down, Titus.”",
+  "Vespasian held a gold coin under his son's nose. \"Does it smell?\" he asked. \"No,\" said Titus. \"And yet,\" said his father, \"it comes from wee.\" “...Huh.” “Exactly.”",
+  "\"Money does not stink.\" People still say it. He fixed the empire's money and started the Colosseum. And in France and Italy, they named public toilets after him. “TOILETS? I built the COLOSSEUM!” “Both are very useful, sire.”"
+ ],
+ "sources": "Suetonius, Wikipedia",
+ "links": [
+  {
+   "label": "Pecunia non olet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pecunia_non_olet"
+  },
+  {
+   "label": "Vespasian, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vespasian"
+  },
+  {
+   "label": "Fullo, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fullo"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The safe is empty. What does the emperor tax?",
+  "options": [
+   "Hats",
+   "Wee",
+   "Dogs"
+  ],
+  "answer": 1,
+  "explain": "Everybody makes it."
+ },
+ "recap": [
+  "In French, an old word for a street toilet is \"vespasienne\".",
+  "Romans also used wee to whiten their teeth. One poet made fun of a man with a very white smile because of it.",
+  "Vespasian joked even when he was dying. Emperors were turned into gods after death. He said: \"Oh dear, I think I am becoming a god.\""
+ ],
+ "note": "The coin story is from Suetonius. The dialogue about it follows his version; the rest is invented.",
+ "quiz": [
+  {
+   "q": "Why did he need money?",
+   "options": [
+    "Nero had spent it",
+    "He lost it",
+    "He wanted a boat"
+   ],
+   "answer": 0,
+   "explain": "And there had been a war."
+  },
+  {
+   "q": "Why was wee useful?",
+   "options": [
+    "It tasted good",
+    "It has ammonia, so it cleans",
+    "It was yellow"
+   ],
+   "answer": 1,
+   "explain": "For wool, and for leather."
+  },
+  {
+   "q": "Who paid the tax?",
+   "options": [
+    "People who needed to go",
+    "Cats",
+    "The businesses that collected it"
+   ],
+   "answer": 2,
+   "explain": "You could still go for free."
+  },
+  {
+   "q": "Who told him it was disgusting?",
+   "options": [
+    "His son Titus",
+    "His horse",
+    "Nero"
+   ],
+   "answer": 0,
+   "explain": "He was emperor later."
+  },
+  {
+   "q": "What is named after him in French?",
+   "options": [
+    "A cake",
+    "A street toilet",
+    "A river"
+   ],
+   "answer": 1,
+   "explain": "The vespasienne."
+  }
+ ]
+}

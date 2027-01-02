@@ -1,0 +1,106 @@
+{
+ "title": "They Were Eating the Evidence",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THEY WERE EATING THE EVIDENCE. Beijing, China, 1899. A man called Wang is ill. The doctor says: dragon bones. You grind them up, and drink them. Everybody does it. They are good for malaria, and for knife wounds. “Dragon bones?” “Fresh dragon.”",
+  "The story goes that he looked at one before they ground it up. It had scratches on it. Tiny, neat ones. He was an expert on very old writing. He went cold all over. “That is WRITING.” “Do you want sugar in it?”",
+  "He bought every bone in town. They were not from dragons. They were turtle shells, and the shoulder bones of cows. They were more than 3,000 years old. It was the oldest Chinese writing that anybody had ever seen. “ALL of them!” “How ill ARE you?”",
+  "Kings used to ask them questions. They wrote the question on a bone, and put a hot stick on it. Crack! The crack was the answer. Then they wrote down if it came true. “Will it rain?” “It says: crack.”",
+  "They asked about everything. Will we win the war? Will it be a good harvest? Is my toothache because of Grandad? Will the queen have a boy? \"It was not good. It was a girl.\" Yes. They really wrote that. “Is Grandad cross with me?” “\"Not GOOD\"?”",
+  "The farmers had been digging them up for years. Some of them scraped the scratches OFF, because the shops did not want bones with marks on. Nobody knows how much history people drank. “There. Nice and clean!” “NOOOO!”",
+  "About 150,000 bits have been found since. We can read just over a quarter of the signs for sure. And the writing on them grew up, and turned into the Chinese that more than a billion people use today. “That one means \"moon\"!” “It still does.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Oracle bone, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oracle_bone"
+  },
+  {
+   "label": "Wang Yirong, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wang_Yirong"
+  },
+  {
+   "label": "Shang dynasty, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shang_dynasty"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Wang is about to drink some medicine. What does he see on the bone?",
+  "options": [
+   "A spider",
+   "Writing",
+   "A tooth"
+  ],
+  "answer": 1,
+  "explain": "Do you want sugar in it?"
+ },
+ "recap": [
+  "They are called \"oracle bones\".",
+  "Before anybody found them, lots of experts thought that the Shang kings were only a legend.",
+  "A museum in China once offered a big prize for every new sign that somebody could work out."
+ ],
+ "note": "The bones, the questions and the medicine are real. The bit where he finds the writing in his own cup is a famous story, and may not be true. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What were \"dragon bones\" for?",
+   "options": [
+    "Medicine",
+    "Soup for dogs",
+    "Buttons"
+   ],
+   "answer": 0,
+   "explain": "You drank them."
+  },
+  {
+   "q": "What were they really?",
+   "options": [
+    "Dinosaur teeth",
+    "Turtle shells and cow bones",
+    "Plastic"
+   ],
+   "answer": 1,
+   "explain": "3,000 years old."
+  },
+  {
+   "q": "How did the kings get an answer?",
+   "options": [
+    "By post",
+    "They asked a turtle",
+    "They looked at the crack"
+   ],
+   "answer": 2,
+   "explain": "It says: crack."
+  },
+  {
+   "q": "Why did farmers scrape the bones?",
+   "options": [
+    "The shops wanted them clean",
+    "For fun",
+    "To find gold"
+   ],
+   "answer": 0,
+   "explain": "Nooo!"
+  },
+  {
+   "q": "What did the writing turn into?",
+   "options": [
+    "English",
+    "Modern Chinese",
+    "Music"
+   ],
+   "answer": 1,
+   "explain": "\"Moon\" still means moon."
+  }
+ ]
+}

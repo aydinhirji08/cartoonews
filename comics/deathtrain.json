@@ -1,0 +1,106 @@
+{
+ "title": "One Way Ticket, Please",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ONE WAY TICKET, PLEASE. London, about 1850. The city has more than doubled in 50 years. So has the number of people who die. The graveyards are full. They are SO full that the ground is higher than the church door. “Mind the step DOWN.” “Mind the... what is that?”",
+  "Two men had an idea. What if we put them all a long way away, in the country? In a huge, lovely cemetery? And what if we take them there by TRAIN? “It will be very peaceful.” “It will be very WHAT?”",
+  "In 1854 it opened: the London Necropolis Railway. It had its own station, near Waterloo. It went every day at 11.35. There was a waiting room. And there was a lift, for the coffins. “Platform one.” “For... BOTH of us?”",
+  "There were first, second and third class. Even if you were dead. A bishop was worried that a respectable person might have to lie next to somebody who was NOT. So there were different trucks. “I am NOT going with HIM.” “You will not notice, sir.”",
+  "The living bought a return. The dead got a single. That is what it said on the ticket: COFFIN TICKET. SINGLE. “One return, please.” “And one single. I am sorry, love.”",
+  "People loved it. It was clean, and green, and quiet. There was a bar at the far end. The sign is said to have read: \"Spirits served here.\" And it was cheap. So some golfers used to dress up in black, to get a cheap ticket to the golf course next door. “We are in mourning.” “With CLUBS?”",
+  "It ran until 1941, when a bomb hit the station. Brookwood is still the biggest cemetery in Britain. Nearly a quarter of a million people are there. There were more plans for it, but London just burned people instead. If you go to Waterloo, look for number 121. You will see the front door. “It is rather nice here.” “That was the idea.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The London Necropolis Railway, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/London_Necropolis_Company"
+  },
+  {
+   "label": "Brookwood Cemetery, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Brookwood_Cemetery"
+  },
+  {
+   "label": "London Waterloo station, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/London_Waterloo_station"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "You buy tickets for the funeral train. What kind does the coffin get?",
+  "options": [
+   "A return",
+   "A single",
+   "It goes free"
+  ],
+  "answer": 1,
+  "explain": "I am sorry, love."
+ },
+ "recap": [
+  "There were two stations in the cemetery, for different kinds of church.",
+  "The fares were fixed by law in 1854, and hardly changed for 85 years. That is why golfers liked it.",
+  "Whole London graveyards were dug up, and sent there on the train."
+ ],
+ "note": "The tickets, the classes and the golfers are real. The sign in the bar is a story that everybody tells. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did London need it?",
+   "options": [
+    "The graveyards were full",
+    "The king asked",
+    "For fun"
+   ],
+   "answer": 0,
+   "explain": "Mind the step down."
+  },
+  {
+   "q": "What time did the train go?",
+   "options": [
+    "Midnight",
+    "11.35",
+    "Teatime"
+   ],
+   "answer": 1,
+   "explain": "From its own station."
+  },
+  {
+   "q": "How many classes were there for the dead?",
+   "options": [
+    "None",
+    "One",
+    "Three"
+   ],
+   "answer": 2,
+   "explain": "Even then."
+  },
+  {
+   "q": "Who dressed up to get a cheap ticket?",
+   "options": [
+    "Golfers",
+    "Ghosts",
+    "Clowns"
+   ],
+   "answer": 0,
+   "explain": "With clubs?"
+  },
+  {
+   "q": "What ended it?",
+   "options": [
+    "A strike",
+    "A bomb",
+    "Snow"
+   ],
+   "answer": 1,
+   "explain": "In 1941."
+  }
+ ]
+}

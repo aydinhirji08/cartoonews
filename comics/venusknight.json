@@ -1,0 +1,106 @@
+{
+ "title": "The Knight in the White Dress",
+ "background": "#fce6f0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE KNIGHT IN THE WHITE DRESS. Austria, 1220s. Ulrich von Liechtenstein is a brave knight, and he is madly in love. The lady is rich, beautiful, and married to somebody else. So is he, by the way. She thinks that he is an idiot. “I would do ANYTHING for her!” “Your WIFE says dinner is ready.”",
+  "He had been like this since he was 12. He was a page boy in her house. He used to steal the water that she had washed her hands in. And drink it. He wrote this down himself, and he thought that it was romantic. “Slurp.” “Did he just-”",
+  "In 1227 he had his big idea. He came out of the sea, near Venice, dressed as VENUS, the goddess of love. He had a long white dress, a wig with plaits down to his waist, and a veil. He announced that he would fight every knight between there and Bohemia. “Hello, boys.” “What the HELL?”",
+  "If you broke a lance against him, he gave you a gold ring for your girlfriend. If he knocked you off, you had to bow to the four corners of the world, for his lady. Hundreds of knights turned up. Who would say no? “Are you single?” “It is COMPLICATED.”",
+  "In about a month, he says, he broke 307 lances. He gave away 271 rings. At one place a knight came to fight him who was ALSO wearing a dress, and a wig. Nobody had planned it. It was just that kind of week. “Oh, for- THAT is MY look!” “I was here FIRST.”",
+  "In the middle of it all he took three days off. He slipped home to see his wife. He loved her very much, he says, even though he had chosen another lady. They had a nice dinner. Then he put his dress back on, and went off to fight some more. “How is the other woman?” “Still hates me. Is there any pie?”",
+  "And the lady? At last she said that he could visit her. Her maids pulled him up to her window in a sheet. She talked to him for a bit. Then she tricked him, and let go of the sheet. He fell in the moat. He spent the next few years writing 2,000 verses about it. “Oops.” “She TOUCHED my HAND!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Ulrich von Liechtenstein, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ulrich_von_Liechtenstein"
+  },
+  {
+   "label": "Courtly love, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Courtly_love"
+  },
+  {
+   "label": "A Knight's Tale, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/A_Knight%27s_Tale"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Ulrich wants to impress a lady. What does he do?",
+  "options": [
+   "He sends flowers",
+   "He dresses as a goddess, and fights everybody",
+   "He learns to cook"
+  ],
+  "answer": 1,
+  "explain": "In a white dress."
+ },
+ "recap": [
+  "In the film \"A Knight's Tale\", the hero pretends to be called Ulrich von Liechtenstein. It is a joke for people who know.",
+  "He was a real and very important man. He was a judge, and ran a whole region.",
+  "His wife was called Perchta. Hardly anybody ever asks what SHE thought about it."
+ ],
+ "note": "This is from his own book, \"Service of Ladies\". Ulrich was real, but many experts think that he made up most of the story. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who was he in love with?",
+   "options": [
+    "His horse",
+    "A married lady who did not like him",
+    "A mermaid"
+   ],
+   "answer": 1,
+   "explain": "He was married too."
+  },
+  {
+   "q": "Who did he dress up as?",
+   "options": [
+    "The goddess Venus",
+    "The pope",
+    "A bear"
+   ],
+   "answer": 0,
+   "explain": "With a wig."
+  },
+  {
+   "q": "What did you win if you broke a lance on him?",
+   "options": [
+    "A kiss",
+    "A pie",
+    "A gold ring"
+   ],
+   "answer": 2,
+   "explain": "For your girlfriend."
+  },
+  {
+   "q": "Who did he visit in the middle?",
+   "options": [
+    "His wife",
+    "His mum",
+    "The king"
+   ],
+   "answer": 0,
+   "explain": "For three days."
+  },
+  {
+   "q": "How did it end with the lady?",
+   "options": [
+    "They got married",
+    "She dropped him in a moat",
+    "She fainted"
+   ],
+   "answer": 1,
+   "explain": "Oops."
+  }
+ ]
+}

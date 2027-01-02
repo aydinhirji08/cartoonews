@@ -1,0 +1,106 @@
+{
+ "title": "Things That Annoy Me",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THINGS THAT ANNOY ME. Kyoto, about 995. This is Sei Shonagon. She works for the empress. She is clever, she is funny, and she judges EVERYBODY. Somebody has just given her a pile of paper. “Write something nice.” “No.”",
+  "She made lists. Here is one: annoying things. A dog that barks at your secret visitor. A mosquito that sings by your ear, just as you fall asleep. “Eeeeeeee.”",
+  "A man who snores when he should be hiding. A man who tells you about his ex. And a man who makes a huge noise when he leaves in the morning. “CRASH! Sorry!” “SUBTLE.”",
+  "She liked some things as well. Ducks' eggs. A child eating strawberries. Snow on plum blossom. Shaved ice in a new silver bowl. “Om nom nom.” “Fine. That one is cute.”",
+  "She could be horrible. Snow on the houses of the poor is a waste, she wrote. Yes. She really did. We did not say that she was nice. “Excuse me?” “It is a LIST.”",
+  "There was another famous writer at court, a few years later: Murasaki. She could not stand her. She said that Sei was full of herself, and that her Chinese was full of mistakes. “She thinks that she is so clever.” “I AM so clever.”",
+  "Her book is called The Pillow Book. It is basically a 1,000-year-old blog. Mosquitoes, snoring, bad boyfriends. Not one single thing has changed. “She GETS me.” “Was that about my snoring?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The Pillow Book, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Pillow_Book"
+  },
+  {
+   "label": "Sei Shōnagon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sei_Shonagon"
+  },
+  {
+   "label": "Heian period, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Heian_period"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Sei makes a list of things that she likes. Which of these is on it?",
+  "options": [
+   "Mosquitoes",
+   "A child eating strawberries",
+   "Loud men"
+  ],
+  "answer": 1,
+  "explain": "Fine. It is cute."
+ },
+ "recap": [
+  "The book has over 160 lists.",
+  "She wrote that she never wanted anybody to read it. Then somebody \"borrowed\" it. Of course.",
+  "Japanese people of the time shaved off their eyebrows, and painted new ones higher up."
+ ],
+ "note": "The lists are real, made shorter here, and put in our own words. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What is Sei Shonagon famous for?",
+   "options": [
+    "Her lists",
+    "Her sword",
+    "Her cooking"
+   ],
+   "answer": 0,
+   "explain": "She judged everybody."
+  },
+  {
+   "q": "Which animal was on the annoying list?",
+   "options": [
+    "A bear",
+    "A mosquito",
+    "A duck"
+   ],
+   "answer": 1,
+   "explain": "Eeeeee."
+  },
+  {
+   "q": "What is her book called?",
+   "options": [
+    "The Cushion",
+    "The Blanket",
+    "The Pillow Book"
+   ],
+   "answer": 2,
+   "explain": "Nobody is quite sure why."
+  },
+  {
+   "q": "Who could not stand her?",
+   "options": [
+    "Murasaki",
+    "Her dog",
+    "The emperor"
+   ],
+   "answer": 0,
+   "explain": "She said so in her diary."
+  },
+  {
+   "q": "About how old is the book?",
+   "options": [
+    "1,000 years",
+    "200 years",
+    "50 years"
+   ],
+   "answer": 0,
+   "explain": "Nothing has changed."
+  }
+ ]
+}

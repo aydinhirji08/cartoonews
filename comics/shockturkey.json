@@ -1,0 +1,106 @@
+{
+ "title": "The Shocking Turkey",
+ "background": "#fdeec8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE SHOCKING TURKEY. Philadelphia, December 1750. Benjamin Franklin is a printer, and he is crazy about a new toy called electricity. He has invited some friends round for dinner. “Today I will kill a turkey with LIGHTNING.” “Is there any cheese?”",
+  "He had tried it before, on chickens. He said that it was quick, and that the meat came out very tender. For a turkey he needed a much bigger spark, from two huge glass jars. “Extra large.” “Is this safe?”",
+  "His friends were chatting to him. He stopped paying attention. He touched one jar with one hand, and the chain with the other. “So, Ben, how is the newsp-” “...”",
+  "BANG. There was a flash, and a crack like a pistol. The whole shock went through Franklin. He never saw it or heard it. He just felt a blow all the way through his body. “GNNNNNG!” “HOLY SHIT, BEN!”",
+  "He shook all over. His hand went white. He was sore for days. The turkey was fine. “I feel like a cooked goose.” “The turkey is laughing at you.”",
+  "On Christmas Day he wrote to his brother about it. He called it an experiment \"that I desire never to repeat\". He was not hurt, he was just embarrassed. He asked him to warn a friend. “Dear John. I am an idiot.”",
+  "Less than two years later he is said to have flown a kite in a thunderstorm, to prove that lightning is electricity. He had learned his lesson. He stood inside a doorway, to keep dry. “Dad, is this safe?” “Safer than dinner.”"
+ ],
+ "sources": "Founders Online, Smithsonian Magazine, Wikipedia",
+ "links": [
+  {
+   "label": "Franklin's letter about the turkey, Founders Online",
+   "url": "https://founders.archives.gov/documents/Franklin/01-04-02-0028"
+  },
+  {
+   "label": "When Benjamin Franklin Shocked Himself, Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/when-benjamin-franklin-shocked-himself-while-attempting-to-electrocute-a-turkey-180979094/"
+  },
+  {
+   "label": "Kite experiment, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kite_experiment"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Franklin is not paying attention. Who gets the electric shock?",
+  "options": [
+   "The turkey",
+   "Franklin",
+   "His friend"
+  ],
+  "answer": 1,
+  "explain": "The turkey was very happy about it."
+ },
+ "recap": [
+  "He invented the lightning rod, and would not take a patent, so that everybody could use it. It has saved countless buildings.",
+  "We still use his electrical words: battery, charge, positive and negative.",
+  "The \"lad\" with the kite was his son William, who was really about 21."
+ ],
+ "note": "The accident is from Franklin's own letter of 25 December 1750, and the line in quote marks is his. All of the other dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Franklin trying to do?",
+   "options": [
+    "Kill a turkey with electricity",
+    "Teach a turkey to read",
+    "Cook for the king"
+   ],
+   "answer": 0,
+   "explain": "It was for dinner."
+  },
+  {
+   "q": "What went wrong?",
+   "options": [
+    "The turkey escaped",
+    "He touched both parts at once",
+    "The jar was empty"
+   ],
+   "answer": 1,
+   "explain": "The shock went through him."
+  },
+  {
+   "q": "What happened to the turkey?",
+   "options": [
+    "It was cooked",
+    "It ran for office",
+    "Nothing"
+   ],
+   "answer": 2,
+   "explain": "It had a nice evening."
+  },
+  {
+   "q": "What did he prove later?",
+   "options": [
+    "Lightning is electricity",
+    "The Moon is cheese",
+    "Turkeys can fly"
+   ],
+   "answer": 0,
+   "explain": "With a kite, the story goes."
+  },
+  {
+   "q": "Why did he not patent the lightning rod?",
+   "options": [
+    "He forgot",
+    "He wanted everyone to be able to use it",
+    "It did not work"
+   ],
+   "answer": 1,
+   "explain": "He did the same with his stove."
+  }
+ ]
+}

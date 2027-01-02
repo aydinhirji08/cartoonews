@@ -1,0 +1,110 @@
+{
+ "title": "The Awkwardest Surrender Ever",
+ "background": "#f2ead4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE AWKWARDEST SURRENDER EVER. Yorktown, Virginia, October 1781. General Cornwallis and his British army are stuck. Enemies in front. Behind them, the sea. “When does our navy get here?” “That one is French, sir.”",
+  "For more than a week, over a hundred guns fired at them day and night. One night the British tried to escape across the river in small boats. A storm blew them back. “Any OTHER ideas?” “We could ask nicely?”",
+  "They were running out of food, and smallpox had broken out. Hundreds of enslaved people had run to the British, because they had been promised freedom. Cornwallis now threw them out. Many of them died in the woods. “They gave us their word.”",
+  "On 17 October a drummer boy climbed onto the wall, and an officer waved a white handkerchief. Two days later came the big surrender. Cornwallis did not turn up. He said that he was ill. “He has got a... tummy ache.” “Of course he has.”",
+  "He sent General O'Hara with the sword. O'Hara tried to give it to the French general. The French general pointed at Washington. So he went over to Washington. “I surrender to YOU, monsieur.” “Non. Him.”",
+  "Washington would not take it either. If they had sent their number two, then they could surrender to HIS number two. He pointed at General Lincoln. Lincoln had had to surrender to the British the year before. “Will ANYBODY take this bloody sword?” “Him.”",
+  "When the prime minister heard, he walked up and down, and said again and again: \"Oh God! It is all over!\" The king wrote a letter to say that he was quitting. He never sent it. The peace took two more years. “I quit. ...No, I do not. Maybe.” “Would you like to lie down, sire?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Siege of Yorktown, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Yorktown"
+  },
+  {
+   "label": "Charles Cornwallis, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charles_Cornwallis,_1st_Marquess_Cornwallis"
+  },
+  {
+   "label": "Charles O'Hara, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charles_O%27Hara"
+  },
+  {
+   "label": "Benjamin Lincoln, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Benjamin_Lincoln"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The British want to hand over their sword. Who takes it?",
+  "options": [
+   "The French general, straight away",
+   "Nobody wants it at first",
+   "A dog"
+  ],
+  "answer": 1,
+  "explain": "They kept pointing at each other."
+ },
+ "recap": [
+  "People say that the British band played a tune called \"The World Turned Upside Down\". Nobody wrote it down at the time, so it may be a legend.",
+  "About half of the soldiers who beat the British there were French. Without France, America would probably have lost.",
+  "Around 7,000 British soldiers and sailors were taken prisoner."
+ ],
+ "note": "The pointing, the handkerchief and the prime minister's words were written down by people of the time. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why could the British not leave by sea?",
+   "options": [
+    "French ships were in the way",
+    "They got seasick",
+    "There was no sea"
+   ],
+   "answer": 0,
+   "explain": "They were trapped."
+  },
+  {
+   "q": "Why did Cornwallis not come to the surrender?",
+   "options": [
+    "He was asleep",
+    "He said that he was ill",
+    "He was lost"
+   ],
+   "answer": 1,
+   "explain": "Nobody believed it."
+  },
+  {
+   "q": "Who did O'Hara try to give the sword to first?",
+   "options": [
+    "Washington",
+    "A drummer",
+    "The French general"
+   ],
+   "answer": 2,
+   "explain": "He did not want to surrender to rebels."
+  },
+  {
+   "q": "Why did Washington send him to Lincoln?",
+   "options": [
+    "They had sent a number two, so he did the same",
+    "Washington was eating",
+    "He was scared of swords"
+   ],
+   "answer": 0,
+   "explain": "Very petty. Very good."
+  },
+  {
+   "q": "What did the prime minister say?",
+   "options": [
+    "\"Well done!\"",
+    "\"Oh God! It is all over!\"",
+    "\"Who?\""
+   ],
+   "answer": 1,
+   "explain": "Several times."
+  }
+ ]
+}

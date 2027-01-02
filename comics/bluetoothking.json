@@ -1,0 +1,110 @@
+{
+ "title": "Your Headphones Are Named After a Viking",
+ "background": "#e4eafc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: YOUR HEADPHONES ARE NAMED AFTER A VIKING. Denmark, about AD 960. King Harald has a problem with one of his teeth. It is dead. It has gone a nasty dark colour. So everybody calls him Bluetooth. It is not a compliment. “What?” “Nothing, sire. Nice smile.”",
+  "He was clever, though. Denmark was lots of small groups, and they all hated each other. He got them to work together. He also got Norway. He was very good at making things connect. “I do not TALK to him!” “You do now.”",
+  "A German priest called Poppo told him about Jesus. Prove it, said Harald. So, in the story, Poppo picked up a lump of red-hot iron, carried it, and showed him his hand. It was not burned. “See? Perfectly... fine.” “Holy SHIT.”",
+  "He became a Christian, and told everybody else to do it too. Then he put up an enormous stone to say so. It still stands at Jelling. People call it Denmark's birth certificate. “It is very big.” “It is very me.”",
+  "It did not end well. His own son, Sweyn Forkbeard, rebelled against him. Harald had to run for his life. One very rude story says that they caught up with him while he was having a poo in the woods. “Goodbye, Father.” “Can it not WAIT?!”",
+  "A thousand years went by. In 1996, some engineers were making a way for phones and computers to talk to each other. One of them had been reading a book about Vikings. “He UNITED things. Like our chip!” “We will change the name later.”",
+  "They never changed it. And look at the symbol on your phone. It is two Viking letters, H and B, drawn on top of each other. Harald Bluetooth. He has been in your pocket the whole time. “My TOOTH?! They kept the TOOTH?!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Harald Bluetooth, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Harald_Bluetooth"
+  },
+  {
+   "label": "Jelling stones, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jelling_stones"
+  },
+  {
+   "label": "Bluetooth, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bluetooth"
+  },
+  {
+   "label": "Sweyn Forkbeard, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sweyn_Forkbeard"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "Engineers want to connect phones and computers. What do they name it after?",
+  "options": [
+   "A fish",
+   "A Viking king with a bad tooth",
+   "Their dog"
+  ],
+  "answer": 1,
+  "explain": "He was good at connecting things."
+ },
+ "recap": [
+  "The name was only meant to be used until they thought of something better. The other ideas were \"RadioWire\" and \"PAN\".",
+  "His son Sweyn later conquered England. His grandson was Cnut, who you will meet in chapter 3.",
+  "In 2018 a 13-year-old boy helped to find a pile of Harald's silver coins in a field in Germany."
+ ],
+ "note": "The toilet story was told by later writers, who liked to make fun of him. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was he called Bluetooth?",
+   "options": [
+    "He probably had a dead tooth",
+    "He ate berries",
+    "He sang the blues"
+   ],
+   "answer": 0,
+   "explain": "It was a dark colour."
+  },
+  {
+   "q": "What was he good at?",
+   "options": [
+    "Cooking",
+    "Getting people to work together",
+    "Dentistry"
+   ],
+   "answer": 1,
+   "explain": "Denmark and Norway."
+  },
+  {
+   "q": "What did Poppo do in the story?",
+   "options": [
+    "He flew",
+    "He fixed the tooth",
+    "He held hot iron"
+   ],
+   "answer": 2,
+   "explain": "And was not burned."
+  },
+  {
+   "q": "What is the Bluetooth symbol?",
+   "options": [
+    "Two Viking letters",
+    "A fish bone",
+    "A bow tie"
+   ],
+   "answer": 0,
+   "explain": "H and B."
+  },
+  {
+   "q": "When was it meant to be replaced?",
+   "options": [
+    "Straight away",
+    "It was only a name for the time being",
+    "Never"
+   ],
+   "answer": 1,
+   "explain": "Then it stuck."
+  }
+ ]
+}

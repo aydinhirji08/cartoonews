@@ -1,0 +1,110 @@
+{
+ "title": "The Empress in the Snow",
+ "background": "#e6ecf8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE EMPRESS IN THE SNOW. England, 1135. The old king has one child left: Matilda. She has been an empress in Germany. He made all the barons swear that she would be queen. They swore. Then he died, and they picked her cousin Stephen instead. “He asked nicely.” “You SWORE. On a BIBLE.”",
+  "So she came to get it. The war went on for years. So much was burned that people said Christ and his saints were asleep. Once, she was nearly caught. She got away dressed as a dead body, tied to a stretcher. “Poor thing. Let them through.” “Do not sneeze. Do not SNEEZE.”",
+  "In 1141 she caught the king! She was about to be crowned in London. But she told the people there to pay more money, and she shouted at them. They rang all of the bells, and chased her out of town, right in the middle of dinner. “I have not had my PUDDING!” “GO ON! OUT!”",
+  "By December 1142, Stephen was free again. He had trapped her in Oxford Castle. There was no food and no wood, and she had been stuck for about three months. It had been snowing for days. Outside, the river had frozen. “We are finished.” “What colour is snow?”",
+  "That night they put on long white cloaks. They went down the castle wall on a rope: the empress, and three or four knights. They walked right through the middle of Stephen's army, in the snow. Nobody saw a thing. “I am a snowball. I am a snowball.”",
+  "They walked across the frozen Thames. They walked about ten kilometres, in the dark, in the deep snow. Then they got on horses, and rode off. In the morning, Stephen stormed the castle. She was gone. “Where IS she?” “There are some... footprints.”",
+  "She never got the crown. But she never gave up on it either. In the end they made a deal: Stephen could stay king until he died, and then it would go to her son. He was Henry II. He is the one with the farting jester. You are welcome, England. “Thanks, Mum.” “You are paying Roland HOW much?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Empress Matilda, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Empress_Matilda"
+  },
+  {
+   "label": "The Anarchy, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Anarchy"
+  },
+  {
+   "label": "King Stephen, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stephen,_King_of_England"
+  },
+  {
+   "label": "Oxford Castle, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oxford_Castle"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "She is trapped in a castle in the snow. How does she get out?",
+  "options": [
+   "She digs",
+   "She puts on a white cloak, and walks past the army",
+   "She sends a letter"
+  ],
+  "answer": 1,
+  "explain": "I am a snowball."
+ },
+ "recap": [
+  "It was so bad that historians call those years \"the Anarchy\".",
+  "It says on her grave in France: great by birth, greater by marriage, greatest in her child.",
+  "England did not have a crowned queen of its own until Mary I, 400 years later."
+ ],
+ "note": "The escapes were written down by people who lived at that time. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What had the barons sworn?",
+   "options": [
+    "To make her queen",
+    "To go home",
+    "To eat less"
+   ],
+   "answer": 0,
+   "explain": "And then they did not."
+  },
+  {
+   "q": "How did she once get past the enemy?",
+   "options": [
+    "On a horse",
+    "Dressed as a dead body",
+    "In a barrel"
+   ],
+   "answer": 1,
+   "explain": "Do not sneeze."
+  },
+  {
+   "q": "Why did London throw her out?",
+   "options": [
+    "She was late",
+    "She sang",
+    "She asked for money, and shouted at them"
+   ],
+   "answer": 2,
+   "explain": "In the middle of dinner."
+  },
+  {
+   "q": "What did she wear in the snow?",
+   "options": [
+    "White",
+    "Red",
+    "A crown"
+   ],
+   "answer": 0,
+   "explain": "Nobody saw her."
+  },
+  {
+   "q": "Who got the crown in the end?",
+   "options": [
+    "Stephen's dog",
+    "Her son",
+    "Nobody"
+   ],
+   "answer": 1,
+   "explain": "Henry II."
+  }
+ ]
+}

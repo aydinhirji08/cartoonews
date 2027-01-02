@@ -1,0 +1,110 @@
+{
+ "title": "One Eye for a Drink of Water",
+ "background": "#e6e8f4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ONE EYE FOR A DRINK OF WATER. In the Viking stories, the chief of the gods is Odin. He does not want gold. He does not want land. He wants to know EVERYTHING. And there is a well, under the roots of the giant tree that holds up the world. “I have got a question.” “They always do.”",
+  "If you drank from the well, you would become wise. It belonged to Mimir. One drink, said Odin. Of course, said Mimir. That will cost you one eye. “An eye, please.” “Do you take silver?”",
+  "Odin thought about it for a moment. Then he took out his own eye, and dropped it in the well. It is still down there, they say, looking up. He had his drink. “Aaah. THAT is... actually, OW.” “You could have asked for a discount.”",
+  "He wanted more. For nine nights he stayed at the great tree, hurt by his own spear, with no food and no drink, staring down into the dark. At the end he saw the secret of the runes, and grabbed them. That is how people got writing.",
+  "He had two ravens, Thought and Memory. They flew all over the world every day, and came home at dinner time to tell him the news in his ear. It was basically the internet. “Anything good?” “They saw what you did last night.”",
+  "And all of that wisdom told him one thing. One day the gods would lose. There would be a giant battle, Ragnarök, and a wolf would eat him. He knew it, and he could not stop it. He got ready anyway. “So why does he bother?” “That is the whole point, lad.”",
+  "You still say his name every week. In English his name was Woden, so it is Woden's day. Wednesday. Tuesday is Tyr's, Thursday is Thor's, and Friday is Frigg's. Your whole week is Vikings, and nobody told you. “Happy Wednesday.” “It was YOU?”"
+ ],
+ "sources": "The Poetic Edda, Wikipedia",
+ "links": [
+  {
+   "label": "Odin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Odin"
+  },
+  {
+   "label": "Mimir's well, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mímisbrunnr"
+  },
+  {
+   "label": "Huginn and Muninn, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Huginn_and_Muninn"
+  },
+  {
+   "label": "Names of the days of the week, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The magic water makes you wise. How does Odin pay for one drink?",
+  "options": [
+   "With gold",
+   "With one of his eyes",
+   "With a song"
+  ],
+  "answer": 1,
+  "explain": "He thought it was a fair price."
+ },
+ "recap": [
+  "In the stories Odin often walks around in a big hat and a cloak, pretending to be a lost old man. Tolkien said that Gandalf was an \"Odinic wanderer\".",
+  "His horse, Sleipnir, had eight legs. Its mother was Loki. It is a very long story.",
+  "Viking runes have lots of straight lines because they were easy to carve into wood."
+ ],
+ "note": "These are myths, from poems written down in Iceland. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Odin want most?",
+   "options": [
+    "Gold",
+    "To know everything",
+    "A nap"
+   ],
+   "answer": 1,
+   "explain": "He never stopped asking."
+  },
+  {
+   "q": "What did he give for a drink?",
+   "options": [
+    "An eye",
+    "A horse",
+    "A hat"
+   ],
+   "answer": 0,
+   "explain": "It is still in the well."
+  },
+  {
+   "q": "What were his ravens called?",
+   "options": [
+    "Salt and Pepper",
+    "Huff and Puff",
+    "Thought and Memory"
+   ],
+   "answer": 2,
+   "explain": "They brought him the news."
+  },
+  {
+   "q": "What did he know about the future?",
+   "options": [
+    "The gods would lose",
+    "He would win",
+    "It would rain"
+   ],
+   "answer": 0,
+   "explain": "He got ready anyway."
+  },
+  {
+   "q": "Which day is his?",
+   "options": [
+    "Sunday",
+    "Wednesday",
+    "Monday"
+   ],
+   "answer": 1,
+   "explain": "Woden's day."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "title": "He Left for a Trip, And Came Back 24 Years Later",
+ "background": "#e2eff4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE LEFT FOR A TRIP, AND CAME BACK 24 YEARS LATER. Morocco, 1325. Ibn Battuta is 21, and he has just finished law school. He is going on a journey to Mecca. He leaves alone, on a donkey. His mum and dad are crying. He tells them that he will not be long. “Back soon, Mum!” “Have you got a clean shirt?”",
+  "He was ill. He was lonely. He cried. Then he joined a group of travellers, and by Tunis they had made him their judge. He got married on the way. Then he had a row with her father, and got divorced. He married another one. “I have been gone for two MONTHS.”",
+  "He got to Mecca. Most people went home after that. Ibn Battuta had a rule: never take the same road twice. So he did not go back. He kept going. For 24 years. “Is Morocco not THAT way?” “I have been that way.”",
+  "He saw Persia and East Africa. He crossed the Black Sea, and went up into Russia. It was so cold that he wore three fur coats and two pairs of trousers. He needed help to get on his horse. “I cannot feel my beard.” “It is only October.”",
+  "He went to India, the Maldives, Sri Lanka and China. Along the way he was robbed, kidnapped, shipwrecked and nearly married off, more times than he could count. He got about ten wives, and a LOT of frequent camel miles. “I have lost my luggage. Again.”",
+  "He reached home in 1349. Nobody knew him. His father had been dead for 15 years. The Black Death had taken his mother a few months earlier. He had just missed her.",
+  "He stayed for a bit. Then he crossed the Sahara. In the end, the sultan made him sit down and tell the whole story to a writer. He had gone about 117,000 kilometres. Marco Polo did about 24,000. He did not even have a map. “Where was I? Oh yes. PIRATES.” “My hand hurts.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Ibn Battuta, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ibn_Battuta"
+  },
+  {
+   "label": "Marco Polo, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marco_Polo"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "He has got to Mecca. Everybody else is going home. What does he do?",
+  "options": [
+   "He goes home too",
+   "He keeps going, for 24 years",
+   "He opens a shop"
+  ],
+  "answer": 1,
+  "explain": "Never the same road twice."
+ },
+ "recap": [
+  "His book is just called \"The Travels\", or \"Rihla\". Hardly anybody outside North Africa had heard of it until the 1800s.",
+  "He went to places that are now in about 40 to 50 different countries.",
+  "There is a shopping mall in Dubai named after him. It has a different room for each place that he saw."
+ ],
+ "note": "This is from his own book. Some historians think that he borrowed parts of it, and that he may not have been to every place. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How old was he when he left?",
+   "options": [
+    "21",
+    "61",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "He said that he would not be long."
+  },
+  {
+   "q": "What was his travel rule?",
+   "options": [
+    "Never fly",
+    "Never take the same road twice",
+    "Never pay"
+   ],
+   "answer": 1,
+   "explain": "So he could not go back."
+  },
+  {
+   "q": "What did the cold in Russia make him wear?",
+   "options": [
+    "A tent",
+    "Nothing",
+    "Three fur coats"
+   ],
+   "answer": 2,
+   "explain": "He could hardly move."
+  },
+  {
+   "q": "How far did he go?",
+   "options": [
+    "About 117,000 km",
+    "About 1,000 km",
+    "About 10 km"
+   ],
+   "answer": 0,
+   "explain": "Much further than Marco Polo."
+  },
+  {
+   "q": "What had happened when he got home?",
+   "options": [
+    "There was a party",
+    "His parents had died",
+    "They had moved"
+   ],
+   "answer": 1,
+   "explain": "It was the Black Death."
+  }
+ ]
+}

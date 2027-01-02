@@ -1,0 +1,110 @@
+{
+ "title": "Kiss My Foot",
+ "background": "#f0e6f6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: KISS MY FOOT. France, 911. A huge Viking called Rollo has been burning down French towns for years. They say that he is so big that no horse can carry him, so he has to walk. The king has had enough. “What do you WANT?” “What have you got?”",
+  "King Charles made him an offer. You can have all of this land by the sea. In return, stop attacking me, become a Christian, and keep all of the other Vikings out. “So... deal?” “Is there beer?”",
+  "Rollo said yes. There was a ceremony. The bishops explained the last part. When the king gives you such a big present, you have to kneel down and kiss his foot. “It is just a formality.” “I do WHAT to his WHAT?”",
+  "Absolutely not. I will never kneel in front of any man, said Rollo. And I will not kiss anybody's foot. There was a long silence. The bishops begged him. So Rollo picked one of his men to do it for him. “You. Do the foot.” “Why ME?”",
+  "The man did not want to kneel either. So he did not. He walked up, and grabbed the king's foot. And he lifted it, all the way up to his own mouth. “Mwah.” “WHOA-”",
+  "The king went over backwards, off his chair, on his back, with his legs in the air. Everybody saw. The Vikings thought that it was the funniest thing that had ever happened in France. “HA HA HA HA HA!”",
+  "The deal still counted. The land of the Northmen got a new name: Normandy. The Vikings settled down, learned French, and built castles. And 155 years later, Rollo's great-great-great-grandson William looked across the sea at England. “I wonder what is over there.” “That is my boy.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Rollo, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rollo"
+  },
+  {
+   "label": "Charles the Simple, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charles_the_Simple"
+  },
+  {
+   "label": "Treaty of Saint-Clair-sur-Epte, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Clair-sur-Epte"
+  },
+  {
+   "label": "Normandy, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Normandy"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Rollo's man has to kiss the king's foot. But he will not kneel. What does he do?",
+  "options": [
+   "He goes home",
+   "He lifts the foot up to his mouth",
+   "He kisses the chair"
+  ],
+  "answer": 1,
+  "explain": "The king was still attached to it."
+ },
+ "recap": [
+  "William the Conqueror took England in 1066. So every king and queen since then is related to Rollo.",
+  "The French king is known as Charles the Simple. It meant \"honest\", not \"stupid\". But still.",
+  "Lots of towns in Normandy still have Viking names. If one ends in \"-bec\", it comes from the Viking word for a stream."
+ ],
+ "note": "The foot story was written down by a monk, Dudo, about 100 years later, so he may have made it better. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Rollo walk?",
+   "options": [
+    "No horse could carry him, they say",
+    "He hated horses",
+    "He lost it"
+   ],
+   "answer": 0,
+   "explain": "They called him the Walker."
+  },
+  {
+   "q": "What did the king give him?",
+   "options": [
+    "A boat",
+    "Land by the sea",
+    "A horse"
+   ],
+   "answer": 1,
+   "explain": "To keep other Vikings out."
+  },
+  {
+   "q": "What did Rollo refuse to do?",
+   "options": [
+    "Eat",
+    "Sing",
+    "Kiss the king's foot"
+   ],
+   "answer": 2,
+   "explain": "So somebody else had to."
+  },
+  {
+   "q": "What happened to the king?",
+   "options": [
+    "He fell over backwards",
+    "He laughed",
+    "He got a new shoe"
+   ],
+   "answer": 0,
+   "explain": "In front of everybody."
+  },
+  {
+   "q": "What is that land called now?",
+   "options": [
+    "Norway",
+    "Normandy",
+    "Nowhere"
+   ],
+   "answer": 1,
+   "explain": "The land of the Northmen."
+  }
+ ]
+}

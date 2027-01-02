@@ -1,0 +1,106 @@
+{
+ "title": "The Tree That Was Watching You",
+ "background": "#efe9d8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE TREE THAT WAS WATCHING YOU. The Western Front, 1915. If you put your head up to have a look, a sniper shoots you. So nobody can see what the enemy is doing. Both sides have a problem. So they call in the artists. “Who are you?” “I paint portraits!”",
+  "They picked a real dead tree, out in the mud between the trenches. An artist crept up, and drew it. Every branch. Every bullet hole. At night. Lying on his stomach. “Could it stop MOVING?” “That is the wind, sir.”",
+  "Then, miles behind the lines, they built an exact copy out of steel. They covered it in real bark. Inside there was a tiny ladder, and a little seat. “It is my best work.” “Is it, sir? It is a stump.”",
+  "They waited for a dark night, and fired the big guns to hide the noise. They cut down the real tree, and put up the fake one in the same hole. By the morning it was all done. “Timber.” “SHHH!”",
+  "Now there was a man inside the tree. He sat there all day, and watched the enemy through a slit. The enemy saw the same old stump that they had been looking at for a year. “Has that tree always had... eyes?” “Go to bed, Hans.”",
+  "They also made heads, out of papier mâché. You put one on a stick, and poked it up. If a sniper shot it, you looked through the hole to see where the bullet had come from. Some of them could smoke cigarettes. “They got Cyril again!” “Poor Cyril. That is the ninth time.”",
+  "They were so good that we do not know how many there were. One of the steel trees is in a museum in London. People walk past it all day, and do not notice. “Where is it?” “You are leaning on it.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Observation tree, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Observation_tree"
+  },
+  {
+   "label": "Solomon Joseph Solomon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Solomon_Joseph_Solomon"
+  },
+  {
+   "label": "Camouflage, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Camouflage"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The artists have built a perfect copy of a dead tree. What is it for?",
+  "options": [
+   "Decoration",
+   "To hide a man who is watching the enemy",
+   "To hang washing on"
+  ],
+  "answer": 1,
+  "explain": "There was a seat in it."
+ },
+ "recap": [
+  "The French started it. Their camouflage teams were painters, and people who made scenery for the theatre.",
+  "In Britain the job was given to Solomon J. Solomon, who was a famous painter of posh ladies.",
+  "\"Camouflage\" comes from a French word for blowing smoke in someone's face."
+ ],
+ "note": "The trees and the heads are real. Cyril is invented, and so is all of the dialogue.",
+ "quiz": [
+  {
+   "q": "Why did they need the trees?",
+   "options": [
+    "You got shot if you put your head up",
+    "It was sunny",
+    "For firewood"
+   ],
+   "answer": 0,
+   "explain": "So they had to hide."
+  },
+  {
+   "q": "When did they swap the real tree?",
+   "options": [
+    "At lunch",
+    "At night, while the guns were firing",
+    "On a Sunday"
+   ],
+   "answer": 1,
+   "explain": "So that nobody heard it."
+  },
+  {
+   "q": "What was inside?",
+   "options": [
+    "An owl",
+    "Cheese",
+    "A ladder and a seat"
+   ],
+   "answer": 2,
+   "explain": "And a very bored soldier."
+  },
+  {
+   "q": "What were the fake heads for?",
+   "options": [
+    "To find out where the snipers were",
+    "To scare birds",
+    "To wear hats"
+   ],
+   "answer": 0,
+   "explain": "You looked through the bullet hole."
+  },
+  {
+   "q": "What could some of the heads do?",
+   "options": [
+    "Sing",
+    "Smoke a cigarette",
+    "Wink"
+   ],
+   "answer": 1,
+   "explain": "Someone blew down a tube."
+  }
+ ]
+}

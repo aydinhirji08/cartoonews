@@ -1,0 +1,106 @@
+{
+ "title": "The Doctor and the Rotten Meat",
+ "background": "#f6e4e0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE DOCTOR AND THE ROTTEN MEAT. Baghdad, about 900. The caliph wants a big new hospital. Where should it go? He asks the best doctor in the land, al-Razi. Al-Razi goes shopping. He buys a lot of meat. “Is he having a BARBECUE?” “You will see.”",
+  "He hung up pieces of fresh meat, all over the city. Then he just waited. After a few days he went round, and smelled them all. People crossed the street. “There is a CHOP on my door.” “Sniff. Sniff. Hmm.”",
+  "Where the meat had gone off first, the air was bad. Where it was still fresh, the air was good. Build it THERE, he said. Nobody knew about germs for another 900 years. But it was a real experiment. “Here. It is almost lunch.” “Do NOT eat it.”",
+  "He ran the hospital. It was free. He tested his medicines on animals first. He also gave half of his patients one treatment, and left the other half without it, so that he could compare them. Doctors do the same today. “Group A. Group B.” “Which one is the GOOD one?”",
+  "For as long as anyone could remember, people had thought that smallpox and measles were the same thing. He looked very carefully. He wrote down exactly how to tell them apart. His book was still being printed in the 1800s. “These spots are different.” “They ITCH the same.”",
+  "He wrote about 200 books. One of them was for poor people who could not get a doctor. Another was called, more or less, \"Why People Like Quacks and Fakes Better Than Good Doctors\". He had met the public. “My cream cures EVERYTHING!” “Oh, for heaven's sake.”",
+  "When he was old he went blind. A surgeon came to do his eyes. Al-Razi asked him how many layers there are in an eye. The man did not know. Then you are not touching mine, said al-Razi. I have seen enough of this world already. “Um... two?” “GET OUT.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Al-Razi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Abu_Bakr_al-Razi"
+  },
+  {
+   "label": "Smallpox, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Smallpox"
+  },
+  {
+   "label": "Measles, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Measles"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "He has hung meat all over the city. What is he looking for?",
+  "options": [
+   "Hungry dogs",
+   "The place where it rots slowest",
+   "His lunch"
+  ],
+  "answer": 1,
+  "explain": "Good air, good hospital."
+ },
+ "recap": [
+  "He also noticed that his nose ran each spring, when the roses were out. It is one of the first descriptions of hay fever.",
+  "He told doctors to be cheerful with patients, because the mind has power over the body.",
+  "In Europe he was called Rhazes. His books were used to teach doctors for 600 years."
+ ],
+ "note": "The meat and the surgeon are famous stories told by later writers, so they may be exaggerated. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the meat for?",
+   "options": [
+    "To find the best place for a hospital",
+    "For dinner",
+    "To catch wolves"
+   ],
+   "answer": 0,
+   "explain": "It was a real experiment."
+  },
+  {
+   "q": "What did he find out about smallpox?",
+   "options": [
+    "It was funny",
+    "It was not the same as measles",
+    "It came from cats"
+   ],
+   "answer": 1,
+   "explain": "He wrote down how to tell."
+  },
+  {
+   "q": "How did he test a treatment?",
+   "options": [
+    "He guessed",
+    "He asked a friend",
+    "He compared two groups"
+   ],
+   "answer": 2,
+   "explain": "One with it, one without."
+  },
+  {
+   "q": "What was one of his books about?",
+   "options": [
+    "Why people like fake doctors",
+    "How to cook meat",
+    "Horses"
+   ],
+   "answer": 0,
+   "explain": "He had met the public."
+  },
+  {
+   "q": "Why did he send the surgeon away?",
+   "options": [
+    "He was late",
+    "He did not know how the eye works",
+    "He was rude"
+   ],
+   "answer": 1,
+   "explain": "How many layers? Um."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "The Einstein of Skyscrapers",
+ "background": "#e2eef4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE EINSTEIN OF SKYSCRAPERS. Dhaka, in today's Bangladesh, in the 1930s. Fazlur Khan is a maths teacher's son. He is always making things. There is bamboo everywhere. It is thin, it is hollow, and it does not fall over in a storm. Remember that. “Why does it not snap?”",
+  "In 1952 he went to America to study. He did two master's degrees AND a doctorate, in three years. Then he walked into an office in Chicago, and asked for a job designing buildings. “I have got three degrees.” “In WHAT?”",
+  "Tall buildings had a problem. It was not the weight. It was the WIND. To stop them from swaying, they were packed with so much steel that there was no room left, and nobody could pay for it. Skyscrapers had got stuck. “My coffee is MOVING.” “That is just Tuesday.”",
+  "So he thought of a tube. Do not put the strength in the middle. Put it on the OUTSIDE, like a stalk of bamboo. The whole building becomes one giant hollow tube, and it stands up to the wind by itself. It used about half of the steel. “It is HOLLOW!” “You want me to build a STRAW?”",
+  "And if one tube is good, tie nine of them together. That was the Sears Tower, in Chicago. It was finished in 1973. At 442 metres, it was the tallest building in the world for about 25 years. “It is just a bunch of straws.”",
+  "In 1971, there was a terrible war in his homeland. He did not just watch it on the news. He got people together in Chicago, raised money for the victims, and went to Washington to make politicians listen. Bangladesh became a country that December. “They need our help. Now.”",
+  "He died in 1982, when he was only 52. But almost every very tall building since then is based on his ideas, even the tallest of them all, in Dubai. An engineer should not get lost in his own technology, he said. Life is art, drama, music and, most of all, people."
+ ],
+ "sources": "Lehigh University, Wikipedia",
+ "links": [
+  {
+   "label": "Fazlur Rahman Khan, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fazlur_Rahman_Khan"
+  },
+  {
+   "label": "Willis Tower, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Willis_Tower"
+  },
+  {
+   "label": "Tube buildings, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tube_(structure)"
+  },
+  {
+   "label": "Dr. Fazlur R. Khan, Engineering Pioneer, Lehigh University",
+   "url": "https://www.lehigh.edu/~infrk/2011.08.article.html"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The wind keeps making tall buildings sway. What is his idea?",
+  "options": [
+   "Make them shorter",
+   "Make the whole building a hollow tube",
+   "Put a lid on"
+  ],
+  "answer": 1,
+  "explain": "Like a stalk of bamboo."
+ },
+ "recap": [
+  "People called him \"the Einstein of structural engineering\".",
+  "The Sears Tower is called the Willis Tower now. People in Chicago still call it the Sears Tower.",
+  "He also designed the giant white tent roofs at the airport in Jeddah. They look like a whole camp, and they keep it cool without air conditioning."
+ ],
+ "note": "What he says about life is a short version of a famous quote of his. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What plant was like his idea?",
+   "options": [
+    "A rose",
+    "Bamboo",
+    "A cactus"
+   ],
+   "answer": 1,
+   "explain": "Hollow and strong."
+  },
+  {
+   "q": "What is the big problem for a tall building?",
+   "options": [
+    "The wind",
+    "Birds",
+    "The lift music"
+   ],
+   "answer": 0,
+   "explain": "It makes it sway."
+  },
+  {
+   "q": "What was the Sears Tower made of?",
+   "options": [
+    "One big wall",
+    "Chocolate",
+    "Nine tubes tied together"
+   ],
+   "answer": 2,
+   "explain": "Just a bunch of straws."
+  },
+  {
+   "q": "What did he do in 1971?",
+   "options": [
+    "He raised money for people in a war",
+    "He went skiing",
+    "He sold his house"
+   ],
+   "answer": 0,
+   "explain": "For his homeland."
+  },
+  {
+   "q": "What did he say that life is mostly about?",
+   "options": [
+    "Steel",
+    "People",
+    "Maths"
+   ],
+   "answer": 1,
+   "explain": "And art, drama and music."
+  }
+ ]
+}

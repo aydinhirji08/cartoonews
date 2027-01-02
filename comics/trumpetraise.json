@@ -1,0 +1,106 @@
+{
+ "title": "The Trumpeter Who Wanted a Raise",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE TRUMPETER WHO WANTED A RAISE. London, 1507. Parp! This is John Blanke. He plays the trumpet for the king. He is Black, and he is free, and he is very good. He may have come from Spain with the princess, Catherine of Aragon. “PARP!” “It is seven in the MORNING.”",
+  "He got eight pence a day. That was twice as much as a farm worker, and three times as much as most servants. He also got food, and a place to sleep, and some really good trousers. “Look at these.” “They are VERY good trousers.”",
+  "Then another trumpeter died. He had been paid 16 pence. It was for the SAME trumpet. John Blanke thought about that. He thought about it a lot. “SIXTEEN?” “I did not say anything.”",
+  "So he did what you are meant to do. He wrote to his boss. His boss was Henry VIII. My wages, he wrote, are \"not sufficient to maintain and keep me\" like the others. I have served you well. I would like his job, please. And his pay. “You want to ask HIM for a RAISE?” “Yes.”",
+  "It was Henry VIII. He was new. Nobody knew yet what he was like when he was cross. Everybody held their breath. He read it. He picked up his pen. “Hmmmm.” “...”",
+  "He signed it. John Blanke got double. And from that day, too, back-dated. When he got married, in 1512, the king sent him a violet gown and a hat, as a present. “PAAARP!” “I LIKE him.”",
+  "In 1511 there was a huge party. Somebody painted it on a roll of parchment, 18 metres long. There are six trumpeters on horses. One of them is a Black man in a turban. It is the first picture that we have of a Black person in Britain, with a name. We know it because he asked. “He looks like he is winning.” “I am.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "John Blanke, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Blanke"
+  },
+  {
+   "label": "Westminster Tournament Roll, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Westminster_Tournament_Roll"
+  },
+  {
+   "label": "Henry VIII, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Henry_VIII"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "John asks Henry VIII for double pay. What happens?",
+  "options": [
+   "He is sent home",
+   "He gets it",
+   "He loses his trumpet"
+  ],
+  "answer": 1,
+  "explain": "Parp!"
+ },
+ "recap": [
+  "About 200 or more Black people are known to have lived in Tudor England. There was a silk weaver, a needle maker and a diver.",
+  "The painted roll was made to celebrate a baby prince. Sadly, he lived for only a few weeks.",
+  "The letter asking for the raise still exists."
+ ],
+ "note": "The letter, the pay and the gown are all in the records. Coming from Spain is a good guess. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did John Blanke play?",
+   "options": [
+    "The trumpet",
+    "The drums",
+    "Football"
+   ],
+   "answer": 0,
+   "explain": "At seven in the morning."
+  },
+  {
+   "q": "What did he find out?",
+   "options": [
+    "He had a twin",
+    "Somebody had got double his pay",
+    "The king was deaf"
+   ],
+   "answer": 1,
+   "explain": "For the same trumpet."
+  },
+  {
+   "q": "What did he do about it?",
+   "options": [
+    "He cried",
+    "He left",
+    "He wrote to the king"
+   ],
+   "answer": 2,
+   "explain": "Yes, that king."
+  },
+  {
+   "q": "What did the king give him when he got married?",
+   "options": [
+    "A violet gown and a hat",
+    "A castle",
+    "A horse"
+   ],
+   "answer": 0,
+   "explain": "I like him."
+  },
+  {
+   "q": "How long is the painted roll?",
+   "options": [
+    "One metre",
+    "18 metres",
+    "A mile"
+   ],
+   "answer": 1,
+   "explain": "With six trumpeters."
+  }
+ ]
+}

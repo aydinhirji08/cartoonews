@@ -1,0 +1,110 @@
+{
+ "title": "Ten Paces",
+ "background": "#e6e6ec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: TEN PACES. New York, 1804. Alexander Hamilton built America's banks. Aaron Burr is the vice president. They have been getting in each other's way for fifteen years. “He has no principles.” “He never shuts UP.”",
+  "Burr lost an election. Then he read in a newspaper that Hamilton had said something \"despicable\" about him at a dinner party. He wanted to know exactly what. Hamilton would not say. “What did you SAY?” “Which time?”",
+  "They wrote letters for weeks. One word could have ended it: sorry. Neither of them would write it. In those days a gentleman who would not fight was finished. So Burr asked for a duel. “It is only WORDS, Alexander.” “I know.”",
+  "Hamilton knew what it could mean. Three years earlier his son Philip had died in a duel, at the age of 19. It was in the same place. He had used the same pistols. “I told him to fire into the air.”",
+  "They rowed over to New Jersey at dawn on 11 July. Duels were against the law, so the men in the boats turned their backs. That way, nobody could say that they had seen it. “I did not see anything.” “Nor did I.”",
+  "There were two shots. Hamilton's went into a tree. Burr's did not miss. Hamilton died the next day, with his wife and seven children by his bed. People still argue about whether he missed on purpose.",
+  "Burr was charged with murder, ran away, and was never really trusted again. Eliza Hamilton lived for 50 more years. She started the first private orphanage in New York, and made sure that people remembered him. “I have so much to do.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The Burr and Hamilton duel, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Burr–Hamilton_duel"
+  },
+  {
+   "label": "Alexander Hamilton, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alexander_Hamilton"
+  },
+  {
+   "label": "Aaron Burr, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aaron_Burr"
+  },
+  {
+   "label": "Eliza Hamilton, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_Schuyler_Hamilton"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "They have been writing letters for weeks. What would have stopped the duel?",
+  "options": [
+   "More money",
+   "One of them saying sorry",
+   "Rain"
+  ],
+  "answer": 1,
+  "explain": "Neither of them would."
+ },
+ "recap": [
+  "Hamilton had written down the night before that he planned to waste his first shot. Burr did not know that.",
+  "A musical about his life opened in 2015, and made him more famous than he had ever been.",
+  "As an old man, Burr is said to have remarked that the world was big enough for Hamilton and him."
+ ],
+ "note": "This is a serious one. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Burr's job in 1804?",
+   "options": [
+    "Vice president",
+    "Baker",
+    "King"
+   ],
+   "answer": 0,
+   "explain": "Of the United States."
+  },
+  {
+   "q": "What started it?",
+   "options": [
+    "A horse",
+    "Something that Hamilton had said at dinner",
+    "A bet"
+   ],
+   "answer": 1,
+   "explain": "It was in the newspaper."
+  },
+  {
+   "q": "Who had already died in the same place?",
+   "options": [
+    "Burr's father",
+    "Nobody",
+    "Hamilton's son, Philip"
+   ],
+   "answer": 2,
+   "explain": "He was 19."
+  },
+  {
+   "q": "Why did the boatmen turn their backs?",
+   "options": [
+    "So that they could say they had seen nothing",
+    "They were bored",
+    "It was windy"
+   ],
+   "answer": 0,
+   "explain": "Duels were against the law."
+  },
+  {
+   "q": "What did Eliza Hamilton do afterwards?",
+   "options": [
+    "She moved to France",
+    "She helped to start an orphanage",
+    "She fought Burr"
+   ],
+   "answer": 1,
+   "explain": "And she lived to be 97."
+  }
+ ]
+}

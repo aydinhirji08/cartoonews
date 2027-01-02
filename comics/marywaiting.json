@@ -1,0 +1,106 @@
+{
+ "title": "The Baby Who Never Came",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BABY WHO NEVER CAME. England, 1553. Mary is 37. Her father threw out her mother, and told everybody that Mary did not count. She had to be a maid to her baby sister. Now she is the first woman to be crowned queen of England. The crowd goes mad for her. “At last.” “GOD SAVE THE QUEEN!”",
+  "She married Philip, the prince of Spain. She loved him. He was being polite. His friend wrote home that the queen was a good soul, but older than they had been told. “I have waited my whole LIFE.” “...How nice.”",
+  "Then, wonderful news: a baby! Her tummy grew. In April 1555 the doctors, the nurses and the cradle were all ready. Letters were written: we are happy to tell you that the queen has had a... They left a space for boy or girl. “Any day now.” “The fireworks are ready.”",
+  "May came. Then June. Then July. She sat on the floor, for hours, with her knees pulled up. There was no baby. There never had been. Nobody knows why. She may have been ill. In August they quietly took the cradle away.",
+  "Her husband left for the war. She wrote to him every day. He did not write very much. And she thought that God must be angry with her. England had left the old church. She would bring it back. Whatever it took. “Is there a letter?” “Not today, ma'am.”",
+  "In less than four years about 280 people were burned alive, because they would not change their religion. Some were important. Most were not: weavers, and farmers, and a blind girl called Joan Waste. Even the people who had cheered for her stopped cheering.",
+  "She died in 1558. Her sister was next, and her sister's writers called her \"Bloody Mary\". Her father had killed far more people than she did. Nobody calls HIM names. She and Elizabeth are in the same tomb now. The words on it say that they are sisters, in hope. “Is she the bad one?” “She is the sad one. And yes.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Mary I of England, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mary_I_of_England"
+  },
+  {
+   "label": "Philip II of Spain, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Philip_II_of_Spain"
+  },
+  {
+   "label": "The people who died, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_Protestant_martyrs_of_the_English_Reformation"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The cradle is ready, and the letters are written. When does the baby come?",
+  "options": [
+   "In April",
+   "In June",
+   "Never"
+  ],
+  "answer": 2,
+  "explain": "There was no baby."
+ },
+ "recap": [
+  "She paid for the clothes and the servants of lots of poor women having babies.",
+  "In her reign England lost Calais, its last bit of France. She is supposed to have said that the word would be found on her heart.",
+  "The drink is probably named after her. Nobody is completely sure."
+ ],
+ "note": "The letters, the cradle and the numbers are real. This is a hard story, so there are not many jokes. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What had Mary's father done to her mother?",
+   "options": [
+    "Thrown her out",
+    "Made her a cake",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "And told everybody that Mary did not count."
+  },
+  {
+   "q": "Who did she marry?",
+   "options": [
+    "A duke of York",
+    "Philip of Spain",
+    "Nobody"
+   ],
+   "answer": 1,
+   "explain": "...How nice."
+  },
+  {
+   "q": "What was strange about the letters?",
+   "options": [
+    "They were in code",
+    "They were blank",
+    "There was a space for boy or girl"
+   ],
+   "answer": 2,
+   "explain": "They were ready to send."
+  },
+  {
+   "q": "Why were about 280 people burned?",
+   "options": [
+    "For their religion",
+    "For stealing",
+    "For being late"
+   ],
+   "answer": 0,
+   "explain": "In less than four years."
+  },
+  {
+   "q": "Who is in the same tomb?",
+   "options": [
+    "Her husband",
+    "Elizabeth I",
+    "Henry VIII"
+   ],
+   "answer": 1,
+   "explain": "They are sisters."
+  }
+ ]
+}

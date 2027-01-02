@@ -1,0 +1,106 @@
+{
+ "title": "The Politest Crime in History",
+ "background": "#f4e4d0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE POLITEST CRIME IN HISTORY. Boston, 16 December 1773. There are three ships in the harbour, full of tea. If the tea comes off the ships, it gets taxed. Thousands of people have come to a meeting to stop it. “Send it BACK!” “No. Drink your tea.”",
+  "The governor would not let the ships leave. So that night over 100 men rubbed soot on their faces, and put on blankets, to look like Mohawk people. It did not fool anyone. It was so that nobody could say who they were. “Nobody will know us.” “Evening, Steve.”",
+  "They got on the ships, and asked the captains politely for the keys and some candles. Then they split open 342 chests of tea, and tipped it all into the sea. It took about three hours. “Could you hold this lamp?” “...Sure?”",
+  "They were very careful. They did not steal anything else. They broke one padlock, which was the captain's own. The next day somebody sent him a new one. “Sorry about your lock, mate.” “It is no bother.”",
+  "One man was caught stuffing tea into the lining of his coat. They took his coat and his trousers, covered him in mud, and sent him home. “We are not THIEVES, Charles!” “I can explain my pockets!”",
+  "In the morning the harbour was full of tea. It was 42 tons, enough for about 18 million cups. Men had to go out in boats, and beat it down with oars so that nobody could rescue any. “Well, now I want tea.” “So do I.”",
+  "King George was furious. Britain shut the whole port until someone paid for the tea. That just made the other colonies join in. Most of the tea men kept their names secret for the rest of their lives. “WHO did this?” “Somebody called Steve, sire.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Boston Tea Party, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Boston_Tea_Party"
+  },
+  {
+   "label": "Tea Act, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tea_Act"
+  },
+  {
+   "label": "Boston Port Act, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Boston_Port_Act"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "They have thrown 342 chests of tea in the sea. What did they replace?",
+  "options": [
+   "The tea",
+   "A padlock",
+   "The ship"
+  ],
+  "answer": 1,
+  "explain": "It belonged to the captain."
+ },
+ "recap": [
+  "Nobody called it the Boston Tea Party until about 50 years later.",
+  "The tea came from China, not India. There was both green tea and black tea.",
+  "The tea tax actually made tea cheaper. It was still the principle that mattered, and local smugglers were losing business."
+ ],
+ "note": "The padlock and the man with the tea in his coat come from people who were there. Steve is invented, and so is all of the dialogue.",
+ "quiz": [
+  {
+   "q": "Why did they destroy the tea?",
+   "options": [
+    "They did not want to pay a tax nobody had asked them about",
+    "It was old",
+    "They liked coffee"
+   ],
+   "answer": 0,
+   "explain": "They had no vote on it."
+  },
+  {
+   "q": "How many chests was it?",
+   "options": [
+    "3",
+    "342",
+    "A million"
+   ],
+   "answer": 1,
+   "explain": "It took about three hours."
+  },
+  {
+   "q": "What did they do about the broken padlock?",
+   "options": [
+    "They hid it",
+    "They ate it",
+    "They sent a new one"
+   ],
+   "answer": 2,
+   "explain": "So polite."
+  },
+  {
+   "q": "What happened to the man who took some tea?",
+   "options": [
+    "He lost his coat and trousers",
+    "He got a medal",
+    "He opened a cafe"
+   ],
+   "answer": 0,
+   "explain": "And got covered in mud."
+  },
+  {
+   "q": "How did Britain react?",
+   "options": [
+    "It sent biscuits",
+    "It closed the port",
+    "It said sorry"
+   ],
+   "answer": 1,
+   "explain": "That made everything worse."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "The First Day",
+ "background": "#e8e8e6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE FIRST DAY. The River Somme, France, 30 June 1916. For a week the British guns have been firing at the German trenches, day and night. One and a half million shells. There will be nobody left alive over there, the generals say. You will be able to walk across. “Did they say \"walk\"?” “That is what they said.”",
+  "Many of them were friends. They had joined up together, from the same street, the same office or the same football team. The army had promised that they could stay together. They were called Pals Battalions. “See you in the pub, Joe.” “You are buying.”",
+  "But a third of the shells had not gone off. The barbed wire had not been cut. And the Germans were safe, in rooms ten metres under the ground. When the guns stopped, they ran up the steps, and set up their machine guns. “They are coming. They are WALKING.”",
+  "At 7.30 in the morning, whistles blew. By the end of that day 57,470 British soldiers had been killed, wounded or captured. 19,240 of them were dead. It was the worst day in the history of the British army.",
+  "About 800 men from Newfoundland went over at Beaumont-Hamel. It took around half an hour. The next morning, 68 of them answered when their names were called. On that island, 1 July is still a day to remember the dead. “Sixty-eight, sir.”",
+  "In Accrington, in Leeds, in Sheffield and in Belfast, the letters arrived on the same mornings, in the same streets. People went round knocking on each other's doors. They had joined together. Now everybody had lost somebody. “It is the whole street.”",
+  "The battle went on until November. It moved the line by about ten kilometres. More than a million men on both sides were killed or hurt. Farmers there still dig up the shells every spring. “They call it the iron harvest.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "First day on the Somme, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_day_on_the_Somme"
+  },
+  {
+   "label": "Pals battalion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pals_battalion"
+  },
+  {
+   "label": "Royal Newfoundland Regiment, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Royal_Newfoundland_Regiment"
+  },
+  {
+   "label": "Iron harvest, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Iron_harvest"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The guns have fired for a week. The generals say that it will be easy. Are they right?",
+  "options": [
+   "Yes",
+   "No: the Germans were safe, deep under the ground",
+   "They changed their minds"
+  ],
+  "answer": 1,
+  "explain": "And the wire had not been cut."
+ },
+ "recap": [
+  "After this, the army stopped putting friends and neighbours in the same battalion.",
+  "A Newfoundland caribou, made of bronze, stands over the field at Beaumont-Hamel. You can still see the trenches.",
+  "The names of more than 72,000 men who were never found are carved on the memorial at Thiepval."
+ ],
+ "note": "This is a serious one. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did the generals think that it would be easy?",
+   "options": [
+    "They had fired shells for a week",
+    "It was sunny",
+    "The Germans had left"
+   ],
+   "answer": 0,
+   "explain": "One and a half million of them."
+  },
+  {
+   "q": "What were the Pals Battalions?",
+   "options": [
+    "A football club",
+    "Friends and neighbours who had joined up together",
+    "A band"
+   ],
+   "answer": 1,
+   "explain": "From the same streets."
+  },
+  {
+   "q": "What went wrong?",
+   "options": [
+    "It rained",
+    "They were late",
+    "The wire was not cut, and the Germans were safe under the ground"
+   ],
+   "answer": 2,
+   "explain": "A third of the shells did not go off."
+  },
+  {
+   "q": "How many Newfoundlanders answered their names the next day?",
+   "options": [
+    "68",
+    "800",
+    "None"
+   ],
+   "answer": 0,
+   "explain": "Out of about 800."
+  },
+  {
+   "q": "What is the \"iron harvest\"?",
+   "options": [
+    "A kind of wheat",
+    "Old shells that farmers still dig up",
+    "A song"
+   ],
+   "answer": 1,
+   "explain": "Every spring."
+  }
+ ]
+}

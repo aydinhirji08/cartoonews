@@ -1,0 +1,106 @@
+{
+ "title": "The African Samurai",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE AFRICAN SAMURAI. Kyoto, Japan, 1581. There is a riot. The crowd is so big that it breaks down a door. People are climbing on the roof. They have all come to look at one man. He has just walked into town. “He is ENORMOUS!” “Hello. Hi. Hello.”",
+  "We call him Yasuke. He came from Africa, perhaps from Mozambique. He had come on a ship with an Italian priest, as his bodyguard. Then the noise woke up Nobunaga, the most powerful man in Japan. “WHO is making that NOISE?” “A tall man, sire.”",
+  "Nobunaga had never seen an African man. He did not believe it was real. He thought that it was ink. He made him take off his shirt, and scrub. It was not ink. “It does not come OFF!” “I did say.”",
+  "And then they got talking. Yasuke already spoke some Japanese. Nobunaga loved it. He loved it so much that he talked to him for hours. He told the priest: I am keeping him. “And THEN what did the lion do?” “So. I was up a tree...”",
+  "He gave him a house, a wage, servants, and a sword of his own. Sometimes Yasuke carried his weapons, which was a real honour. Old books say that he was over 1.8 metres tall, with the strength of ten men. “Suits me.” “We need a bigger door.”",
+  "In June 1582, Nobunaga was attacked at dawn, in a temple, by his own general. Yasuke was with him. He fought there. Then he ran to Nobunaga's son, and he fought there, too. It was hopeless. His boss was dead.",
+  "They caught him, and took his sword. But they let him live. They sent him back to the priests. And then he walks out of history. We do not know how it ended. There are TV shows about him now. “He was in a GAME!” “He was in a BATTLE.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Yasuke, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yasuke"
+  },
+  {
+   "label": "Oda Nobunaga, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oda_Nobunaga"
+  },
+  {
+   "label": "Honnō-ji Incident, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Honnō-ji_Incident"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Nobunaga does not believe that Yasuke's skin is real. What does he do?",
+  "options": [
+   "He runs away",
+   "He makes him scrub",
+   "He faints"
+  ],
+  "answer": 1,
+  "explain": "It was not ink."
+ },
+ "recap": [
+  "We know about him from letters by priests, and from Japanese diaries. They agree on most of it.",
+  "People still argue about whether he was officially a samurai. He had the house, the wage and the sword.",
+  "He was in Japan for about three years."
+ ],
+ "note": "The crowd, the scrubbing, the house and the last fight are all in letters and diaries from the time. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where was Yasuke from?",
+   "options": [
+    "Africa",
+    "Brazil",
+    "Norway"
+   ],
+   "answer": 0,
+   "explain": "Perhaps Mozambique."
+  },
+  {
+   "q": "Who wanted to keep him?",
+   "options": [
+    "The Pope",
+    "Nobunaga",
+    "A farmer"
+   ],
+   "answer": 1,
+   "explain": "For the stories."
+  },
+  {
+   "q": "What did Nobunaga think that his skin was?",
+   "options": [
+    "Paint",
+    "Mud",
+    "Ink"
+   ],
+   "answer": 2,
+   "explain": "He made him scrub."
+  },
+  {
+   "q": "What did he get from Nobunaga?",
+   "options": [
+    "A house and a sword",
+    "A horse and a hat",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "And a wage."
+  },
+  {
+   "q": "What happened to him in the end?",
+   "options": [
+    "He became king",
+    "Nobody knows",
+    "He went to America"
+   ],
+   "answer": 1,
+   "explain": "He walks out of history."
+  }
+ ]
+}

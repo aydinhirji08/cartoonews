@@ -1,0 +1,106 @@
+{
+ "title": "How Do You Make the Screw?",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HOW DO YOU MAKE THE SCREW?. Tanegashima, a small island in Japan, 1543. A Chinese ship has been blown in by a storm. On it are some very lost Portuguese men. They have big trousers, and a long metal stick. “What is THAT?” “Watch the duck.”",
+  "BANG. Goodbye, duck. The young lord of the island was 15. He had never seen a gun before. He wanted one more than anything in the world. He bought two. They cost a FORTUNE. “I want it. I WANT it.” “One careful owner.”",
+  "He gave one to his best swordsmith. Copy it, he said. The smith could do almost all of it. But the back end of the barrel had a plug, with a twisty groove. A screw. Nobody in Japan had ever seen a screw. “What is this wiggly bit?” “Fix it.”",
+  "He tried. And tried. The gun blew up. He tried again. The gun blew up. There is a sad story that he let his daughter marry one of the Portuguese, if they would only tell him how. “I miss swords.” “You did WHAT for a screw?”",
+  "The next year the Portuguese came back, with a blacksmith. He showed them. Oh, said the smith. You just... turn it. “Righty tighty.” “THAT IS IT?”",
+  "Within about ten years there were 300,000 guns in Japan, or so a visitor was told. It was probably more than in any country in Europe. And they made them BETTER. They added a little box, to keep them dry in the rain. “Mine has a raincoat.” “That is just showing off.”",
+  "Guns changed everything. A farmer with a week of practice could stop a samurai who had trained all his life. Then the wars ended, and the shoguns locked most of the guns away. The island has a space centre now. They still launch things. “Twenty YEARS of training.” “Bang.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Tanegashima guns, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tanegashima_(gun)"
+  },
+  {
+   "label": "Tanegashima Space Center, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tanegashima_Space_Center"
+  },
+  {
+   "label": "Nanban trade, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nanban_trade"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The swordsmith can copy everything except one part. Which part?",
+  "options": [
+   "The trigger",
+   "The screw",
+   "The handle"
+  ],
+  "answer": 1,
+  "explain": "What is this wiggly bit?"
+ },
+ "recap": [
+  "The guns were called \"tanegashima\", after the island, for hundreds of years.",
+  "There is a statue of the smith's daughter, Wakasa, on the island.",
+  "Japan's biggest rocket launch site is on Tanegashima."
+ ],
+ "note": "The lost ship, the two guns and the screw come from a book written about 60 years later by the lord's family. The daughter's story is a legend. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who brought the first guns?",
+   "options": [
+    "The Vikings",
+    "The Portuguese",
+    "The Dutch"
+   ],
+   "answer": 1,
+   "explain": "They were lost."
+  },
+  {
+   "q": "How old was the lord of the island?",
+   "options": [
+    "15",
+    "50",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "I WANT it."
+  },
+  {
+   "q": "What could the smith not make?",
+   "options": [
+    "The barrel",
+    "The paint",
+    "The screw"
+   ],
+   "answer": 2,
+   "explain": "Righty tighty."
+  },
+  {
+   "q": "What did the Japanese add to the gun?",
+   "options": [
+    "A little rain cover",
+    "Wheels",
+    "A cup holder"
+   ],
+   "answer": 0,
+   "explain": "Showing off."
+  },
+  {
+   "q": "What is on the island now?",
+   "options": [
+    "A zoo",
+    "A space centre",
+    "A giant duck"
+   ],
+   "answer": 1,
+   "explain": "They still launch things."
+  }
+ ]
+}

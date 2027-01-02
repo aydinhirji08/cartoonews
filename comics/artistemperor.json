@@ -1,0 +1,106 @@
+{
+ "title": "He Was Very Good at Birds",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE WAS VERY GOOD AT BIRDS. China, 1100. The emperor is dead. His brother is next. One minister says: please, no. He is good at everything, except being emperor. They do it anyway. His name is Huizong. “Look! I drew a duck.” “Oh dear.”",
+  "He WAS good. He painted birds so well that you want to feed them. He made up his own handwriting. It is called \"slender gold\". It is still a font on your computer. Some people think that he is one of the best artists in Chinese history. “It is the FEET that are hard.” “Sire, the army...”",
+  "He set up an art school, and did the exam himself. One question was: paint \"the horse's feet smell of flowers\". Everybody drew a horse in flowers. One man drew butterflies, chasing its feet. He won. “YES! THAT one!” “I thought about it a lot.”",
+  "He loved odd rocks. He sent men all over China to get them. They took people's garden rocks. They pulled down bridges, so that a boat with a really big rock could get through. People got very, very angry. “That was my BRIDGE!” “It is a very good rock.”",
+  "Up in the north, there was a new enemy, called the Jin. He made a deal with them, to fight the old enemy. Then the Jin had a good look at his army. Oh, they said. Is THAT it? “So. Nice place.” “Do you like birds?”",
+  "In 1127 they took the capital. They took Huizong, his son, the whole royal family, and 14,000 people, and marched them north through the snow. Many died. His paintings were carried off in carts. He lived for eight more years, in a small, cold town. He never came home.",
+  "They gave him an insulting title: Lord of Confused Virtue. Half of China was lost. But there is one bird of his, a small one, on a branch. In 2009 it was sold for about nine million dollars. It is a really, REALLY good bird. “It looks as if it is thinking.” “HE should have been.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Emperor Huizong of Song, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Huizong_of_Song"
+  },
+  {
+   "label": "Jingkang incident, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jingkang_incident"
+  },
+  {
+   "label": "Song dynasty, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Song_dynasty"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The emperor wants rocks for his garden. What does he knock down to get them?",
+  "options": [
+   "Trees",
+   "Bridges",
+   "His own house"
+  ],
+  "answer": 1,
+  "explain": "That was my bridge!"
+ },
+ "recap": [
+  "His poems and his writing are in museums all over the world.",
+  "He also wrote a book about tea. It is very good.",
+  "He had about 65 children. The one who got away started the empire again in the south."
+ ],
+ "note": "The bird, the exam, the rocks and the march are all real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Huizong brilliant at?",
+   "options": [
+    "Fighting",
+    "Painting",
+    "Maths"
+   ],
+   "answer": 1,
+   "explain": "Especially birds."
+  },
+  {
+   "q": "What is \"slender gold\"?",
+   "options": [
+    "His handwriting",
+    "A noodle",
+    "A sword"
+   ],
+   "answer": 0,
+   "explain": "It is a font now."
+  },
+  {
+   "q": "What did the winner of the art exam draw?",
+   "options": [
+    "A horse",
+    "A very big foot",
+    "Butterflies"
+   ],
+   "answer": 2,
+   "explain": "Chasing the horse's feet."
+  },
+  {
+   "q": "What did he collect?",
+   "options": [
+    "Odd rocks",
+    "Spoons",
+    "Dragons"
+   ],
+   "answer": 0,
+   "explain": "It is a very good rock."
+  },
+  {
+   "q": "How did it end for him?",
+   "options": [
+    "He won",
+    "He was taken north, and never came home",
+    "He moved to the seaside"
+   ],
+   "answer": 1,
+   "explain": "In 1127."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "He Took the Handle Off",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE TOOK THE HANDLE OFF. Soho, London, 31 August 1854. People are getting terrible tummy pains. By the evening they are blue. By the morning they are dead. It is cholera. In ten days about 500 people die, all within a few streets.",
+  "Everybody knew what caused it. It was the smell. Bad air: miasma. London smelled AWFUL. So it made sense. One man did not agree. He was a quiet doctor, called John Snow. He said that it was in the water. They laughed at him. “WATER? Ha!” “Could I see your pump?”",
+  "He went from door to door. Where did you get your water? He drew a little black bar on a map for every death. They were all round one pump, in Broad Street. “It has always tasted nice.” “That is the problem.”",
+  "But there were 70 men at the brewery next to the pump. None of them were ill. Why? He asked. Oh, they said, we never touch water. We get free beer. “Never touch the stuff.” “...Write that DOWN.”",
+  "Then there was an old lady, miles away in Hampstead, who had died. That did not fit. So he went and asked. Her son said: oh, she loved the water from Broad Street. She had a bottle sent over every day. That was it. “She said that it had a lovely sparkle.” “I am so sorry.”",
+  "On 7 September he showed the council his map. They did not really believe him. But they took the handle off the pump. It was so simple. The worst was already over, but now it could not come back. Later they found out why: a leaky toilet, right next to the well. “There. Off.” “But I am THIRSTY.”",
+  "He died four years later, and they still thought that it was the smell. Now he is a hero to every doctor in the world. There is a pump in Soho with no handle on it. Next to it is a pub called the John Snow. He did not drink. “He knew NOTHING?” “He knew everything. Wrong Jon.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "John Snow, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Snow"
+  },
+  {
+   "label": "1854 Broad Street cholera outbreak, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+  },
+  {
+   "label": "Henry Whitehead, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Henry_Whitehead_(priest)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Everybody near the pump is ill, except the men at the brewery. Why?",
+  "options": [
+   "They are lucky",
+   "They only drink beer",
+   "They wash more"
+  ],
+  "answer": 1,
+  "explain": "Never touch the stuff."
+ },
+ "recap": [
+  "He also gave Queen Victoria chloroform, when she had a baby. She loved it.",
+  "A vicar called Henry Whitehead set out to prove him wrong. He ended up proving him right.",
+  "Cholera is still around. It goes away with clean water."
+ ],
+ "note": "The map, the brewery, the old lady and the handle are all in his own report. The illness was already going down by then. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did everybody think caused cholera?",
+   "options": [
+    "Bad smells",
+    "Beer",
+    "Cats"
+   ],
+   "answer": 0,
+   "explain": "They called it miasma."
+  },
+  {
+   "q": "What did Snow draw on his map?",
+   "options": [
+    "Flowers",
+    "A bar for every death",
+    "Dragons"
+   ],
+   "answer": 1,
+   "explain": "All round one pump."
+  },
+  {
+   "q": "What did the brewery workers drink?",
+   "options": [
+    "Milk",
+    "Water",
+    "Beer"
+   ],
+   "answer": 2,
+   "explain": "For free."
+  },
+  {
+   "q": "What did the council do?",
+   "options": [
+    "Took off the pump handle",
+    "Built a wall",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "So simple."
+  },
+  {
+   "q": "What was next to the well?",
+   "options": [
+    "A bakery",
+    "A leaky toilet",
+    "A school"
+   ],
+   "answer": 1,
+   "explain": "Ugh."
+  }
+ ]
+}

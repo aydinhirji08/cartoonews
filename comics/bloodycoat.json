@@ -1,0 +1,106 @@
+{
+ "title": "She Sent Him a Dead King's Coat",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SHE SENT HIM A DEAD KING'S COAT. England, 1513. Henry VIII is 22, and he wants to be a hero. So he goes off to fight in France. Who is going to look after England? He puts his wife in charge. Her name is Catherine of Aragon. “Just water the plants.” “Mm-hm.”",
+  "The moment that he had gone, the king of Scotland marched in, with the biggest army that Scotland had ever sent. That was Henry's own brother-in-law. Family, eh? “He is OUT!” “Let us go!”",
+  "Catherine did not panic. She was the daughter of Isabella of Spain. She had grown up in an army camp. She sent guns, and soldiers, and money. She wrote: I am horribly busy, making flags. “More flags.” “And CANNONS, ma'am?”",
+  "She put on some armour, and got on a horse. She went north with a second army. An old story says that she made a speech to them. She was probably pregnant. “English courage is the BEST!” “YES, MA'AM!”",
+  "They met at Flodden, in the rain, on 9 September. The Scots had long pikes, but the hill was steep and muddy. It was a disaster. About 10,000 of them were killed. So was the king, and with him nearly every important man in Scotland.",
+  "She wanted to send Henry the king's BODY. Her men said that it was a bit much. So she sent him the coat. It was covered in blood. You could use it as a flag, she wrote. Henry had just won a very small battle, and two towns. “I got her a... DUKE.” “How nice, sire.”",
+  "She ruled for about four months, and she won the biggest battle of his whole life, without him. Twenty years later he told everybody that she had been no use to him. She never, ever agreed. “I have still got the receipt.” “I LIKE her.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Catherine of Aragon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Catherine_of_Aragon"
+  },
+  {
+   "label": "Battle of Flodden, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Flodden"
+  },
+  {
+   "label": "James IV of Scotland, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/James_IV_of_Scotland"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "Catherine has won. What does she send to Henry?",
+  "options": [
+   "Flowers",
+   "The dead king's bloody coat",
+   "A cake"
+  ],
+  "answer": 1,
+  "explain": "You could use it as a flag."
+ },
+ "recap": [
+  "People in Scotland still sing a sad song about it: \"Flowers of the Forest\".",
+  "The body of the Scottish king ended up in London. Then it got lost. Nobody knows where it is now.",
+  "Catherine was the first woman ambassador that we know of in Europe."
+ ],
+ "note": "The letter and the coat are real. Experts are not sure about the armour and the speech. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who did Henry leave in charge?",
+   "options": [
+    "His wife",
+    "His dog",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "Just water the plants."
+  },
+  {
+   "q": "Who marched in when he left?",
+   "options": [
+    "France",
+    "Scotland",
+    "Norway"
+   ],
+   "answer": 1,
+   "explain": "Family, eh?"
+  },
+  {
+   "q": "What was Catherine \"horribly busy\" making?",
+   "options": [
+    "Soup",
+    "Hats",
+    "Flags"
+   ],
+   "answer": 2,
+   "explain": "And sending cannons."
+  },
+  {
+   "q": "Where was the battle?",
+   "options": [
+    "Flodden",
+    "London",
+    "Paris"
+   ],
+   "answer": 0,
+   "explain": "In the rain."
+  },
+  {
+   "q": "What had Henry won in France?",
+   "options": [
+    "Nothing at all",
+    "A small battle and two towns",
+    "The whole country"
+   ],
+   "answer": 1,
+   "explain": "I got her a duke."
+  }
+ ]
+}

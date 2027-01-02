@@ -1,0 +1,106 @@
+{
+ "title": "The Queen's Face Is Illegal",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE QUEEN'S FACE IS ILLEGAL. London, 1563. Everybody wants a picture of the queen on the wall. So people are painting them. They are painting them very, very badly. “It is the nose.” “Is that a HORSE?”",
+  "The government was horrified. It wrote a rule. Nobody may paint the queen, until a clever artist has done one that is GOOD. Then everybody has to copy that one. “THAT is not my chin.” “No, ma'am. Of course not.”",
+  "But the clever artists got it wrong as well. They put in shadows. She HATED shadows. She told one painter to do it outside, in the garden, where there was no shade. Shadows are for people with something to hide, he wrote. He was very quick. “No shadows, ma'am.” “Good boy.”",
+  "The problem was that she got older. The pictures did not. They had a pattern for her face. It was of a girl of about 20. It is now called the Mask of Youth. They went on using it until she was nearly 70. “It is so LIKE you.” “Is it?”",
+  "Then she took the mirrors down, people said. By now she had thick white make-up, made of LEAD. That is poison. It ate holes in your skin. So then you needed more make-up. You can see the problem. “A bit more, ma'am?” “Fill it IN.”",
+  "In 1596 came a new order. Collect up all of the ugly pictures, and destroy them. Cooks used them to put in the oven, somebody wrote. For years English bakers were putting bread in with the queen's face. “In you go, Your Majesty.” “Burn that one TWICE.”",
+  "So that is why nobody knows what she really looked like when she was old. One honest painting got away. She is tired. She has got bags under her eyes. Death is standing behind her. It was painted after she was dead. Obviously. “I like THIS one.” “So do I. Do not tell her.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Portraiture of Elizabeth I, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Portraiture_of_Elizabeth_I"
+  },
+  {
+   "label": "Nicholas Hilliard, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nicholas_Hilliard"
+  },
+  {
+   "label": "Elizabeth I, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_I"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The queen hates all of the ugly pictures of her. What happens to them?",
+  "options": [
+   "They go in a museum",
+   "They are burned",
+   "She signs them"
+  ],
+  "answer": 1,
+  "explain": "In you go."
+ },
+ "recap": [
+  "The quick painter was Nicholas Hilliard. He made tiny portraits that you could wear.",
+  "In one painting her dress is covered with eyes and ears. It means: I see everything.",
+  "There are at least three versions of her most famous painting, the one with the Spanish Armada."
+ ],
+ "note": "The rules, the burning and the pattern are real. The mirrors are a story from the time. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was wrong with the early pictures?",
+   "options": [
+    "They were bad",
+    "They were too big",
+    "They moved"
+   ],
+   "answer": 0,
+   "explain": "Is that a horse?"
+  },
+  {
+   "q": "What did she hate in a painting?",
+   "options": [
+    "Hats",
+    "Shadows",
+    "Dogs"
+   ],
+   "answer": 1,
+   "explain": "No shadows, ma'am."
+  },
+  {
+   "q": "What is the \"Mask of Youth\"?",
+   "options": [
+    "A Halloween costume",
+    "A cream",
+    "A pattern for a young face"
+   ],
+   "answer": 2,
+   "explain": "Until she was nearly 70."
+  },
+  {
+   "q": "What was in the white make-up?",
+   "options": [
+    "Lead",
+    "Flour",
+    "Snow"
+   ],
+   "answer": 0,
+   "explain": "It is poison."
+  },
+  {
+   "q": "When was the honest one painted?",
+   "options": [
+    "When she was a girl",
+    "After she was dead",
+    "On her birthday"
+   ],
+   "answer": 1,
+   "explain": "Obviously."
+  }
+ ]
+}

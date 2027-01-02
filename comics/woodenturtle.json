@@ -1,0 +1,106 @@
+{
+ "title": "One Man in a Wooden Turtle",
+ "background": "#e0f0ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ONE MAN IN A WOODEN TURTLE. 1776. A student at Yale, David Bushnell, has invented the first submarine ever used in a war. It is made of oak. It looks like two turtle shells stuck together. It fits one person. “I call it the TURTLE.” “Who is the one person?”",
+  "You sat inside, and did everything by hand and foot. One thing made it go forward. One made it go up. One let water in, and one pumped it out. There was enough air for about 30 minutes. “Which one is the brakes?”",
+  "It was pitch dark, and a candle would have eaten up all of the air. So they lit the dials with foxfire, a kind of mushroom that glows in the dark. “It is quite PRETTY in here.”",
+  "On the night of 7 September, Sergeant Ezra Lee set off to blow up the Eagle, the biggest British ship in New York harbour. He had to pedal against the tide for more than two hours. “Huff. Puff. Liberty. Huff.”",
+  "He got right underneath it. The plan was to drill a screw into the bottom of the ship, and hang a bomb on it. He drilled. It would not go in. He tried another spot. It still would not go in. “Come ON, you wooden BASTARD!”",
+  "The sun was coming up. He gave up, and pedalled for home. Some British soldiers rowed out to see what the odd thing in the water was. He let go of the bomb. It blew up with a huge bang, and hurt nobody. “What the HELL was that?” “A turtle?”",
+  "They tried twice more, and failed. But Washington said that it was \"an effort of genius\". A hundred years later navies all over the world were building them. And it started with one sweaty man and a mushroom. “Genius. It did not work. But genius.” “Can I have my legs back?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The Turtle, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Turtle_(submersible)"
+  },
+  {
+   "label": "David Bushnell, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/David_Bushnell"
+  },
+  {
+   "label": "Ezra Lee, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ezra_Lee"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "It is dark under water, and a candle would use up the air. How did they light the dials?",
+  "options": [
+   "With fireflies",
+   "With glowing mushrooms",
+   "With the Moon"
+  ],
+  "answer": 1,
+  "explain": "It is called foxfire."
+ },
+ "recap": [
+  "Nobody knows why the screw would not go in. He may have hit an iron bar near the rudder.",
+  "Bushnell was so ashamed that he later moved to Georgia, changed his name and became a doctor.",
+  "There is no British record of the attack. Some historians think that Lee never quite got to the ship."
+ ],
+ "note": "Most of this comes from Ezra Lee's own account, written many years later. All of the other dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the Turtle?",
+   "options": [
+    "A submarine",
+    "A pub",
+    "A general"
+   ],
+   "answer": 0,
+   "explain": "The first one used in a war."
+  },
+  {
+   "q": "How was it powered?",
+   "options": [
+    "Steam",
+    "By one man, with his hands and feet",
+    "Wind"
+   ],
+   "answer": 1,
+   "explain": "It was exhausting."
+  },
+  {
+   "q": "What gave them light?",
+   "options": [
+    "A candle",
+    "The sun",
+    "Glowing mushrooms"
+   ],
+   "answer": 2,
+   "explain": "Foxfire."
+  },
+  {
+   "q": "What went wrong?",
+   "options": [
+    "The screw would not go into the ship",
+    "He fell asleep",
+    "It was eaten by a whale"
+   ],
+   "answer": 0,
+   "explain": "So he could not fix the bomb on."
+  },
+  {
+   "q": "What did Washington call it?",
+   "options": [
+    "A waste of money",
+    "An effort of genius",
+    "A turtle"
+   ],
+   "answer": 1,
+   "explain": "He was impressed anyway."
+  }
+ ]
+}

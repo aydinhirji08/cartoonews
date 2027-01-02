@@ -1,0 +1,102 @@
+{
+ "title": "Three Brothers and a Robot Flute",
+ "background": "#f6e4f0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THREE BROTHERS AND A ROBOT FLUTE. Baghdad, about 850. Meet the three Banu Musa brothers. Their dad was a highway robber who became an astronomer. They are rich, clever, and really, really annoying at parties. “Pour yourself a drink.” “Yes. Please do.”",
+  "They wrote a book with about 100 machines in it. Lots of them were trick jugs. One jug poured hot water, or cold water, or both mixed. Another just stopped pouring. Only the owner knew the trick. “It is broken.” “Is it? Let ME try.”",
+  "You could pour three different drinks into the top of one jug, and get them back out of one spout, one at a time, without mixing. They did it all with water, air, floats and little valves. “HOW?” “We will never tell.”",
+  "They made fountains that changed their shape by themselves. First a spear. Then a shield. Then a flower. Every hour, they swapped over. People stood there with their mouths open. “AGAIN!”",
+  "And then there was the flute. It played itself, powered by water. A drum with pins on it opened and closed the holes. And you could MOVE the pins, to get a new tune. It may be the first machine ever that you could programme. “Any requests?” “Is there a GHOST in it?”",
+  "They were not nice to everybody. They fought with other scholars, and once got a rival's whole library taken away. Then they messed up a canal so badly that they might have lost their heads. The rival agreed to save them, if they gave his books back. “Sorry about your books, al-Kindi.” “ALL of them. Now.”",
+  "Every music box, every washing machine, every computer that follows a list of steps is a cousin of that flute. They did it 1,000 years before anybody else. Mostly, it seems, to annoy people at dinner. “It is a... coffee machine.” “What if it STOPPED pouring?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The Banu Musa brothers, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Banū_Mūsā_brothers"
+  },
+  {
+   "label": "Book of Ingenious Devices, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Book_of_Ingenious_Devices"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "What was so special about their flute?",
+  "options": [
+   "It was made of gold",
+   "It played itself, and you could change the tune",
+   "It was very loud"
+  ],
+  "answer": 1,
+  "explain": "It was a programmable machine."
+ },
+ "recap": [
+  "Their book is called the Book of Ingenious Devices.",
+  "They also measured the size of the Earth, by walking across a flat desert, and watching how the stars moved.",
+  "A modern team has tried to build the flute from the instructions. It works."
+ ],
+ "note": "The machines are all in their book. Some experts think that the pins were made in a different way. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What had their dad been?",
+   "options": [
+    "A robber",
+    "A king",
+    "A baker"
+   ],
+   "answer": 0,
+   "explain": "And then an astronomer."
+  },
+  {
+   "q": "What could the trick jug do?",
+   "options": [
+    "Sing",
+    "Choose which drink to pour",
+    "Fly"
+   ],
+   "answer": 1,
+   "explain": "Only the owner knew how."
+  },
+  {
+   "q": "What powered the flute?",
+   "options": [
+    "Electricity",
+    "Camels",
+    "Water"
+   ],
+   "answer": 2,
+   "explain": "And a drum with pins."
+  },
+  {
+   "q": "Why did they need al-Kindi?",
+   "options": [
+    "They had messed up a canal",
+    "They were hungry",
+    "They had lost the jug"
+   ],
+   "answer": 0,
+   "explain": "And they had taken his books."
+  },
+  {
+   "q": "What modern thing is like their flute?",
+   "options": [
+    "A spoon",
+    "A computer",
+    "A sock"
+   ],
+   "answer": 1,
+   "explain": "It follows a list of steps."
+  }
+ ]
+}

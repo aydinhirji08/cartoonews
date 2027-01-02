@@ -1,0 +1,106 @@
+{
+ "title": "The Solid Gold Tea Room",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE SOLID GOLD TEA ROOM. Japan, 1580s. This is Sen no Rikyu. He is the greatest tea master ever. He likes tiny huts, plain bowls, and quiet. He thinks that less is more. “Listen. Nothing.” “I am listening to nothing.”",
+  "And this is his boss, Hideyoshi. He rules all of Japan. He was born poor, and now he is VERY rich. He thinks that more is more. “I have had an idea.” “Oh no.”",
+  "He built a tea room out of GOLD. Gold walls. Gold ceiling. Gold pot, gold cups. It came apart, so that he could take it on holiday. “It is COSY!” “I cannot see.”",
+  "In 1587 he had a tea party. Everybody in Japan was invited. Bring your own cup. About 800 tea huts turned up. It was meant to last for ten days. He got bored after one. “Is there cake?” “Everybody go home.”",
+  "One day Hideyoshi heard about Rikyu's garden. It was full of morning glories. He came to see them. Rikyu had cut them ALL down. Inside, in the dark, was one. Just one. “...Oh.” “Now you see it.”",
+  "They did not stay friends. In 1591 Hideyoshi ordered the old man to die. Nobody is sure why. Rikyu gave one last tea party. He gave away his things. He broke his own cup, so that nobody else could use it.",
+  "Hideyoshi missed him. People say that he wanted tea Rikyu's way for the rest of his life. There are still three tea schools today, and all of them were started by Rikyu's family. None of them is gold. “Two hours for one cup?” “It is not about the tea.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Sen no Rikyū, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sen_no_Rikyū"
+  },
+  {
+   "label": "Golden Tea Room, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Golden_Tea_Room"
+  },
+  {
+   "label": "Toyotomi Hideyoshi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Rikyu's garden is famous for its flowers. What does Hideyoshi find?",
+  "options": [
+   "Thousands of them",
+   "Only one, inside",
+   "A gold one"
+  ],
+  "answer": 1,
+  "explain": "Now you see it."
+ },
+ "recap": [
+  "The door of a tea hut is tiny. Everybody has to bow to get in, even a warlord. And there is no room for a sword.",
+  "There is a copy of the gold room in a museum in Atami.",
+  "Cracked bowls were mended with gold, so that you could see the crack. That is called kintsugi."
+ ],
+ "note": "The gold room, the big tea party and the end are real. The story of the flowers was written down about 100 years later. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Rikyu like?",
+   "options": [
+    "Loud music",
+    "Plain and quiet",
+    "Gold"
+   ],
+   "answer": 1,
+   "explain": "Less is more."
+  },
+  {
+   "q": "What was Hideyoshi's tea room made of?",
+   "options": [
+    "Gold",
+    "Paper",
+    "Cheese"
+   ],
+   "answer": 0,
+   "explain": "I cannot see."
+  },
+  {
+   "q": "Who was invited to the big tea party?",
+   "options": [
+    "Only kings",
+    "Nobody",
+    "Everybody"
+   ],
+   "answer": 2,
+   "explain": "Bring your own cup."
+  },
+  {
+   "q": "How many flowers did Rikyu leave?",
+   "options": [
+    "A thousand",
+    "None",
+    "One"
+   ],
+   "answer": 2,
+   "explain": "Just one."
+  },
+  {
+   "q": "What did Rikyu do to his last cup?",
+   "options": [
+    "He sold it",
+    "He broke it",
+    "He drank from it again"
+   ],
+   "answer": 1,
+   "explain": "So that nobody else could use it."
+  }
+ ]
+}

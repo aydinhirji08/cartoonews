@@ -1,0 +1,106 @@
+{
+ "title": "The Girl with the Long Blade",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE GIRL WITH THE LONG BLADE. Aizu, in the north of Japan, October 1868. The shogun has given up. Aizu has not. An army with brand new rifles is coming up the road. Aizu says that women are not allowed to fight. “No women.” “Excuse me?”",
+  "This is Nakano Takeko. She is 21. She is a teacher. She teaches girls to read, and she teaches them to use a naginata: a sword on a long pole. She is so good that a lord gave her a job teaching it. “Do the SPIN!” “Watch your ears.”",
+  "She asked to join the army. They said no. So she cut off her hair, tied up her sleeves, and made her own army. There were about 20 women. Her mum came. Her little sister came. The sister was 16. “I am coming with you.” “Of course you are, Mum.”",
+  "At the bridge, the general on their own side said: go home. They said: no. We are not going anywhere. We can stand here all night. He thought about it. He said: fine. Tomorrow. “...FINE.” “Thank you.”",
+  "In the morning they ran at the rifles. The enemy saw that they were women, and the order went out: take them alive. Do not shoot. That was a mistake. In those few seconds, the women reached them. “NOW!” “They are FAST!”",
+  "Takeko was hit in the chest. She asked her sister not to leave her to the enemy. Her sister took her to a temple, and buried her under a pine tree. The castle held on for a month. Then it ran up a white flag. The women had sewn it, out of scraps.",
+  "There was a poem tied to her blade. It said, more or less: I would never dare to count myself with the famous warriors, but I have the same brave heart. Every September, girls in Aizu put on headbands, and march for her. “She was a TEACHER.” “She still is.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Nakano Takeko, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nakano_Takeko"
+  },
+  {
+   "label": "Onna-musha, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Onna-musha"
+  },
+  {
+   "label": "Battle of Aizu, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Aizu"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The army says that women cannot join. What does Takeko do?",
+  "options": [
+   "She goes home",
+   "She makes her own army",
+   "She writes a letter"
+  ],
+  "answer": 1,
+  "explain": "Her mum came, too."
+ },
+ "recap": [
+  "People later called them the \"Joshitai\": the girls' unit. It was never official.",
+  "Another Aizu woman, Yaeko, cut her hair, and fought with a modern rifle. Later she became a nurse, and helped to start a university.",
+  "The castle was pulled down, and then rebuilt. You can visit it."
+ ],
+ "note": "Takeko, the women's unit, the poem and the festival are real. Exact words at the bridge are not known. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Takeko's job?",
+   "options": [
+    "Teacher",
+    "Cook",
+    "Spy"
+   ],
+   "answer": 0,
+   "explain": "Reading and naginata."
+  },
+  {
+   "q": "What is a naginata?",
+   "options": [
+    "A hat",
+    "A sword on a long pole",
+    "A soup"
+   ],
+   "answer": 1,
+   "explain": "Watch your ears."
+  },
+  {
+   "q": "Who came with her?",
+   "options": [
+    "Nobody",
+    "The shogun",
+    "Her mum and her sister"
+   ],
+   "answer": 2,
+   "explain": "Of course you are, Mum."
+  },
+  {
+   "q": "What was tied to her blade?",
+   "options": [
+    "A poem",
+    "A bell",
+    "A map"
+   ],
+   "answer": 0,
+   "explain": "The same brave heart."
+  },
+  {
+   "q": "What do girls in Aizu do every September?",
+   "options": [
+    "Swim",
+    "March for her",
+    "Eat cake"
+   ],
+   "answer": 1,
+   "explain": "With headbands."
+  }
+ ]
+}

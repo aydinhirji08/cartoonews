@@ -1,0 +1,110 @@
+{
+ "title": "The Doctor and the Poppies",
+ "background": "#f2e4e2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE DOCTOR AND THE POPPIES. Near Ypres, Belgium, May 1915. John McCrae is a doctor from Guelph, Ontario. He is 42. He has been looking after wounded men, in a hole dug into a river bank, for more than two weeks without a rest. “Next, please.”",
+  "On 2 May his friend Alexis Helmer was killed by a shell. He was 22. There was no chaplain, so McCrae said the prayers himself, in the dark. No lights were allowed. “Goodbye, Alexis.”",
+  "The next day he sat on the step of an ambulance, looking at the graves. The ground had been blown to pieces. Poppy seeds can sleep in the soil for years, and wake up when it is broken. There were poppies everywhere. “How can anything grow here?”",
+  "He wrote a poem. It took him about twenty minutes. \"In Flanders fields the poppies blow, between the crosses, row on row.\" A soldier who was bringing the post watched him do it, and did not say a word. “It was exactly what was in front of us, sir.” “Hm.”",
+  "People say that he did not like it, and threw it away, and somebody picked it up. We are not sure. A magazine called Punch printed it in December. Soon everybody knew it by heart. “Did you drop this, sir?” “Keep it.”",
+  "He went on working in hospitals. He was worn out, and his chest was bad from the gas. He died of an illness in January 1918, ten months before the end of the war.",
+  "An American teacher, Moina Michael, read his poem, and began to wear a poppy. A Frenchwoman, Anna Guérin, took the idea round the world. That is why people still wear one, every November. “So it is not about the flower.” “It is about the row on row.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "John McCrae, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_McCrae"
+  },
+  {
+   "label": "In Flanders Fields, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/In_Flanders_Fields"
+  },
+  {
+   "label": "Remembrance poppy, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Remembrance_poppy"
+  },
+  {
+   "label": "Moina Michael, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Moina_Michael"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The ground has been blown to bits. What is growing there?",
+  "options": [
+   "Nothing",
+   "Poppies",
+   "Turnips"
+  ],
+  "answer": 1,
+  "explain": "Their seeds wake up when the soil is broken."
+ },
+ "recap": [
+  "Alexis Helmer's grave was lost in later fighting. His name is on the Menin Gate in Ypres, with more than 54,000 others who have no known grave.",
+  "McCrae's horse, Bonfire, walked in his funeral with the doctor's boots turned backwards in the stirrups.",
+  "Every evening at eight, buglers still play at the Menin Gate. They have done it since 1928, except when the city was occupied."
+ ],
+ "note": "This is a serious one. The lines of the poem are real. Cyril Allinson, the soldier with the post, said something close to the line in panel 4. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was John McCrae's job?",
+   "options": [
+    "Doctor",
+    "Painter",
+    "Pilot"
+   ],
+   "answer": 0,
+   "explain": "From Guelph, Ontario."
+  },
+  {
+   "q": "What made him write the poem?",
+   "options": [
+    "A bet",
+    "The death of his friend",
+    "A holiday"
+   ],
+   "answer": 1,
+   "explain": "Alexis Helmer."
+  },
+  {
+   "q": "Why were there so many poppies?",
+   "options": [
+    "People planted them",
+    "It was a garden",
+    "The seeds grow when the soil is broken up"
+   ],
+   "answer": 2,
+   "explain": "The shells had dug it all up."
+  },
+  {
+   "q": "How long did it take him to write?",
+   "options": [
+    "About twenty minutes",
+    "A year",
+    "A month"
+   ],
+   "answer": 0,
+   "explain": "Sitting on an ambulance."
+  },
+  {
+   "q": "What do people do because of his poem?",
+   "options": [
+    "They grow beans",
+    "They wear a poppy in November",
+    "They ride horses"
+   ],
+   "answer": 1,
+   "explain": "To remember."
+  }
+ ]
+}

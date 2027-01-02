@@ -1,0 +1,106 @@
+{
+ "title": "Who Burned Rome?",
+ "background": "#fbe2d4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WHO BURNED ROME?. Rome, 18 July AD 64. It is hot and windy. Near the racetrack, a shop catches fire. Most of the city is made of wood. Within hours, the whole place is in flames. “FIRE! FIRE!” “Get the kids!”",
+  "It burned for six days. It stopped, and then it started again. Of the 14 parts of the city, only four were not touched. Nobody knows how many people died.",
+  "You have heard that Nero fiddled while Rome burned. He did not. For a start, the fiddle would not be invented for about another 1,400 years. Also, he was about 50 kilometres away at his beach house. “Sire, Rome is on fire!” “MY Rome?!”",
+  "He rushed back. He opened up his own gardens to people who had lost their homes. He brought in food, and made the bread cheap. He did quite a good job, to be honest. “Food here. Tents there.” “Is he being... nice?”",
+  "Then a rumour went round. While the city burned, he had stood on a stage and sung about the end of Troy. It might not be true. But everybody knew that it was EXACTLY the kind of thing he would do. “Did he do the high note?” “He always does the high note.”",
+  "Then he made it worse. On the burned land, in the middle of Rome, he built himself a gigantic palace, covered in gold, with a lake. In front stood a statue of a naked man about 30 metres tall. It was him. “At last, I can live like a human.” “Oh, COME ON.”",
+  "People said that he had started the fire to get the land. He needed someone to blame. So he picked a small new religion that nobody liked: the Christians. He had many of them killed in terrible ways."
+ ],
+ "sources": "Tacitus, Suetonius, Wikipedia",
+ "links": [
+  {
+   "label": "Great Fire of Rome, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Rome"
+  },
+  {
+   "label": "Domus Aurea, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Domus_Aurea"
+  },
+  {
+   "label": "Colossus of Nero, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Colossus_of_Nero"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Where was Nero when the fire started?",
+  "options": [
+   "On a roof with a fiddle",
+   "At his beach house, far away",
+   "Asleep in the palace"
+  ],
+  "answer": 1,
+  "explain": "And nobody had a fiddle yet."
+ },
+ "recap": [
+  "He did play something like a harp, called the kithara, and he took it very seriously.",
+  "After the fire he made new rules: wider streets, less wood, and water for putting out fires.",
+  "When Nero died, the next emperors gave the land back. They drained his lake, and built the Colosseum there."
+ ],
+ "note": "Historians do not think that Nero started the fire. His line about living like a human is from Suetonius. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did the fire spread so fast?",
+   "options": [
+    "It was windy, and there was a lot of wood",
+    "There was too much water",
+    "Somebody had a map"
+   ],
+   "answer": 0,
+   "explain": "It was a hot summer too."
+  },
+  {
+   "q": "Why could he not have played a fiddle?",
+   "options": [
+    "He was shy",
+    "He had no arms",
+    "They were not invented yet"
+   ],
+   "answer": 2,
+   "explain": "Not for about 1,400 years."
+  },
+  {
+   "q": "What did he do to help?",
+   "options": [
+    "He opened his gardens and brought food",
+    "Nothing",
+    "He sent a letter"
+   ],
+   "answer": 0,
+   "explain": "People forget that part."
+  },
+  {
+   "q": "What made people suspicious?",
+   "options": [
+    "He was sad",
+    "He built a huge palace on the burned land",
+    "He left Rome for ever"
+   ],
+   "answer": 1,
+   "explain": "It was covered in gold."
+  },
+  {
+   "q": "Who did he blame?",
+   "options": [
+    "The Christians",
+    "The cats",
+    "The cook"
+   ],
+   "answer": 0,
+   "explain": "They were few, and not liked."
+  }
+ ]
+}

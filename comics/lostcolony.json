@@ -1,0 +1,106 @@
+{
+ "title": "115 People and One Word",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: 115 PEOPLE AND ONE WORD. 1587. About 115 English men, women and children land on Roanoke, a small island in America. They are going to start a town. Their boss is an artist, called John White. His daughter is with them. She is going to have a baby. “It looks nice!” “Where are the SHOPS?”",
+  "It was the wrong place. They had wanted to go further north. And the English who had been there before had killed a local chief, so the neighbours were not very friendly. In August the baby came. They called her Virginia. She was the first English child born in America. “Say hello to Grandad.” “She is PERFECT.”",
+  "They were running out of food. Somebody had to go home, and fetch more. They asked John White to go. He did not want to. His granddaughter was nine days old. They made him. They said: if we have to leave, we will carve the name of the place on a tree. “Three months. Tops.” “Three months.”",
+  "He got home in November. And then came the Spanish Armada. The queen needed every ship. Nobody was allowed to leave. He begged. He tried in two tiny boats, and got robbed by pirates. One year went by. Then two. “My FAMILY is there!” “There is a WAR, sir.”",
+  "He got back in August 1590. It was three years later. It was Virginia's third birthday. They saw smoke, and sailed in at night. They sang English songs across the dark water, so that nobody would be afraid. Nobody sang back. “...Hello?”",
+  "The houses had been taken down, carefully. There was no blood, and no graves. On a post was carved one word: CROATOAN. That was an island nearby, with friendly people. There was no cross above it. A cross was the sign for danger.",
+  "He was so happy. They were all right! They were on Croatoan! Then a storm blew up. The captain said that they had to go. He never got there. He never found out. People have been looking for 400 years. Maybe they just moved in with the neighbours, and grew old. “It was RIGHT THERE.” “I am sorry, sir.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Roanoke Colony, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Roanoke_Colony"
+  },
+  {
+   "label": "Virginia Dare, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Virginia_Dare"
+  },
+  {
+   "label": "John White, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_White_(colonist_and_artist)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "John White comes back after three years. Everybody is gone. What did they leave?",
+  "options": [
+   "A map",
+   "One word, carved on a post",
+   "A cake"
+  ],
+  "answer": 1,
+  "explain": "Croatoan."
+ },
+ "recap": [
+  "Archaeologists on that island have found bits of English swords and pots, mixed up with local things.",
+  "Croatoan is called Hatteras Island now. The people who lived there told later visitors that some of their grandparents had been white, and could \"talk in a book\".",
+  "John White's paintings of the people he met are in the British Museum."
+ ],
+ "note": "All of this is in John White's own report. What happened to them is still argued about. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was John White's other job?",
+   "options": [
+    "Artist",
+    "Chef",
+    "Pirate"
+   ],
+   "answer": 0,
+   "explain": "His paintings are lovely."
+  },
+  {
+   "q": "Who was Virginia?",
+   "options": [
+    "A ship",
+    "His baby granddaughter",
+    "The queen"
+   ],
+   "answer": 1,
+   "explain": "She was nine days old when he left."
+  },
+  {
+   "q": "Why could he not go back for three years?",
+   "options": [
+    "He forgot",
+    "He was ill",
+    "There was a war"
+   ],
+   "answer": 2,
+   "explain": "The Armada."
+  },
+  {
+   "q": "What was carved on the post?",
+   "options": [
+    "CROATOAN",
+    "HELP",
+    "GONE FISHING"
+   ],
+   "answer": 0,
+   "explain": "An island nearby."
+  },
+  {
+   "q": "What was the sign for danger?",
+   "options": [
+    "A skull",
+    "A cross",
+    "A wiggly line"
+   ],
+   "answer": 1,
+   "explain": "There was not one."
+  }
+ ]
+}

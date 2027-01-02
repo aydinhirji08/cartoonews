@@ -11,11 +11,14 @@ const HOSTS = [
   '8198d360f4b562d3177f7ff8e80ec90407900e04c68fa22e4ce6a812742dda99', // Cassim
 ];
 const hostNo = u => u.email ? HOSTS.indexOf(createHash('sha256').update('cartoonews-host:' + u.email.toLowerCase()).digest('hex')) : -1;
-const pub = id => createHash('sha256').update('friend:' + id).digest('hex').slice(0, 16);
-const blank = () => ({ username: '', code: '', friends: [], inbox: [], requests: [], sent: [], no: [], met: false, knows: [], hidden: false });
+export const pub = id => createHash('sha256').update('friend:' + id).digest('hex').slice(0, 16);
+const blank = () => ({ username: '', code: '', friends: [], inbox: [], requests: [], sent: [], no: [], met: false, knows: [], hidden: false, unread: {} });
 const without = (a, x) => a.filter(i => i !== x), plus = (a, x) => a.includes(x) ? a : [...a, x];
-const db = () => store('friends'), load = id => db().get('u/' + id, { type: 'json' });
-const edit = (id, fn) => change('friends', 'u/' + id, old => fn({ ...blank(), ...old }));
+// Both friends share one chat record, whichever of them asks.
+export const chatKey = (a, b) => createHash('sha256').update('chat:' + [a, b].sort().join('|')).digest('hex');
+const db = () => store('friends');
+export const load = id => db().get('u/' + id, { type: 'json' });
+export const edit = (id, fn) => change('friends', 'u/' + id, old => fn({ ...blank(), ...old }));
 const tidyCode = c => String(c ?? '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8);
 
 async function newCode(id) {
@@ -62,7 +65,7 @@ async function view(user, me) {
     const [d, p] = await Promise.all([load(id), store('progress').get(id, { type: 'json' })]);
     if (!d?.friends?.includes(user.id)) return null;
     const { pts, streak, last, done, ch } = tidy(p);
-    return { real: id, doc: d, id: pub(id), name: d.username || d.name, pts, streak, last, done, ch };
+    return { real: id, doc: d, id: pub(id), name: d.username || d.name, pts, streak, last, done, ch, unread: me.unread?.[id] || 0 };
   }));
   const list = all.filter(Boolean), dares = me.inbox.flatMap(c => { const f = list.find(x => x.real === c.from); return f ? [{ from: f.id, name: f.name, k: c.k, score: f.done[c.k] ?? null }] : []; });
   const names = async ids => (await Promise.all(ids.map(async id => { const d = await load(id); return d ? { id: pub(id), name: d.username || d.name } : null; }))).filter(Boolean);
@@ -130,7 +133,7 @@ export default signedIn(async (req, user) => {
     }
     case 'remove': {
       const id = byPub(b.id);
-      if (id) { const minus = x => d => ({ ...d, friends: without(d.friends, x), sent: without(d.sent, x), requests: without(d.requests, x), inbox: d.inbox.filter(c => c.from !== x) }); me = await edit(user.id, minus(id)); if (await load(id)) await edit(id, minus(user.id)); }
+      if (id) { const minus = x => d => ({ ...d, friends: without(d.friends, x), sent: without(d.sent, x), requests: without(d.requests, x), inbox: d.inbox.filter(c => c.from !== x), unread: Object.fromEntries(Object.entries(d.unread || {}).filter(([k]) => k !== x)) }); me = await edit(user.id, minus(id)); if (await load(id)) await edit(id, minus(user.id)); await store('chats').delete(chatKey(user.id, id)); }
       break;
     }
     case 'code': {
@@ -154,4 +157,4 @@ export default signedIn(async (req, user) => {
 export const config = { path: '/api/friends' };
 
 // Used when someone deletes their account.
-export async function forget(id) { const d = await load(id); if (d?.code) await db().delete('c/' + d.code); if (d?.username) await db().delete('n/' + d.username.toLowerCase()); await db().delete('u/' + id); }
+export async function forget(id) { const d = await load(id); await Promise.all((d?.friends || []).map(f => store('chats').delete(chatKey(id, f)))); if (d?.code) await db().delete('c/' + d.code); if (d?.username) await db().delete('n/' + d.username.toLowerCase()); await db().delete('u/' + id); }

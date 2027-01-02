@@ -1,0 +1,106 @@
+{
+ "title": "The Fool Who Took Japan",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE FOOL WHO TOOK JAPAN. Japan, 1551. This is Oda Nobunaga. He is 17. He wears his shirt half off. He eats melons in the street. Everybody calls him the Big Fool of Owari. “Nom nom nom.” “That is the boss's SON.”",
+  "At his father's funeral he turned up late, in a mess. He walked up, grabbed a handful of incense, THREW it, and walked out. His teacher was so ashamed that it broke his heart. “There. Bye.” “He THREW it!”",
+  "In 1560 a warlord marched in, with about 25,000 men. Nobunaga had 3,000. His generals said: hide. Nobunaga sang a song, ate some rice standing up, and went for a ride. “Where is he GOING?” “He is humming.”",
+  "The big army had stopped for lunch. They were having a party. Then there was a huge thunderstorm, and out of the rain came the Fool. The warlord thought that his own men were having a fight. “KEEP IT DOWN out there!” “Hello.”",
+  "It was over in minutes. Nobody called him a fool again. He bought 3,000 guns. He opened the markets. He beat one warlord after another. He loved sumo, and foreign hats. “Does this go with the armour?” “VERY you.”",
+  "He could also be terrible. In 1571 some warrior monks stood in his way. He burned down their whole mountain. Thousands of people died there, and lots of them were women and children.",
+  "In 1582, when he had about a third of Japan, one of his own generals turned on him. He never got to finish it. People say: Nobunaga mixed the cake, Hideyoshi baked it, and Ieyasu ate it. “And I got NO cake.” “It was delicious.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Oda Nobunaga, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oda_Nobunaga"
+  },
+  {
+   "label": "Battle of Okehazama, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Okehazama"
+  },
+  {
+   "label": "Enryaku-ji, the temple on Mount Hiei, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Enryaku-ji"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "There are 25,000 enemies. Nobunaga has 3,000. What does he do first?",
+  "options": [
+   "He hides",
+   "He sings a song and has a snack",
+   "He says sorry"
+  ],
+  "answer": 1,
+  "explain": "Then he goes for a ride."
+ },
+ "recap": [
+  "The battle in the rain is called Okehazama.",
+  "He gave his swords and his teapots nicknames. He gave his sons some very odd names as well. One was called \"Strange\".",
+  "The general who turned on him lasted 13 days."
+ ],
+ "note": "The funeral, the storm and the burned mountain are all in old records, though the numbers differ. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did people call young Nobunaga?",
+   "options": [
+    "The Big Fool",
+    "The Nice One",
+    "Kevin"
+   ],
+   "answer": 0,
+   "explain": "Because of the melons."
+  },
+  {
+   "q": "What did he throw at the funeral?",
+   "options": [
+    "A shoe",
+    "Incense",
+    "Rice"
+   ],
+   "answer": 1,
+   "explain": "And walked out."
+  },
+  {
+   "q": "What hid his attack at Okehazama?",
+   "options": [
+    "Smoke",
+    "A forest fire",
+    "A storm"
+   ],
+   "answer": 2,
+   "explain": "Hello."
+  },
+  {
+   "q": "What did he buy 3,000 of?",
+   "options": [
+    "Guns",
+    "Melons",
+    "Cats"
+   ],
+   "answer": 0,
+   "explain": "It worked."
+  },
+  {
+   "q": "Who \"ate the cake\" in the end?",
+   "options": [
+    "Nobunaga",
+    "Ieyasu",
+    "The monks"
+   ],
+   "answer": 1,
+   "explain": "Delicious."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "title": "The Number That Was Banned",
+ "background": "#fbeadc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE NUMBER THAT WAS BANNED. Europe, about the year 1000. Here is a sum: MCMXLVIII times XXVII. Go on. Nobody can do it on paper. They use pebbles on a board. There is also a number missing, and nobody has noticed. “Carry the... V?” “Just ROUND it!”",
+  "In India, mathematicians had a brilliant trick. They only used ten signs, and WHERE you put them changed what they meant. And when there was nothing in a place, they wrote a sign for nothing. Zero. “It is nothing.” “It is EVERYTHING.”",
+  "In Baghdad, scholars loved it. Al-Khwarizmi wrote a whole book about it. Al-Kindi wrote four. They called zero \"sifr\", which means empty. It gave us two words in English: \"zero\" and \"cipher\". “Look! 10! 100! 1,000!” “It gets bigger by adding NOTHING!”",
+  "In North Africa, a boy from Pisa was learning to be a merchant. His name was Leonardo. We call him Fibonacci. He watched the traders do sums in seconds. He thought of all those pebbles back home. “How are you so FAST?” “Sit down, kid.”",
+  "In 1202 he wrote a book to tell Europe. Here are nine signs of the Indians, it began, and the sign 0. With them, you can write any number at all. Merchants went crazy for it. Other people did not trust it. “I did my taxes in an HOUR!” “Witchcraft.”",
+  "In 1299 the city of Florence BANNED it for bankers. It was too easy to cheat, they said. You could turn a 0 into a 6, or a 9, with one little squiggle. Bankers had to write numbers out in words. “Step AWAY from the zero!” “It is only NOTHING!”",
+  "It did not work. You cannot stop a good idea. Today every computer on Earth runs on two numbers: one, and zero. And we still write numbers in words on a cheque, so that nobody can add a squiggle. “So nothing is important?” “Nothing is VERY important.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Zero, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/0"
+  },
+  {
+   "label": "Hindu–Arabic numeral system, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hindu–Arabic_numeral_system"
+  },
+  {
+   "label": "Fibonacci, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fibonacci"
+  },
+  {
+   "label": "Liber Abaci, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Liber_Abaci"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "Why did Florence ban the new numbers?",
+  "options": [
+   "They were ugly",
+   "It was too easy to change a 0 into a 6",
+   "They were too heavy"
+  ],
+  "answer": 1,
+  "explain": "One little squiggle."
+ },
+ "recap": [
+  "In English they are called Arabic numerals. In Arabic, they are often called Indian numbers. Everybody is being polite.",
+  "The oldest zero that we can date may be a black dot on some birch bark found in Pakistan.",
+  "If you write a cheque today you still write the amount twice, once in words."
+ ],
+ "note": "The line about the nine signs is from the start of Fibonacci's book. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was clever about the Indian system?",
+   "options": [
+    "Where you put a number changes its value",
+    "It was colourful",
+    "It had 100 signs"
+   ],
+   "answer": 0,
+   "explain": "And there was a zero."
+  },
+  {
+   "q": "What does \"sifr\" mean?",
+   "options": [
+    "Big",
+    "Empty",
+    "Six"
+   ],
+   "answer": 1,
+   "explain": "Zero and cipher both come from it."
+  },
+  {
+   "q": "Who took the idea back to Pisa?",
+   "options": [
+    "Caesar",
+    "Leonardo da Vinci",
+    "Fibonacci"
+   ],
+   "answer": 2,
+   "explain": "He learned it from traders in North Africa."
+  },
+  {
+   "q": "What did people use before?",
+   "options": [
+    "Pebbles on a board",
+    "A phone",
+    "Their toes only"
+   ],
+   "answer": 0,
+   "explain": "It was slow."
+  },
+  {
+   "q": "What runs on ones and zeros?",
+   "options": [
+    "Camels",
+    "Every computer",
+    "Bread"
+   ],
+   "answer": 1,
+   "explain": "Nothing is very important."
+  }
+ ]
+}

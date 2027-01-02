@@ -1,0 +1,106 @@
+{
+ "title": "The Sandal Guy",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE SANDAL GUY. Japan, 1550s. It is freezing. Lord Nobunaga comes out, and puts on his sandals. They are WARM. He looks at the servant. He thinks that the boy has been sitting on them. “Did you SIT on these?” “No, my lord!”",
+  "The boy opened his shirt. There were two sandal marks on his chest. He had been keeping them warm, next to his heart. That is either very sweet, or very clever. “For YOU, my lord.” “...Huh.”",
+  "His dad was a farmer. He had no surname. He was small, and odd-looking. Nobunaga called him \"Monkey\". But he was quick, and he was funny, and he never, ever stopped. “Monkey! More tea!” “Already done.”",
+  "They needed a fort, right next to the enemy. Everybody else had failed. The story goes that he cut all of the wood up first, floated it down the river, and put the fort up in ONE NIGHT. “That was not there YESTERDAY.” “Is it flat-pack?”",
+  "When Nobunaga was killed, Monkey was 200 kilometres away, in the middle of a war. He made peace in a day. He marched his army home in about a week. He won. And he took over. “How are you HERE?” “I run.”",
+  "By 1590 he ruled all of Japan. The sandal boy. He was called Toyotomi Hideyoshi. He built a castle with gold on it. He wrote lovely, silly letters to his wife. “Dear Nene. I own Japan. Love, me.”",
+  "If only he had stopped there. But he tried to take Korea, and then China. It went on for seven years, and hundreds of thousands of people died. He died in the middle of it. His last poem said that his life had been like dew, and a dream."
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Toyotomi Hideyoshi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi"
+  },
+  {
+   "label": "Siege of Odawara, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Odawara_(1590)"
+  },
+  {
+   "label": "The invasions of Korea, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Japanese_invasions_of_Korea_(1592–1598)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Nobunaga's sandals are warm. Why?",
+  "options": [
+   "They were by the fire",
+   "The servant kept them in his shirt",
+   "It is magic"
+  ],
+  "answer": 1,
+  "explain": "Sweet. Or clever."
+ },
+ "recap": [
+  "The story of the sandals was first written down long after. Everybody in Japan knows it.",
+  "He had a six-fingered hand, according to people who met him.",
+  "He never became shogun. His family was not grand enough."
+ ],
+ "note": "His rise from nothing is true. The warm sandals and the one-night fort are famous stories that may not be. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the boy warm up?",
+   "options": [
+    "Sandals",
+    "Soup",
+    "A bath"
+   ],
+   "answer": 0,
+   "explain": "In his shirt."
+  },
+  {
+   "q": "What did Nobunaga call him?",
+   "options": [
+    "Monkey",
+    "Your Majesty",
+    "Steve"
+   ],
+   "answer": 0,
+   "explain": "Affectionately. Mostly."
+  },
+  {
+   "q": "How fast did he build the fort, in the story?",
+   "options": [
+    "In a year",
+    "In a minute",
+    "In one night"
+   ],
+   "answer": 2,
+   "explain": "Flat-pack."
+  },
+  {
+   "q": "What did he rule by 1590?",
+   "options": [
+    "China",
+    "All of Japan",
+    "One village"
+   ],
+   "answer": 1,
+   "explain": "The sandal boy."
+  },
+  {
+   "q": "What was his big mistake?",
+   "options": [
+    "Attacking Korea",
+    "Buying a boat",
+    "Losing his hat"
+   ],
+   "answer": 0,
+   "explain": "It was a terrible war."
+  }
+ ]
+}

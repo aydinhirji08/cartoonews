@@ -1,0 +1,110 @@
+{
+ "title": "He Went Over the Wall to Meet a Monster",
+ "background": "#f4ead8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE WENT OVER THE WALL TO MEET A MONSTER. North Africa, 1375. Ibn Khaldun has worked for lots of kings. He has been rich, and he has been in prison. Now he has gone to live in a castle in the middle of nowhere, with one question. WHY? “They ALWAYS mess it up!”",
+  "This was his idea. Tough people from the desert stick together. That makes them strong, so they take over the city. Their children remember the hard times. Their grandchildren only know cushions. Then some new tough people turn up. “We take the city!” “Is there more cake?”",
+  "It takes about 120 years, he said. Then it starts again. He did not say that it was bad luck, or a curse. He looked for reasons: money, jobs, food, the weather. Nobody had ever studied history like that. We call it social science. “So it is all... CUSHIONS?” “It is mostly cushions.”",
+  "January 1401. He is 68, and he is stuck in Damascus. Outside the walls is Timur, the scariest man on Earth. He has killed millions of people. He hears that the great historian is inside. He would like a chat. “He wants to WHAT?” “Nobody is opening that gate.”",
+  "So they tied ropes around him, and let him down over the city wall. He was a 68-year-old judge in his best robe. He kissed Timur's hand. They talked for weeks. They got on really, really well. “SLOWLY! I am a PROFESSOR!”",
+  "Timur asked him about his mule. Is it a good one? Would you sell it to me? You do not say no to Timur. Take it, said Ibn Khaldun. It is a present. Months later, a man turned up in Cairo with the money for the mule. “Nice mule.” “It is YOURS!”",
+  "Nobody could save Damascus. Timur took the city, and burned it. Ibn Khaldun got out alive, and wrote it all down. He had spent his life explaining how empires rise and fall. He had just had lunch with one, while it was happening."
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Ibn Khaldun, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ibn_Khaldun"
+  },
+  {
+   "label": "Muqaddimah, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Muqaddimah"
+  },
+  {
+   "label": "Timur, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timur"
+  },
+  {
+   "label": "Siege of Damascus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Damascus_(1400)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The gates of Damascus are shut. Timur wants to talk to him. How does he get out?",
+  "options": [
+   "Through a tunnel",
+   "They let him down the wall on ropes",
+   "He flies"
+  ],
+  "answer": 1,
+  "explain": "Slowly!"
+ },
+ "recap": [
+  "His book is called the Muqaddimah. It was only meant to be the introduction.",
+  "He also said that if taxes are too high, a government ends up with LESS money. A US president, Ronald Reagan, once quoted him on that.",
+  "On the way home from Timur's camp he was robbed of everything, even his clothes."
+ ],
+ "note": "The ropes, the long talks and the mule are all in Ibn Khaldun's own life story. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was his big question?",
+   "options": [
+    "Why do empires fall?",
+    "What is for lunch?",
+    "Where is my mule?"
+   ],
+   "answer": 0,
+   "explain": "He had seen a lot of it."
+  },
+  {
+   "q": "What ruins a ruling family, in his view?",
+   "options": [
+    "Rain",
+    "Getting too comfortable",
+    "Cats"
+   ],
+   "answer": 1,
+   "explain": "It is mostly cushions."
+  },
+  {
+   "q": "How long does it take?",
+   "options": [
+    "A week",
+    "1,000 years",
+    "About 120 years"
+   ],
+   "answer": 2,
+   "explain": "Then it starts again."
+  },
+  {
+   "q": "Who wanted to meet him?",
+   "options": [
+    "Timur",
+    "Napoleon",
+    "Saladin"
+   ],
+   "answer": 0,
+   "explain": "The scariest man on Earth."
+  },
+  {
+   "q": "What did Timur ask for?",
+   "options": [
+    "His hat",
+    "His mule",
+    "His book"
+   ],
+   "answer": 1,
+   "explain": "And he paid for it."
+  }
+ ]
+}

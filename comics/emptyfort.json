@@ -1,0 +1,106 @@
+{
+ "title": "The Bravest Thing Is a Song",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BRAVEST THING IS A SONG. China, about AD 228. It is the time of the Three Kingdoms. This is Zhuge Liang. He is the cleverest man in the country. He is in a small town. He has almost no soldiers. They are all somewhere else. “It is a lovely day.” “It is a VERY quiet day, sir.”",
+  "Then a man ran in. Sima Yi was coming. He was the best general on the other side. He had 150,000 men. They would be here by lunchtime. “WE ARE ALL GOING TO DIE!” “How many of us are there?”",
+  "About 2,500. They looked at the clever man. He did not run. He said: open all of the gates. Hide the flags. You, you and you: get a broom, and sweep the road. “SWEEP it?” “Nicely.”",
+  "Then he put on his best robe, climbed up on top of the gate, lit a stick of incense, and played a song. He smiled. He did not look worried. He did not hit one wrong note. “Plink. Plink. Plonk.” “Sir. SIR. They are HERE.”",
+  "Sima Yi stopped his army. He looked at the open gate. He looked at the man with the broom. He listened. He KNEW this man. He never took risks. So it had to be a trap. “It is TOO quiet.” “He is just sweeping, sir.”",
+  "So 150,000 men turned round, and ran away from a song. Up on the wall, Zhuge Liang put down the lute. He had sweat all down his back. If it had been anybody else, he said, we would be dead. “HOW did that WORK?” “I need to lie down.”",
+  "Did it happen? Probably not. Zhuge Liang was real. Sima Yi was real. But he was hundreds of kilometres away that year. It is too good to throw away, though. In China \"the empty fort trick\" still means: a very, very brave bluff. “I did my homework. It is in my bag.” “Shall I look?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Empty Fort Strategy, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Empty_Fort_Strategy"
+  },
+  {
+   "label": "Zhuge Liang, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zhuge_Liang"
+  },
+  {
+   "label": "Romance of the Three Kingdoms, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Romance_of_the_Three_Kingdoms"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "150,000 enemies are coming. He has 2,500 men. What does he tell them to do?",
+  "options": [
+   "Run",
+   "Sweep the road",
+   "Scream"
+  ],
+  "answer": 1,
+  "explain": "Nicely."
+ },
+ "recap": [
+  "It is number 32 in an old list called \"The Thirty-Six Stratagems\".",
+  "There is a famous opera about it. And several video games.",
+  "Other generals in Chinese history did use empty towns as a bluff. So the idea is real."
+ ],
+ "note": "This is a story from a famous novel, \"Romance of the Three Kingdoms\", and from older tales. The people are real. The song almost certainly is not. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Zhuge Liang famous for?",
+   "options": [
+    "Being clever",
+    "Being tall",
+    "His dog"
+   ],
+   "answer": 0,
+   "explain": "The cleverest man in the country."
+  },
+  {
+   "q": "What did he do with the gates?",
+   "options": [
+    "Locked them",
+    "Opened them",
+    "Painted them"
+   ],
+   "answer": 1,
+   "explain": "All of them."
+  },
+  {
+   "q": "What did he do on top of the gate?",
+   "options": [
+    "He slept",
+    "He threw rocks",
+    "He played music"
+   ],
+   "answer": 2,
+   "explain": "Plink."
+  },
+  {
+   "q": "Why did Sima Yi run away?",
+   "options": [
+    "He thought that it was a trap",
+    "He was hungry",
+    "It rained"
+   ],
+   "answer": 0,
+   "explain": "He knew this man."
+  },
+  {
+   "q": "Is the story true?",
+   "options": [
+    "Yes, every word",
+    "Probably not",
+    "Nobody has checked"
+   ],
+   "answer": 1,
+   "explain": "But it is too good to throw away."
+  }
+ ]
+}

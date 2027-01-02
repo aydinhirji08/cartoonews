@@ -1,0 +1,106 @@
+{
+ "title": "May Your Eyes Fall Out",
+ "background": "#e8f0e0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: MAY YOUR EYES FALL OUT. Bath, in Roman Britain, about AD 200. Hot water comes out of the ground here. Romans think that it is magic. They take off their clothes, and have a lovely soak. Then they get out. “Aaaah. Lovely.” “So relaxing.”",
+  "And somebody has nicked their stuff. Stealing at the baths was a huge problem. There were no police to help you, and you were standing there in a towel. So you told a goddess. “Where are my TROUSERS?” “Where are my GLOVES?”",
+  "The goddess was Sulis Minerva. You scratched your complaint on a thin sheet of lead, rolled it up, and threw it in the hot spring. It was basically an angry email to a god. “Dear Goddess. I am FURIOUS.”",
+  "One is from Docimedis. He had lost two gloves. Two. Gloves. He asked the goddess to make the thief lose his mind, and his eyes. “BOTH eyes.” “It was a pair of gloves, mate.”",
+  "They tried to think of everything, like lawyers. \"Whether man or woman, slave or free, boy or girl...\" Some gave the goddess a list of suspects. By name. They were the neighbours. “I am not SAYING it was Brenda...” “Write it down. Write BRENDA.”",
+  "They asked for awful things. Let him not sleep. Let him never have a wee. Let his blood pay for it. That one was for a cloak. Some people wrote it backwards, to make it stronger. “Let him NEVER WEE AGAIN!” “For a bath towel?”",
+  "They have found about 130 of these in the spring. They are some of the best evidence that we have of how normal people in Britain talked. What they mainly talked about was: who the HELL took my cloak. “This one is about a frying pan!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Bath curse tablets, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bath_curse_tablets"
+  },
+  {
+   "label": "The Roman Baths, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Roman_Baths_(Bath)"
+  },
+  {
+   "label": "Sulis, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sulis"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Somebody has stolen his gloves. What does he ask the goddess to do?",
+  "options": [
+   "Give them back nicely",
+   "Make the thief lose his mind and his eyes",
+   "Knit some more"
+  ],
+  "answer": 1,
+  "explain": "It was quite cold in Britain."
+ },
+ "recap": [
+  "About 1.2 million litres of hot water still come up at Bath every day, at 46 degrees.",
+  "A few of the tablets may be written in the old British language. Nobody can read them.",
+  "One says sorry, sort of: it curses anyone who breaks a promise that was made at the spring."
+ ],
+ "note": "The curses are real, and we have put them in our own words. Brenda is not real. Sorry, Brenda.",
+ "quiz": [
+  {
+   "q": "Where did people leave these curses?",
+   "options": [
+    "In a hot spring",
+    "In a tree",
+    "Under the bed"
+   ],
+   "answer": 0,
+   "explain": "The goddess lived there."
+  },
+  {
+   "q": "What were they written on?",
+   "options": [
+    "Paper",
+    "Lead",
+    "Cheese"
+   ],
+   "answer": 1,
+   "explain": "Rolled up, and thrown in."
+  },
+  {
+   "q": "What had Docimedis lost?",
+   "options": [
+    "His horse",
+    "His wife",
+    "Two gloves"
+   ],
+   "answer": 2,
+   "explain": "He took it badly."
+  },
+  {
+   "q": "Why did people list so many types of thief?",
+   "options": [
+    "So nobody could get away with it",
+    "They were bored",
+    "They were paid by the word"
+   ],
+   "answer": 0,
+   "explain": "Man or woman, slave or free."
+  },
+  {
+   "q": "Why do historians love them?",
+   "options": [
+    "They are shiny",
+    "They show how normal people talked",
+    "They are funny shapes"
+   ],
+   "answer": 1,
+   "explain": "And what they were angry about."
+  }
+ ]
+}

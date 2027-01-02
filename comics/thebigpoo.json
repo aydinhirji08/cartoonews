@@ -1,0 +1,110 @@
+{
+ "title": "The Most Important Poo in the World",
+ "background": "#f4e8d8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MOST IMPORTANT POO IN THE WORLD. York, England, about AD 900. It is a Viking city now, called Jorvik. One day, a man who lives here eats some meat and some bread. He goes to the toilet. Then he gets on with his life. “Aaah. That is better.” “Lovely.”",
+  "It was 20 centimetres long. The ground there is very wet, so there was no air to rot it. And so it stayed. For more than 1,000 years. Kings came and went. It waited.",
+  "In 1972 they were digging the ground for a new bank. And there it was. It is one of the biggest human poos that has ever been found. It has a name: the Lloyds Bank Coprolite. A coprolite is a very old poo. “It is... MAGNIFICENT.” “Is that what I think it is?”",
+  "Scientists studied it for years. He ate meat, and bread, and not many vegetables. He also had worms. Hundreds and hundreds of worms. He was probably in quite a lot of pain. “No vegetables AT ALL?” “You sound like my mum.”",
+  "One scientist, Andrew Jones, was asked in 1991 what it was worth. He said that no other bit of poo had ever excited him so much. \"In its own way, it's as irreplaceable as the Crown Jewels.\" “Look at it. Just LOOK at it.” “I BEG your pardon?”",
+  "Then, in 2003, disaster. A teacher on a school trip was holding it. Its stand broke, and he dropped the Crown Jewels. They smashed into three bits. They had to stick it back together with glue. “Oh, SHIT.” “Yes, sir. It is.”",
+  "It is back on show in the Viking museum in York. Thousands of children come to look at it each year. We know the names of kings who burned whole cities. But THIS man is the one who told us how Vikings really lived. “You kept my WHAT?!” “It is in a glass BOX!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Lloyds Bank coprolite, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lloyds_Bank_coprolite"
+  },
+  {
+   "label": "The Jorvik Viking Centre, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jórvík_Viking_Centre"
+  },
+  {
+   "label": "Coprolite, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coprolite"
+  },
+  {
+   "label": "Mary Anning, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mary_Anning"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "They are digging a hole for a new bank in York. What do they find?",
+  "options": [
+   "Gold",
+   "A very old poo",
+   "A Viking ship"
+  ],
+  "answer": 1,
+  "explain": "Some would say that it is better than gold."
+ },
+ "recap": [
+  "They have found more than 40,000 objects at Coppergate in York, including shoes, combs, and a sock.",
+  "Jorvik is where the name \"York\" comes from. The Jorvik museum is famous for its smells. They made them on purpose.",
+  "The first person to understand old poo was Mary Anning. She opened up fossils from sea monsters, and found fish bones inside."
+ ],
+ "note": "The scientist's words are real. All of the other dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did it not rot?",
+   "options": [
+    "It was frozen",
+    "The ground was wet, with no air",
+    "It was painted"
+   ],
+   "answer": 1,
+   "explain": "So it just waited."
+  },
+  {
+   "q": "What did it tell us?",
+   "options": [
+    "What he ate, and that he had worms",
+    "His name",
+    "His favourite colour"
+   ],
+   "answer": 0,
+   "explain": "Lots of worms."
+  },
+  {
+   "q": "What did the scientist compare it to?",
+   "options": [
+    "A biscuit",
+    "A rock",
+    "The Crown Jewels"
+   ],
+   "answer": 2,
+   "explain": "You cannot replace it."
+  },
+  {
+   "q": "What happened in 2003?",
+   "options": [
+    "Somebody dropped it",
+    "Somebody ate it",
+    "It was stolen"
+   ],
+   "answer": 0,
+   "explain": "In three pieces."
+  },
+  {
+   "q": "Why is it so useful?",
+   "options": [
+    "It is pretty",
+    "It shows us how a normal person lived",
+    "It is heavy"
+   ],
+   "answer": 1,
+   "explain": "Kings do not tell you that."
+  }
+ ]
+}

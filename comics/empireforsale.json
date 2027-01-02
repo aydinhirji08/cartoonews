@@ -1,0 +1,106 @@
+{
+ "title": "For Sale: One Empire",
+ "background": "#e6ecf6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: FOR SALE: ONE EMPIRE. Rome, 28 March AD 193. The new emperor, Pertinax, has been in the job for 87 days. He told his bodyguards to behave. So they have killed him. Now they want a new boss. And some cash. “Who is going to pay us now?” “I have got an idea.”",
+  "They went up on the wall of their camp, and shouted that the Roman Empire was for sale. It would go to whoever paid the guards the most money. They were not joking. “ONE EMPIRE! NEARLY NEW!” “ONE CAREFUL OWNER!”",
+  "Didius Julianus was a very rich senator. He was having dinner. His wife and his friends told him to go for it. He had probably had a drink. “You would look lovely in purple.” “You know what? I WOULD.”",
+  "There was already somebody bidding, inside: the dead man's father-in-law. So Julianus stood outside, and shouted up at the wall. The guards ran between them with the prices. “What did HE say?” “20,000 each!”",
+  "Julianus held up his fingers and yelled. Twenty-five thousand sesterces. Each. That was years of pay for every man. SOLD. They opened the gate, and called him emperor. “TWENTY-FIVE THOUSAND!” “SOLD! To the man in the bedsheet!”",
+  "The people of Rome were disgusted. They threw stones at him, and shouted that he had stolen the empire. Then three generals, in three different places, each decided that HE should be emperor. “THIEF!” “I have got the receipt!”",
+  "One of the generals marched on Rome. The guards did not lift a finger. Julianus had been emperor for 66 days. A soldier was sent to kill him in the palace. \"But what evil have I done?\" he said. \"Who have I killed?\""
+ ],
+ "sources": "Cassius Dio, Wikipedia",
+ "links": [
+  {
+   "label": "Didius Julianus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Didius_Julianus"
+  },
+  {
+   "label": "Pertinax, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pertinax"
+  },
+  {
+   "label": "Year of the Five Emperors, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Year_of_the_Five_Emperors"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The guards are selling the empire. What happens?",
+  "options": [
+   "Nobody wants it",
+   "Two rich men bid for it",
+   "They give it to a horse"
+  ],
+  "answer": 1,
+  "explain": "It went for 25,000 each."
+ },
+ "recap": [
+  "The general who won was Septimius Severus. He was born in Africa, in what is now Libya.",
+  "The first thing he did was to trick the guards into coming out without their weapons. Then he sacked all of them.",
+  "AD 193 is called the Year of the Five Emperors. It was still not the worst year: AD 238 had six."
+ ],
+ "note": "This comes from Cassius Dio, who lived in Rome at that time. The last words are from him. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did the guards kill Pertinax?",
+   "options": [
+    "He was too strict for them",
+    "He snored",
+    "It was an accident"
+   ],
+   "answer": 0,
+   "explain": "He told them to behave."
+  },
+  {
+   "q": "What did they sell?",
+   "options": [
+    "Their swords",
+    "Their camp",
+    "The empire"
+   ],
+   "answer": 2,
+   "explain": "To whoever paid the most."
+  },
+  {
+   "q": "What was Julianus doing at the time?",
+   "options": [
+    "Sleeping",
+    "Having dinner",
+    "Fighting"
+   ],
+   "answer": 1,
+   "explain": "It was quite a dinner."
+  },
+  {
+   "q": "How long did he last?",
+   "options": [
+    "66 days",
+    "66 years",
+    "6 minutes"
+   ],
+   "answer": 0,
+   "explain": "It was terrible value."
+  },
+  {
+   "q": "What did people throw at him?",
+   "options": [
+    "Flowers",
+    "Stones",
+    "Money"
+   ],
+   "answer": 1,
+   "explain": "They were not impressed."
+  }
+ ]
+}

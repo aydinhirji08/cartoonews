@@ -1,0 +1,106 @@
+{
+ "title": "Which Rome?",
+ "background": "#f4e6ec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WHICH ROME?. Italy, AD 408. The emperor is Honorius. He has had the job since he was ten. He is not good at it. What he is good at is chickens. “Who is my pretty girl?” “Sire, about the barbarians...”",
+  "Alaric was the leader of the Goths. He had fought FOR Rome, and lost thousands of men. He wanted land for his people, and his pay. Rome kept saying yes, and then doing nothing. “You PROMISED.” “It is in the post.”",
+  "So he surrounded Rome. People began to starve. How much to go away? He said: all your gold, all your silver. And what will we have left? they asked him. “But what does that leave us?” “Your lives.”",
+  "They made a deal. It was 5,000 pounds of gold, 30,000 pounds of silver, 4,000 silk shirts... and 3,000 pounds of pepper. Pepper came all the way from India. It was very fancy. “How much PEPPER?” “I like it spicy.”",
+  "Honorius was safe in Ravenna, behind a swamp. He messed Alaric about again, and again. In the end Alaric stopped asking. On 24 August AD 410, somebody opened a gate. “Sire, just give him SOMETHING!” “No. Is it lunch?”",
+  "The Goths took the city for three days. They stole, they burned, and they killed. But they left the big churches alone, and the people who were hiding in them. It was the first time that an enemy had taken Rome in 800 years.",
+  "There is a story that a servant ran to Honorius. \"Rome is dead!\" The emperor screamed. \"But she was eating out of my hand just now!\" He had a chicken called Rome. When he found out that it was only the city, he was so relieved. “The CITY, sire. The CITY.” “Oh, thank God.”"
+ ],
+ "sources": "Procopius, Zosimus, Wikipedia",
+ "links": [
+  {
+   "label": "Sack of Rome, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)"
+  },
+  {
+   "label": "Honorius, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Honorius_(emperor)"
+  },
+  {
+   "label": "Alaric, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alaric_I"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Alaric wants gold, silver, silk, and what else?",
+  "options": [
+   "Pepper",
+   "Chickens",
+   "Pizza"
+  ],
+  "answer": 0,
+  "explain": "3,000 pounds of it."
+ },
+ "recap": [
+  "Alaric died a few months later. They are said to have moved a river, buried him with his treasure, and then moved the river back. People are still looking.",
+  "The news was a huge shock. In Bethlehem, Saint Jerome wrote that the whole world had died with one city.",
+  "In the same year, Britain is said to have asked Honorius for help. He told them to look after themselves."
+ ],
+ "note": "The chicken story was written more than 100 years later by Procopius, and is probably a joke. What Alaric said about their lives is in an ancient history. The rest is invented.",
+ "quiz": [
+  {
+   "q": "What was Honorius good at?",
+   "options": [
+    "War",
+    "Maths",
+    "Chickens"
+   ],
+   "answer": 2,
+   "explain": "It was not very useful."
+  },
+  {
+   "q": "What did Alaric really want?",
+   "options": [
+    "Land and pay for his people",
+    "A chicken",
+    "A holiday"
+   ],
+   "answer": 0,
+   "explain": "He had been promised it."
+  },
+  {
+   "q": "Why was pepper so special?",
+   "options": [
+    "It was magic",
+    "It came all the way from India",
+    "It was blue"
+   ],
+   "answer": 1,
+   "explain": "It was worth a lot."
+  },
+  {
+   "q": "How long had it been since an enemy took Rome?",
+   "options": [
+    "8 years",
+    "About 800 years",
+    "It happened every year"
+   ],
+   "answer": 1,
+   "explain": "Not since the geese."
+  },
+  {
+   "q": "What did Honorius think had died?",
+   "options": [
+    "His chicken",
+    "His mum",
+    "His horse"
+   ],
+   "answer": 0,
+   "explain": "She was called Rome."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "The King Banned Football. Nobody Listened.",
+ "background": "#e4f4e8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE KING BANNED FOOTBALL. NOBODY LISTENED.. England, 1314. It is Shrove Tuesday, and two villages are having a friendly game of football. There are about 500 people on each side. The ball is a pig's bladder. The goals are five kilometres apart. “THIS year, we win.” “Over my DEAD body.”",
+  "Here are the rules. 1: you must not kill anybody on purpose. That is it. You could kick, punch and bite. It went through the streets, over walls, through the river and into people's kitchens. It could last all day. “GET OUT OF MY SOUP!” “MAN ON!”",
+  "The Lord Mayor of London had seen enough. In 1314 he put out an order for the king: there is too much noise in the city from the \"hustling over large balls\". Football is banned. If you play, you go to prison. “\"Hustling over large balls.\"” “Do NOT laugh.”",
+  "People took no notice at all. So Edward III banned it. Then Richard II. Then Henry IV. Then Henry V. It was not only about the noise. They wanted men to practise shooting with a bow. You cannot win a war with a header. “ARCHERY! Practise ARCHERY!” “It is not the same.”",
+  "In Scotland the king banned it in 1424. It was an actual law: \"na man play at the fute-ball\". Then they had to ban it again in 1457, along with GOLF. And again in 1471. And in 1491. You may be noticing a pattern. “NA FUTE-BALL!” “Aye, aye. Pass it here.”",
+  "In about 400 years, football was banned in Britain more than 30 times. It never worked. Not once. One king who banned it, Henry VIII, had his own special football boots. They cost four shillings. “They are for... gardening.” “They have got STUDS, sire.”",
+  "In Ashbourne, in England, they still play the old way, every Shrove Tuesday. The goals are still about five kilometres apart. Thousands of people join in. The shops board up their windows. And the ball still ends up in the river. “PASS IT!” “Mind my SHOP!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Attempts to ban football games, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Attempts_to_ban_football_games"
+  },
+  {
+   "label": "Medieval football, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Medieval_football"
+  },
+  {
+   "label": "Royal Shrovetide Football, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Royal_Shrovetide_Football"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Why did kings want to stop people playing football?",
+  "options": [
+   "They were bad at it",
+   "They wanted men to practise archery",
+   "They liked tennis"
+  ],
+  "answer": 1,
+  "explain": "You cannot win a war with a header."
+ },
+ "recap": [
+  "In Ashbourne the two sides are called the Up'ards and the Down'ards. It depends which side of the river you were born on.",
+  "The Scottish law against football was only taken off the books in 1906.",
+  "The modern rules were agreed in a London pub in 1863. Biting was not allowed any more."
+ ],
+ "note": "The bans and the boots are in old records. The quote about large balls is translated from the order of 1314. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How many players were there?",
+   "options": [
+    "11 on each side",
+    "Hundreds",
+    "Two"
+   ],
+   "answer": 1,
+   "explain": "Whole villages."
+  },
+  {
+   "q": "What was the ball made of?",
+   "options": [
+    "A pig's bladder",
+    "Plastic",
+    "Wood"
+   ],
+   "answer": 0,
+   "explain": "Very bouncy."
+  },
+  {
+   "q": "What was the one big rule?",
+   "options": [
+    "No hands",
+    "No talking",
+    "Do not kill anybody on purpose"
+   ],
+   "answer": 2,
+   "explain": "It was a friendly."
+  },
+  {
+   "q": "What did Henry VIII own?",
+   "options": [
+    "Football boots",
+    "A whistle",
+    "A stadium"
+   ],
+   "answer": 0,
+   "explain": "For gardening."
+  },
+  {
+   "q": "Where can you still see it?",
+   "options": [
+    "In Rome",
+    "In Ashbourne",
+    "On the moon"
+   ],
+   "answer": 1,
+   "explain": "Mind the shop."
+  }
+ ]
+}

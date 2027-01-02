@@ -1,0 +1,106 @@
+{
+ "title": "The Great Wall of Rice",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE GREAT WALL OF RICE. This is the Great Wall of China. Everybody knows three things about it. It is one wall. You can see it from space. It kept everybody out. All three are wrong. “What DID I do all day, then?” “Good question.”",
+  "It is not one wall. It is lots of walls. They were built by different people, over about 2,000 years. Some of them are made of mud. Put them all together, and it is about 21,000 kilometres. That is half way round the Earth. “Just one more wall.” “That is what the LAST one said.”",
+  "The pretty stone bit is from the Ming emperors, about 500 years ago. Their builders had a secret. They mixed RICE into the cement. Sticky rice. It is so strong that plants still cannot get through it. “That was DINNER!” “Now it is a tower.”",
+  "It was horrible work. It was hot, and freezing, and steep. They carried it all up by hand. Or they tied it to goats. A lot of people died. Nobody counted them. People sang sad songs about it that are still known today.",
+  "If a soldier saw the enemy, he lit a fire. One fire, 100 enemies. Two fires, 500. Dried wolf poo made the best smoke, they said. The news could go 500 kilometres in a few hours. That is fast, for poo. “PASS THE POO!” “How MANY poos?”",
+  "Did it keep people out? Sometimes. Genghis Khan's army went round it. In 1644 the last Ming general simply opened a gate, and let the enemy in, because he was having a bad week. Walls are only as good as the man with the key. “Is it open?” “Oh, go ON, then.”",
+  "And space? No. It is very long, but it is only about as wide as a road. China's first astronaut, Yang Liwei, went up in 2003, and had a good look. He came home, and had to tell everybody that he had not seen it. “Nope. Nothing.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Great Wall of China, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+  },
+  {
+   "label": "Ming Great Wall, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ming_Great_Wall"
+  },
+  {
+   "label": "Wu Sangui, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wu_Sangui"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The builders want to make the wall stronger. What do they put in the cement?",
+  "options": [
+   "Honey",
+   "Sticky rice",
+   "Hair"
+  ],
+  "answer": 1,
+  "explain": "That was dinner!"
+ },
+ "recap": [
+  "The bits near Beijing have been fixed up. Lots of it is just a bump in a field.",
+  "People used to take bricks from the wall to build houses, and pig pens.",
+  "It was never just a wall. It was also a road for soldiers."
+ ],
+ "note": "The rice, the smoke signals and the gate are real. There was a bit more to the gate than a bad week. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How many walls is it?",
+   "options": [
+    "One",
+    "Lots",
+    "None"
+   ],
+   "answer": 1,
+   "explain": "Over about 2,000 years."
+  },
+  {
+   "q": "What is in the Ming cement?",
+   "options": [
+    "Sticky rice",
+    "Cheese",
+    "Gold"
+   ],
+   "answer": 0,
+   "explain": "Now it is a tower."
+  },
+  {
+   "q": "How did they send messages?",
+   "options": [
+    "By pigeon",
+    "By shouting",
+    "With fire and smoke"
+   ],
+   "answer": 2,
+   "explain": "Pass the poo!"
+  },
+  {
+   "q": "How did the enemy get in, in 1644?",
+   "options": [
+    "Somebody opened a gate",
+    "They flew",
+    "They dug"
+   ],
+   "answer": 0,
+   "explain": "He was having a bad week."
+  },
+  {
+   "q": "Can you see it from space with your eyes?",
+   "options": [
+    "Yes, easily",
+    "No, not really",
+    "Only on Tuesdays"
+   ],
+   "answer": 1,
+   "explain": "Ask Yang Liwei."
+  }
+ ]
+}

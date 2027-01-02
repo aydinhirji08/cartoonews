@@ -1,0 +1,106 @@
+{
+ "title": "One Jump, One Whistle and One Fart",
+ "background": "#fbe8d8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ONE JUMP, ONE WHISTLE AND ONE FART. England, about 1160. King Henry II rules half of France as well. He has a terrible temper, a difficult wife, and four awful sons. Once a year, at Christmas, one man makes him happy. His name is Roland. “Is it time yet?” “Almost, sire.”",
+  "After the Christmas dinner, the whole court went quiet. Lords, ladies, bishops. Roland walked into the middle of the hall. He bowed. He took a deep breath. “Here we go.” “What is he going to do?”",
+  "He jumped. He whistled. And he farted. All at the same time. “Hup! Wheee! PARRRP!”",
+  "The place went wild. The king cried with laughter. It is written down in Latin, in the official records of England: \"unum saltum et siffletum et unum bumbulum\". Yes. Bumbulum. “AGAIN! Do it AGAIN!” “How do you spell \"bumbulum\"?”",
+  "And this is the best bit. For that one fart, once a year, the king gave him a house and about 30 acres of land, in a village in Suffolk. It was his JOB. The fart was the rent. “So what do you do for a living?” “It is complicated.”",
+  "It went to his family, too. His children had to turn up at Christmas, and do it as well. Imagine the pressure. Imagine the beans. In the end, a later king said that it was not very dignified, and made them pay with money. “Dad, I CANNOT. I am nervous.” “Think of the HOUSE, son.”",
+  "People remember Henry for his laws, his castles, and for a fight with an archbishop. But in the royal records, next to the earls and the knights, there is Roland the Farter. He did his duty for his country. “So I COULD be a professional.” “No, Kevin.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Roland the Farter, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Roland_the_Farter"
+  },
+  {
+   "label": "Henry II of England, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Henry_II_of_England"
+  },
+  {
+   "label": "Flatulist, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Flatulist"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The whole court is watching. What does Roland do for the king?",
+  "options": [
+   "He sings a hymn",
+   "He jumps, whistles and farts, all at once",
+   "He juggles pigs"
+  ],
+  "answer": 1,
+  "explain": "Once a year, for a house."
+ },
+ "recap": [
+  "\"Bumbulum\" is a real medieval Latin word. Please use it.",
+  "He was not the only one. Medieval Ireland had professional farters, called \"braigetoír\". They got a seat at the king's feast, but not a good one.",
+  "The village was called Hemingstone. It is still there."
+ ],
+ "note": "The land, the jump, the whistle and the bumbulum are all in the royal records. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Roland do at Christmas?",
+   "options": [
+    "He cooked",
+    "A jump, a whistle and a fart",
+    "He told a story"
+   ],
+   "answer": 1,
+   "explain": "All at once."
+  },
+  {
+   "q": "What did he get for it?",
+   "options": [
+    "A house and land",
+    "A medal",
+    "A turkey"
+   ],
+   "answer": 0,
+   "explain": "About 30 acres."
+  },
+  {
+   "q": "What is a \"bumbulum\"?",
+   "options": [
+    "A drum",
+    "A bee",
+    "A fart"
+   ],
+   "answer": 2,
+   "explain": "In Latin."
+  },
+  {
+   "q": "What happened to his children?",
+   "options": [
+    "They had to do it too",
+    "They ran away",
+    "They became kings"
+   ],
+   "answer": 0,
+   "explain": "Think of the house."
+  },
+  {
+   "q": "How did it end?",
+   "options": [
+    "He exploded",
+    "A later king wanted money instead",
+    "It never ended"
+   ],
+   "answer": 1,
+   "explain": "It was not very dignified."
+  }
+ ]
+}

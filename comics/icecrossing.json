@@ -1,0 +1,110 @@
+{
+ "title": "Merry Christmas, We Are Here to Fight",
+ "background": "#e4ecf2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: MERRY CHRISTMAS, WE ARE HERE TO FIGHT. The Delaware River, Christmas night, 1776. George Washington has lost nearly every battle so far. His men have rags on their feet. In one week, most of them are allowed to go home. “We need a win.” “I need SOCKS.”",
+  "So he came up with a wild idea. They would cross the river in the dark, and attack the enemy at breakfast. It was full of ice. Then it began to sleet. “Tonight? On CHRISTMAS?” “They will never expect it.”",
+  "Fishermen from Marblehead rowed 2,400 men, 18 cannons and lots of horses across. Some of the fishermen were black, some were white. They did not lose a single soldier on the river. It took all night. “Everybody lean LEFT.” “Which left?”",
+  "They were three hours late. Then they marched nine miles in the snow. Two men lay down to rest, and froze to death. The others left blood on the road, because of their feet. “Keep going, boys. Please.”",
+  "The town of Trenton was full of Hessians: German soldiers, hired by Britain. They were not drunk, whatever people say. They were just very, very tired of false alarms. “Is that gunfire?” “It is always gunfire. Go back to bed.”",
+  "It was all over in about an hour. Washington captured around 900 men. A local man is said to have sent their colonel a note to warn him. It was found later, in his pocket. He had not read it. “SURRENDER!” “We have not had BREAKFAST!”",
+  "The famous painting shows him standing up in a tiny boat, with a flag that did not exist yet. They really used big, flat cargo boats. And everybody stood up, because the floor was full of icy water. “How do I look?” “Wet, sir.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Crossing the Delaware, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/George_Washington%27s_crossing_of_the_Delaware_River"
+  },
+  {
+   "label": "Battle of Trenton, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Trenton"
+  },
+  {
+   "label": "Johann Rall, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Johann_Rall"
+  },
+  {
+   "label": "The Marblehead fishermen, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marblehead_Regiment"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "What were the Hessians in Trenton doing when Washington attacked?",
+  "options": [
+   "Lying around drunk",
+   "Resting, after days of false alarms",
+   "Ice skating"
+  ],
+  "answer": 1,
+  "explain": "They were exhausted."
+ },
+ "recap": [
+  "Ten days later Washington won again, at Princeton. People started to believe that the war could be won.",
+  "Two of his officers that night, James Monroe and Alexander Hamilton, became famous later. Monroe was badly wounded in the shoulder.",
+  "The password was \"Victory or Death\"."
+ ],
+ "note": "The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did he attack at Christmas?",
+   "options": [
+    "Nobody would expect it",
+    "He wanted presents",
+    "It was warm"
+   ],
+   "answer": 0,
+   "explain": "And he was running out of time."
+  },
+  {
+   "q": "Who rowed the boats?",
+   "options": [
+    "The Hessians",
+    "Fishermen from Marblehead",
+    "Horses"
+   ],
+   "answer": 1,
+   "explain": "They were very good at it."
+  },
+  {
+   "q": "What was the colonel said to have in his pocket?",
+   "options": [
+    "A sandwich",
+    "A map",
+    "A warning note that he had not read"
+   ],
+   "answer": 2,
+   "explain": "Always read your messages."
+  },
+  {
+   "q": "How many men did Washington capture?",
+   "options": [
+    "About 900",
+    "Nine",
+    "None"
+   ],
+   "answer": 0,
+   "explain": "In about an hour."
+  },
+  {
+   "q": "What is wrong with the famous painting?",
+   "options": [
+    "It is upside down",
+    "The boat and the flag",
+    "There are no people in it"
+   ],
+   "answer": 1,
+   "explain": "It was painted 75 years later."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "The King Who Told the Sea to Stop",
+ "background": "#e2f0f8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE KING WHO TOLD THE SEA TO STOP. England, about 1030. The king is a Viking. Cnut rules England, Denmark, Norway and a bit of Sweden. He is the most powerful man in the north. Everybody around him sucks up to him ALL DAY. “You are so STRONG, sire.” “It is a spoon, Wulfric.”",
+  "You are the greatest king in the world, they said. Everything obeys you. You could do anything. Even the sea would stop for you. Cnut looked at them for a while. Right, he said. Get my chair. “Even the SEA, sire!” “Get. My. Chair.”",
+  "They carried his throne down to the beach. The tide was coming in. He sat down, right at the edge of the water. He was wearing his best shoes. “Is this... a picnic?” “Wait for it.”",
+  "He held up his hand. Sea, he shouted, you belong to ME. So does the land under my chair. I ORDER you to stop. Do not come up here, and do not wet the clothes or the feet of your master! “STOP!” “...”",
+  "The sea came in. It went over his shoes. It went up his legs. It went under his royal bottom. The chair floated a bit. Nobody said anything. “Hmm. It is not stopping.” “We can SEE that, sire.”",
+  "Cnut jumped up, dripping. There, he told them. Now everybody knows how empty and worthless the power of kings is. Only God can do that. So shut UP about it. “Any QUESTIONS?” “Would you like a towel?”",
+  "He hung his crown in a church, and never wore it again. And here is the sad bit. Today, people use his name for somebody who is stupid enough to THINK that he can stop the sea. He was the only one on that beach who knew that he could not. “Like King Cnut! What an idiot!” “I WAS MAKING A POINT!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Cnut, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cnut"
+  },
+  {
+   "label": "King Canute and the tide, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/King_Canute_and_the_tide"
+  },
+  {
+   "label": "Winchester Cathedral, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Winchester_Cathedral"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The king orders the sea to stop. What is he trying to prove?",
+  "options": [
+   "That he is a god",
+   "That he CANNOT do it",
+   "That he can swim"
+  ],
+  "answer": 1,
+  "explain": "His friends would not shut up."
+ },
+ "recap": [
+  "His name is also spelled Canute. Newsreaders have to be very careful with it.",
+  "He was the son of Sweyn Forkbeard, and the grandson of Harald Bluetooth. We told you that they would be back.",
+  "His bones are in Winchester Cathedral. In the English Civil War soldiers threw them through the windows, and now they are all mixed up with other kings."
+ ],
+ "note": "This was first written down about 100 years later, so it may be a legend. What he says about kings is from that version. The rest is invented.",
+ "quiz": [
+  {
+   "q": "Why was Cnut so annoyed?",
+   "options": [
+    "People kept flattering him",
+    "He was cold",
+    "He lost a shoe"
+   ],
+   "answer": 0,
+   "explain": "All day long."
+  },
+  {
+   "q": "What did he take to the beach?",
+   "options": [
+    "A ball",
+    "His throne",
+    "A towel"
+   ],
+   "answer": 1,
+   "explain": "He should have brought a towel."
+  },
+  {
+   "q": "What did the sea do?",
+   "options": [
+    "It stopped",
+    "It said sorry",
+    "It came in anyway"
+   ],
+   "answer": 2,
+   "explain": "Right up to his bottom."
+  },
+  {
+   "q": "What was his point?",
+   "options": [
+    "Kings are not that powerful",
+    "The sea is cold",
+    "He was the best"
+   ],
+   "answer": 0,
+   "explain": "He said so himself."
+  },
+  {
+   "q": "What do people get wrong today?",
+   "options": [
+    "His hair",
+    "They think he really believed that he could do it",
+    "His age"
+   ],
+   "answer": 1,
+   "explain": "It is so unfair."
+  }
+ ]
+}

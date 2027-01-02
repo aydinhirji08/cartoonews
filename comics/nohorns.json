@@ -1,0 +1,110 @@
+{
+ "title": "About the Horns",
+ "background": "#f8ead8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ABOUT THE HORNS. Right. We need to have a talk about the hat. Here is a Viking. You would know him anywhere. There is one problem. He would like to speak to the manager. “Hello! I am a Viking!” “Oh, for God's sake, Sven.”",
+  "Vikings did not have horns on their helmets. Not one helmet with horns has ever been found from the Viking Age. Think about it. Horns are a handle. For the other guy. “Ooh, lovely handles!” “LET GO!”",
+  "In fact, we have only found one nearly complete Viking helmet, ever. It was in Norway, in 1943. It is a plain iron bowl, with a bit to cover your nose. Most men just had a leather cap, or a hard head. “Practical.” “I could not afford one.”",
+  "So whose fault is it? An opera. In 1876, a German called Carl Emil Doepler was making costumes for Wagner's \"Ring\". He thought that horns would look amazing. He was right. That is the problem. “More horns! MORE!” “They did not really-”",
+  "It went everywhere. Paintings, adverts, cartoons, a football team in Minnesota. Within about 25 years, everybody in the world knew that Vikings had horns. Except for Vikings, because they were dead. “RAAAR!” “Oh, how accurate.”",
+  "Here is the annoying bit. There ARE two real helmets with horns. They were found in a bog in Denmark, at Viksø. But they are about 1,800 years older than the Vikings. They were for showing off to the gods. “HORNS! I KNEW it!” “Look at the date, Erik.”",
+  "So: no horns. But they did have blue tattoos, eyeliner, gold beads and very good hair. Be honest. That is a much better costume. “Is my eyeliner even?” “Fine. I will take it off.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Horned helmet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Horned_helmet"
+  },
+  {
+   "label": "Gjermundbu helmet, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gjermundbu_helmet"
+  },
+  {
+   "label": "The helmets from the bog, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Veksø_helmets"
+  },
+  {
+   "label": "Carl Emil Doepler, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carl_Emil_Doepler"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Who gave the Vikings their horns?",
+  "options": [
+   "The king of Norway",
+   "A costume designer for an opera",
+   "A cow"
+  ],
+  "answer": 1,
+  "explain": "More than 800 years too late."
+ },
+ "recap": [
+  "The Viking helmet was found on a farm called Gjermundbu. It was in nine pieces.",
+  "A writer who met Vikings in the 900s said that they wore eye make-up that never came off, men and women.",
+  "In 2021 scientists dated the two horned helmets from the bog to about 900 BC."
+ ],
+ "note": "The dialogue is invented. Sorry, Sven.",
+ "quiz": [
+  {
+   "q": "How many Viking helmets with horns have been found?",
+   "options": [
+    "None",
+    "Hundreds",
+    "Ten"
+   ],
+   "answer": 0,
+   "explain": "Not one."
+  },
+  {
+   "q": "What is wrong with horns in a fight?",
+   "options": [
+    "They itch",
+    "They are easy to grab",
+    "They are noisy"
+   ],
+   "answer": 1,
+   "explain": "Lovely handles."
+  },
+  {
+   "q": "Who made the horns famous?",
+   "options": [
+    "A cook",
+    "A king",
+    "An opera"
+   ],
+   "answer": 2,
+   "explain": "In 1876."
+  },
+  {
+   "q": "How old are the real horned helmets?",
+   "options": [
+    "Much older than the Vikings",
+    "Brand new",
+    "The same age"
+   ],
+   "answer": 0,
+   "explain": "They are from the Bronze Age."
+  },
+  {
+   "q": "What did some Vikings really wear?",
+   "options": [
+    "Sunglasses",
+    "Eyeliner",
+    "Kilts"
+   ],
+   "answer": 1,
+   "explain": "Men too."
+  }
+ ]
+}

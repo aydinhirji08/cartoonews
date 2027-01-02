@@ -1,0 +1,106 @@
+{
+ "title": "The Eight Hungry Toads",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE EIGHT HUNGRY TOADS. Luoyang, China, AD 132. This is Zhang Heng. He makes maps of the stars. He writes poems. He has worked out pi, nearly. And today he has made... this. It is a big pot, with dragons on it. “Ta-da!” “What is it FOR?”",
+  "Eight dragons. Each has a ball in its mouth. Under each dragon sits a bronze toad, with its mouth open. If there is an earthquake, he said, one dragon will drop its ball. Then you will know which way it was. “And the toad?” “The toad is for DRAMA.”",
+  "Everybody was polite about it. Then they waited. And waited. The toads looked hungry. Nothing happened. People started to giggle. “Any earthquakes today, Heng?” “It is not a CLOCK.”",
+  "One day: CLANG. A ball fell into a toad. The one in the north-west. But nobody had felt a thing. The cups had not even wobbled. So it does not work, they said. Ha ha ha. “The toad has had his lunch!” “Wait.”",
+  "A few days later a man on a horse came galloping in. There had been a huge earthquake. It was hundreds of kilometres away. In the north-west. “Everything fell DOWN!” “...The TOAD was right.”",
+  "Nobody laughed after that. The court used it to work out where to send help. It was more than 1,500 years before anybody in Europe made something like it. Then it got lost. We do not know how the inside worked. “Well done, Heng.” “Thank the toad.”",
+  "Since then, lots of very clever people have tried to build one. Some of them sort of work. Nobody knows if they have got it right. There is a crater on the Moon that is named after him. There are no toads on it. “MINE just fell over.” “Did you ask the toad?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Zhang Heng, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zhang_Heng"
+  },
+  {
+   "label": "Luoyang, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Luoyang"
+  },
+  {
+   "label": "Seismometer, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Seismometer"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "A ball drops, but nobody feels an earthquake. What happens next?",
+  "options": [
+   "Nothing",
+   "A messenger brings news of one",
+   "The toad speaks"
+  ],
+  "answer": 1,
+  "explain": "In the north-west."
+ },
+ "recap": [
+  "An old book says that it was nearly two metres wide.",
+  "He also said that the Moon does not shine. It only reflects the sun.",
+  "He worked out pi as about 3.16. Not bad, with no computer."
+ ],
+ "note": "The machine, the toads and the laughing are in an old history book. Some experts doubt that it worked as well as that. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the machine look for?",
+   "options": [
+    "Gold",
+    "Earthquakes",
+    "Toads"
+   ],
+   "answer": 1,
+   "explain": "And which way."
+  },
+  {
+   "q": "What did the dragons hold?",
+   "options": [
+    "Balls",
+    "Swords",
+    "Cakes"
+   ],
+   "answer": 0,
+   "explain": "In their mouths."
+  },
+  {
+   "q": "Where did the ball fall?",
+   "options": [
+    "In the soup",
+    "On the king",
+    "Into a toad"
+   ],
+   "answer": 2,
+   "explain": "Clang."
+  },
+  {
+   "q": "Why did people laugh at first?",
+   "options": [
+    "Nobody had felt anything",
+    "The toad was ugly",
+    "He fell over"
+   ],
+   "answer": 0,
+   "explain": "And then a horse came."
+  },
+  {
+   "q": "Do we know how it worked inside?",
+   "options": [
+    "Yes, it was clockwork",
+    "No",
+    "Yes, mice"
+   ],
+   "answer": 1,
+   "explain": "It got lost."
+  }
+ ]
+}

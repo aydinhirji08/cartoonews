@@ -1,0 +1,110 @@
+{
+ "title": "The Rent Is Due: 1,000 Eels",
+ "background": "#e2eee8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE RENT IS DUE: 1,000 EELS. England, about 1080. It is rent day. You have a hut, a muddy field, and a landlord. You do not have any money. Nobody has. There are hardly any coins. But you live next to a river. You know what that means. “Here you go!” “Lovely. They are still moving.”",
+  "Eels were perfect. They were everywhere. They were delicious, apparently. And if you smoked them, they lasted for months. People ate more eels than any other fish. So you could pay with them. “Eel pie. Eel stew. Eel... surprise.” “What is the surprise?”",
+  "There were proper rules. 25 eels were one \"stick\", because that is how many you could hang on a stick to smoke. Ten sticks made a \"bind\". Yes, somebody had to count them. Yes, they were slimy. “...twenty-three... twenty-four...” “That one just left.”",
+  "In 1086, King William wanted to know what everybody owned. He sent men to every village, and wrote it all down in the Domesday Book. It lists mills, pigs, ploughs, and more than half a MILLION eels a year. “How many EELS?” “Do not make me count again.”",
+  "One big group of monks did not have any stone, and wanted to build. Their neighbours had a stone quarry, but not enough fish. So they made a deal. Every year at Lent: 4,000 eels, for all of the stone that you can carry. A cathedral made of eels. “One wall, please.” “That will be 600 eels.”",
+  "There is a town in the east of England called Ely. It may mean \"the place of eels\". They still have an Eel Day there each year, with an eel-throwing competition. The eels are not real. Everybody is relieved, above all the eels. “Watch THIS!” “Mind my HAT!”",
+  "In the end there were enough coins, and the eels swam away from the story. Today they are badly endangered. One historian has worked out what it would all cost today. So next time that your rent goes up, just ask. Do you take eels? “I have got... 300?” “Get out.”"
+ ],
+ "sources": "Atlas Obscura, Time, Wikipedia",
+ "links": [
+  {
+   "label": "The Secret History of England's Eel Rents, Atlas Obscura",
+   "url": "https://atlasobscura.com/articles/medieval-eel-rent-map-england"
+  },
+  {
+   "label": "Domesday Book, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Domesday_Book"
+  },
+  {
+   "label": "Ely, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ely,_Cambridgeshire"
+  },
+  {
+   "label": "Eel, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eel"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "How many eels are in a \"stick\"?",
+  "options": [
+   "One",
+   "25",
+   "A million"
+  ],
+  "answer": 1,
+  "explain": "That is how many you could hang up to smoke."
+ },
+ "recap": [
+  "People paid rent in all sorts of other things too: eggs, honey, a pair of gloves, a rose, and once a jump, a whistle and a fart.",
+  "Nobody knew where baby eels came from until the 1920s. They swim all the way from the Sargasso Sea, near Bermuda.",
+  "Dutch eel boats were allowed to sell in the middle of London for hundreds of years."
+ ],
+ "note": "The numbers are from the work of the historian John Wyatt Greenlee. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did people pay in eels?",
+   "options": [
+    "It was a joke",
+    "There were hardly any coins",
+    "The king was an eel"
+   ],
+   "answer": 1,
+   "explain": "And there were lots of eels."
+  },
+  {
+   "q": "Why were they so useful?",
+   "options": [
+    "They kept for months if you smoked them",
+    "They were light",
+    "They could sing"
+   ],
+   "answer": 0,
+   "explain": "And everybody ate them."
+  },
+  {
+   "q": "What was the Domesday Book?",
+   "options": [
+    "A story",
+    "A menu",
+    "A list of what everybody owned"
+   ],
+   "answer": 2,
+   "explain": "With a lot of eels in it."
+  },
+  {
+   "q": "What did monks swap 4,000 eels for?",
+   "options": [
+    "Stone",
+    "A boat",
+    "A bell"
+   ],
+   "answer": 0,
+   "explain": "To build with."
+  },
+  {
+   "q": "What may the name \"Ely\" mean?",
+   "options": [
+    "Big church",
+    "Place of eels",
+    "Muddy field"
+   ],
+   "answer": 1,
+   "explain": "They have an Eel Day."
+  }
+ ]
+}

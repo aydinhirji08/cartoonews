@@ -1,0 +1,106 @@
+{
+ "title": "The Men Who Waited",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MEN WHO WAITED. Edo castle, Japan, April 1701. Lord Asano is 33. He has to learn how to greet some important guests. His teacher is called Kira. Kira is rude to him. He is rude every single day. “Wrong. Again.” “...”",
+  "One morning Lord Asano snapped. He pulled out a short sword, and cut Kira on the face. Nobody is allowed to do that in the castle. He was ordered to die that same day. Kira got a scar.",
+  "His castle was taken away. His 300 samurai were now \"ronin\": men with no master. Everybody waited for them to do something about it. Kira put guards on every door. “When do we go?” “Not yet.”",
+  "Their leader was called Oishi. He left his wife. He got drunk every night. He fell asleep in the street. A man saw him there, and was so disgusted that he spat on him. Kira's spies went home. That one is finished, they said. “Zzzz.” “You are a DISGRACE.”",
+  "It was an act. It had all been an act. On a snowy night in January 1703, nearly two years later, 47 men met in the dark. The youngest was Oishi's own son. He was about 15. “Now.” “We are all here.”",
+  "They broke in, found Kira, and killed him. They walked across the city to their lord's grave. They washed what they had brought, and put it down in front of him. Then they gave themselves up. They knew what would happen next. All but one of them were ordered to die, too.",
+  "They are buried next to him. It is the most famous story in Japan. The man who had spat on Oishi came to the grave, they say, to say that he was sorry. Were they heroes? Or was it a waste? People have argued about it for 300 years. “I did not know.” “Nobody was meant to.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Forty-seven rōnin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Forty-seven_rōnin"
+  },
+  {
+   "label": "Ōishi Yoshio, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ōishi_Yoshio"
+  },
+  {
+   "label": "Sengaku-ji, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sengaku-ji"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Everybody thinks that Oishi will get revenge. What does he do?",
+  "options": [
+   "He attacks at once",
+   "He pretends to be a drunk",
+   "He moves to China"
+  ],
+  "answer": 1,
+  "explain": "It was all an act."
+ },
+ "recap": [
+  "\"Ronin\" means something like \"wave man\": a samurai who just drifts.",
+  "There are films and plays about this every year. It is a winter tradition, like a Christmas film.",
+  "The graves are at a temple in Tokyo. There is always incense burning there."
+ ],
+ "note": "The attack is real history. Some details, like the man who spat, were added by later storytellers. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What is a ronin?",
+   "options": [
+    "A samurai with no master",
+    "A kind of hat",
+    "A priest"
+   ],
+   "answer": 0,
+   "explain": "There were 300 of them."
+  },
+  {
+   "q": "What did Oishi pretend to be?",
+   "options": [
+    "A king",
+    "A drunk",
+    "A ghost"
+   ],
+   "answer": 1,
+   "explain": "For nearly two years."
+  },
+  {
+   "q": "How many men met on the snowy night?",
+   "options": [
+    "7",
+    "4,700",
+    "47"
+   ],
+   "answer": 2,
+   "explain": "All here."
+  },
+  {
+   "q": "Where did they go afterwards?",
+   "options": [
+    "To the pub",
+    "To their lord's grave",
+    "To the sea"
+   ],
+   "answer": 1,
+   "explain": "And then they gave themselves up."
+  },
+  {
+   "q": "What do people still argue about?",
+   "options": [
+    "Whether they were right",
+    "What they had for lunch",
+    "Who was tallest"
+   ],
+   "answer": 0,
+   "explain": "For 300 years."
+  }
+ ]
+}

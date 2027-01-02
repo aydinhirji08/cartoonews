@@ -1,0 +1,110 @@
+{
+ "title": "The Girl Who Saved France",
+ "background": "#e6eaf4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE GIRL WHO SAVED FRANCE. France, 1429. The war with England has been going on for 92 years, and France is losing. Joan is a farmer's daughter. She cannot read. She says that voices have told her to save the country. “You are SIXTEEN.” “Seventeen.”",
+  "She cut her hair, put on men's clothes, and rode across enemy land to find the prince. People say that he hid in the crowd, and put somebody else on the throne, to test her. She walked straight up to him. “I am the prince.” “No. HE is.”",
+  "The city of Orléans had been surrounded for six months. She turned up with an army, a white flag and a suit of armour. She got hit by an arrow, above the breast. She cried. She had it taken out. Then she went back to the fight. In nine days, the English were gone. “They are running AWAY!” “Then what are you waiting for?”",
+  "She beat them again and again. In July she stood next to the prince in the cathedral at Reims, while they put the crown on his head. Four months earlier, she had been looking after sheep. “I could not have done it without you.” “No. You could not.”",
+  "In 1430 she was pulled off her horse, and caught. She was sold to the English. The king that she had crowned did not try to get her back. They put her on trial, and said that she was a witch. She was 19. She had no lawyer. “I did what I had to do.”",
+  "They tried to trick her with questions. Her answers were so clever that the men who wrote them down were amazed. But it had been decided before it started. On 30 May 1431, in the market place at Rouen, they burned her alive. She asked for a cross to look at.",
+  "One English soldier is said to have cried: we are lost, we have burned a saint. And they WERE lost. In 20 years, the English were out of France. Her mother fought until there was a new trial. In 1456 it said that Joan was innocent. In 1920 they made her a saint. “I always knew that she was telling the truth.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Joan of Arc, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Joan_of_Arc"
+  },
+  {
+   "label": "Siege of Orléans, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Orléans"
+  },
+  {
+   "label": "Trial of Joan of Arc, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Trial_of_Joan_of_Arc"
+  },
+  {
+   "label": "Rehabilitation trial of Joan of Arc, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rehabilitation_trial_of_Joan_of_Arc"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The prince hides in the crowd. What does Joan do?",
+  "options": [
+   "She bows to the wrong man",
+   "She walks right up to him",
+   "She goes home"
+  ],
+  "answer": 1,
+  "explain": "Nobody had told her."
+ },
+ "recap": [
+  "We have the record of her trial, word for word. So we know more about how she talked than about most kings of that time.",
+  "One of the reasons that they gave for killing her was that she wore trousers.",
+  "She never learned to read, but she learned to sign her name: Jehanne. Three of her letters with it are left."
+ ],
+ "note": "What the soldier said is from witnesses at the second trial. Some of the dialogue is close to what people remembered. The rest is invented.",
+ "quiz": [
+  {
+   "q": "What did Joan do before the war?",
+   "options": [
+    "She was a nun",
+    "She helped on her parents' farm",
+    "She was a soldier"
+   ],
+   "answer": 1,
+   "explain": "In a small village."
+  },
+  {
+   "q": "How long did it take her to save Orléans?",
+   "options": [
+    "Nine days",
+    "Nine years",
+    "One hour"
+   ],
+   "answer": 0,
+   "explain": "After six months of siege."
+  },
+  {
+   "q": "Who did not help her when she was caught?",
+   "options": [
+    "Her mother",
+    "The pope's cat",
+    "The king"
+   ],
+   "answer": 2,
+   "explain": "The one that she had crowned."
+  },
+  {
+   "q": "How old was she when she died?",
+   "options": [
+    "19",
+    "40",
+    "75"
+   ],
+   "answer": 0,
+   "explain": "She had no lawyer."
+  },
+  {
+   "q": "What did the second trial say?",
+   "options": [
+    "She was guilty",
+    "She was innocent",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explain": "Thanks to her mother."
+  }
+ ]
+}

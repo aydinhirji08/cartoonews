@@ -1,0 +1,102 @@
+{
+ "title": "The Day the War Stopped",
+ "background": "#e4eee8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE DAY THE WAR STOPPED. Belgium, 24 December 1914. It is freezing. The two sides have been killing each other for five months. In some places the trenches are so close that you can smell the other side's breakfast. Then the British see some lights. “Are those... Christmas TREES?” “It must be a trick.”",
+  "The Germans began to sing. \"Stille Nacht, heilige Nacht.\" It was \"Silent Night\". When they finished, the British clapped. Then they sang one back. They sang to each other for hours, in the dark. “ANOTHER ONE, FRITZ!” “YOU NOW, TOMMY!”",
+  "In the morning somebody shouted: \"You no shoot, we no shoot.\" One man climbed out, with his hands up. Then another. They met in the middle, and shook hands. “Merry Christmas?” “...Merry Christmas.”",
+  "First they buried their dead, who had been lying there for weeks. They stood together around the graves. In one place, a Scottish minister read the 23rd Psalm, and a German student read it after him. “The Lord is my shepherd.”",
+  "They swapped buttons, tobacco, sausages and hats. A British barber gave haircuts to Germans. Some of them kicked a football about. In one place, one team said that they had won 3-2. Nobody can prove it. “Just a little off the sides, please.” “Going anywhere nice?”",
+  "About 100,000 men joined in. The generals were furious. It must never happen again, they said. The next year they ordered guns to fire all through Christmas, to make sure. “They were being FRIENDLY?” “Shocking, sir.”",
+  "In one place it ended like this. A British captain fired three shots in the air, and put up a flag that said \"Merry Christmas\". A German captain put up one that said \"Thank you\". They both bowed. Then the war went on for four more years. “Good luck, Tommy.” “You too, Fritz.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Christmas truce, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Christmas_truce"
+  },
+  {
+   "label": "Alfred Anderson, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alfred_Anderson_(veteran)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The British see lights along the enemy trench, and hear a noise. What is it?",
+  "options": [
+   "An attack",
+   "The Germans are singing carols",
+   "A party for a general"
+  ],
+  "answer": 1,
+  "explain": "\"Silent Night\"."
+ },
+ "recap": [
+  "It was not everywhere. On the same day, in other places, about 80 British soldiers were killed.",
+  "Some Germans had worked as waiters and barbers in London before the war. One asked a British soldier to post a letter to his girlfriend there.",
+  "The last man who could remember it, Alfred Anderson from Scotland, died in 2005. He was 109. What he remembered most was the silence."
+ ],
+ "note": "The trees, the barber, the graves and the three shots all come from letters and diaries. The dialogue is mostly invented.",
+ "quiz": [
+  {
+   "q": "What did the Germans put on their trenches?",
+   "options": [
+    "Flags",
+    "Christmas trees with candles",
+    "Cakes"
+   ],
+   "answer": 1,
+   "explain": "The British thought that it was a trap."
+  },
+  {
+   "q": "What was the first thing that they did together?",
+   "options": [
+    "They buried the dead",
+    "They played football",
+    "They had lunch"
+   ],
+   "answer": 0,
+   "explain": "They had been lying there for weeks."
+  },
+  {
+   "q": "What did a barber do?",
+   "options": [
+    "He hid",
+    "He sang",
+    "He cut the enemy's hair"
+   ],
+   "answer": 2,
+   "explain": "With very sharp scissors."
+  },
+  {
+   "q": "What did the generals think?",
+   "options": [
+    "They were furious",
+    "They joined in",
+    "They did not notice"
+   ],
+   "answer": 0,
+   "explain": "They made sure that it did not happen again."
+  },
+  {
+   "q": "How did it end in one place?",
+   "options": [
+    "With a fight",
+    "With three shots in the air, and a bow",
+    "With a storm"
+   ],
+   "answer": 1,
+   "explain": "Very politely."
+  }
+ ]
+}

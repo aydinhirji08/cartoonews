@@ -1,0 +1,106 @@
+{
+ "title": "8,000 Men in a Hole",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: 8,000 MEN IN A HOLE. Near Xi'an, China, March 1974. It has not rained for months. Some farmers are digging a well. About four metres down, they hit something hard. It is a head. “It is LOOKING at me!” “Is there any water?”",
+  "It was made of clay. They were not sure what to do. Some people thought that it was bad luck. Some people used the bits as pots. They sold a few arrowheads for scrap. “It holds the door.” “I do not like its FACE.”",
+  "Then the experts came. There was not one soldier. There was a whole ARMY, in rows, under the ground. There are about 8,000 of them. They are guarding the First Emperor, who died in 210 BC. “There are MORE!” “How MANY more?”",
+  "Every face is different. They had a few kinds of nose, and a few kinds of ear, and then somebody finished each one off by hand. Even their hair is different. There is one with a bit of a tummy. “Who is that one?” “That is Dave. From the kitchen.”",
+  "And they were not grey. They were painted: pink, green, purple, red. But when they come out of the wet ground, the paint curls up and falls off. It can take about four minutes. “He was PINK a second ago!” “Put him BACK!”",
+  "It took about 700,000 people to build the tomb, and nearly 40 years. Many of them were prisoners, and they never went home. Their graves are there, too. They do not have a clay army.",
+  "The emperor's own tomb is under that hill. It is still shut. We do not know how to open it without wrecking it. So it stays shut. One of the farmers got a job at the museum, signing books. “Who shall I make it out to?” “To DAVE!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Terracotta Army, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+  },
+  {
+   "label": "Mausoleum of the First Qin Emperor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mausoleum_of_the_First_Qin_Emperor"
+  },
+  {
+   "label": "Qin Shi Huang, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
+  }
+ ],
+ "guess": {
+  "beforePanel": 1,
+  "q": "Some farmers are digging for water. What do they find?",
+  "options": [
+   "Gold",
+   "A clay head",
+   "A train"
+  ],
+  "answer": 1,
+  "explain": "It is looking at me!"
+ },
+ "recap": [
+  "They also found clay horses, acrobats, musicians, and bronze ducks.",
+  "The swords were still sharp.",
+  "Scientists have now worked out how to keep the paint on some of them."
+ ],
+ "note": "The farmers, the paint and the numbers are real. Dave is not. Probably. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What were the farmers looking for?",
+   "options": [
+    "Water",
+    "A king",
+    "Potatoes"
+   ],
+   "answer": 0,
+   "explain": "It had not rained."
+  },
+  {
+   "q": "About how many soldiers are there?",
+   "options": [
+    "8",
+    "8,000",
+    "8 million"
+   ],
+   "answer": 1,
+   "explain": "In rows."
+  },
+  {
+   "q": "What is special about their faces?",
+   "options": [
+    "They have no nose",
+    "They move",
+    "They are all different"
+   ],
+   "answer": 2,
+   "explain": "That is Dave."
+  },
+  {
+   "q": "What happens to the paint?",
+   "options": [
+    "It falls off in minutes",
+    "It glows",
+    "It smells"
+   ],
+   "answer": 0,
+   "explain": "Put him back!"
+  },
+  {
+   "q": "Who has opened the emperor's own tomb?",
+   "options": [
+    "The farmers",
+    "Nobody",
+    "The king of France"
+   ],
+   "answer": 1,
+   "explain": "It is still shut."
+  }
+ ]
+}

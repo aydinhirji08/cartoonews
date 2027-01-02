@@ -1,0 +1,106 @@
+{
+ "title": "The Emperor's Crickets",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE EMPEROR'S CRICKETS. China, about 1430. This is the Xuande emperor. He is good at his job. The country is rich, and at peace. He can paint. He can write. And he has one tiny little hobby. It has six legs. “Shhh. Listen.” “...Is that a BUG?”",
+  "Cricket fighting. You put two boys in a pot. They shout at each other. They wrestle. The loser runs away. The winner sings. He LOVED it. He could watch it all day. “BITE him, Thunder!” “Sire, the tax report.”",
+  "He sent out an order. Every town must send me its best crickets. Officials went mad. They knocked on every door. People crawled about in the grass at midnight, with lamps. The price went up. A good cricket cost more than a horse. “Is THAT a cricket?” “It is a RAISIN.”",
+  "There is a story from that time. A man gave his best horse for one champion cricket. His wife just wanted to have a look at it. She opened the pot. It jumped out. A chicken ate it. The story goes downhill from there. “It was so QUICK.” “That was our HORSE.”",
+  "He had special pots made for them, blue and white, with flowers and dragons. They had tiny plates, and tiny beds. Each one is a masterpiece. They had a cup of tea, and the crickets had a bowl each. “Goodnight, Thunder.” “I sleep on a MAT.”",
+  "He died when he was only 36. His mother was furious about the crickets. She had every single pot smashed. For 500 years people said: the cricket pots? That is just a story. “ALL of them.” “Even THUNDER's?”",
+  "Then, in 1993, workmen were digging in the old pottery town. They found a big pile of smashed blue and white pots. They had been broken on purpose. Somebody stuck them back together. They were just the right size for a cricket. “It has got a little DOOR!” “Hello, Thunder.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Xuande Emperor, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Xuande_Emperor"
+  },
+  {
+   "label": "Cricket fighting, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cricket_fighting"
+  },
+  {
+   "label": "Jingdezhen, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jingdezhen"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The emperor is dead. What does his mother do with the cricket pots?",
+  "options": [
+   "Sells them",
+   "Smashes all of them",
+   "Puts flowers in them"
+  ],
+  "answer": 1,
+  "explain": "Even Thunder's?"
+ },
+ "recap": [
+  "Only male crickets sing and fight.",
+  "People still hold cricket fights in China. Champions can cost thousands of dollars.",
+  "A whole book about looking after crickets was written by a prime minister, about 1250. He was not a good prime minister."
+ ],
+ "note": "The orders, the pots and the find are real. The chicken is from a famous old story. Thunder is invented, and so is the dialogue.",
+ "quiz": [
+  {
+   "q": "What was the emperor's hobby?",
+   "options": [
+    "Cricket fighting",
+    "Golf",
+    "Knitting"
+   ],
+   "answer": 0,
+   "explain": "Bite him, Thunder!"
+  },
+  {
+   "q": "What did a good cricket cost?",
+   "options": [
+    "Nothing",
+    "More than a horse",
+    "A raisin"
+   ],
+   "answer": 1,
+   "explain": "The price went up."
+  },
+  {
+   "q": "What happened to the champion in the story?",
+   "options": [
+    "It flew away",
+    "It became king",
+    "A chicken ate it"
+   ],
+   "answer": 2,
+   "explain": "It was so quick."
+  },
+  {
+   "q": "What were the pots like?",
+   "options": [
+    "Blue and white, with dragons",
+    "Plastic",
+    "Green"
+   ],
+   "answer": 0,
+   "explain": "Goodnight, Thunder."
+  },
+  {
+   "q": "When were the smashed pots found?",
+   "options": [
+    "1393",
+    "1993",
+    "Last week"
+   ],
+   "answer": 1,
+   "explain": "So it was true."
+  }
+ ]
+}

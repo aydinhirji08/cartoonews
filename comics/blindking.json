@@ -1,0 +1,106 @@
+{
+ "title": "The Blind King",
+ "background": "#e4e4ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BLIND KING. Crécy, in France, 26 August 1346. The English and French armies are about to fight. With the French is King John of Bohemia. He is 50, and a soldier. For ten years he has been blind. “Tell me what you see.” “Flags, sire. A lot of flags.”",
+  "The French knights were in a hurry. It was late, and it had just rained. Everybody wanted to be first. They pushed past their own side, and charged uphill, through the mud. They did not wait for orders. “CHARGE!” “WAIT! I said WAIT!”",
+  "The English had thousands of men with longbows. A good one could shoot ten arrows in a minute. They came down like snow, one man wrote. The knights fell, and the next row rode over them. They charged about 15 times.",
+  "The blind king sat on his horse, listening. He asked where his son was. They did not want to tell him that his son had gone. He could hear that they were losing. “Take me forward. I want to strike one blow.” “Sire...”",
+  "His knights would not leave him. But they were afraid that they would lose him in the crowd. So they tied the reins of their horses to his, all together. And they rode into the battle.",
+  "They got right into the fighting. The next morning they were found lying around their king. Their horses were still tied to each other.",
+  "The Prince of Wales, who was 16, had fought there too. People say that he stood by the old king's body, and took his badge to honour him: a feather, and two words in German. \"Ich dien.\" I serve. Princes of Wales still use it. “I will remember him.”"
+ ],
+ "sources": "Jean Froissart, Wikipedia",
+ "links": [
+  {
+   "label": "John of Bohemia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_of_Bohemia"
+  },
+  {
+   "label": "Battle of Crécy, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Crécy"
+  },
+  {
+   "label": "Prince of Wales's feathers, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Prince_of_Wales%27s_feathers"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The king is blind, and the battle is being lost. What does he ask for?",
+  "options": [
+   "To be taken home",
+   "To be led forward",
+   "A chair"
+  ],
+  "answer": 1,
+  "explain": "One blow with his sword."
+ },
+ "recap": [
+  "More than 1,200 French knights died, and perhaps thousands of others. Far fewer English were killed.",
+  "The badge has three feathers now. You can see it on the Welsh rugby shirt, and on some old 2p coins.",
+  "His son did get away. He became the Emperor Charles IV, and made Prague one of the most beautiful cities in Europe."
+ ],
+ "note": "This is from Jean Froissart, who talked to people who had been there. Historians think that the story of the feather is probably a legend. Most of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was different about King John of Bohemia?",
+   "options": [
+    "He was blind",
+    "He was nine",
+    "He was French"
+   ],
+   "answer": 0,
+   "explain": "For ten years."
+  },
+  {
+   "q": "Why did the French lose so many men?",
+   "options": [
+    "They were asleep",
+    "They charged uphill into arrows",
+    "They had no horses"
+   ],
+   "answer": 1,
+   "explain": "About 15 times."
+  },
+  {
+   "q": "What did the blind king want?",
+   "options": [
+    "To go home",
+    "To eat",
+    "To fight one last time"
+   ],
+   "answer": 2,
+   "explain": "One blow."
+  },
+  {
+   "q": "How did his knights stay with him?",
+   "options": [
+    "They tied their horses together",
+    "They held hands",
+    "They shouted"
+   ],
+   "answer": 0,
+   "explain": "They were found like that."
+  },
+  {
+   "q": "What does \"Ich dien\" mean?",
+   "options": [
+    "I win",
+    "I serve",
+    "I see"
+   ],
+   "answer": 1,
+   "explain": "It is still used."
+  }
+ ]
+}

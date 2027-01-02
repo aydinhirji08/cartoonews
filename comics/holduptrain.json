@@ -1,0 +1,106 @@
+{
+ "title": "Hold Up the Train",
+ "background": "#e4eaf0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HOLD UP THE TRAIN. Halifax, Nova Scotia, 6 December 1917. A French ship, the Mont-Blanc, is coming into the harbour. Nobody has been told what is on it. It is packed with almost 3,000 tons of explosives. Another ship, the Imo, is in the way. “We should tell them what we are carrying.”",
+  "They bumped into each other, quite slowly. There were some sparks. Then there was a fire. The crew of the Mont-Blanc jumped into their boats, and rowed for the shore. They shouted a warning, in French. Nobody understood it. “ELLE VA SAUTER!” “What is he saying?”",
+  "It was a wonderful fire, with balls of flame going up in the air. Hundreds of people came to their windows to look. Children stopped on their way to school. “Look at THAT!”",
+  "Vince Coleman worked at the railway station, right next to it. A sailor told him what was on the ship. He started to run. Then he remembered something. A train from Saint John was due in a few minutes, with about 300 people on it. “The train.”",
+  "He went back to his desk, and tapped out a message. \"Hold up the train. Ammunition ship afire in harbor making for Pier 6 and will explode. Guess this will be my last message. Good-bye boys.\" “Hold up the train.”",
+  "At 9.04 the ship blew up. It was the biggest explosion that people had ever made, until the atom bomb. Nearly 2,000 people died, and 9,000 were hurt. Vince Coleman was one of them. The train had stopped.",
+  "The next day there was a blizzard. Boston sent a train full of doctors and nurses through the snow. Halifax has never forgotten. Every year it sends Boston a giant Christmas tree. “Every YEAR?” “For more than fifty years now.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Halifax Explosion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Halifax_Explosion"
+  },
+  {
+   "label": "Vince Coleman, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vince_Coleman_(train_dispatcher)"
+  },
+  {
+   "label": "SS Mont-Blanc, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/SS_Mont-Blanc"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The ship is going to explode. He can still run away. What does he do?",
+  "options": [
+   "He runs",
+   "He goes back to stop the train",
+   "He hides"
+  ],
+  "answer": 1,
+  "explain": "He knew what it meant."
+ },
+ "recap": [
+  "The explosion threw the ship's anchor nearly four kilometres. It is still where it landed.",
+  "So many people were hurt in the eyes by flying glass that Canada became a world leader in looking after the blind.",
+  "His message helped as well in another way. It was how the rest of the country found out, and help set off straight away."
+ ],
+ "note": "This is a serious one. The message is real, and there are a few slightly different versions of it. The train may have been running late anyway, but he did not know that. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was on the Mont-Blanc?",
+   "options": [
+    "Nearly 3,000 tons of explosives",
+    "Wine",
+    "Mail"
+   ],
+   "answer": 0,
+   "explain": "And nobody had been told."
+  },
+  {
+   "q": "Why did nobody understand the warning?",
+   "options": [
+    "It was too quiet",
+    "It was in French",
+    "It was in code"
+   ],
+   "answer": 1,
+   "explain": "They thought that it was just a fire."
+  },
+  {
+   "q": "What did Vince Coleman remember?",
+   "options": [
+    "His lunch",
+    "His hat",
+    "A train full of people was coming"
+   ],
+   "answer": 2,
+   "explain": "So he went back."
+  },
+  {
+   "q": "What was his last message?",
+   "options": [
+    "\"Hold up the train\"",
+    "\"Help\"",
+    "\"Happy Christmas\""
+   ],
+   "answer": 0,
+   "explain": "And \"Good-bye boys.\""
+  },
+  {
+   "q": "What does Halifax send to Boston?",
+   "options": [
+    "A lobster",
+    "A Christmas tree",
+    "A card"
+   ],
+   "answer": 1,
+   "explain": "To say thank you."
+  }
+ ]
+}

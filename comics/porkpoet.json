@@ -1,0 +1,106 @@
+{
+ "title": "The Poet and the Pork",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE POET AND THE PORK. China, 1079. This is Su Shi. He is the best poet in the country. He is funny. He is popular. He cannot keep his mouth shut. He has written a rude poem about the new tax. “It RHYMES.” “Oh, we noticed.”",
+  "They put him in prison for 100 days. They went through all of his poems, looking for insults. There were a LOT. His brother offered to give up his own job to get him out. “\"The worm in the tree.\" Is that the prime minister?” “It is a WORM.”",
+  "They did not kill him. They sent him to a tiny, muddy town by the river. He had no money. He got a bit of land on the east side of the hill. So he called himself Dongpo: Mr East Slope. “It is very... brown.” “Welcome!”",
+  "The pork there was cheap. Rich people would not eat it. Poor people did not know how to cook it. He wrote a poem about it: a little water, a small fire, and do NOT rush it. It will be ready when it is ready. “Do not touch the lid.” “But I am HUNGRY.”",
+  "He had nothing, and he wrote the best things that he ever wrote. One night he came home drunk, and his servant was snoring so loudly that he could not hear him knock. So he stood there, listened to the river, and made a poem. “Knock knock.” “ZZZZZZZ.”",
+  "They let him come back. He was rude again. They sent him away again. And again. The last time was to an island at the very edge of the map, with snakes. He ate the oysters. He wrote to his son: tell nobody how good they are, or they will ALL want to be sent here. “Terrible place. AWFUL.” “You have had 40.”",
+  "In Hangzhou he dug out the lake, and people sent him pork to say thank you. He cooked it all, and gave it back to the workers. You can still order it: Dongpo pork. Very few people remember the prime minister. “Extra fat?” “Is there any other kind?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Su Shi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Su_Shi"
+  },
+  {
+   "label": "Dongpo pork, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dongpo_pork"
+  },
+  {
+   "label": "West Lake, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/West_Lake"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Su Shi has been sent away. He has no money. What does he get famous for?",
+  "options": [
+   "Fighting",
+   "Slow-cooked pork",
+   "Singing"
+  ],
+  "answer": 1,
+  "explain": "Do not rush it."
+ },
+ "recap": [
+  "He was also a painter, a doctor of sorts, and an engineer. He built a long path across the lake in Hangzhou. It is still there.",
+  "He tried to make his own wine. Everybody who drank it got a bad tummy.",
+  "When his biggest enemy in politics was old, Su Shi went to see him. They wrote poems together."
+ ],
+ "note": "The trial, the poem about pork, the snoring and the letter about oysters are all real, in our words. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Su Shi get into trouble?",
+   "options": [
+    "A rude poem",
+    "A stolen pig",
+    "A fight"
+   ],
+   "answer": 0,
+   "explain": "It rhymed."
+  },
+  {
+   "q": "What does Dongpo mean?",
+   "options": [
+    "Big Pig",
+    "East Slope",
+    "Sad Poet"
+   ],
+   "answer": 1,
+   "explain": "Where he had his land."
+  },
+  {
+   "q": "What is his tip for cooking pork?",
+   "options": [
+    "Shout at it",
+    "Add chocolate",
+    "Do not rush it"
+   ],
+   "answer": 2,
+   "explain": "It will be ready when it is ready."
+  },
+  {
+   "q": "What did he find on the far island?",
+   "options": [
+    "Very good oysters",
+    "Gold",
+    "A palace"
+   ],
+   "answer": 0,
+   "explain": "Tell nobody."
+  },
+  {
+   "q": "What did he do with the thank-you pork?",
+   "options": [
+    "Sold it",
+    "Cooked it for the workers",
+    "Buried it"
+   ],
+   "answer": 1,
+   "explain": "You can still order it."
+  }
+ ]
+}

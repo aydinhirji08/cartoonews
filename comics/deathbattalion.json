@@ -1,0 +1,102 @@
+{
+ "title": "Maria Asked the Tsar",
+ "background": "#f2e6ea",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: MARIA ASKED THE TSAR. Tomsk, in Siberia, 1914. Maria Bochkareva is 25, and has had a horrible life. War breaks out. She goes to the army office, and says that she wants to join. They tell her to go and be a nurse. “I want to fight.” “Ha ha! Next!”",
+  "So she spent her last money on a telegram to the tsar himself. Everybody in the office thought that it was very funny. Then he wrote back. He said yes. “Where do I get my boots?” “He said WHAT?”",
+  "The men teased her, and pinched her. She punched them. Then they saw her in battle. She crawled out at night, and dragged wounded men back. About 50 of them, the first time. She was wounded again and again. They stopped laughing. “Who IS she?” “That is Yashka. Do not touch her.”",
+  "By 1917 Russian soldiers had had enough. Thousands were walking home. Maria said: let me make a battalion of women. If women are fighting, the men will be too ashamed to stop. About 2,000 joined. She was so strict that only 300 were left. “No giggling! NO GIGGLING!” “Yes, sir! Ma'am! Sir!”",
+  "In July they were told to attack. The men in the next trench held a meeting, to vote on whether to join in. They were still talking hours later. So the women went over the top without them. “Are they STILL voting?” “Let us go.”",
+  "They took three lines of trenches. They captured about 200 Germans, who could not believe who had captured them. Then they had to come back, because nobody was behind them. “These are WOMEN?” “Hands UP.”",
+  "After the revolution the new government arrested her. She got away, and met the US president and the king of England. She went home, because she could not stay away. In 1920 she was shot. She was 30. They cleared her name in 1992. “She never learned to read until she was grown up.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Maria Bochkareva, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maria_Bochkareva"
+  },
+  {
+   "label": "Women's Battalion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Women%27s_Battalion"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The army laughs at her. Whom does she write to?",
+  "options": [
+   "Her mother",
+   "The tsar",
+   "A newspaper"
+  ],
+  "answer": 1,
+  "explain": "And he said yes."
+ },
+ "recap": [
+  "They all had their heads shaved. Their badge was a skull and crossbones, and they were called the Battalion of Death.",
+  "Maria could not write much, so she told her life story to a journalist in America. It became a book called \"Yashka\".",
+  "Other armies had women in secret. Russia was the only big country in the war to put them in the front line on purpose."
+ ],
+ "note": "The telegram, the vote and the prisoners are from her own book and from other reports. Some of her numbers may be too high. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the army tell Maria to do at first?",
+   "options": [
+    "Be a nurse",
+    "Be a general",
+    "Be quiet"
+   ],
+   "answer": 0,
+   "explain": "She did not want to."
+  },
+  {
+   "q": "How did she get in?",
+   "options": [
+    "In disguise",
+    "The tsar gave her permission",
+    "She climbed a wall"
+   ],
+   "answer": 1,
+   "explain": "She sent him a telegram."
+  },
+  {
+   "q": "Why did she start a women's battalion?",
+   "options": [
+    "For fun",
+    "To save money",
+    "To make the men ashamed to stop fighting"
+   ],
+   "answer": 2,
+   "explain": "It did not really work on the men."
+  },
+  {
+   "q": "What were the men doing while the women attacked?",
+   "options": [
+    "Holding a meeting",
+    "Sleeping",
+    "Cooking"
+   ],
+   "answer": 0,
+   "explain": "They were voting on it."
+  },
+  {
+   "q": "How did the Germans feel?",
+   "options": [
+    "Happy",
+    "Very surprised",
+    "Bored"
+   ],
+   "answer": 1,
+   "explain": "They had been captured by women."
+  }
+ ]
+}

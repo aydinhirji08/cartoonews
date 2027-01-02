@@ -1,0 +1,106 @@
+{
+ "title": "The Last Emperor Wanted a Bike",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE LAST EMPEROR WANTED A BIKE. Beijing, 1908. Puyi is two. Some men come to his house at night, and take him away. He screams. He bites. At the palace they put him on a huge, cold throne. He cries: I want to go HOME. His dad says: it will all be over soon. “I WANT TO GO HOME!” “What did he just SAY?”",
+  "People thought that it was very bad luck to say that. They were right. In 1912, when he was six, China got rid of emperors. But nobody told HIM. They let him stay in the palace, and go on pretending. “I am emperor of everything!” “Yes. Of this... bit.”",
+  "Everybody had to do what he said. Every grown-up had to bow. Nobody could tell him off. He had hundreds of servants. He once told one of them to eat dirt, to see if he would. He did. A small boy should not have that. “Do it.” “Yes, Your Majesty.”",
+  "When he was 13, he got a teacher: a tall Scotsman called Reginald Johnston. He told him about the world. He got him glasses. His old ladies said that an emperor does NOT wear glasses. And he got him a BICYCLE. “Left foot. Right foot.” “WHEEE!”",
+  "There was a problem. Every door in the palace had a big wooden step, to keep out ghosts. They had been there for 500 years. He could not get over them on his bike. So he had them all sawn off. “The GHOSTS!” “They can have a go, too.”",
+  "In 1924 soldiers threw him out. The Japanese army said: come with us, and be emperor again. He said yes. It was a trick. He was a puppet, in a country that they had stolen. Terrible things were done there in his name. He signed what they gave him.",
+  "After the war he was locked up for 14 years. He learned to tie his own shoes. He was over 40. Then they let him go. He got a job as a gardener in Beijing. He got a bus pass. One day he bought a ticket to the palace. He had to queue. “Ticket, please.” “I used to live here.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Puyi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Puyi"
+  },
+  {
+   "label": "Reginald Johnston, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reginald_Johnston"
+  },
+  {
+   "label": "Forbidden City, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Forbidden_City"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The young emperor cannot ride his bike through the palace. What does he do?",
+  "options": [
+   "He gives up",
+   "He saws off all the doorsteps",
+   "He buys a horse"
+  ],
+  "answer": 1,
+  "explain": "The ghosts!"
+ },
+ "recap": [
+  "You can still see the cut steps in the Forbidden City.",
+  "A story says that he found his old cricket pot behind the throne, and gave it to a child. That is only in the film.",
+  "When he got married, his wife was 16. They were both nearly as lost as each other."
+ ],
+ "note": "His first words on the throne, the bike, the steps and the garden are in his own book. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How old was Puyi when he became emperor?",
+   "options": [
+    "Two",
+    "22",
+    "82"
+   ],
+   "answer": 0,
+   "explain": "I want to go home!"
+  },
+  {
+   "q": "What happened when he was six?",
+   "options": [
+    "He got a dog",
+    "China got rid of emperors",
+    "He ran away"
+   ],
+   "answer": 1,
+   "explain": "But he stayed in the palace."
+  },
+  {
+   "q": "What did his Scottish teacher get him?",
+   "options": [
+    "A kilt",
+    "A sword",
+    "Glasses and a bicycle"
+   ],
+   "answer": 2,
+   "explain": "Wheee!"
+  },
+  {
+   "q": "What were the steps meant to keep out?",
+   "options": [
+    "Ghosts",
+    "Mice",
+    "Bikes"
+   ],
+   "answer": 0,
+   "explain": "They can have a go, too."
+  },
+  {
+   "q": "What was his last job?",
+   "options": [
+    "King",
+    "Gardener",
+    "Bus driver"
+   ],
+   "answer": 1,
+   "explain": "I used to live here."
+  }
+ ]
+}

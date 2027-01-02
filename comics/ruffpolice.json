@@ -1,0 +1,106 @@
+{
+ "title": "Your Collar Is Under Arrest",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: YOUR COLLAR IS UNDER ARREST. London, 1560s. It started with a little frill at the neck. Then somebody had a bigger one. Then somebody had a bigger one than THAT. Soon you could not see your own feet. This is a ruff. “I need a longer spoon.” “So do I.”",
+  "The secret was starch. It is a goo, made from wheat. It makes cloth stand up. A Dutch lady called Mistress Dinghen moved to London, and charged a fortune to teach people how to do it. Preachers called starch \"the devil's liquor\". “It is only FLOUR.” “It is EVIL flour.”",
+  "You had to iron it round hot sticks, one fold at a time. It took hours. One ruff could be made of six metres of cloth. If it rained, it was all over. It went flop, like a wet lettuce. “It is RAINING! Get me INSIDE!” “It is one drop, sir.”",
+  "The queen thought that things had gone too far. HER ruff could be huge. Yours could not. There were laws about what you could wear. Purple silk? Only for royals. Velvet? How much do you earn? “How big is that?” “It is... a bib?”",
+  "So men stood at the gates of London, with rulers and scissors. If your ruff was too wide, they cut it. If your sword was too long, they broke it. They once did it to the French ambassador. The queen had to say sorry. “Snip.” “That is my NECK!”",
+  "There were trouser police as well. In 1565 a servant called Richard Walweyn was arrested for wearing \"a very monstrous and outrageous great pair of hose\". They took them off him, and hung them up in public, so that everybody could look. “It is COLD.” “It is the LAW.”",
+  "None of it worked. You cannot tell people what to wear. By 1620 ruffs were out, and floppy collars were in. The laws were thrown out in 1604. Your school has a uniform because... well. Somebody is always standing by the gate with a ruler. “It is ONE sock.” “It is the wrong sock.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Ruff, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ruff_(clothing)"
+  },
+  {
+   "label": "Sumptuary law, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sumptuary_law"
+  },
+  {
+   "label": "Elizabethan collar, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Elizabethan_collar"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Your collar is too wide. You get to the city gate. What happens?",
+  "options": [
+   "They clap",
+   "They cut it with scissors",
+   "You have to buy a hat"
+  ],
+  "answer": 1,
+  "explain": "Snip."
+ },
+ "recap": [
+  "The wire frame that held a ruff up was called a \"supportasse\", or an \"underpropper\".",
+  "Starch came in colours. Yellow was very cool, until a famous murderer wore it to be hanged.",
+  "Dogs wear a big cone after the vet. It is called an Elizabethan collar."
+ ],
+ "note": "The laws, the scissors, the ambassador and the trousers are all real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What made a ruff stand up?",
+   "options": [
+    "Starch",
+    "Glue",
+    "Magic"
+   ],
+   "answer": 0,
+   "explain": "The devil's liquor."
+  },
+  {
+   "q": "What was a ruff's worst enemy?",
+   "options": [
+    "Cats",
+    "Rain",
+    "Cake"
+   ],
+   "answer": 1,
+   "explain": "Like a wet lettuce."
+  },
+  {
+   "q": "What did the men at the gate have?",
+   "options": [
+    "Cakes",
+    "A list of names",
+    "Rulers and scissors"
+   ],
+   "answer": 2,
+   "explain": "Snip."
+  },
+  {
+   "q": "What was Richard Walweyn arrested for?",
+   "options": [
+    "Enormous trousers",
+    "Stealing",
+    "Singing"
+   ],
+   "answer": 0,
+   "explain": "They hung them up."
+  },
+  {
+   "q": "What is a dog's cone called?",
+   "options": [
+    "A woof",
+    "An Elizabethan collar",
+    "A lampshade"
+   ],
+   "answer": 1,
+   "explain": "Now you know why."
+  }
+ ]
+}

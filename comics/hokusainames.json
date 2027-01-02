@@ -1,0 +1,106 @@
+{
+ "title": "He Changed His Name 30 Times",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE CHANGED HIS NAME 30 TIMES. Edo, about 1800. This is an artist. At the moment he is called Hokusai. He has been Shunro. He has been Sori. He will be about 30 different people. It is very hard to send him a letter. “Is Mr Sori in?” “He moved. And he is not Mr Sori.”",
+  "He was so messy that, when his house got too dirty, he did not clean it. He moved. He moved 93 times. Once, he moved three times in ONE day. “Father. There is a fish on the floor.” “Time to go!”",
+  "In 1804 he painted a monk at a festival, in front of a crowd. He used a broom, and buckets of ink. It was about 200 square metres. Nobody could see what it was until they climbed onto the roofs. “It is a... road?” “It is a FACE!”",
+  "Another time he painted birds on two grains of rice. And once, for the shogun, he painted a blue line, dipped a CHICKEN'S feet in red paint, and chased it across. \"Autumn leaves on a river,\" he said. He won. “It... WORKS.” “Thank you, chicken.”",
+  "He worked with his daughter, Oi. She was brilliant. She was so like him that some of \"his\" late pictures may be hers. She hated housework, too. “I did the hands.” “She is better at hands.”",
+  "At about 70, when he had been hit by lightning, lost his money, and had a stroke, he made his most famous picture: a giant wave. You have seen it. It is on your friend's socks. He said that nothing he did before he was 70 was any good. “NOW I am getting somewhere.” “You are SEVENTY.”",
+  "He wanted to live to 110. By then, he said, every dot would be alive. He got to 88. At the end, he said: \"If I had just five more years, I could be a real painter.\" By then he was calling himself the Old Man Mad About Art. “Five more years.” “You ARE a real painter, Dad.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Hokusai, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hokusai"
+  },
+  {
+   "label": "Katsushika Ōi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Katsushika_Ōi"
+  },
+  {
+   "label": "The Great Wave off Kanagawa, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Hokusai has to paint for the shogun. He has blue paint, red paint, and a...",
+  "options": [
+   "Chicken",
+   "Horse",
+   "Sword"
+  ],
+  "answer": 0,
+  "explain": "Thank you, chicken."
+ },
+ "recap": [
+  "He made about 30,000 pictures.",
+  "When he was old, he drew a lion every morning, for good luck.",
+  "The wave picture first cost about as much as two bowls of noodles."
+ ],
+ "note": "The names, the moves and the giant face are real. The chicken is a famous story, and might be just that. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Hokusai keep changing?",
+   "options": [
+    "His name",
+    "His nose",
+    "His shoes"
+   ],
+   "answer": 0,
+   "explain": "About 30 times."
+  },
+  {
+   "q": "Why did he move house 93 times?",
+   "options": [
+    "He liked boxes",
+    "His houses got too dirty",
+    "Ghosts"
+   ],
+   "answer": 1,
+   "explain": "There is a fish on the floor."
+  },
+  {
+   "q": "What did he use to paint the giant face?",
+   "options": [
+    "A toothbrush",
+    "A horse",
+    "A broom"
+   ],
+   "answer": 2,
+   "explain": "And buckets of ink."
+  },
+  {
+   "q": "Who else painted, and was brilliant?",
+   "options": [
+    "His daughter, Oi",
+    "His dog",
+    "The shogun"
+   ],
+   "answer": 0,
+   "explain": "She is better at hands."
+  },
+  {
+   "q": "How old was he when he made the famous wave?",
+   "options": [
+    "17",
+    "About 70",
+    "110"
+   ],
+   "answer": 1,
+   "explain": "Now I am getting somewhere."
+  }
+ ]
+}

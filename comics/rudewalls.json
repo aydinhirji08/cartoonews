@@ -1,0 +1,110 @@
+{
+ "title": "I Was Here, And So Was My Bum",
+ "background": "#fbe8d8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: I WAS HERE, AND SO WAS MY BUM. Pompeii, a few years before the volcano. There is no internet. But there are walls. More than 11,000 bits of writing have been found here. Nearly all of it is rubbish. It is wonderful. “Nobody will ever see this.” “It is on MY HOUSE.”",
+  "One is at an inn. It is a review. \"We have wet the bed,\" it says. \"I admit it, it was wrong. If you ask why: there was no pot.\" One star. “It is only fair to warn people.” “My MATTRESS!”",
+  "There are adverts for elections. \"The late-night drinkers all ask you to vote for Vatia.\" \"So do all the people who are asleep.\" And: \"So do the thieves.\" His enemies had been busy. “I did not ASK the thieves!” “They really like you, though.”",
+  "In a bar, two men fought over a girl called Iris. On the wall, Severus wrote that she did not love Successus the weaver. Successus wrote back. Then Severus wrote again. It is the oldest comment war that we can still read. “You are just JEALOUS!” “She said she HATES you!”",
+  "There are fans as well. \"Celadus the Thracian makes all the girls sigh.\" He was a gladiator. It was found in the gladiators' own barracks. So it is possible that he wrote it himself. “Who could have written THIS?” “You have got paint on you.”",
+  "Some are just lovely. \"We two dear friends were here, for ever.\" Some are just counting. Some are kids, practising the alphabet. And a lot of them are willies. SO many willies. “Hee hee hee.” “Marcus. Put the nail DOWN.”",
+  "Somebody finally got fed up. They wrote that they were amazed that the wall had not fallen down, with so much boring rubbish written on it. They wrote that on the wall. “It is in THREE different places!” “A classic.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Roman graffiti, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Roman_graffiti"
+  },
+  {
+   "label": "Pompeii, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pompeii"
+  },
+  {
+   "label": "Looking after Pompeii, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Conservation_issues_of_Pompeii_and_Herculaneum"
+  },
+  {
+   "label": "Fascinus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fascinus"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Two men are arguing about a girl. Where do they do it?",
+  "options": [
+   "In court",
+   "On the wall of a bar",
+   "By pigeon"
+  ],
+  "answer": 1,
+  "explain": "Anybody could read the replies."
+ },
+ "recap": [
+  "Graffiti tell us how ordinary people really spoke. Their spelling mistakes show how Latin slowly turned into Italian.",
+  "Willies were good luck charms in Rome. People hung them over the door, or round a baby's neck.",
+  "One bit of writing has helped to change the date of the volcano. It was written in October, so many experts think that it blew up later than August."
+ ],
+ "note": "The graffiti are real, and we have put them in our own words. The people talking are invented.",
+ "quiz": [
+  {
+   "q": "What did the guest at the inn confess?",
+   "options": [
+    "He broke a plate",
+    "He wet the bed",
+    "He ate the soap"
+   ],
+   "answer": 1,
+   "explain": "There was no pot."
+  },
+  {
+   "q": "Who wanted people to vote for Vatia?",
+   "options": [
+    "The thieves, said the wall",
+    "The dogs",
+    "The emperor"
+   ],
+   "answer": 0,
+   "explain": "His enemies probably painted it."
+  },
+  {
+   "q": "Who was Celadus?",
+   "options": [
+    "A baker",
+    "A poet",
+    "A gladiator"
+   ],
+   "answer": 2,
+   "explain": "He made all the girls sigh."
+  },
+  {
+   "q": "Why did Romans draw so many willies?",
+   "options": [
+    "They were good luck",
+    "They were maps",
+    "They were adverts"
+   ],
+   "answer": 0,
+   "explain": "Also because it was funny."
+  },
+  {
+   "q": "What did somebody write about the wall?",
+   "options": [
+    "It was pretty",
+    "It should have fallen down under all that rubbish",
+    "It was for sale"
+   ],
+   "answer": 1,
+   "explain": "They wrote it on the wall."
+  }
+ ]
+}

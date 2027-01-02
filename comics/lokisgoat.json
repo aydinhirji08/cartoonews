@@ -1,0 +1,110 @@
+{
+ "title": "The Worst Way to Make a Girl Laugh",
+ "background": "#e4f2ea",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WORST WAY TO MAKE A GIRL LAUGH. Another Viking story. The gods have killed a giant. His daughter Skadi turns up in full armour, with a spear, and she is furious. The gods do not want a war. They offer her a deal. “You OWE me.” “What would you like?”",
+  "She wanted two things. A husband. And somebody had to make her laugh. She had not laughed since her father died, and she said that they would never manage it. “Good luck.” “I know a joke about a goat.”",
+  "First, the husband. She could pick any god she liked. But she could only see their feet. She looked for the cleanest and prettiest feet, hoping that they belonged to gorgeous Baldur. “THOSE. Those are Baldur's.”",
+  "They were not. They belonged to Njord, the old god of the sea. His feet were so clean because he stood in water all day. He was a bit old for her. “Hello, wife!” “Oh, for f-”",
+  "Now, the laugh. Loki walked in with a goat. He tied one end of a rope to the goat's beard. He tied the other end round his own... let us say, private area. “Watch THIS.” “Loki, no.”",
+  "The goat pulled. Loki pulled. Both of them screamed. Back and forth they went, each one yelling louder than the other, until the rope gave way, and Loki fell right into Skadi's lap. “AAAAAAAAAA!”",
+  "And she laughed. She could not help it. There was no war. As for the marriage, she hated the seagulls, and he hated the wolves. They tried nine nights at each place, and then lived apart. They were both much happier. “HA! Oh, you IDIOT!” “Worth it. Ow.”"
+ ],
+ "sources": "The Prose Edda, Wikipedia",
+ "links": [
+  {
+   "label": "Skadi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Skaði"
+  },
+  {
+   "label": "Njord, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Njörðr"
+  },
+  {
+   "label": "Loki, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Loki"
+  },
+  {
+   "label": "Prose Edda, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Prose_Edda"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "She has to laugh, or there will be a war. What does Loki bring?",
+  "options": [
+   "A joke book",
+   "A goat and some rope",
+   "Flowers"
+  ],
+  "answer": 1,
+  "explain": "Do not try this at home."
+ },
+ "recap": [
+  "Skadi went around on skis, with a bow. She is a goddess of winter and hunting.",
+  "Some people think that the name Scandinavia comes from Skadi. Nobody is sure.",
+  "We know this story because an Icelandic politician, Snorri Sturluson, wrote it down in about 1220."
+ ],
+ "note": "This is a myth, and the goat part really is in it. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was Skadi angry?",
+   "options": [
+    "The gods had killed her father",
+    "They ate her lunch",
+    "She lost her skis"
+   ],
+   "answer": 0,
+   "explain": "She came ready for a fight."
+  },
+  {
+   "q": "How did she have to pick a husband?",
+   "options": [
+    "By his singing",
+    "By his feet",
+    "By his hat"
+   ],
+   "answer": 1,
+   "explain": "She picked the cleanest."
+  },
+  {
+   "q": "Whose feet were they?",
+   "options": [
+    "Thor's",
+    "Baldur's",
+    "Njord's"
+   ],
+   "answer": 2,
+   "explain": "He stood in the sea all day."
+  },
+  {
+   "q": "What did Loki tie the rope to?",
+   "options": [
+    "A goat, and himself",
+    "A boat",
+    "Thor"
+   ],
+   "answer": 0,
+   "explain": "Ow."
+  },
+  {
+   "q": "Why did the marriage not work?",
+   "options": [
+    "They spoke different languages",
+    "She liked mountains, and he liked the sea",
+    "He was a giant"
+   ],
+   "answer": 1,
+   "explain": "Nine nights at each was plenty."
+  }
+ ]
+}

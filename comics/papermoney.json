@@ -1,0 +1,106 @@
+{
+ "title": "The Money That Is Not There",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MONEY THAT IS NOT THERE. Sichuan, China, about 990. Money here is made of iron. It is heavy. It is worth nearly nothing. To buy a kilo of salt you need more than a kilo of coins. To buy a horse, you need a horse. “My shopping bag is a CART.” “My back.”",
+  "So some shopkeepers had an idea. Leave your coins with me, they said. I will give you a bit of paper that says so. When you want them, come and get them. People began to pay each other with the paper. “It is the same as money.” “It is a LEAF.”",
+  "It was magic. It was light. You could put it in your sock. The only problem was that some of the shopkeepers wrote more bits of paper than they had coins. Then they spent the coins. Then they were not in. “OPEN UP!” “We are closed.”",
+  "In 1024 the government took over. It printed the world's first real banknotes. They were called jiaozi. That is not the same as the dumplings. But it sounds very like it. “Ten jiaozi.” “With SAUCE?”",
+  "They had pictures, and red and black ink. Later ones had a warning, too. If you copy this, we will cut your head off. If you tell us who copied it, you get a reward. It was printed on the money. There is nothing like being clear. “Read the small print.” “It is quite BIG print.”",
+  "Then a government had a war, and no money. And it thought: hang on. We have a machine that makes money. So it made more. And more. Soon you needed a whole basket of it to buy an egg. Nobody had seen that before. Everybody has seen it since. “Just print some MORE!” “Sire, NO.”",
+  "Later the Mongols made paper money for the whole empire. Marco Polo went home to Italy, and told people: they use PAPER. They laughed at him. Europe did not have proper banknotes until 1661. Look in your wallet. Same leaf. “It works if everybody believes it.” “And if they stop?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Jiaozi banknotes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jiaozi_(currency)"
+  },
+  {
+   "label": "Banknote, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Banknote"
+  },
+  {
+   "label": "History of Chinese currency, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Chinese_currency"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The emperor needs money for a war. What does he do?",
+  "options": [
+   "He sells a horse",
+   "He prints more money",
+   "He asks his mum"
+  ],
+  "answer": 1,
+  "explain": "Sire, no."
+ },
+ "recap": [
+  "Coins had a square hole in them, so that you could carry 1,000 on a string.",
+  "Sweden had the first real banknotes in Europe. Their coins were so heavy that one of them weighed nearly 20 kilos.",
+  "China stopped using paper money in the 1400s, because nobody trusted it any more."
+ ],
+ "note": "The iron coins, the notes, the warning and the inflation are all real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was wrong with iron money?",
+   "options": [
+    "It was heavy",
+    "It was yellow",
+    "It smelled of fish"
+   ],
+   "answer": 0,
+   "explain": "My shopping bag is a cart."
+  },
+  {
+   "q": "Who made the first paper money?",
+   "options": [
+    "The emperor",
+    "Shopkeepers",
+    "Monks"
+   ],
+   "answer": 1,
+   "explain": "It is a leaf."
+  },
+  {
+   "q": "What was printed on the notes?",
+   "options": [
+    "A joke",
+    "A recipe",
+    "A warning"
+   ],
+   "answer": 2,
+   "explain": "About your head."
+  },
+  {
+   "q": "What happens if you print too much?",
+   "options": [
+    "It is worth less and less",
+    "Everybody is rich",
+    "It glows"
+   ],
+   "answer": 0,
+   "explain": "A basket for an egg."
+  },
+  {
+   "q": "Who did not believe Marco Polo?",
+   "options": [
+    "The Mongols",
+    "People in Italy",
+    "His horse"
+   ],
+   "answer": 1,
+   "explain": "Paper?"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "The Last Samurai Was Not Tom",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE LAST SAMURAI WAS NOT TOM. Japan, 1877. This is Saigo Takamori. He is a giant. He loves dogs, eels, and doing the right thing. Ten years ago he helped to throw out the last shogun. Now he is about to fight the people that he put in charge. “It is complicated.”",
+  "The new government wanted a modern Japan, and fast. Trains. Trousers. An army of ordinary men. It said to the samurai: cut off your hair. Then it said: no more wages. Then it said: no more swords. “Sign here.” “No SWORDS?”",
+  "Saigo went home to the south. He hunted, and farmed, and set up some schools. His students were young, and angry, and had been samurai until last Tuesday. One night, without asking him, they stole the army's gunpowder. “We did it for YOU, sir!” “...Oh, damn.”",
+  "So he led them. 30,000 samurai marched on Tokyo. And they did not only have swords. They had rifles, and cannons. But the other side had more of everything, and steamships, and the telegraph. “We have HONOUR!” “They have a railway.”",
+  "They got stuck outside a castle for 50 days. They ran out of bullets. They melted down metal bowls to make more. At Tabaruzaka the two sides fired so much that the bullets hit each other in the air, and stuck together. “That was my soup bowl.” “It is a bullet now.”",
+  "On 24 September 1877 there were about 500 left, on a hill, against 30,000 soldiers. At dawn they ran down with their swords. By seven in the morning it was over. So were the samurai, after about 700 years.",
+  "Twelve years later the government forgave him. There is a statue of him in Tokyo. He is not on a horse. He is not in armour. He is in his old house robe, walking his dog. People say that his wife was furious. He would NEVER go out dressed like that. “He had NICE clothes!” “I like the dog.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Saigō Takamori, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Saigō_Takamori"
+  },
+  {
+   "label": "Satsuma Rebellion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Satsuma_Rebellion"
+  },
+  {
+   "label": "Battle of Shiroyama, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Shiroyama"
+  }
+ ],
+ "guess": {
+  "beforePanel": 7,
+  "q": "Japan puts up a statue of the last great samurai. What is he doing?",
+  "options": [
+   "Fighting a dragon",
+   "Walking his dog",
+   "Riding a train"
+  ],
+  "answer": 1,
+  "explain": "In his old robe."
+ },
+ "recap": [
+  "People could not believe that he was dead. For years they said that they could see him in the planet Mars.",
+  "The stuck-together bullets are in museums.",
+  "In films, samurai do not use guns. In real life, they had loved guns since 1543."
+ ],
+ "note": "The war, the bowls, the stuck bullets and the statue are real. There were lots of reasons for the war, not only swords. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Saigo love?",
+   "options": [
+    "Dogs and eels",
+    "Tax",
+    "Trousers"
+   ],
+   "answer": 0,
+   "explain": "And the right thing."
+  },
+  {
+   "q": "What did the new government take away?",
+   "options": [
+    "Their shoes",
+    "Their swords",
+    "Their mums"
+   ],
+   "answer": 1,
+   "explain": "And their wages."
+  },
+  {
+   "q": "What did his students steal?",
+   "options": [
+    "A train",
+    "A cake",
+    "Gunpowder"
+   ],
+   "answer": 2,
+   "explain": "Oh, damn."
+  },
+  {
+   "q": "What did they melt to make bullets?",
+   "options": [
+    "Metal bowls",
+    "Coins",
+    "Swords"
+   ],
+   "answer": 0,
+   "explain": "That was my soup bowl."
+  },
+  {
+   "q": "What is his statue wearing?",
+   "options": [
+    "Armour",
+    "An old house robe",
+    "A suit"
+   ],
+   "answer": 1,
+   "explain": "His wife was furious."
+  }
+ ]
+}

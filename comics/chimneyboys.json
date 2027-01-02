@@ -1,0 +1,106 @@
+{
+ "title": "The Children in the Chimneys",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE CHILDREN IN THE CHIMNEYS. London, 1850s. Every house has coal fires, so every house has chimneys. They have to be cleaned, or they catch fire. Some of them are as narrow as a book is tall. A grown-up does not fit. A child does. “In you go, lad.” “It is DARK up there.”",
+  "They were called climbing boys. There were girls, too. Some were five years old. Poor parents sold them to a master sweep, for a few pounds. They slept under their own sacks of soot. They washed about three times a year. “I am six.” “I am eight. I will show you.”",
+  "You pushed yourself up with your knees and your elbows. At first they bled. The masters rubbed salt water in, to make them hard. If you stopped, because you were scared, somebody might light some straw underneath you.",
+  "Sometimes they got stuck. The soot fell on them, and they could not breathe. In February 1875 a boy called George Brewster was sent up a chimney in a hospital near Cambridge. He was 11. They had to pull the wall down. He died soon after.",
+  "There had been laws against it since 1788. There were four of them. Nobody checked. Rich people said: but brushes make such a mess on the carpet. One man would not give up: Lord Shaftesbury. He had been trying for 35 years. “It would mean dust on the CURTAINS.” “He was ELEVEN.”",
+  "After George, he stood up in Parliament, and told them about him. This time they did it properly. From 1875 every sweep had to have a licence, and the police had to check. No more children. And it worked. George was the last one. “That is the end of it.” “I will see to it, my lord.”",
+  "There is a plaque for him now. It went up in 2022. He is the youngest person in Britain to have an official blue one. Some people say that it is lucky to have a chimney sweep at a wedding. Next time that you hear that, think of George. “He was my age.” “Yes. He was.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Chimney sweep, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chimney_sweep"
+  },
+  {
+   "label": "Lord Shaftesbury, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Anthony_Ashley-Cooper,_7th_Earl_of_Shaftesbury"
+  },
+  {
+   "label": "The Water-Babies, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Water-Babies,_A_Fairy_Tale_for_a_Land_Baby"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "There are already four laws against using children. Why does it still happen?",
+  "options": [
+   "Nobody checks",
+   "Nobody knows",
+   "The children like it"
+  ],
+  "answer": 0,
+  "explain": "Dust on the curtains."
+ },
+ "recap": [
+  "A book called \"The Water-Babies\" came out in 1863. It is about a climbing boy. It made a lot of people angry about it.",
+  "A machine with brushes had been around since 1803. It worked well.",
+  "About 138 million children in the world still have to work today. Many of those jobs are dangerous."
+ ],
+ "note": "This is a sad one, and it is all true. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did they use children?",
+   "options": [
+    "They were small",
+    "They were fast",
+    "They were loud"
+   ],
+   "answer": 0,
+   "explain": "A grown-up does not fit."
+  },
+  {
+   "q": "How often did they wash?",
+   "options": [
+    "Every day",
+    "About three times a year",
+    "Never"
+   ],
+   "answer": 1,
+   "explain": "They slept under the soot."
+  },
+  {
+   "q": "How old was George Brewster?",
+   "options": [
+    "31",
+    "21",
+    "11"
+   ],
+   "answer": 2,
+   "explain": "In 1875."
+  },
+  {
+   "q": "Who kept fighting for a proper law?",
+   "options": [
+    "Lord Shaftesbury",
+    "The sweeps",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "For 35 years."
+  },
+  {
+   "q": "What was different about the 1875 law?",
+   "options": [
+    "It was longer",
+    "The police had to check",
+    "It was a secret"
+   ],
+   "answer": 1,
+   "explain": "And it worked."
+  }
+ ]
+}

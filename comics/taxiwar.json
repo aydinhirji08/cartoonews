@@ -1,0 +1,102 @@
+{
+ "title": "The Meters Were Running",
+ "background": "#f6e2d8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE METERS WERE RUNNING. Paris, September 1914. The German army is about 50 kilometres away. The French government has already run away. A general called Gallieni is in charge of the city, and he needs to get soldiers to the front. Tonight. “Where are the TRAINS?” “They are full, sir.”",
+  "So he called every taxi in Paris. Policemen stopped them in the street, and told the passengers to get out. By that evening, hundreds of little red Renaults were lined up by the river. “Everybody OUT. The army needs it.” “But I am late for the OPERA!”",
+  "They put four or five soldiers in each one, and drove off in the dark without any lights. Most of the men had never been in a car before. “It has SEATS!” “How do I open the window? I feel sick.”",
+  "They got lost. They broke down. They crashed into each other. When two lines of taxis met on a small road, all of the drivers got out and shouted. They were from Paris. “MOVE, you IDIOT!” “There is a WAR on!”",
+  "They carried about 5,000 men. It was not many, in a battle with two million. But people heard about it, and it cheered everybody up. The Germans were pushed back. Paris was saved. “Keep the change!” “What change?”",
+  "And here is the best bit. The drivers had kept their meters running. The army had to pay the bill. It came to 70,102 francs. “HOW much?” “It was night rate, General.”",
+  "They only got about a quarter of what was on the meter. One of the taxis is in the army museum in Paris. Its top speed is 45 kilometres an hour. Downhill. “THIS saved Paris?” “It helped. Mind the door.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "First Battle of the Marne, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne"
+  },
+  {
+   "label": "Joseph Gallieni, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Gallieni"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The taxis have helped to save Paris. What do the drivers want now?",
+  "options": [
+   "A medal",
+   "To be paid, because the meters were running",
+   "A nap"
+  ],
+  "answer": 1,
+  "explain": "70,102 francs."
+ },
+ "recap": [
+  "It was the first time in history that a big group of soldiers had been driven to a battle in cars.",
+  "Gallieni did not get much credit at the time. \"I do not know who won the Battle of the Marne,\" the commander, Joffre, said later, \"but I know who would have lost it.\"",
+  "After the battle, both sides dug trenches. They hardly moved for three years."
+ ],
+ "note": "The bill is real. The number of taxis is argued about: it was somewhere between 600 and 1,100. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Gallieni need taxis?",
+   "options": [
+    "There were not enough trains",
+    "He liked red",
+    "He was going to the opera"
+   ],
+   "answer": 0,
+   "explain": "And he was in a hurry."
+  },
+  {
+   "q": "How many soldiers went in each taxi?",
+   "options": [
+    "One",
+    "Four or five",
+    "Fifty"
+   ],
+   "answer": 1,
+   "explain": "It was a squeeze."
+  },
+  {
+   "q": "What did the drivers forget to turn off?",
+   "options": [
+    "The lights",
+    "The radio",
+    "Nothing. They left the meters on deliberately"
+   ],
+   "answer": 2,
+   "explain": "Business is business."
+  },
+  {
+   "q": "How important were the taxis really?",
+   "options": [
+    "They were more of a boost to spirits",
+    "They won it alone",
+    "They never arrived"
+   ],
+   "answer": 0,
+   "explain": "5,000 men out of two million."
+  },
+  {
+   "q": "What happened after the battle?",
+   "options": [
+    "The war ended",
+    "Both sides dug trenches",
+    "Everybody went home"
+   ],
+   "answer": 1,
+   "explain": "And stayed in them."
+  }
+ ]
+}

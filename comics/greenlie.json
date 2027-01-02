@@ -1,0 +1,106 @@
+{
+ "title": "The Biggest Lie in Real Estate",
+ "background": "#e6f4e6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BIGGEST LIE IN REAL ESTATE. Iceland, 982. Erik the Red has red hair, and a temper to match. His family had to leave Norway because of some killings. Now he has been thrown out of Iceland. Because of some killings. “Three years. Get OUT.” “HE borrowed MY planks!”",
+  "Where do you go, when you have been banned from two countries? You go further. He had heard that there was something out to the west. He sailed until he bumped into it. “Oh, wow. It is...”",
+  "...ice. It is the biggest island in the world, and 80 per cent of it is covered in ice. Some of it is three kilometres thick. Erik explored it for three years. Then he went home to sell it. “I can work with this.”",
+  "But what should he call it? He said that people would be much keener to go there if it had a nice name. “I will call it... GREENLAND.” “Is it green?”",
+  "People LOVED it. Iceland was full, and everybody was hungry. In about 985, 25 ships set off, packed with families, cows, sheep and beds. They were very excited about all of the green. “I am going to grow ROSES!” “Mm-hm.”",
+  "The sea was terrible. Of the 25 ships, only 14 got there. Some turned back. Others were lost, with everybody on board.",
+  "To be fair, there were a few green bits, by the fjords, in summer. They farmed there for about 450 years. Then the last of them vanished. It may have been the cold, or money. Erik got what he wanted, though. He was finally the boss. “Where are the ROSES, Erik?” “They are resting.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Erik the Red, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Erik_the_Red"
+  },
+  {
+   "label": "Vikings in Greenland, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Norse_settlements_in_Greenland"
+  },
+  {
+   "label": "Hvalsey Church, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hvalsey_Church"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Erik wants people to move to an island that is mostly ice. What does he call it?",
+  "options": [
+   "Iceland",
+   "Greenland",
+   "Nopeland"
+  ],
+  "answer": 1,
+  "explain": "It is still working."
+ },
+ "recap": [
+  "So Iceland is quite green, and Greenland is mostly ice. Thank Floki and Erik.",
+  "The last we hear of them is a wedding, in 1408, at Hvalsey church. The walls of the church are still standing.",
+  "The ancestors of today's Inuit people moved into Greenland at about the same time. They knew how to live with the cold, and they stayed."
+ ],
+ "note": "The saga really does say that he picked the name to attract people. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was Erik thrown out of Iceland?",
+   "options": [
+    "He killed people",
+    "He sang too loud",
+    "He stole a boat"
+   ],
+   "answer": 0,
+   "explain": "It started with some planks."
+  },
+  {
+   "q": "How much of Greenland is ice?",
+   "options": [
+    "None",
+    "About 80 per cent",
+    "Half"
+   ],
+   "answer": 1,
+   "explain": "Some of it is 3 km thick."
+  },
+  {
+   "q": "Why did he choose that name?",
+   "options": [
+    "It was green",
+    "It was his favourite colour",
+    "So that people would come"
+   ],
+   "answer": 2,
+   "explain": "He said so himself."
+  },
+  {
+   "q": "How many of the 25 ships got there?",
+   "options": [
+    "14",
+    "All of them",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "The sea was terrible."
+  },
+  {
+   "q": "What was the last thing we heard from them?",
+   "options": [
+    "A joke",
+    "A wedding",
+    "A letter to Erik"
+   ],
+   "answer": 1,
+   "explain": "In 1408."
+  }
+ ]
+}

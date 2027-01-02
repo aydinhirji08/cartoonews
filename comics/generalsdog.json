@@ -1,0 +1,106 @@
+{
+ "title": "The General's Dog",
+ "background": "#f6ead8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE GENERAL'S DOG. Pennsylvania, October 1777. Washington has just lost the Battle of Germantown, in thick fog. His tired army has marched away. And a small dog has come with them. “Is that one of ours?” “It is the only one who looks happy.”",
+  "Somebody looked at the collar. It had a name on it: General Howe. This was the dog of the enemy commander, the man who had just beaten them. “We have got his DOG!” “Finally, a PRISONER.”",
+  "Some of the men wanted to keep it. They had lost the capital city. They had lost the battle. They felt that they were owed a dog. “Can we call him Victory?” “No.”",
+  "Washington loved dogs. He had dozens of them at home, with names like Sweet Lips, Drunkard, Tipsy and Madame Moose. He had this one fed and brushed. “Who is a good boy? Who is a good BOY?” “I have never seen him smile.”",
+  "Then he sent it home, under a white flag, with a very polite note. General Washington sends his compliments, it said, and returns a dog \"which accidentally fell into his hands\". “Shall I put \"you bastard\" at the end?” “No, Alexander.”",
+  "Howe got his dog back. People say that he was very touched, and called it the act of a gentleman. He beat the Americans again that year. But he did not chase them as hard as he could have. “My BOY! They brought you HOME!” “Are you crying, sir?”",
+  "The note still exists. It is in Alexander Hamilton's handwriting. It is just two lines long. It was one of the nicest things that anybody did in the whole war. “I like him more now.” “Which one?”"
+ ],
+ "sources": "Founders Online, American Heritage, Wikipedia",
+ "links": [
+  {
+   "label": "Washington's note to General Howe, Founders Online",
+   "url": "https://founders.archives.gov/documents/Washington/03-11-02-0432"
+  },
+  {
+   "label": "The Case of the General's Dog, American Heritage",
+   "url": "https://www.americanheritage.com/case-generals-dog"
+  },
+  {
+   "label": "Battle of Germantown, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Germantown"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "His soldiers want to keep the enemy general's dog. What does Washington do?",
+  "options": [
+   "He keeps it",
+   "He sends it home with a polite note",
+   "He makes it a captain"
+  ],
+  "answer": 1,
+  "explain": "Under a white flag."
+ },
+ "recap": [
+  "Some people say that the dog was a fox terrier called Lila. Nobody wrote that down at the time.",
+  "Washington bred his own hunting dogs. He is sometimes called the father of the American foxhound.",
+  "Howe resigned the next spring. In London, people said that he had been too soft."
+ ],
+ "note": "The note is real. Howe's reaction was written down later, and might be a legend. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Whose dog was it?",
+   "options": [
+    "General Howe's, the British commander",
+    "Washington's",
+    "Nobody's"
+   ],
+   "answer": 0,
+   "explain": "It was on the collar."
+  },
+  {
+   "q": "What had just happened?",
+   "options": [
+    "Washington had won",
+    "Washington had lost a battle",
+    "It was Christmas"
+   ],
+   "answer": 1,
+   "explain": "In thick fog."
+  },
+  {
+   "q": "What was one of Washington's dogs called?",
+   "options": [
+    "Rex",
+    "King George",
+    "Sweet Lips"
+   ],
+   "answer": 2,
+   "explain": "He really did pick that."
+  },
+  {
+   "q": "Who wrote the note?",
+   "options": [
+    "Alexander Hamilton",
+    "The dog",
+    "Howe"
+   ],
+   "answer": 0,
+   "explain": "For Washington."
+  },
+  {
+   "q": "What did the note say?",
+   "options": [
+    "Give us money",
+    "Here is your dog back, with my compliments",
+    "Ha ha"
+   ],
+   "answer": 1,
+   "explain": "Two polite lines."
+  }
+ ]
+}

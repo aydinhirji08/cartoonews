@@ -1,0 +1,106 @@
+{
+ "title": "Beware the Ides of March",
+ "background": "#efe6ea",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: BEWARE THE IDES OF MARCH. Rome, 44 BC. Julius Caesar has won every war. Now the Senate has made him dictator for life. This city hates kings, and he has just put his own face on the money. “That is very king-like.” “I said NO to the crown.”",
+  "About 60 senators made a secret plan. One was Brutus. Caesar had spared his life, and had treated him almost like a son. Brutus told himself that it was for Rome. “Are we the good guys?” “I think so. I hope so.”",
+  "On the night before 15 March, his wife Calpurnia had an awful dream that he was dying in her arms. She begged him not to go to the meeting. “Please. Just today.” “What would I tell them? That you had a dream?”",
+  "A fortune teller had warned him about the Ides of March. On the way he saw the man, and made a joke. \"The Ides of March have come,\" he said. \"Yes,\" the man said. \"But they have not gone.\" “See? I am fine.” “It is only the morning.”",
+  "Somebody pushed a note into his hand. It told him everything: the plan, the names. \"Read this, and quickly.\" Crowds kept stopping him. He was still holding it when he went in. “Read it NOW, sir!” “In a minute.”",
+  "They stood around his chair as if they wanted to ask him for something. Then they pulled out knives. He was stabbed 23 times. He fell at the foot of a statue of Pompey, his old enemy.",
+  "They ran outside, shouting that Rome was free. The streets were empty. They had killed him to save the republic. Instead there were years of war, and at the end of it, Rome had an emperor. “Why is nobody cheering?” “...”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Assassination of Julius Caesar, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar"
+  },
+  {
+   "label": "Calpurnia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Calpurnia_(wife_of_Caesar)"
+  },
+  {
+   "label": "Largo di Torre Argentina, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Largo_di_Torre_Argentina"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Somebody gives him a note with the whole plan in it. What does he do with it?",
+  "options": [
+   "Reads it",
+   "Does not get round to reading it",
+   "Burns it"
+  ],
+  "answer": 1,
+  "explain": "It was still in his hand."
+ },
+ "recap": [
+  "\"Et tu, Brute?\" is from Shakespeare. Some ancient writers say that he spoke to Brutus in Greek, and others say that he said nothing.",
+  "A doctor looked at the body, and said that only one of the 23 wounds was deadly. It is one of the first autopsy reports that we know of.",
+  "The place where he died is still there in the middle of Rome. Today it is a shelter for stray cats."
+ ],
+ "note": "The warnings come from ancient writers, who did love a good omen. The words of Caesar and the fortune teller are in those writers too. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the Senate make Caesar?",
+   "options": [
+    "Dictator for life",
+    "King of Egypt",
+    "A god of rain"
+   ],
+   "answer": 0,
+   "explain": "That scared a lot of people."
+  },
+  {
+   "q": "Who had a bad dream?",
+   "options": [
+    "Brutus",
+    "Calpurnia, his wife",
+    "The fortune teller"
+   ],
+   "answer": 1,
+   "explain": "She begged him to stay at home."
+  },
+  {
+   "q": "What date are the Ides of March?",
+   "options": [
+    "1 March",
+    "31 March",
+    "15 March"
+   ],
+   "answer": 2,
+   "explain": "It was the middle of the month."
+  },
+  {
+   "q": "Why did the senators say that they did it?",
+   "options": [
+    "To save the republic",
+    "For money",
+    "He was rude"
+   ],
+   "answer": 0,
+   "explain": "They thought he wanted to be a king."
+  },
+  {
+   "q": "What did Rome get in the end?",
+   "options": [
+    "A republic",
+    "An emperor",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explain": "The very thing that they were afraid of."
+  }
+ ]
+}

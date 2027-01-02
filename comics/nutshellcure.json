@@ -1,0 +1,110 @@
+{
+ "title": "The Old Woman with the Nutshell",
+ "background": "#f4e6f4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE OLD WOMAN WITH THE NUTSHELL. Turkey, 1717. Lady Mary is married to the British ambassador. She is clever, rude and very bored. She used to be a famous beauty. Then she caught smallpox. It killed her brother, and it left her with scars, and no eyelashes. “What does one DO here?” “Well, there is a party on Thursday.”",
+  "Smallpox killed about one person in every five who caught it. In England, everybody was terrified of it. But here in Turkey, nobody seemed bothered. They had PARTIES for it. Lady Mary could not believe what she was hearing. “It is in autumn. We bring snacks.” “For SMALLPOX?”",
+  "An old woman came round with a nutshell. In it was a tiny bit of matter from somebody who had a mild case. She scratched your arm with a needle, and put in a speck of it. You were ill for a few days. Then you were safe for life. “This will not hurt.” “That is what they ALWAYS say.”",
+  "People had been doing it for ages in Turkey, and also in Africa, India and China. Lady Mary wrote home about it. Then she had it done to her own little boy. The ambassador was away. She told him about it afterwards. “Do it.” “He is a brave one.”",
+  "Back in London, in 1721, smallpox was everywhere. She had it done to her little girl, in front of the king's doctors. They were furious. An idea from TURKEY? From old WOMEN? People shouted at her in the street. “It is not PROPER!” “It WORKS, you idiot.”",
+  "It worked. The Princess of Wales had it done to her own daughters. In 1796 a country doctor, Edward Jenner, who had been given it himself when he was a boy, found a safer way. He used a mild disease from cows. The Latin for cow is \"vacca\". Vaccine. “Just a little bit of COW.” “A bit of WHAT?”",
+  "In 1980 the world said that smallpox was gone. It is the only human disease that we have ever wiped out. It had killed 300 million people in the 1900s alone. Jenner gets the statues. But before him there was an old woman, with a nutshell. “I did say that it would not hurt.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Lady Mary Wortley Montagu, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lady_Mary_Wortley_Montagu"
+  },
+  {
+   "label": "Variolation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Variolation"
+  },
+  {
+   "label": "Edward Jenner, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edward_Jenner"
+  },
+  {
+   "label": "Smallpox, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Smallpox"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "What is the old woman carrying in her nutshell?",
+  "options": [
+   "A nut",
+   "A tiny bit of smallpox, to protect you",
+   "Magic dust"
+  ],
+  "answer": 1,
+  "explain": "So that your body learns to fight it."
+ },
+ "recap": [
+  "In Boston, in 1721, an African man called Onesimus told his owner about the same trick. It saved hundreds of people there.",
+  "Some people did get very ill from it, and a few died. But it was far safer than catching smallpox.",
+  "Lady Mary's letters from Turkey are still in print. They are very funny."
+ ],
+ "note": "This is from Lady Mary's own letters. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What had smallpox done to Lady Mary?",
+   "options": [
+    "It left scars, and took her eyelashes",
+    "Nothing",
+    "It made her taller"
+   ],
+   "answer": 0,
+   "explain": "And it killed her brother."
+  },
+  {
+   "q": "What did people in Turkey do every autumn?",
+   "options": [
+    "They hid",
+    "They had smallpox parties",
+    "They went skiing"
+   ],
+   "answer": 1,
+   "explain": "With snacks."
+  },
+  {
+   "q": "What did London doctors think?",
+   "options": [
+    "They loved it",
+    "They were asleep",
+    "They were furious"
+   ],
+   "answer": 2,
+   "explain": "It was not proper."
+  },
+  {
+   "q": "What does \"vaccine\" come from?",
+   "options": [
+    "The Latin word for cow",
+    "A town",
+    "A doctor"
+   ],
+   "answer": 0,
+   "explain": "Vacca."
+  },
+  {
+   "q": "What happened in 1980?",
+   "options": [
+    "It came back",
+    "The world was free of smallpox",
+    "It got a statue"
+   ],
+   "answer": 1,
+   "explain": "We did it."
+  }
+ ]
+}

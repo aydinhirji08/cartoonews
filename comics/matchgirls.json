@@ -1,0 +1,106 @@
+{
+ "title": "1,400 Girls Put Down Their Matches",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: 1,400 GIRLS PUT DOWN THEIR MATCHES. East London, 1888. This is the Bryant and May factory. 1,400 people make matches here. Most of them are girls. Some are about 13. They stand up for 14 hours a day. If they talk, or drop a match, or go to the toilet, they have to pay a fine. “I need the toilet.” “That is threepence, love.”",
+  "The boss once took a shilling out of everybody's wages, to pay for a statue of the prime minister. The girls went along to the opening. They threw stones at it, and shouted at the top of their voices: WE paid for this! “I hope that it RAINS on him.” “PIGEONS.”",
+  "The worst thing was the white phosphorus on the matches. They ate their lunch at the same table. It got into their teeth, and then into the bone. It was called \"phossy jaw\". It hurt terribly. About one in five who got it died. There was a safe kind of match. It cost a bit more.",
+  "A writer called Annie Besant talked to some of the girls. Then she wrote it all down in a newspaper. She called it \"White Slavery in London\". It had everything in it. Even the fines. The factory was FURIOUS. “Every. Word. Is. TRUE.” “It is bad for BUSINESS!”",
+  "They told the girls: sign this paper. Say that it is all lies. Nobody picked up the pen. So they sacked one of them. At the beginning of July 1888 they all put down what they were holding. They walked out of the door. All 1,400. “SIGN it.” “No.”",
+  "They marched to Parliament. They had no money, so they held out their hats. They showed the MPs what they ate. One girl took off her hat, and showed them her bald patch, from carrying boxes on her head. Everybody in London was talking about them. “Look.” “...Good heavens.”",
+  "In two weeks they had WON. No more fines. A separate room to eat in. And their own union, run by them. It was the biggest one for women in the country. Next year the dockers went on strike. Somebody asked them where they had got the idea. \"Remember the match girls,\" they said. “WE DID IT!” “Can I go to the toilet now?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The matchgirls' strike, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Matchgirls%27_strike"
+  },
+  {
+   "label": "Annie Besant, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Annie_Besant"
+  },
+  {
+   "label": "Phossy jaw, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Phossy_jaw"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The boss says: sign this, or else. What do the girls do?",
+  "options": [
+   "Sign it",
+   "Walk out, all 1,400 of them",
+   "Hide"
+  ],
+  "answer": 1,
+  "explain": "No."
+ },
+ "recap": [
+  "The Salvation Army opened its own factory in 1891. It made safe matches, and it paid better.",
+  "White phosphorus matches were banned in Britain in 1910.",
+  "The statue is still there, in Bow. People still paint its hands red."
+ ],
+ "note": "The fines, the statue, the strike and the win are all real. The story of the statue was written down by Annie Besant. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did they make?",
+   "options": [
+    "Matches",
+    "Hats",
+    "Cakes"
+   ],
+   "answer": 0,
+   "explain": "14 hours a day."
+  },
+  {
+   "q": "What did they get a fine for?",
+   "options": [
+    "Singing well",
+    "Going to the toilet",
+    "Being tall"
+   ],
+   "answer": 1,
+   "explain": "Threepence."
+  },
+  {
+   "q": "What made them ill?",
+   "options": [
+    "The food",
+    "The noise",
+    "White phosphorus"
+   ],
+   "answer": 2,
+   "explain": "There was a safe kind."
+  },
+  {
+   "q": "What was Annie Besant's article called?",
+   "options": [
+    "\"White Slavery in London\"",
+    "\"Match of the Day\"",
+    "\"Fire!\""
+   ],
+   "answer": 0,
+   "explain": "Every word is true."
+  },
+  {
+   "q": "How long did it take them to win?",
+   "options": [
+    "Ten years",
+    "About two weeks",
+    "They lost"
+   ],
+   "answer": 1,
+   "explain": "We did it."
+  }
+ ]
+}

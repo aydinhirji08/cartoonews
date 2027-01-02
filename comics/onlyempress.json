@@ -1,0 +1,106 @@
+{
+ "title": "The Only Woman Who Was Emperor",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE ONLY WOMAN WHO WAS EMPEROR. China, 638. A girl of about 14 is sent to the palace. She is called Wu. Her mum is crying. She is not. Why are you sad? she says. I might meet the EMPEROR. “My BABY!” “Relax, Mum.”",
+  "The emperor had a horse that nobody could ride. She said: I need three things. A whip, a hammer, and a knife. If the whip does not work, I use the hammer. If the hammer does not work... He changed the subject. “...How about some tea?” “I was not finished.”",
+  "When he died, all of his girls were sent to be nuns. That should have been the end. But the new emperor, his son, already knew her. He came to visit. He cried. She came back to the palace. She brought her hair with her. “Did you miss me?” “YES.”",
+  "She became empress. People who got in her way had a habit of dying. Old books say that she killed her own baby, and blamed a rival. We do not know if that is true. The books were written by men who hated her.",
+  "The emperor was often ill. So she sat behind a curtain, and told him what to say. After a while nobody looked at him. In 690 she stopped bothering with the curtain. She was 65. She made herself emperor. Not empress. EMPEROR. “Any questions?” “No, ma'am. Sir. Ma'am.”",
+  "She was good at it. She gave jobs to people who passed exams, not to people with rich dads. She put up a box where anybody could post a complaint. She also had a lot of spies. And she read the complaints. “It is about my neighbour.” “Everybody's is.”",
+  "She ruled until she was over 80. Nobody else has done it: in 2,000 years of emperors, there was one woman. By her grave there is a huge stone, seven metres high, for people to write on what she did. It is blank. Nobody knows why. “What should we put?” “YOU write it.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Wu Zetian, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wu_Zetian"
+  },
+  {
+   "label": "Qianling Mausoleum, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Qianling_Mausoleum"
+  },
+  {
+   "label": "Di Renjie, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Di_Renjie"
+  }
+ ],
+ "guess": {
+  "beforePanel": 7,
+  "q": "There is a huge stone by her grave. What is written on it?",
+  "options": [
+   "A poem",
+   "Nothing at all",
+   "\"Sorry\""
+  ],
+  "answer": 1,
+  "explain": "You write it."
+ },
+ "recap": [
+  "She made up new Chinese characters. One was for her own name: the sun and the moon, over the sky.",
+  "Her dynasty was called Zhou. It had one emperor: her.",
+  "A very good detective in lots of books, Judge Dee, was one of her real ministers."
+ ],
+ "note": "The horse, the exams, the box and the blank stone are all in old records. Her worst crimes are, too, but her enemies wrote those. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Wu want for the wild horse?",
+   "options": [
+    "A carrot",
+    "A whip, a hammer and a knife",
+    "A hat"
+   ],
+   "answer": 1,
+   "explain": "He changed the subject."
+  },
+  {
+   "q": "Where was she sent when the old emperor died?",
+   "options": [
+    "To be a nun",
+    "To sea",
+    "To school"
+   ],
+   "answer": 0,
+   "explain": "It did not last."
+  },
+  {
+   "q": "What did she call herself in 690?",
+   "options": [
+    "Queen",
+    "Boss",
+    "Emperor"
+   ],
+   "answer": 2,
+   "explain": "Any questions?"
+  },
+  {
+   "q": "How did people get a job with her?",
+   "options": [
+    "By passing exams",
+    "By being tall",
+    "By singing"
+   ],
+   "answer": 0,
+   "explain": "Not with a rich dad."
+  },
+  {
+   "q": "How many women have been emperor of China?",
+   "options": [
+    "Ten",
+    "One",
+    "None"
+   ],
+   "answer": 1,
+   "explain": "In 2,000 years."
+  }
+ ]
+}

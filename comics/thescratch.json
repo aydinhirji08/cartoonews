@@ -1,0 +1,110 @@
+{
+ "title": "The Scratch That Saved the Army",
+ "background": "#e6f0ea",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE SCRATCH THAT SAVED THE ARMY. New Jersey, January 1777. The biggest killer in Washington's army is not the British. It is smallpox. It spreads like fire, it covers you in blisters, and it kills about one in three. “We are losing more men to this than to them.”",
+  "Washington had caught it when he was 19. It left scars on his face. It also meant that he could never catch it again. Many British soldiers had had it too. Most Americans had not. “Look at these. I was lucky.” “That was LUCKY?”",
+  "There was a way to fight it, but it was scary. A doctor made a small cut in your arm, and put in a bit of pus from somebody who was sick. You got ill, but usually only a little. “Now hold still.” “You are putting WHAT in my ARM?”",
+  "Boston had learned it from a man called Onesimus. He was enslaved, and he had been protected like this as a boy in Africa. He told his owner in 1721. Most of the doctors laughed at him. “It is how we do it at home.” “Write that down.”",
+  "It was a huge risk. Congress had banned it. If the British found out that a big part of the army was ill in bed, they could walk in and win. Washington gave the order, in secret. “Nobody can know about this.” “Achoo. Sorry. Nobody.”",
+  "They did it in groups, hidden away in houses and churches. In some places fewer than one in fifty died. Before, it had been as many as one in six or more. “I feel terrible.” “I feel BRILLIANT. I had it last week.”",
+  "It was the first time in history that a whole army had been ordered to be protected from a disease. Some historians think that it did more to win the war than any battle. “Did it hurt?” “Less than the other thing.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Smallpox, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Smallpox"
+  },
+  {
+   "label": "Onesimus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Onesimus_(Bostonian)"
+  },
+  {
+   "label": "Variolation, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Variolation"
+  },
+  {
+   "label": "The smallpox epidemic of 1775 to 1782, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1775–1782_North_American_smallpox_epidemic"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Who taught Boston how to protect people from smallpox?",
+  "options": [
+   "The king's doctor",
+   "An enslaved man called Onesimus",
+   "Benjamin Franklin"
+  ],
+  "answer": 1,
+  "explain": "He had learned it in Africa."
+ },
+ "recap": [
+  "This method was called inoculation, or variolation. The safer one, vaccination, came in 1796, and used a cow disease.",
+  "Franklin had put off inoculating his four-year-old son, and the boy died. He regretted it for the rest of his life, and wrote about it so that other parents would not wait.",
+  "Smallpox is the only human disease that we have ever wiped out. The last case was in 1978."
+ ],
+ "note": "The dialogue is invented. The numbers are estimates.",
+ "quiz": [
+  {
+   "q": "What was killing the most soldiers?",
+   "options": [
+    "Cannons",
+    "Smallpox",
+    "Snakes"
+   ],
+   "answer": 1,
+   "explain": "Much more than battle did."
+  },
+  {
+   "q": "Why could Washington not catch it?",
+   "options": [
+    "He had already had it",
+    "He was too tall",
+    "He wore gloves"
+   ],
+   "answer": 0,
+   "explain": "When he was 19."
+  },
+  {
+   "q": "What did the doctors put in the cut?",
+   "options": [
+    "Honey",
+    "Beer",
+    "A bit of pus from a sick person"
+   ],
+   "answer": 2,
+   "explain": "Horrible, but it worked."
+  },
+  {
+   "q": "Why was it a secret?",
+   "options": [
+    "So that the British would not attack",
+    "It was a surprise party",
+    "They were shy"
+   ],
+   "answer": 0,
+   "explain": "A lot of men were in bed."
+  },
+  {
+   "q": "Where had Onesimus learned about it?",
+   "options": [
+    "From a book",
+    "In Africa",
+    "In Paris"
+   ],
+   "answer": 1,
+   "explain": "It was common there."
+  }
+ ]
+}

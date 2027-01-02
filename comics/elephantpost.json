@@ -1,0 +1,110 @@
+{
+ "title": "The Elephant Who Walked to Germany",
+ "background": "#e8ecf6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE ELEPHANT WHO WALKED TO GERMANY. Germany, 797. Charlemagne is the most powerful king in Europe. He wants to be friends with the most powerful man in the world: Harun al-Rashid, in Baghdad. So he sends three men with some presents. “Ask him if he has got an elephant.” “A WHAT?”",
+  "Harun al-Rashid was so rich that he is in the \"Thousand and One Nights\". He looked at the presents. They were mostly cloaks. He was very polite about it. “How... woolly.” “We can use them for the dogs, sire.”",
+  "He gave them perfume, silk, and a clock. And an elephant. His name was Abul-Abbas. By now two of the three men had died on the way. The only one left was Isaac, and he had to get it home. “How do I get HIM home?”",
+  "They walked. They went from Iraq, across Egypt, to Tunisia. That is thousands of kilometres of desert, with one tired man, and one elephant who ate all day. “Are we nearly there yet?”",
+  "Then they needed a boat. A strong one. In October 801, people on a beach in Italy looked up, and saw an elephant coming over the sea. “It is FINE! He likes it!”",
+  "They waited for spring, and then they went over the Alps. On 20 July 802, after about five years, Isaac walked into Aachen, and gave the king his elephant. The whole city came out to look. “I was JOKING!” “You WHAT?”",
+  "Charlemagne adored him. He took him everywhere. And then there was the clock. When it struck the hour, little brass balls dropped on a cymbal, and twelve tiny horsemen came out of twelve windows. Some people thought that it was haunted. “Good BOY, Abul-Abbas!” “The CLOCK just LOOKED at me!”"
+ ],
+ "sources": "The Royal Frankish Annals, Wikipedia",
+ "links": [
+  {
+   "label": "Abul-Abbas, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Abul-Abbas"
+  },
+  {
+   "label": "Harun al-Rashid, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Harun_al-Rashid"
+  },
+  {
+   "label": "Charlemagne, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charlemagne"
+  },
+  {
+   "label": "Abbasid–Carolingian alliance, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Abbasid–Carolingian_alliance"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "They have walked across the desert. What does the elephant do next?",
+  "options": [
+   "He gives up",
+   "He goes across the sea in a boat",
+   "He flies"
+  ],
+  "answer": 1,
+  "explain": "He likes it!"
+ },
+ "recap": [
+  "He lived with Charlemagne for about eight years, and died in 810. It was even written down in the royal yearbook.",
+  "No elephant had been seen in northern Europe for hundreds of years.",
+  "The king and the caliph never met. They just had the same enemies, which is how many friendships start."
+ ],
+ "note": "The elephant and the clock are in Charlemagne's royal records. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Charlemagne ask for?",
+   "options": [
+    "An elephant",
+    "A horse",
+    "A hat"
+   ],
+   "answer": 0,
+   "explain": "So they say."
+  },
+  {
+   "q": "What was the elephant called?",
+   "options": [
+    "Nellie",
+    "Abul-Abbas",
+    "Harun"
+   ],
+   "answer": 1,
+   "explain": "He was very well travelled."
+  },
+  {
+   "q": "How many of the three men came back?",
+   "options": [
+    "All three",
+    "Two",
+    "One"
+   ],
+   "answer": 2,
+   "explain": "Poor Isaac."
+  },
+  {
+   "q": "How long did it take?",
+   "options": [
+    "About five years",
+    "A week",
+    "A month"
+   ],
+   "answer": 0,
+   "explain": "It is a long walk."
+  },
+  {
+   "q": "What was strange about the clock?",
+   "options": [
+    "It was made of cheese",
+    "Little horsemen came out of it",
+    "It ran backwards"
+   ],
+   "answer": 1,
+   "explain": "Nobody in Europe had seen anything like it."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "title": "The Men Who Bit Their Shields",
+ "background": "#f8e4de",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MEN WHO BIT THEIR SHIELDS. Every Viking army wanted some. They were called berserkers. Before a battle they howled like wolves, went red in the face, shook all over, and bit the edges of their shields. “GRRRAAARGH!” “Is he OK?”",
+  "The name probably means \"bear shirt\". They wore bear skins or wolf skins. Some people thought that they actually turned into the animal. They said that iron and fire could not hurt them. “I AM THE BEAR.” “You are Kevin.”",
+  "How did they do it? In 1784 a Swedish priest had a theory. They ate magic mushrooms. Everybody loved that one. Later, other people said that it was a plant called henbane, or just far too much beer. “It was the mushrooms.” “My hands are so BIG.”",
+  "No Viking writer ever mentions mushrooms, though. A lot of it may just have been getting themselves really, really angry. Football players do it before a match. They do not normally eat the furniture. “WHO ARE WE?” “WHO ARE WE?!”",
+  "Afterwards, they were no use to anybody. They were weak as babies, for days. And they were awful guests. In the sagas they turn up at your farm, eat everything, and challenge you to a duel for your house. “I would like your house, please.” “Would you, now.”",
+  "In the end, people got sick of it. Around 1015 Norway made it a crime. In Iceland, if you \"went berserk\", you could be thrown out of the country for three years. So could anybody who was there and did not stop you. “No howling indoors. It is the LAW.” “What about quietly?”",
+  "In 1831, some chess pieces were found on a beach in Scotland. They had been carved from walrus tusks in the 1100s. Some of the soldiers are biting their shields. They look very worried about it. “Is that one having a LITTLE SNACK?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Berserker, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Berserker"
+  },
+  {
+   "label": "Lewis chessmen, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lewis_chessmen"
+  }
+ ],
+ "guess": {
+  "beforePanel": 1,
+  "q": "A Viking is red in the face, and howling. What does he do with his shield?",
+  "options": [
+   "He paints it",
+   "He bites it",
+   "He sits on it"
+  ],
+  "answer": 1,
+  "explain": "It did not fight back."
+ },
+ "recap": [
+  "We still say \"to go berserk\" in English.",
+  "The pieces are called the Lewis chessmen. One that had been lost was found in a drawer in Edinburgh. It was sold in 2019 for 735,000 pounds. It had been bought for five pounds.",
+  "The Harry Potter films used copies of the Lewis chessmen for a game of wizard chess."
+ ],
+ "note": "The sagas were written long after the berserkers were gone, so nobody is sure how much is true. The dialogue is invented. Kevin is not a Viking name.",
+ "quiz": [
+  {
+   "q": "What does \"berserker\" probably mean?",
+   "options": [
+    "Bear shirt",
+    "Bare bottom",
+    "Big beard"
+   ],
+   "answer": 0,
+   "explain": "They wore the skins."
+  },
+  {
+   "q": "Who came up with the mushroom idea?",
+   "options": [
+    "A Viking",
+    "A priest, in 1784",
+    "A chef"
+   ],
+   "answer": 1,
+   "explain": "No Viking ever wrote about it."
+  },
+  {
+   "q": "What were they like after a fight?",
+   "options": [
+    "Happy",
+    "Hungry for cake",
+    "Very weak"
+   ],
+   "answer": 2,
+   "explain": "For days."
+  },
+  {
+   "q": "What did the law do?",
+   "options": [
+    "It banned going berserk",
+    "It gave them a medal",
+    "It gave them a bath"
+   ],
+   "answer": 0,
+   "explain": "You could be thrown out of Iceland."
+  },
+  {
+   "q": "What were the chess pieces made from?",
+   "options": [
+    "Gold",
+    "Walrus tusks",
+    "Cheese"
+   ],
+   "answer": 1,
+   "explain": "And they bite their shields."
+  }
+ ]
+}

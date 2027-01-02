@@ -1,0 +1,106 @@
+{
+ "title": "They Stole a Whole Theatre",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THEY STOLE A WHOLE THEATRE. London, 28 December 1598. William Shakespeare's company has a problem. They own a theatre. They do NOT own the ground under it. The man who does is called Giles Allen. He hates plays. He says: get out. I am keeping the building. “MINE.” “We will see about that.”",
+  "They read the contract again. It said that they could take the building away, if they did it before the lease ran out. Well. It HAD run out. But only a bit. And it was Christmas. And Allen was away in the country. “It is only WOOD.” “It IS only wood.”",
+  "So on a freezing night they turned up with axes, swords and a master carpenter. There were about a dozen of them, and a crowd came to watch. They took it apart. All of it. A whole theatre, one beam at a time. “Left a bit!” “SHHH! Hammer QUIETLY!”",
+  "Allen's friends came running. Stop! they shouted. What are you doing? Oh, nothing, said the actors. This bit of wood is rotten. We are just going to fix it up. They were actors. They were good at it. “Are you STEALING the theatre?” “What theatre?”",
+  "They hid the wood, and took it over the river to the other side. The south bank was full of pubs, and bears, and bad people. It was perfect. Allen was livid. He took them to court for years. He said that they had trampled his grass. “My GRASS!” “That was worth 40 shillings.”",
+  "They put it back up, bigger, and with a new name: the Globe. 3,000 people could squeeze in. It cost a penny to stand. They ate nuts, and shouted at the bad guys. Hamlet was there. Macbeth was there. All of it, on stolen wood. “To be, or not to be...” “GET ON WITH IT!”",
+  "In 1613 they fired a cannon in a play. A spark went in the thatch. The whole thing burned down in about an hour. Nobody was hurt. One man's trousers caught fire. He put them out with his beer. They built it AGAIN. This time they used tiles. “MY BUM!” “Mind the beer.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The Theatre, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Theatre"
+  },
+  {
+   "label": "Globe Theatre, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Globe_Theatre"
+  },
+  {
+   "label": "Cuthbert Burbage, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cuthbert_Burbage"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "A man asks why they are taking a theatre apart in the night. What do they say?",
+  "options": [
+   "\"We are stealing it\"",
+   "\"We are just fixing it\"",
+   "\"Woof\""
+  ],
+  "answer": 1,
+  "explain": "They were actors."
+ },
+ "recap": [
+  "The old one was called simply \"The Theatre\". The word is from ancient Greek. It means a place for watching.",
+  "There is a copy of the Globe in London now. It has the first thatched roof in the city since 1666.",
+  "People who stood were called \"groundlings\". Archaeologists found their nutshells."
+ ],
+ "note": "The contract, the axes, the grass and the trousers are all in records from the time. The dialogue is mostly invented.",
+ "quiz": [
+  {
+   "q": "What did the actors not own?",
+   "options": [
+    "The ground",
+    "The building",
+    "Their hats"
+   ],
+   "answer": 0,
+   "explain": "That was the problem."
+  },
+  {
+   "q": "When did they do it?",
+   "options": [
+    "In summer",
+    "At Christmas",
+    "At Easter"
+   ],
+   "answer": 1,
+   "explain": "Allen was away."
+  },
+  {
+   "q": "What did Allen say that they had ruined?",
+   "options": [
+    "His hat",
+    "His dinner",
+    "His grass"
+   ],
+   "answer": 2,
+   "explain": "In court. For years."
+  },
+  {
+   "q": "What was the new theatre called?",
+   "options": [
+    "The Globe",
+    "The Shed",
+    "The Ball"
+   ],
+   "answer": 0,
+   "explain": "For 3,000 people."
+  },
+  {
+   "q": "How did the man put out his trousers?",
+   "options": [
+    "Water",
+    "Beer",
+    "Sand"
+   ],
+   "answer": 1,
+   "explain": "In 1613."
+  }
+ ]
+}

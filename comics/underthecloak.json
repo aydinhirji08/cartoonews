@@ -1,0 +1,106 @@
+{
+ "title": "He Went Under a Blanket to Think",
+ "background": "#f0f0e0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE WENT UNDER A BLANKET TO THINK. Iceland, summer 1000. The king of Norway says: become Christians, or else. He is holding some Icelanders prisoner, to help them decide. Half of Iceland says yes. The other half says get stuffed. “JESUS!” “THOR!”",
+  "Both sides came to the parliament with weapons. Each side said that it would not obey the other side's laws any more. There was going to be a war. Everybody in Iceland knew everybody else. It would be cousins killing cousins. “He is my brother-in-law.” “He has got my good spade.”",
+  "So they did something very unusual. They picked one man to decide for everybody: Thorgeir, the Lawspeaker. He was a pagan. The Christians agreed to it. Whatever he says, we will all do it. “ME? Oh, hell.” “Take your time.”",
+  "Thorgeir went back to his tent. He lay down. He pulled a cloak over his head. And he stayed there. All day. All night. He did not say a word. Nobody dared to ask. “Is he asleep?” “Shhh. He is THINKING.”",
+  "Next morning he got up, climbed the Law Rock, and spoke. If we break the law in two, he said, we will break the peace in two. We need one law, and one faith. Everybody held their breath. “We will all be Christians.” “But you are on OUR side!”",
+  "BUT. You can still worship the old gods at home, if nobody sees you. And you can still eat horse. It was not a perfect answer for anybody. So everybody could live with it. “We can keep the HORSE?” “...Fine.”",
+  "There was no war. Nobody died. Thorgeir went home with the statues of his old gods, and is said to have thrown them into a waterfall. It is still called Godafoss, the waterfall of the gods. “Sorry, Thor. It is not you.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Christianization of Iceland, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Christianization_of_Iceland"
+  },
+  {
+   "label": "Thorgeir the Lawspeaker, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Þorgeirr_Ljósvetningagoði"
+  },
+  {
+   "label": "Godafoss, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Goðafoss"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "One man must choose the religion of the whole country. What does he do first?",
+  "options": [
+   "Flips a coin",
+   "Lies under a cloak for a day and a night",
+   "Asks his mum"
+  ],
+  "answer": 1,
+  "explain": "It is a very good way to think."
+ },
+ "recap": [
+  "Lots of people did not want to be baptised in the freezing river. They waited until they got to the hot springs on the way home.",
+  "In 1972 the old Norse religion became legal in Iceland again. It now has thousands of members.",
+  "The secret worship and the horse meat were banned a few years later."
+ ],
+ "note": "This is from a book written about 120 years later by Ari the Wise. What Thorgeir says about the law is in it. The waterfall is a later legend. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was everybody angry?",
+   "options": [
+    "They wanted different gods",
+    "There was no food",
+    "It was raining"
+   ],
+   "answer": 0,
+   "explain": "And both sides had swords."
+  },
+  {
+   "q": "Who did they pick to decide?",
+   "options": [
+    "The king",
+    "A pagan that everybody trusted",
+    "A horse"
+   ],
+   "answer": 1,
+   "explain": "Even the Christians said yes."
+  },
+  {
+   "q": "What did Thorgeir do?",
+   "options": [
+    "He fought",
+    "He ran",
+    "He lay under a cloak and thought"
+   ],
+   "answer": 2,
+   "explain": "For a day and a night."
+  },
+  {
+   "q": "What did he say about the law?",
+   "options": [
+    "If we split it, we split the peace",
+    "It is boring",
+    "It is too long"
+   ],
+   "answer": 0,
+   "explain": "One law for everyone."
+  },
+  {
+   "q": "What could people still do?",
+   "options": [
+    "Steal",
+    "Eat horse, and keep the old gods in private",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explain": "So everybody could live with it."
+  }
+ ]
+}

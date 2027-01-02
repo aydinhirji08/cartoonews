@@ -1,0 +1,102 @@
+{
+ "title": "Private Robert Has a Secret",
+ "background": "#e4ecf2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: PRIVATE ROBERT HAS A SECRET. Massachusetts, 1782. Deborah Sampson is 21, and very tall. She has been a servant and a teacher. She is bored to death. So she makes herself a suit of men's clothes. “How hard can it be?” “Oh no. She has got that LOOK.”",
+  "She had tried it once before, and got caught because she spent the money in a pub. This time she walked to another town, and signed up as Robert Shurtliff. “Name?” “ROBERT. Definitely Robert.”",
+  "She was put in the light infantry. They only took the fittest and the tallest. The other soldiers called her \"Molly\", because she did not have a beard. “You have got a face like a girl, Molly!” “Ha. Ha ha. Yes.”",
+  "Near New York she was cut on the head by a sword, and hit in the leg by a musket ball. She let the doctor treat her head. Then she limped out, before he could look at her leg. “Anything else?” “No! Nope! All good! Bye!”",
+  "She dug the ball out of her own thigh, with a penknife and a sewing needle. There was a second one that she could not reach. It stayed in there for the rest of her life. “Ow. Shit. Ow. I miss teaching.”",
+  "A year later she caught a terrible fever. A doctor called Barnabas Binney felt for her heartbeat. He found some bandages that he was not expecting. He said nothing, and took her home to his family. “Well. You are full of surprises, Robert.” “Please do not tell.”",
+  "She was let go with honour in 1783. She married, had three children, and toured the country giving talks in her uniform. It took years, and help from Paul Revere, but she got a soldier's pension. “And THEN I dug it out with a NEEDLE.” “Can I see?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Deborah Sampson, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deborah_Sampson"
+  },
+  {
+   "label": "Margaret Corbin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Margaret_Corbin"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "She has a musket ball in her leg. Why does she not tell the doctor?",
+  "options": [
+   "She has not noticed",
+   "He would find out that she is a woman",
+   "She is saving it"
+  ],
+  "answer": 1,
+  "explain": "So she dug it out by herself."
+ },
+ "recap": [
+  "When she died, her husband asked for the kind of pension that soldiers' widows got. Congress agreed in the end. They said that there was no other example in the whole war of such heroism by a woman.",
+  "Revere wrote that he had expected a tall, manly person, and met a small, polite one.",
+  "Other women fought too. Margaret Corbin took over her husband's cannon when he was killed."
+ ],
+ "note": "Her first biography added a lot of made-up adventures, so historians are careful. The main facts here are well supported. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What name did Deborah use?",
+   "options": [
+    "Robert",
+    "George",
+    "Steve"
+   ],
+   "answer": 0,
+   "explain": "Robert Shurtliff."
+  },
+  {
+   "q": "Why did her friends call her \"Molly\"?",
+   "options": [
+    "It was her real name",
+    "She had no beard",
+    "She liked tea"
+   ],
+   "answer": 1,
+   "explain": "If only they knew."
+  },
+  {
+   "q": "What did she do with the musket ball?",
+   "options": [
+    "She kept it as a pet",
+    "She left it for the doctor",
+    "She dug it out herself"
+   ],
+   "answer": 2,
+   "explain": "With a knife and a needle."
+  },
+  {
+   "q": "Who found out her secret?",
+   "options": [
+    "A doctor",
+    "Her horse",
+    "The British"
+   ],
+   "answer": 0,
+   "explain": "He kept it quiet."
+  },
+  {
+   "q": "What did she do after the war?",
+   "options": [
+    "She went back to being Robert",
+    "She gave talks in her uniform",
+    "She moved to London"
+   ],
+   "answer": 1,
+   "explain": "People paid to see her."
+  }
+ ]
+}

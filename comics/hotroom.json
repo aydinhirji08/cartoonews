@@ -1,0 +1,106 @@
+{
+ "title": "The Hottest Room in America",
+ "background": "#f8e8d4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE HOTTEST ROOM IN AMERICA. Philadelphia, summer 1787. The new country is falling apart. So 55 men meet to write some better rules. It has to be a secret. So they keep the windows shut. In a heatwave. In wool suits. “I am melting.” “I am writing it all DOWN. I am melting.”",
+  "Franklin was 81, and his gout was so bad that he could not walk. He was carried to work in a chair, by four prisoners from the local jail. People say that a friend went out to dinner with him, to stop him blabbing. “So, in the meeting today...” “BEN. What lovely soup!”",
+  "They argued for four months. Small states were afraid of big ones. Big ones did not want to be pushed about by small ones. Nobody could decide if there should be one president, or three. “THREE presidents!” “This is why I retired.”",
+  "The worst deal was about slavery. Southern states wanted to count enslaved people, to get more seats, but would not let them vote. They were counted as three fifths of a person. The word \"slavery\" was never written down. “They knew what they were doing.”",
+  "In September it was ready. It was four pages long. Three of the men who were still there would not sign it, because it had no list of people's rights. Franklin said that there were parts he did not like either. “But I have been wrong before.” “Name ONE time.”",
+  "There was half a sun painted on Washington's chair. All summer, Franklin said, he had looked at it, and wondered if it was coming up or going down. \"Now,\" he said, \"I have the happiness to know that it is a rising sun.\" “Right. Lunch.” “Somebody open a WINDOW.”",
+  "Outside, a lady called Mrs Powel asked him what they had made: a republic, or a king? \"A republic,\" said Franklin, \"if you can keep it.\" The rights were added four years later. “And how do we keep it?” “Ah. That bit is up to you.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The Constitutional Convention, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Constitutional_Convention_(United_States)"
+  },
+  {
+   "label": "Three-fifths Compromise, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Three-fifths_Compromise"
+  },
+  {
+   "label": "Elizabeth Willing Powel, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_Willing_Powel"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "It is boiling hot, and the meeting is secret. What do they do with the windows?",
+  "options": [
+   "Open them all",
+   "Shut them",
+   "Paint them"
+  ],
+  "answer": 1,
+  "explain": "In wool suits."
+ },
+ "recap": [
+  "James Madison wrote down almost everything that was said. He kept it secret until everybody else who had been there was dead.",
+  "A clerk copied out the whole thing in a weekend, for 30 dollars. He spelled Pennsylvania in two different ways.",
+  "The ban on slavery, the 13th Amendment, came in 1865, after a civil war."
+ ],
+ "note": "The sun and the republic are from notes made at the time. The dinner story was told later. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why were the windows shut?",
+   "options": [
+    "To keep the meeting secret",
+    "It was cold",
+    "They were painted on"
+   ],
+   "answer": 0,
+   "explain": "Poor things."
+  },
+  {
+   "q": "How did Franklin get to work?",
+   "options": [
+    "On a horse",
+    "He was carried in a chair",
+    "By kite"
+   ],
+   "answer": 1,
+   "explain": "By four prisoners."
+  },
+  {
+   "q": "What did they decide about enslaved people?",
+   "options": [
+    "To free them",
+    "They forgot",
+    "To count each one as three fifths of a person"
+   ],
+   "answer": 2,
+   "explain": "To share out power, not rights."
+  },
+  {
+   "q": "What was painted on the chair?",
+   "options": [
+    "Half a sun",
+    "A turkey",
+    "A crown"
+   ],
+   "answer": 0,
+   "explain": "Rising, Franklin decided."
+  },
+  {
+   "q": "What did Franklin say they had made?",
+   "options": [
+    "A mess",
+    "\"A republic, if you can keep it\"",
+    "A sandwich"
+   ],
+   "answer": 1,
+   "explain": "It is still up to us."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "The Wind That Saved Japan",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WIND THAT SAVED JAPAN. Japan, 1268. A letter comes from Kublai Khan. He is the boss of the Mongols. He has most of Asia. It is a very polite letter. It says: be my friend, or else. “What is the \"or else\" bit?” “It is the whole letter.”",
+  "Japan did not write back. He sent another one. No answer. Another one. No answer. Nobody does that to Kublai Khan. “Should we say SOMETHING?” “No.”",
+  "In 1274 he came, with hundreds of ships. The samurai liked to fight one at a time, and shout out their names first. The Mongols just shot them. And they had bombs. “I am Takeshi, son of-” “DUCK!”",
+  "Then the Mongols went back to their ships. A storm blew in, and that was that. But everybody knew that they would be back. So the Japanese built a stone wall, 20 kilometres long. “How much longer?” “Nineteen kilometres.”",
+  "In 1281 they came again, with about 4,000 ships. It may have been the biggest fleet in the world for 700 years. But they could not get past the wall. They were stuck on the water for weeks. “That is a LOT of ships.” “That is a nice wall.”",
+  "Then came the biggest storm of all. It blew for two days. The ships were tied together, and smashed each other up. Tens of thousands of men drowned.",
+  "The Japanese called it the wind of the gods: kamikaze. Divers still find helmets, and the pottery bombs, on the sea bed. So it is all true. Even the letter. “Now I will write back.” “What will you say?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Mongol invasions of Japan, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Japan"
+  },
+  {
+   "label": "The kamikaze typhoons, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kamikaze_(typhoon)"
+  },
+  {
+   "label": "Kublai Khan, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kublai_Khan"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Kublai Khan writes to Japan. What does Japan do?",
+  "options": [
+   "Say yes",
+   "Send cheese",
+   "Not answer"
+  ],
+  "answer": 2,
+  "explain": "Again and again."
+ },
+ "recap": [
+  "Some of the ships were river boats. They were never meant to go to sea. That did not help.",
+  "Bits of the stone wall can still be seen in Fukuoka.",
+  "In World War II the word \"kamikaze\" was used for something else, and much sadder."
+ ],
+ "note": "The numbers come from old writers, and may be too big. Historians argue about how bad the first storm was. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who wrote the letter?",
+   "options": [
+    "Kublai Khan",
+    "The king of France",
+    "A samurai"
+   ],
+   "answer": 0,
+   "explain": "Or else."
+  },
+  {
+   "q": "How did samurai like to start a fight?",
+   "options": [
+    "With a song",
+    "By shouting their names",
+    "By running away"
+   ],
+   "answer": 1,
+   "explain": "Duck!"
+  },
+  {
+   "q": "What did the Japanese build?",
+   "options": [
+    "A bridge",
+    "A big horse",
+    "A stone wall"
+   ],
+   "answer": 2,
+   "explain": "20 kilometres of it."
+  },
+  {
+   "q": "What smashed up the second fleet?",
+   "options": [
+    "A storm",
+    "A whale",
+    "Rocks from the castle"
+   ],
+   "answer": 0,
+   "explain": "For two days."
+  },
+  {
+   "q": "What does \"kamikaze\" mean?",
+   "options": [
+    "Big wave",
+    "Wind of the gods",
+    "Bad letter"
+   ],
+   "answer": 1,
+   "explain": "They felt lucky."
+  }
+ ]
+}

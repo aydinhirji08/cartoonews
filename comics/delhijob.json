@@ -1,0 +1,106 @@
+{
+ "title": "The Worst Boss in India",
+ "background": "#f8e4ea",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WORST BOSS IN INDIA. Delhi, 1334. Ibn Battuta has been on the road for nine years, and he needs money. The Sultan of Delhi pays a fortune to foreign scholars. He makes him a judge. The pay is amazing. There is one small problem. “Welcome to the family!” “Hooray!”",
+  "The sultan, Muhammad bin Tughluq, was generous one minute, and deadly the next. One day he gave out bags of gold. The next day, somebody was dead outside the palace gate. You never knew which day it was. “Did he SMILE at you?” “Is that good or bad?”",
+  "He once decided to move the capital city. Everybody in Delhi had to walk more than 1,000 kilometres south. Then he changed his mind, and made them all come back. “You have got to be KIDDING.” “I had just unpacked.”",
+  "Ibn Battuta visited a man that the sultan did not like. Guards followed him for days. He was sure that he was next. So he gave away everything he had, and went to live in a cave for five months. “I do not need a job. I like caves.”",
+  "The sultan sent for him. I know that you like to travel, he said. I want you to be my ambassador. To CHINA. He gave him 200 slaves, 100 horses, and a mountain of treasure for the emperor. “Do not lose it.” “How could I lose ALL of it?”",
+  "He was robbed, and captured, and got away. Then he reached the coast. He was still on the beach when a storm hit. One ship sank with everybody on board. The other one sailed off without him.",
+  "He stood on the sand with ten coins and a carpet. He could not go back to Delhi. Would you? So he went to the Maldives, and became a judge there, and married into the royal family. He did get to China in the end. Without the presents. “He did say not to lose it.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Muhammad bin Tughluq, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+  },
+  {
+   "label": "Ibn Battuta, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ibn_Battuta"
+  },
+  {
+   "label": "Delhi Sultanate, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Delhi_Sultanate"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The sultan has lost his temper with him before. Now he gives him a mountain of treasure to take to China. What happens?",
+  "options": [
+   "He delivers it",
+   "He loses all of it",
+   "He spends it on cakes"
+  ],
+  "answer": 1,
+  "explain": "Ten coins and a carpet."
+ },
+ "recap": [
+  "The sultan also invented copper coins that were worth as much as silver. People made fake ones at home, and he had to swap them all for real silver.",
+  "In the Maldives Ibn Battuta tried to make everybody follow the rules. They were glad to see him go.",
+  "He lived in India for about eight years in total."
+ ],
+ "note": "This is from his own book. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did he go to Delhi?",
+   "options": [
+    "The pay was very good",
+    "He was lost",
+    "He liked tigers"
+   ],
+   "answer": 0,
+   "explain": "It came with a catch."
+  },
+  {
+   "q": "What did the sultan do with the capital?",
+   "options": [
+    "He painted it",
+    "He moved it, and then moved it back",
+    "He sold it"
+   ],
+   "answer": 1,
+   "explain": "On foot."
+  },
+  {
+   "q": "Where did Ibn Battuta hide?",
+   "options": [
+    "In a tree",
+    "In a boat",
+    "In a cave"
+   ],
+   "answer": 2,
+   "explain": "For five months."
+  },
+  {
+   "q": "What was his new job?",
+   "options": [
+    "Ambassador to China",
+    "Cook",
+    "Gardener"
+   ],
+   "answer": 0,
+   "explain": "With a lot of treasure."
+  },
+  {
+   "q": "What did he have left after the storm?",
+   "options": [
+    "All of it",
+    "Ten coins and a carpet",
+    "A horse"
+   ],
+   "answer": 1,
+   "explain": "He did say not to lose it."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "You Speak Arabic Already",
+ "background": "#fcecdf",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: YOU SPEAK ARABIC ALREADY. Saturday morning. You get up off your MATTRESS, and find your COTTON pyjamas. You have COFFEE with SUGAR, and some ORANGE juice. You have been awake for five minutes, and you have already said six words that came through Arabic. “I do not speak Arabic.” “Do you not?”",
+  "How did they get here? Traders. They brought things that Europe had never seen before, and the names came too. Sukkar. Qutn. Naranj. If you had never had sugar, you did not have a word for it. “What IS this?” “Sukkar. The first one is free.”",
+  "\"Mattress\" comes from \"matrah\", the place where you throw something down. \"Sofa\" is from \"suffa\", a bench with cushions. Crusaders sat on them once, and never wanted to sit on a wooden stool again. “I live here now.” “Take your BOOTS off.”",
+  "\"Alcohol\" comes from \"al-kuhl\". It was a fine black powder for your EYES. It was make-up. Chemists used it to mean any pure stuff, and then it got used for the drink. So, if you go back far enough, a pub sells eyeliner. “A pint of eyeliner, please.” “Is he all right?”",
+  "A \"ghoul\" is an old desert monster. A \"magazine\" was a place to store things, and then to store stories. \"Giraffe\", \"gazelle\", \"lemon\", \"candy\", \"jar\", \"zero\", \"admiral\" and \"average\" came too. Average! “There is a GHOUL!” “It is an average ghoul.”",
+  "In Spanish there are about 4,000 of them. If a word starts with \"al\", have a look. And when a Spanish person says \"ojalá\", \"I hope so\", they are saying an old Arabic phrase: \"if God wills\". They have been saying it for 500 years. “Ojalá!” “I KNOW that one!”",
+  "It goes both ways. Arabic took words from Greek, Persian and Latin. And now it takes them from English. That is how languages work. They are all thieves. Nobody has ever given anything back. “Kumbyutar. Internet. Bitza.” “That is PIZZA!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "List of English words of Arabic origin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_English_words_of_Arabic_origin"
+  },
+  {
+   "label": "Arabic words in Spanish, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Arabic_language_influence_on_the_Spanish_language"
+  },
+  {
+   "label": "Kohl, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kohl_(cosmetics)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The word \"alcohol\" comes from an Arabic word. What was it?",
+  "options": [
+   "A drink",
+   "Eye make-up",
+   "A monster"
+  ],
+  "answer": 1,
+  "explain": "A pint of eyeliner, please."
+ },
+ "recap": [
+  "\"Safari\" came from Arabic through Swahili. It just means a journey.",
+  "\"Algebra\", \"alkali\", \"alcove\" and \"almanac\" all start with \"al\". It is the Arabic word for \"the\". So \"the algebra\" is really \"the the jabr\".",
+  "\"Racket\", as in tennis, may come from \"rahat\", the palm of your hand."
+ ],
+ "note": "Some words took a long road, and passed through Persian, Spanish, Italian or French on the way. Experts still argue about a few of them. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How did the words get into English?",
+   "options": [
+    "Traders and books brought them",
+    "By post",
+    "In a dream"
+   ],
+   "answer": 0,
+   "explain": "New things need new names."
+  },
+  {
+   "q": "What did \"mattress\" mean?",
+   "options": [
+    "A cloud",
+    "A place where you throw things",
+    "A horse"
+   ],
+   "answer": 1,
+   "explain": "Like yourself, after work."
+  },
+  {
+   "q": "What does \"al\" mean?",
+   "options": [
+    "Big",
+    "Of",
+    "The"
+   ],
+   "answer": 2,
+   "explain": "The the jabr."
+  },
+  {
+   "q": "What is a ghoul?",
+   "options": [
+    "A desert monster",
+    "A fruit",
+    "A chair"
+   ],
+   "answer": 0,
+   "explain": "This one was average."
+  },
+  {
+   "q": "What does \"ojalá\" come from?",
+   "options": [
+    "A song",
+    "\"If God wills\"",
+    "Hello"
+   ],
+   "answer": 1,
+   "explain": "Spanish people say it all the time."
+  }
+ ]
+}

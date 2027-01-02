@@ -1,0 +1,106 @@
+{
+ "title": "The President's Big Cheese",
+ "background": "#faf0cc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE PRESIDENT'S BIG CHEESE. Cheshire, Massachusetts, July 1801. This tiny farming town loves the new president, Thomas Jefferson. Everybody around them hates him. They would like to show their support. They have a lot of cows. “I have an idea.” “Is it CHEESE?”",
+  "Their preacher, John Leland, asked every farm to bring all of its milk on one day. About 900 cows helped. But no cow that belonged to Jefferson's enemies was allowed to take part. “This is a FEDERALIST cow, Dave.” “She votes the way I TELL her!”",
+  "They had no cheese press that was big enough, so they used one for making cider. It came out more than a metre wide, and it weighed 1,235 pounds. That is about as much as a horse. “It is BEAUTIFUL.” “How do we get it out of the door?”",
+  "They waited for snow, put it on a sled, and then on a boat. It took about a month to go 500 miles. Leland preached to the crowds all the way. People called him the Mammoth Priest. “Come and see the CHEESE OF LIBERTY!” “It is bigger than our HOUSE!”",
+  "On New Year's Day 1802 it rolled up to the White House. Jefferson stood at the door with his arms wide open. Carved on it was: \"Rebellion to tyrants is obedience to God\". “That is a LOT of cheese.” “You are welcome, sir.”",
+  "Leland was proud to say that no slave had helped to make it. He was saying this to a man who owned hundreds. Jefferson had a rule about presents, so he paid 200 dollars for it. “No slaves made this cheese, sir.” “...Lovely. Thank you.”",
+  "They were still serving it two years later. It was not good by then. One senator said that it was \"very far from being good\". Nobody knows how it ended. Some people say that it was thrown in the river. “It MOVED.” “Another slice?”"
+ ],
+ "sources": "Monticello, National Portrait Gallery, Wikipedia",
+ "links": [
+  {
+   "label": "Mammoth Cheese, Monticello",
+   "url": "https://www.monticello.org/site/research-and-collections/mammoth-cheese"
+  },
+  {
+   "label": "The Big Cheese: Presidential Gifts of Mammoth Proportions, National Portrait Gallery",
+   "url": "https://npg.si.edu/es/node/70983"
+  },
+  {
+   "label": "Cheshire Mammoth Cheese, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cheshire_Mammoth_Cheese"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Everybody in town is giving milk for the president's cheese. Who is not allowed to help?",
+  "options": [
+   "Children",
+   "Cows owned by his enemies",
+   "Brown cows"
+  ],
+  "answer": 1,
+  "explain": "They might spoil the taste."
+ },
+ "recap": [
+  "People called it the \"Mammoth Cheese\" because a mammoth skeleton had just been dug up, and everybody was crazy about mammoths.",
+  "That same day, Jefferson wrote a famous letter about \"a wall of separation between Church & State\". Religious freedom was why Leland's Baptists liked him so much.",
+  "In 1837 Andrew Jackson was given an even bigger one. He let the public in to eat it, and the White House smelled for weeks."
+ ],
+ "note": "The cows, the weight, the motto and the 200 dollars are all on record. Dave is invented, and so is all of the dialogue.",
+ "quiz": [
+  {
+   "q": "Who was the cheese for?",
+   "options": [
+    "Thomas Jefferson",
+    "The king",
+    "A giant mouse"
+   ],
+   "answer": 0,
+   "explain": "The new president."
+  },
+  {
+   "q": "How many cows gave milk?",
+   "options": [
+    "Nine",
+    "About 900",
+    "A million"
+   ],
+   "answer": 1,
+   "explain": "All of them with the right opinions."
+  },
+  {
+   "q": "What did they press it with?",
+   "options": [
+    "An elephant",
+    "A church",
+    "A cider press"
+   ],
+   "answer": 2,
+   "explain": "Nothing else was big enough."
+  },
+  {
+   "q": "Why did he pay for it?",
+   "options": [
+    "He did not accept presents",
+    "He was hungry",
+    "He felt sorry for them"
+   ],
+   "answer": 0,
+   "explain": "200 dollars."
+  },
+  {
+   "q": "What was it like two years later?",
+   "options": [
+    "Delicious",
+    "Pretty bad",
+    "Gone"
+   ],
+   "answer": 1,
+   "explain": "They were still serving it."
+  }
+ ]
+}

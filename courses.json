@@ -7,6 +7,12 @@
    "map": "wwii"
   },
   {
+   "name": "WW1",
+   "note": "30 cartoons",
+   "color": "#6f6a3a",
+   "map": "ww1"
+  },
+  {
    "name": "Napoleon",
    "note": "30 cartoons",
    "color": "#2f7f8c",
@@ -25,6 +31,54 @@
    "map": "greece"
   },
   {
+   "name": "Ancient Rome",
+   "note": "30 cartoons",
+   "color": "#9a2f3a",
+   "map": "rome"
+  },
+  {
+   "name": "The Islamic World",
+   "note": "30 cartoons",
+   "color": "#2f8a78",
+   "map": "islamic"
+  },
+  {
+   "name": "Ancient China",
+   "note": "30 cartoons",
+   "color": "#c8902a",
+   "map": "china"
+  },
+  {
+   "name": "The Tudors",
+   "note": "30 cartoons",
+   "color": "#8a2a3a",
+   "map": "tudors"
+  },
+  {
+   "name": "Vikings",
+   "note": "30 cartoons",
+   "color": "#2f6f7a",
+   "map": "vikings"
+  },
+  {
+   "name": "Medieval Europe",
+   "note": "30 cartoons",
+   "color": "#7a4a6a",
+   "map": "medieval"
+  },
+  {
+   "name": "Samurai Japan",
+   "note": "30 cartoons",
+   "color": "#b8402f",
+   "map": "japan"
+  },
+  {
+   "name": "Founding Fathers",
+   "note": "30 cartoons",
+   "color": "#8a5a34",
+   "map": "founding"
+  },
+  {
    "name": "Modern World",
    "note": "3 cartoons so far",
    "color": "#2a5f8f",
@@ -36,18 +90,22 @@
   },
   {
    "name": "Victorian London",
-   "note": "1 cartoon so far",
+   "note": "11 cartoons",
    "color": "#5a4a78",
    "icon": "stink",
    "comics": [
-    "stink"
+    "stink",
+    "pumphandle",
+    "spendapenny",
+    "palaceboy",
+    "deathtrain",
+    "killerwallpaper",
+    "worstjobs",
+    "adacomputer",
+    "steamtube",
+    "chimneyboys",
+    "matchgirls"
    ]
-  },
-  {
-   "name": "Founding Fathers",
-   "note": "Coming soon",
-   "color": "#8a5a34",
-   "icon": "pap"
   }
  ],
  "wwii": {
@@ -322,6 +380,474 @@
      "@wantgohome",
      "@helmetwater",
      "@stolenbody"
+    ]
+   }
+  ]
+ },
+ "founding": {
+  "Founding Fathers": [
+   {
+    "name": "How to annoy a king",
+    "map": "map-fou1",
+    "cartoons": [
+     "@shockturkey",
+     "@papertax",
+     "@bostonfive",
+     "@teaparty",
+     "@midnight",
+     "@commonsense",
+     "@rememberus",
+     "@greenscarf",
+     "@editedhim",
+     "@meltedking"
+    ]
+   },
+   {
+    "name": "The war they nearly lost",
+    "map": "map-fou2",
+    "cartoons": [
+     "@icecrossing",
+     "@thescratch",
+     "@fakebaron",
+     "@woodenturtle",
+     "@invisibleink",
+     "@thebootstatue",
+     "@doubleagent",
+     "@privaterobert",
+     "@generalsdog",
+     "@notmysword"
+    ]
+   },
+   {
+    "name": "Now what?",
+    "map": "map-fou3",
+    "cartoons": [
+     "@fartproudly",
+     "@raccoonhat",
+     "@bigmoose",
+     "@hotroom",
+     "@hismightiness",
+     "@theteeth",
+     "@onajudge",
+     "@theduel",
+     "@hugecheese",
+     "@samedayend"
+    ]
+   }
+  ]
+ },
+ "ww1": {
+  "WW1": [
+   {
+    "name": "It will be over by Christmas",
+    "map": "map-ww11",
+    "cartoons": [
+     "@wrongturn",
+     "@cousinwar",
+     "@redtrousers",
+     "@taxiwar",
+     "@twinships",
+     "@beesbattle",
+     "@xmastruce",
+     "@poisoncloud",
+     "@poppyfield",
+     "@winniebear"
+    ]
+   },
+   {
+    "name": "Mud, tanks and very odd ideas",
+    "map": "map-ww12",
+    "cartoons": [
+     "@wiperstimes",
+     "@faketree",
+     "@calledtank",
+     "@sausageban",
+     "@brickfight",
+     "@dazzleships",
+     "@yellowwomen",
+     "@corporaljackie",
+     "@firstday",
+     "@shellshock"
+    ]
+   },
+   {
+    "name": "How it ended",
+    "map": "map-ww13",
+    "cartoons": [
+     "@secretnote",
+     "@sealedtrain",
+     "@deathbattalion",
+     "@vimyridge",
+     "@holduptrain",
+     "@blackdeath",
+     "@sergeantstubby",
+     "@lastpigeon",
+     "@lastminute",
+     "@sunkfleet"
+    ]
+   }
+  ]
+ },
+ "rome": {
+  "Ancient Rome": [
+   {
+    "name": "Wolves, geese and elephants",
+    "map": "map-rom1",
+    "cartoons": [
+     "@wolftwins",
+     "@onebridge",
+     "@fifteendays",
+     "@geesealarm",
+     "@thirstychickens",
+     "@alpselephant",
+     "@flamingcows",
+     "@iamspartacus",
+     "@pirateransom",
+     "@idesofmarch"
+    ]
+   },
+   {
+    "name": "Emperors behaving badly",
+    "map": "map-rom2",
+    "cartoons": [
+     "@seashellwar",
+     "@senatorhorse",
+     "@curtainemperor",
+     "@neroboat",
+     "@didnotfiddle",
+     "@felloffwon",
+     "@boudicarage",
+     "@weetax",
+     "@undertheash",
+     "@sockspants"
+    ]
+   },
+   {
+    "name": "Toilets, cabbages and the end",
+    "map": "map-rom3",
+    "cartoons": [
+     "@spongestick",
+     "@rudewalls",
+     "@barleymen",
+     "@healingrock",
+     "@ostrichemperor",
+     "@empireforsale",
+     "@stolengloves",
+     "@cabbageking",
+     "@chickenrome",
+     "@lastemperor"
+    ]
+   }
+  ]
+ },
+ "vikings": {
+  "Vikings": [
+   {
+    "name": "Raiders with very good hair",
+    "map": "map-vik1",
+    "cartoons": [
+     "@lindisfarne",
+     "@nohorns",
+     "@nicehair",
+     "@bluetoothking",
+     "@danegeld",
+     "@kissmyfoot",
+     "@fakefuneral",
+     "@burntcakes",
+     "@snakepit",
+     "@shieldbiter"
+    ]
+   },
+   {
+    "name": "Gods, poems and rude names",
+    "map": "map-vik2",
+    "cartoons": [
+     "@thorbride",
+     "@lokisgoat",
+     "@godwithoneeye",
+     "@poemforahead",
+     "@shirtdivorce",
+     "@lawrock",
+     "@underthecloak",
+     "@rudenames",
+     "@halfdanwashere",
+     "@thebigpoo"
+    ]
+   },
+   {
+    "name": "To the edge of the world",
+    "map": "map-vik3",
+    "cartoons": [
+     "@threeravens",
+     "@greenlie",
+     "@vinlandleif",
+     "@angryfreydis",
+     "@farwalker",
+     "@dirtiestcreatures",
+     "@emperorsguard",
+     "@olgasrevenge",
+     "@kingandwaves",
+     "@sevenfeet"
+    ]
+   }
+  ]
+ },
+ "islamic": {
+  "The Islamic World": [
+   {
+    "name": "Baghdad and the big brains",
+    "map": "map-isl1",
+    "cartoons": [
+     "@algebraman",
+     "@zerohero",
+     "@roundcity",
+     "@elephantpost",
+     "@trickjugs",
+     "@darkroom",
+     "@measuredearth",
+     "@rottenmeat",
+     "@doctorteen",
+     "@robotband"
+    ]
+   },
+   {
+    "name": "Travellers, rulers and one giraffe",
+    "map": "map-isl2",
+    "cartoons": [
+     "@battutago",
+     "@delhijob",
+     "@goldking",
+     "@upsidedownmap",
+     "@fruitandsnow",
+     "@flyingman",
+     "@fatimasschool",
+     "@sultanrazia",
+     "@hiddenhusband",
+     "@admiralgiraffe"
+    ]
+   },
+   {
+    "name": "Things that you use every day",
+    "map": "map-isl3",
+    "cartoons": [
+     "@coffeeban",
+     "@blackbird",
+     "@surgeonkit",
+     "@starnames",
+     "@bloodcircle",
+     "@checkmated",
+     "@yourwords",
+     "@overthewall",
+     "@nutshellcure",
+     "@tubetower"
+    ]
+   }
+  ]
+ },
+ "medieval": {
+  "Medieval Europe": [
+   {
+    "name": "Kings, castles and bad ideas",
+    "map": "map-med1",
+    "cartoons": [
+     "@fartjester",
+     "@roosteregg",
+     "@fortypigs",
+     "@warwolf",
+     "@lostjewels",
+     "@bucketwar",
+     "@blindking",
+     "@glassking",
+     "@snowescape",
+     "@blackagnes"
+    ]
+   },
+   {
+    "name": "Ordinary life was very strange",
+    "map": "map-med2",
+    "cartoons": [
+     "@dancingplague",
+     "@greatdeath",
+     "@weewheel",
+     "@snailknights",
+     "@bannedfootball",
+     "@pointyshoes",
+     "@eelrent",
+     "@pubriot",
+     "@angrywriter",
+     "@venusknight"
+    ]
+   },
+   {
+    "name": "Rebels, geniuses and a car park",
+    "map": "map-med3",
+    "cartoons": [
+     "@joanofarc",
+     "@watttyler",
+     "@doctrota",
+     "@wonderking",
+     "@hildegard",
+     "@bookmachine",
+     "@marcopolo",
+     "@wonkytower",
+     "@bigcannon",
+     "@carparkking"
+    ]
+   }
+  ]
+ },
+ "japan": {
+  "Samurai Japan": [
+   {
+    "name": "Poets, farts and bad losers",
+    "map": "map-jap1",
+    "cartoons": [
+     "@fartbattle",
+     "@firstnovel",
+     "@listlady",
+     "@stormwall",
+     "@paymescroll",
+     "@tomoegozen",
+     "@bridgemonk",
+     "@goldtearoom",
+     "@notninja",
+     "@swordhunt"
+    ]
+   },
+   {
+    "name": "Warlords, guns and a lot of dogs",
+    "map": "map-jap2",
+    "cartoons": [
+     "@foolofowari",
+     "@yasuke",
+     "@sandalguy",
+     "@gunscrew",
+     "@pilotsamurai",
+     "@whoseside",
+     "@thirteenships",
+     "@danceforshogun",
+     "@dogshogun",
+     "@latewithanoar"
+    ]
+   },
+   {
+    "name": "The end of the samurai",
+    "map": "map-jap3",
+    "cartoons": [
+     "@hokusainames",
+     "@fortyseven",
+     "@catfishquake",
+     "@bigparade",
+     "@elephantrank",
+     "@tinytrain",
+     "@johnmung",
+     "@asleepdoctor",
+     "@lastsamurai",
+     "@chushingirl"
+    ]
+   }
+  ]
+ },
+ "china": {
+  "Ancient China": [
+   {
+    "name": "Bones, clay and hungry toads",
+    "map": "map-chi1",
+    "cartoons": [
+     "@dragonbones",
+     "@generalqueen",
+     "@fishcart",
+     "@claysoldiers",
+     "@stickywall",
+     "@silkroadguy",
+     "@peehat",
+     "@dragontoads",
+     "@emptyfort",
+     "@wormsmugglers"
+    ]
+   },
+   {
+    "name": "Big ideas and bigger bangs",
+    "map": "map-chi2",
+    "cartoons": [
+     "@onlyempress",
+     "@longwalkmonk",
+     "@oopsgunpowder",
+     "@toiletpaper",
+     "@examhell",
+     "@porkpoet",
+     "@artistemperor",
+     "@rocketchair",
+     "@papermoney",
+     "@compasspoo"
+    ]
+   },
+   {
+    "name": "Emperors, pirates and a bicycle",
+    "map": "map-chi3",
+    "cartoons": [
+     "@wrestleprincess",
+     "@beggaremperor",
+     "@icepalace",
+     "@cricketemperor",
+     "@carpenteremperor",
+     "@piratequeenchina",
+     "@nokneeling",
+     "@opiumletter",
+     "@lastemperorbike",
+     "@plaguemask"
+    ]
+   }
+  ]
+ },
+ "tudors": {
+  "The Tudors": [
+   {
+    "name": "Henry and his very bad moods",
+    "map": "map-tud1",
+    "cartoons": [
+     "@monkeybudget",
+     "@fakekingcook",
+     "@trumpetraise",
+     "@bloodycoat",
+     "@goldtents",
+     "@groomofstool",
+     "@nicehousemine",
+     "@bestdivorce",
+     "@monasterygrab",
+     "@dogoftheship"
+    ]
+   },
+   {
+    "name": "Queens, pirates and toilets",
+    "map": "map-tud2",
+    "cartoons": [
+     "@shotthedog",
+     "@ninedayqueen",
+     "@marywaiting",
+     "@blackteeth",
+     "@facepolice",
+     "@beerbarrelcode",
+     "@armadaweather",
+     "@piratemeetsqueen",
+     "@ajaxflush",
+     "@raleighlies"
+    ]
+   },
+   {
+    "name": "Everybody else was busy too",
+    "map": "map-tud3",
+    "cartoons": [
+     "@sweatsickness",
+     "@ruffpolice",
+     "@sevenwizard",
+     "@stolentheatre",
+     "@ninedaydance",
+     "@lostcolony",
+     "@drakediego",
+     "@foolsgoldcanada",
+     "@oakrebellion",
+     "@bessfour"
     ]
    }
   ]

@@ -1,0 +1,106 @@
+{
+ "title": "You Are Not Asking Enough",
+ "background": "#e2f2f2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: YOU ARE NOT ASKING ENOUGH. The Aegean Sea, about 75 BC. Pirates have caught a rich young Roman of about 25. They will let him go for 20 talents of silver. That is a fortune. He starts to laugh. “Twenty talents!” “Twenty? Do you know who I AM?”",
+  "His name was Julius Caesar. He was insulted. He told them that he was worth at least 50. So the pirates asked for 50. “Fifty. I insist.” “Is this a trick?”",
+  "They had him for 38 days while his friends found the money. He acted like he was the boss. When he wanted a nap, he sent a man to tell the pirates to shut up. “He says be quiet, please.” “It is OUR island!”",
+  "He joined in their games. He wrote poems, and made them listen. If they did not clap enough, he called them ignorant savages to their faces. “O moon! O spoon!” “Kill me.”",
+  "He also told them, smiling, that when he was free he would come back and have them all killed. They thought that it was hilarious. What a funny guy. “I will crucify you all.” “Ha ha! He is so FUNNY!”",
+  "The money came. They let him go. He went straight to the nearest port, got some ships, and came straight back. The pirates were still there, counting the silver. “Oh, no. Oh no no no.”",
+  "He took his 50 talents back, and everything else they had. Then he did exactly what he had said he would do. People should have learned something that day. When Caesar told you a plan, he meant it."
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Julius Caesar, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Julius_Caesar"
+  },
+  {
+   "label": "Cilician pirates, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cilician_pirates"
+  },
+  {
+   "label": "Early life and career of Julius Caesar, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Early_life_and_career_of_Julius_Caesar"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The pirates ask for 20 talents. Why is Caesar angry?",
+  "options": [
+   "It is too much",
+   "It is too little",
+   "He has no money"
+  ],
+  "answer": 1,
+  "explain": "He thought he was worth 50."
+ },
+ "recap": [
+  "One talent was about 26 kilograms of silver. So 50 was well over a ton.",
+  "Before they were crucified he had their throats cut. A Roman writer calls that a kindness, which tells you a lot about the Romans.",
+  "A few years later another Roman, Pompey, cleared the pirates out of the whole sea in about three months."
+ ],
+ "note": "The story comes from ancient writers such as Plutarch, and Caesar was probably the one who told it first. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How much did the pirates want at first?",
+   "options": [
+    "5 talents",
+    "20 talents",
+    "500 talents"
+   ],
+   "answer": 1,
+   "explain": "He was offended."
+  },
+  {
+   "q": "How did he treat them?",
+   "options": [
+    "Like his servants",
+    "Like his parents",
+    "He hid"
+   ],
+   "answer": 0,
+   "explain": "He told them to be quiet."
+  },
+  {
+   "q": "What did he make them listen to?",
+   "options": [
+    "The sea",
+    "His poems",
+    "A flute"
+   ],
+   "answer": 1,
+   "explain": "They had to clap."
+  },
+  {
+   "q": "What did he promise to do?",
+   "options": [
+    "Send a card",
+    "Write a book",
+    "Have them all killed"
+   ],
+   "answer": 2,
+   "explain": "They thought that it was a joke."
+  },
+  {
+   "q": "What did he do when he was free?",
+   "options": [
+    "Came straight back with ships",
+    "Went home to bed",
+    "Became a pirate"
+   ],
+   "answer": 0,
+   "explain": "He did not waste a day."
+  }
+ ]
+}

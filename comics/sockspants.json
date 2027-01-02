@@ -1,0 +1,106 @@
+{
+ "title": "Send Socks. And Underpants.",
+ "background": "#e4eef2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SEND SOCKS. AND UNDERPANTS.. The top of Roman Britain, about AD 100. This is the edge of the empire. It is cold. It is wet. The soldiers here mostly come from Belgium and Holland. They are not dressed for this. “I joined up to see the world.” “This is the world. It is mud.”",
+  "The fort was called Vindolanda. They wrote letters there, on thin bits of wood the size of a postcard. Then they chucked them away in the mud. It was very good mud. It kept them safe for 1,900 years. “Nobody will ever read this.”",
+  "One says: I have sent you pairs of socks, two pairs of sandals, and two pairs of underpants. It is one of the oldest letters in Britain. And it is about PANTS. “Clean pants! Oh, thank the GODS!” “Did she send any for me?”",
+  "Another one is from an officer on a patrol. My men have no beer, he writes. Please send some. That is the letter. That is the whole emergency. “This is URGENT.” “We could DIE, sir.”",
+  "The Romans had a rude nickname for the locals, too. One letter calls them \"Brittunculi\". It means something like \"nasty little Brits\". They fight without armour, it says, and they do not throw their spears from horses. “What did you call me?” “Nothing! It is Latin!”",
+  "And there is a birthday card. Claudia Severa asked her friend Sulpicia to her party, on 11 September. A servant wrote most of it. But at the end, she picked up the pen herself. “Do come. It will be more fun with you there.”",
+  "It is the oldest writing by a woman that we have from Britain, and maybe from the whole empire. They dug it up in 1985. They are still finding letters. Somewhere down there may be a thank-you for the socks. “It is... a party invitation!” “Are we still invited?”"
+ ],
+ "sources": "Vindolanda Tablets, Wikipedia",
+ "links": [
+  {
+   "label": "Vindolanda tablets, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vindolanda_tablets"
+  },
+  {
+   "label": "Vindolanda, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vindolanda"
+  },
+  {
+   "label": "Vindolanda Tablets Online",
+   "url": "http://vindolanda.csad.ox.ac.uk/"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "They find a 1,900-year-old letter in the mud. What has the soldier been sent?",
+  "options": [
+   "Gold",
+   "A sword",
+   "Socks and underpants"
+  ],
+  "answer": 2,
+  "explain": "It was freezing up there."
+ },
+ "recap": [
+  "Hadrian's Wall was built close to the fort about 20 years later.",
+  "The writing had faded so much that they had to use infrared cameras to read it.",
+  "They also found thousands of shoes, a wooden toilet seat, and a pair of boxing gloves."
+ ],
+ "note": "The letters are real, and we describe them closely. The soldiers' dialogue is invented, and nobody knows exactly who got the socks.",
+ "quiz": [
+  {
+   "q": "Where was this fort?",
+   "options": [
+    "In the north of Britain",
+    "In Egypt",
+    "In Rome"
+   ],
+   "answer": 0,
+   "explain": "It was the edge of the empire."
+  },
+  {
+   "q": "What were the letters written on?",
+   "options": [
+    "Gold",
+    "Thin wood",
+    "Stone"
+   ],
+   "answer": 1,
+   "explain": "The size of a postcard."
+  },
+  {
+   "q": "What did the officer ask for?",
+   "options": [
+    "More maps",
+    "A cat",
+    "Beer"
+   ],
+   "answer": 2,
+   "explain": "It was urgent."
+  },
+  {
+   "q": "What was the invitation for?",
+   "options": [
+    "A birthday party",
+    "A war",
+    "A wedding"
+   ],
+   "answer": 0,
+   "explain": "On 11 September."
+  },
+  {
+   "q": "Why did the letters survive?",
+   "options": [
+    "They were in a bank",
+    "The wet mud kept the air out",
+    "Somebody copied them"
+   ],
+   "answer": 1,
+   "explain": "They were thrown away in exactly the right place."
+  }
+ ]
+}

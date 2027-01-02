@@ -1,0 +1,106 @@
+{
+ "title": "The Potion That Blew the Roof Off",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE POTION THAT BLEW THE ROOF OFF. China, about 1,200 years ago. These men are looking for a drink that lets you live for ever. They mix things. They write down what happens. Mostly, what happens is that you get ill. “A bit more sulphur.” “Is it meant to be FIZZING?”",
+  "Somebody mixed sulphur, charcoal and a white powder from old walls. Then he put it near the fire. WHOOSH. An old book warns: do not do this. Some people burned their hands and faces, and even their whole house down. “MY BEARD!” “THE HOUSE!”",
+  "They had been looking for a way to never die. They had found gunpowder. They called it huoyao: \"fire medicine\". People did try it for skin problems. “So it does NOT make you live for ever.” “Quite the opposite.”",
+  "First they used it to make a loud bang, to scare off bad luck. They stuffed it into bamboo. Then somebody stuck it on a stick, and it flew. Everybody went: ooooh. “OOOOOH!” “Aaaaah.”",
+  "And then, of course, the army turned up. Fire arrows. Bombs. Rockets in baskets. One was called \"the thunder that shakes heaven\". There was also a bomb full of poo and poison. They wrote down the recipe. “What does THIS one do?” “It was for your SKIN.”",
+  "The Mongols learned about it by being hit with it. They took it west. By about 1250 it was in the Middle East and Europe. Castles fell down. Knights went out of fashion. All because of somebody's medicine. “OW! What was THAT? I want ten.” “I should not have shown you.”",
+  "So that is the story of gunpowder. Some old men wanted to live for ever, and gave the world a much faster way not to. But it is also how we get fireworks. And without rockets, nobody would have been to the Moon. “Worth it?” “Ask my beard.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Gunpowder, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gunpowder"
+  },
+  {
+   "label": "History of gunpowder, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_gunpowder"
+  },
+  {
+   "label": "Wujing Zongyao, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wujing_Zongyao"
+  }
+ ],
+ "guess": {
+  "beforePanel": 1,
+  "q": "They are mixing a potion to live for ever. What do they make by accident?",
+  "options": [
+   "Cheese",
+   "Gunpowder",
+   "Glue"
+  ],
+  "answer": 1,
+  "explain": "My beard!"
+ },
+ "recap": [
+  "The white powder is called saltpetre. It grows on old walls, and in old toilets.",
+  "The oldest written recipe for gunpowder is from 1044.",
+  "The oldest gun that we have found is from China, from about 1288."
+ ],
+ "note": "The warning about beards and houses is from a real old book, from about the 800s. Nobody knows exactly who was first. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What were they trying to make?",
+   "options": [
+    "A potion to live for ever",
+    "A bomb",
+    "A cake"
+   ],
+   "answer": 0,
+   "explain": "It did the opposite."
+  },
+  {
+   "q": "What does \"huoyao\" mean?",
+   "options": [
+    "Big bang",
+    "Fire medicine",
+    "Bad idea"
+   ],
+   "answer": 1,
+   "explain": "People tried it on their skin."
+  },
+  {
+   "q": "What was it first used for?",
+   "options": [
+    "War",
+    "Cooking",
+    "Loud bangs for luck"
+   ],
+   "answer": 2,
+   "explain": "Ooooh."
+  },
+  {
+   "q": "How did the Mongols learn about it?",
+   "options": [
+    "They were hit with it",
+    "They read a book",
+    "They asked nicely"
+   ],
+   "answer": 0,
+   "explain": "I want ten."
+  },
+  {
+   "q": "Where does saltpetre grow?",
+   "options": [
+    "On trees",
+    "On old walls",
+    "On the Moon"
+   ],
+   "answer": 1,
+   "explain": "And in old toilets."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "Hello, My Name Is Fart",
+ "background": "#fbeada",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HELLO, MY NAME IS FART. Vikings did not have surnames. There were about 50 men called Thor-something in every village. So everybody got a nickname. You did not pick it. Your friends did. That was the problem. “I shall be Erik the Mighty!” “No. You shall not.”",
+  "Some were good. Thorfinn Skull-Splitter. Harald War-Tooth. Sigurd Snake-in-the-Eye. Those men are in the songs. These next men are also in the old books. They are all real. “Skull-Splitter. Nice to meet you.” “...Hi.”",
+  "Eystein Fart. We do not know what he did. We can guess. He settled in Iceland about 1,100 years ago, and his name is still in the book of settlers. For ever. “It was ONE time.” “It was not one time.”",
+  "Ulf the Unwashed. This was in a country where everybody had a bath on Saturday. Think how hard he must have worked for that name. “Mate. It is Saturday.” “No.”",
+  "Ketil Flat-Nose. Eirik Ale-Lover. Hallgerd Long-Legs. Thorbjorg Ship-Chest. And there was a man called Kolbein. We cannot print his whole nickname. It was \"Butter\", and then a part of his body. No, not that one. Yes. That one. “BUTTER?” “I do not want to talk about it.”",
+  "One is really lovely. Olvir went raiding with some horrible men, who threw babies in the air, and caught them on their spears, for a game. He refused. So they laughed at him, and called him Olvir the Children's Man. It was meant as an insult. “I will keep it, thanks.”",
+  "Icelanders still do not really have surnames. If your dad is called Jon, you are Jonsson, or Jonsdottir. The phone book goes by first names. And somewhere in it are the great-great-great-grandchildren of Eystein Fart. “Grandad was called WHAT?” “Be proud of it.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The Book of Settlements, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Landnámabók"
+  },
+  {
+   "label": "Icelandic name, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Icelandic_name"
+  },
+  {
+   "label": "Settlement of Iceland, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Settlement_of_Iceland"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Everybody here has a bath once a week. What is the name of this man?",
+  "options": [
+   "Ulf the Shiny",
+   "Ulf the Unwashed",
+   "Ulf the Wet"
+  ],
+  "answer": 1,
+  "explain": "He earned it."
+ },
+ "recap": [
+  "The book is called Landnámabók, the Book of Settlements. It lists more than 3,000 people.",
+  "Having a nickname was so normal that giving one was like a little ceremony. You were meant to give a present with it.",
+  "Tolkien took the names of nearly all the dwarves in \"The Hobbit\" from a Viking poem."
+ ],
+ "note": "The nicknames are all in medieval Icelandic books. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who picked your nickname?",
+   "options": [
+    "You did",
+    "Your friends",
+    "The king"
+   ],
+   "answer": 1,
+   "explain": "That was the problem."
+  },
+  {
+   "q": "What was special about Ulf?",
+   "options": [
+    "He did not wash",
+    "He was tall",
+    "He was rich"
+   ],
+   "answer": 0,
+   "explain": "Not even on Saturday."
+  },
+  {
+   "q": "Why was Olvir called the Children's Man?",
+   "options": [
+    "He was a teacher",
+    "He was small",
+    "He would not hurt babies"
+   ],
+   "answer": 2,
+   "explain": "It was meant to be an insult."
+  },
+  {
+   "q": "How do Icelandic surnames work?",
+   "options": [
+    "They come from your parent's first name",
+    "They come from your job",
+    "By lottery"
+   ],
+   "answer": 0,
+   "explain": "Jonsson is the son of Jon."
+  },
+  {
+   "q": "Where are these names written down?",
+   "options": [
+    "On a wall",
+    "In the Book of Settlements",
+    "On a boat"
+   ],
+   "answer": 1,
+   "explain": "For ever."
+  }
+ ]
+}

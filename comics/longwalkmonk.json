@@ -1,0 +1,106 @@
+{
+ "title": "16 Years for Some Books",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: 16 YEARS FOR SOME BOOKS. China, about 629. Xuanzang is a young monk. He has a problem. His books do not agree with each other. He thinks that the translations are bad. The good ones are in India. He asks if he can go. They say no. “I am only popping out.” “The border is SHUT.”",
+  "He went anyway. He walked at night. In the desert he dropped his water bag. All of it ran out into the sand. He had none for five days. He saw ghost armies. He talked to his horse. “You are a good horse.”",
+  "The horse smelled water, and saved him. After that, a king liked him so much that he would not let him leave. So Xuanzang stopped eating, until he said sorry. He gave him 24 letters, 30 horses and 20 years of money. “Please eat something.” “May I go now?”",
+  "He crossed mountains where a third of his group froze. He met robbers about ten times. Once, pirates wanted to kill him for their goddess. He asked for a minute to think. Then a huge storm blew up. They got scared, and said sorry. “Was that YOU?” “No comment.”",
+  "He got to India. He went to the biggest university in the world. It was called Nalanda. It had about 10,000 students. He studied for years. He won a debate against everybody. They hung his challenge on the gate for 18 days. Nobody dared to answer. “Anybody?” “I have got a cold.”",
+  "He went home with 657 books. An elephant carried some. At one river the boat tipped up, and 50 of them fell in. He waited until somebody copied them all out again. He had come this far. “Nobody breathe on them.”",
+  "In 645, 16 years after he left, he walked back in. He had broken the law. Huge crowds came out to cheer. The emperor asked him to write it all down. Nearly 1,000 years later, somebody turned it into a novel, and gave him a monkey. “You should have asked.” “I DID ask.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Xuanzang, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Xuanzang"
+  },
+  {
+   "label": "Great Tang Records on the Western Regions, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Tang_Records_on_the_Western_Regions"
+  },
+  {
+   "label": "Journey to the West, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Journey_to_the_West"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "Xuanzang drops all of his water in the desert. Who saves him?",
+  "options": [
+   "A king",
+   "His horse",
+   "A pirate"
+  ],
+  "answer": 1,
+  "explain": "You are a good horse."
+ },
+ "recap": [
+  "The novel is called \"Journey to the West\". The monkey is the best bit.",
+  "People in India use his book to find lost cities. He wrote down how far everything was.",
+  "He spent the last 19 years of his life translating."
+ ],
+ "note": "This comes from his own book and a life story written by his student, who thought that he was wonderful. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Xuanzang go to India for?",
+   "options": [
+    "Spices",
+    "Books",
+    "A holiday"
+   ],
+   "answer": 1,
+   "explain": "The good ones."
+  },
+  {
+   "q": "What did he lose in the desert?",
+   "options": [
+    "His water",
+    "His hat",
+    "His way home"
+   ],
+   "answer": 0,
+   "explain": "All of it."
+  },
+  {
+   "q": "What saved him from the pirates?",
+   "options": [
+    "A sword",
+    "A shark",
+    "A storm"
+   ],
+   "answer": 2,
+   "explain": "No comment."
+  },
+  {
+   "q": "How many books did he take home?",
+   "options": [
+    "657",
+    "6",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "An elephant carried some."
+  },
+  {
+   "q": "What did the novel give him?",
+   "options": [
+    "A car",
+    "A monkey",
+    "A wife"
+   ],
+   "answer": 1,
+   "explain": "Nearly 1,000 years later."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "The Day the Bells Stopped",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE DAY THE BELLS STOPPED. England, 1535. There are about 800 monasteries. Monks pray there. They also look after the sick, teach children, and feed the poor. And they own about a quarter of all the farmland. Henry VIII has noticed that last bit. “Good morning, brother.” “Is there any bread?”",
+  "He had just made himself head of the church in England, so that he could marry Anne Boleyn. Now he needed cash. His man Thomas Cromwell sent inspectors round. They had to find something wrong. They were good at that. “Are you having FUN in here?” “No, sir. Never.”",
+  "So they shut them. They took the gold, and the silver. They took the lead off the roofs, and melted it. They sold the stones. Huge libraries were sold for the paper. People used it to clean their boots, and for... the other thing. “That book took ten YEARS.” “It is very soft.”",
+  "In the north people were furious. In October 1536 about 30,000 of them marched, with a banner. They called it a pilgrimage. Their leader was a lawyer with one eye, called Robert Aske. They had a much bigger army than the king. “Give them BACK!” “Peacefully, please.”",
+  "Henry was very nice about it. He asked Aske to come to London for Christmas. He gave him a jacket. He promised him everything. Go home, he said. Tell them that I will fix it. They trusted him. They went home. “You have my WORD.” “Thank you, sire!”",
+  "It was a lie. About 200 of them were executed, and Robert Aske was hanged in chains at York. One of the last big abbeys was Glastonbury. The abbot was nearly 80. He had hidden some cups. They killed him on top of the hill. By 1540 every one of the 800 was shut.",
+  "Their ruins are all over England. Kids have picnics in them. Lots of fields nearby are still called \"Abbey Farm\". And it is strange how many old barns have a church window. “Who lived HERE?” “Listen. It is very quiet.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Dissolution of the monasteries, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_monasteries"
+  },
+  {
+   "label": "Pilgrimage of Grace, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pilgrimage_of_Grace"
+  },
+  {
+   "label": "Robert Aske, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Robert_Aske_(political_leader)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "30,000 angry people march against the king. What does he do first?",
+  "options": [
+   "He runs away",
+   "He makes lots of promises",
+   "He joins them"
+  ],
+  "answer": 1,
+  "explain": "And they trusted him."
+ },
+ "recap": [
+  "It is called the Dissolution of the Monasteries.",
+  "About 10,000 monks and nuns lost their homes. Most of the monks got a small pension.",
+  "Some of the books from Glastonbury turned up hundreds of years later, in book covers."
+ ],
+ "note": "All of this is well recorded. Cromwell's inspectors did find some real problems, and made up others. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Henry want from the monasteries?",
+   "options": [
+    "Their money and land",
+    "Their recipes",
+    "Their bells"
+   ],
+   "answer": 0,
+   "explain": "About a quarter of the farmland."
+  },
+  {
+   "q": "What happened to many of the books?",
+   "options": [
+    "They were read",
+    "They were sold for paper",
+    "They flew away"
+   ],
+   "answer": 1,
+   "explain": "To clean boots."
+  },
+  {
+   "q": "Who led the march?",
+   "options": [
+    "A bishop",
+    "A duke",
+    "A lawyer with one eye"
+   ],
+   "answer": 2,
+   "explain": "Robert Aske."
+  },
+  {
+   "q": "What did the king do with his promise?",
+   "options": [
+    "He broke it",
+    "He kept it",
+    "He forgot it"
+   ],
+   "answer": 0,
+   "explain": "It was a lie."
+  },
+  {
+   "q": "What is left of most of them?",
+   "options": [
+    "Nothing",
+    "Ruins",
+    "A car park"
+   ],
+   "answer": 1,
+   "explain": "Listen. It is very quiet."
+  }
+ ]
+}

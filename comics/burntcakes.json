@@ -1,0 +1,110 @@
+{
+ "title": "The King Who Burned the Cakes",
+ "background": "#f6e8da",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE KING WHO BURNED THE CAKES. Somerset, England, January 878. Vikings have attacked in the middle of the Christmas holidays. They have taken nearly all of England. King Alfred has run away, and is hiding in a swamp. “My feet are wet.” “It is a swamp, sire.”",
+  "The story goes that he knocked at the hut of a woman who kept pigs. He did not say who he was. She let him sit by the fire. Just do one thing for me, she said. Watch the cakes. “Do NOT let them burn.” “How hard can it be?”",
+  "He sat there, thinking about his army. He did not have one. He thought about his kingdom. He did not have that either. He thought about the Vikings. He smelled something. “If I attack from the south...”",
+  "She came back. Smoke everywhere. She called him a lazy, useless man, who was very happy to EAT the cakes but too lazy to TURN them. The King of England said that he was sorry. “YOU HAD ONE BLOODY JOB!” “Sorry, miss.”",
+  "But he had been planning. In May, he sent out a secret message: meet me at Egbert's Stone. Men came from three counties. They had thought that he was dead. They cheered until they cried. “He is ALIVE!” “Hello. Nobody mention cakes.”",
+  "He beat the Viking king, Guthrum, at Edington. Then he did not kill him. He baptised him instead, gave him presents, had a 12-day party, and became his godfather. “I am your... SON now?” “God-son. Eat your cake.”",
+  "They split England in two. Alfred built forts, ships and schools. He had books put into English, so that normal people could read them. He is the only English king who is called \"the Great\". And everybody remembers the cakes. “I built a NAVY.” “They were good cakes.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Alfred the Great, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alfred_the_Great"
+  },
+  {
+   "label": "Battle of Edington, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Edington"
+  },
+  {
+   "label": "Alfred Jewel, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alfred_Jewel"
+  },
+  {
+   "label": "Guthrum, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Guthrum"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The king was told to watch the cakes. Then he started thinking about his kingdom. What now?",
+  "options": [
+   "They are perfect",
+   "They are burned, and he gets told off",
+   "He eats them all"
+  ],
+  "answer": 1,
+  "explain": "One job!"
+ },
+ "recap": [
+  "The Viking half of England was called the Danelaw. Towns that end in \"-by\", like Derby and Grimsby, got their names there.",
+  "In 1693 a beautiful gold and crystal jewel was found near the swamp. It says: \"Alfred had me made\".",
+  "Alfred had a bad stomach all his life. Modern doctors think that it may have been Crohn's disease."
+ ],
+ "note": "The war is history. The cakes come from a story written about 100 years later, and are probably a legend. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where was Alfred hiding?",
+   "options": [
+    "In a swamp",
+    "In a tree",
+    "In a church"
+   ],
+   "answer": 0,
+   "explain": "It was very wet."
+  },
+  {
+   "q": "What was he meant to be doing?",
+   "options": [
+    "Sweeping",
+    "Watching the cakes",
+    "Singing"
+   ],
+   "answer": 1,
+   "explain": "How hard can it be?"
+  },
+  {
+   "q": "Did the woman know who he was?",
+   "options": [
+    "Yes",
+    "She guessed",
+    "No"
+   ],
+   "answer": 2,
+   "explain": "So she let him have it."
+  },
+  {
+   "q": "What did he do with the Viking he beat?",
+   "options": [
+    "Became his godfather",
+    "Ate him",
+    "Ignored him"
+   ],
+   "answer": 0,
+   "explain": "There was a 12-day party."
+  },
+  {
+   "q": "What else is Alfred known for?",
+   "options": [
+    "Football",
+    "Getting books put into English",
+    "Inventing toast"
+   ],
+   "answer": 1,
+   "explain": "So that more people could read."
+  }
+ ]
+}

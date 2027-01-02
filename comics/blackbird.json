@@ -1,0 +1,106 @@
+{
+ "title": "The Man Who Invented Pudding",
+ "background": "#e8e8f4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MAN WHO INVENTED PUDDING. Baghdad, about 810. A young musician plays for the caliph. They call him Ziryab, the Blackbird, because of his dark skin and his lovely voice. The caliph is amazed. His teacher is NOT happy. “La la laaa.” “He never told ME he was that good.”",
+  "Go away, said his teacher. Go far away, and I will give you money. If you stay, I will destroy you. So Ziryab took his family, and his lute, and went to the other end of the world. He went to Spain. “Well, THAT escalated.”",
+  "In Córdoba, the ruler gave him a palace and a huge salary, before he had even heard him sing. Ziryab looked at the people round him. They had long messy hair. They smelled. They ate everything at once, off a bare table. Oh dear, he thought. “Pass the meat! And the cake!” “At the same TIME?”",
+  "First, dinner. Soup to start. Then the meat or fish. Then something sweet. In that order. Use a tablecloth. Drink out of glass. Before him, nobody had done it like that in Europe. You are welcome, he said. “SOUP. THEN meat. THEN cake.” “There is a THEN?”",
+  "Then, people. He brought in a kind of toothpaste, and deodorant. He told them to wash every day. He opened a beauty school. He gave everybody a short haircut with a fringe. The whole city copied him. “Everybody is BLINKING at me!” “Because they can see your FACE.”",
+  "Clothes? Bright colours and light silk for spring and summer. Dark and warm for winter. Nobody had ever changed their clothes for the SEASON. And he made asparagus cool. Before that, it was a weed. “I like this coat.” “It is JULY.”",
+  "He still played. He put a fifth string on the lute, and opened a school for music. He knew 10,000 songs by heart. People say that flamenco, and even the guitar, have a bit of him in them. And so does your pudding. “He invented DESSERT?” “I invented WAITING for it.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Ziryab, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ziryab"
+  },
+  {
+   "label": "Oud, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oud"
+  },
+  {
+   "label": "Emirate of Córdoba, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Emirate_of_Córdoba"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "In Córdoba they eat the meat and the cake at the same time. What does Ziryab tell them?",
+  "options": [
+   "Eat faster",
+   "First soup, then the main dish, then something sweet",
+   "Only eat cake"
+  ],
+  "answer": 1,
+  "explain": "We still do it."
+ },
+ "recap": [
+  "His pay was 200 gold coins a month, with bonuses twice a year, and free barley.",
+  "At night, he said, spirits taught him new songs. He would wake up, and get his students to write them down.",
+  "\"Lute\" comes from the Arabic \"al-oud\"."
+ ],
+ "note": "Most of this comes from a book written about 800 years later, so he probably gets the credit for some things that other people did too. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did he leave Baghdad?",
+   "options": [
+    "His teacher was jealous",
+    "He was bored",
+    "He lost his lute"
+   ],
+   "answer": 0,
+   "explain": "He was too good."
+  },
+  {
+   "q": "Where did he go?",
+   "options": [
+    "China",
+    "Spain",
+    "Norway"
+   ],
+   "answer": 1,
+   "explain": "To Córdoba."
+  },
+  {
+   "q": "How did he change dinner?",
+   "options": [
+    "He made it shorter",
+    "He banned it",
+    "He put it in order, with a sweet at the end"
+   ],
+   "answer": 2,
+   "explain": "Soup, main, sweet."
+  },
+  {
+   "q": "What did he tell people to change with the seasons?",
+   "options": [
+    "Their clothes",
+    "Their names",
+    "Their houses"
+   ],
+   "answer": 0,
+   "explain": "It is July."
+  },
+  {
+   "q": "What did he do to the lute?",
+   "options": [
+    "Broke it",
+    "Gave it a fifth string",
+    "Painted it"
+   ],
+   "answer": 1,
+   "explain": "And opened a school."
+  }
+ ]
+}

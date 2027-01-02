@@ -1,0 +1,106 @@
+{
+ "title": "One Man, One Bridge",
+ "background": "#e6eff4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ONE MAN, ONE BRIDGE. Rome, about 508 BC. The Romans have just thrown out their last king, for being awful. Now a different king, Lars Porsena, is coming with a huge army to put a king back. “We just got RID of one!” “He is bringing another.”",
+  "There was one wooden bridge into the city. If the enemy crossed it, Rome was finished. The guards took one look at the army coming down the hill, and ran. “RUN!” “Already running!”",
+  "One officer did not run. Horatius only had one good eye. He shouted at the others: chop down the bridge behind me, and I will keep them busy. “CHOP THE DAMN BRIDGE!” “With you ON it?!”",
+  "Two friends stood with him at first. Then he sent them back too. It was one man against an army. The bridge was so narrow that they could only come a few at a time. “Next, please!” “Is he ENJOYING this?”",
+  "CRACK. Behind him, the bridge fell into the river. He was alone on the wrong side. So he said a prayer to the River Tiber, and jumped in with all of his armour on. “Oh, this is COLD!”",
+  "He swam back to Rome with arrows landing all around him. Well, in one version he did. In another version, he drowned. “He is ALIVE!” “I dropped my sandal.”",
+  "Rome gave him a statue, and as much land as he could plough in one day. He is said to have limped for the rest of his life, and he did not care. Every Roman child knew his name. “Did you win the WAR?” “No, kid. I won the bridge.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Horatius Cocles, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Horatius_Cocles"
+  },
+  {
+   "label": "Lars Porsena, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lars_Porsena"
+  },
+  {
+   "label": "Pons Sublicius, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pons_Sublicius"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The bridge falls down, and Horatius is on the wrong side. What does he do?",
+  "options": [
+   "Gives up",
+   "Jumps in the river in his armour",
+   "Asks for a boat"
+  ],
+  "answer": 1,
+  "explain": "He asked the river nicely first."
+ },
+ "recap": [
+  "He was called Cocles, which means \"one-eyed\".",
+  "A Victorian poem about him was so popular that British schoolchildren had to learn it. Winston Churchill won a prize for reciting 1,200 lines of it.",
+  "After this, the Romans hated the word \"king\" for hundreds of years. Remember that when you get to Caesar."
+ ],
+ "note": "This is half legend. Roman writers loved it, and even they did not agree on how it ended. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was the army coming?",
+   "options": [
+    "To buy a bridge",
+    "To put a king back",
+    "For lunch"
+   ],
+   "answer": 1,
+   "explain": "Rome had just got rid of theirs."
+  },
+  {
+   "q": "What did Horatius tell the others to do?",
+   "options": [
+    "Cut down the bridge",
+    "Paint the bridge",
+    "Sing"
+   ],
+   "answer": 0,
+   "explain": "While he was still on it."
+  },
+  {
+   "q": "Why did a narrow bridge help him?",
+   "options": [
+    "It was pretty",
+    "Only a few enemies could come at a time",
+    "It was slippery"
+   ],
+   "answer": 1,
+   "explain": "So one man could block it."
+  },
+  {
+   "q": "How did he get away?",
+   "options": [
+    "By horse",
+    "He flew",
+    "He swam"
+   ],
+   "answer": 2,
+   "explain": "In his armour."
+  },
+  {
+   "q": "What did Rome give him?",
+   "options": [
+    "A statue and some land",
+    "A new eye",
+    "A king"
+   ],
+   "answer": 0,
+   "explain": "As much as he could plough in one day."
+  }
+ ]
+}

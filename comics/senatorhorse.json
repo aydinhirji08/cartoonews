@@ -1,0 +1,106 @@
+{
+ "title": "Vote Horse",
+ "background": "#f0e6f4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: VOTE HORSE. Rome, about AD 39. The emperor Caligula loves chariot racing. His favourite horse is called Incitatus, which means something like \"Speedy\". It is a very good horse. “Who is a good boy?”",
+  "Roman writers say that Incitatus had a stable made of marble, and a box to eat from made of ivory. He had purple blankets, a collar of jewels, a house, furniture and his own slaves. “He has got a better house than me.”",
+  "On the night before a race, soldiers went round the neighbours to tell them to shut up. The horse was sleeping. “Shhh. Horsey is asleep.” “Are you SERIOUS?”",
+  "People got invitations to dinner. From the horse. You could not say no. One writer says that he was given barley mixed with flakes of gold. “Lovely party. Thank you, um... horse.”",
+  "Then came the big one. People said that Caligula was going to make the horse a consul. That was the top job in Rome, after the emperor. “He has GREAT ideas.” “He is a HORSE!”",
+  "Was he mad? Maybe not. Caligula hated the senators. Lots of historians think that it was a joke, and a really mean one: my horse could do your job. “He works harder than you.” “That hurts.”",
+  "It never happened. Caligula was killed in AD 41, and Incitatus never got to be consul. We do not know what happened to him. People still use his name when somebody useless gets a big job. “To be fair, he never lied to us.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Incitatus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Incitatus"
+  },
+  {
+   "label": "Caligula, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Caligula"
+  },
+  {
+   "label": "Chariot racing, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chariot_racing"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "What job does Caligula want to give his horse?",
+  "options": [
+   "Consul, the top job in Rome",
+   "Postman",
+   "Gladiator"
+  ],
+  "answer": 0,
+  "explain": "He had the best hair in the Senate."
+ },
+ "recap": [
+  "There were four main racing teams in Rome: the Reds, Whites, Blues and Greens. Caligula was a mad fan of the Greens.",
+  "The Circus Maximus could hold about 150,000 people, maybe more. It is bigger than any football stadium today.",
+  "One top chariot driver, Diocles, won a fortune: nearly 36 million sesterces."
+ ],
+ "note": "Roman writers say that Caligula planned it, not that he did it. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Incitatus do?",
+   "options": [
+    "He pulled a cart of fish",
+    "He was a racehorse",
+    "He was a war horse"
+   ],
+   "answer": 1,
+   "explain": "He was the emperor's favourite."
+  },
+  {
+   "q": "What was his stable made of?",
+   "options": [
+    "Marble",
+    "Mud",
+    "Gold"
+   ],
+   "answer": 0,
+   "explain": "So they say."
+  },
+  {
+   "q": "Why did soldiers tell people to be quiet?",
+   "options": [
+    "The emperor was ill",
+    "It was a holiday",
+    "The horse was asleep"
+   ],
+   "answer": 2,
+   "explain": "Big day tomorrow."
+  },
+  {
+   "q": "What may the consul idea really have been?",
+   "options": [
+    "An insult to the senators",
+    "A typing mistake",
+    "A law"
+   ],
+   "answer": 0,
+   "explain": "My horse could do your job."
+  },
+  {
+   "q": "Did the horse get the job?",
+   "options": [
+    "Yes",
+    "No",
+    "For one day"
+   ],
+   "answer": 1,
+   "explain": "It was only ever talk."
+  }
+ ]
+}

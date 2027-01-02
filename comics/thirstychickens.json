@@ -1,0 +1,102 @@
+{
+ "title": "The Chickens Said No",
+ "background": "#fbe6d8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE CHICKENS SAID NO. Off Sicily, 249 BC. Rome is at war with Carthage. Admiral Claudius Pulcher is about to start a surprise attack. But first, he has to ask the chickens. “Do we HAVE to?” “It is the rules, sir.”",
+  "Every Roman fleet took holy chickens. Before a battle, you gave them some food. If they ate it greedily, the gods were happy. If they did not, you stayed in bed. “Dinner, ladies!” “Eat. Please eat.”",
+  "The chickens would not eat. They were probably seasick. The sailors went white. “They are not hungry, sir.” “MAKE them hungry!”",
+  "The admiral lost his temper. He did not want to hear it from a chicken. He picked them up. “If they will not EAT...” “Sir? SIR. NO.”",
+  "\"...then let them DRINK!\" And he threw the holy chickens into the sea. “He drowned GOD'S CHICKENS.”",
+  "The battle went very, very badly. The Romans got stuck between the enemy and the rocks. They lost 93 ships out of about 123, and thousands of men.",
+  "Claudius got away. Back in Rome he was put on trial, and given a huge fine. He was not in trouble for losing the battle. He was in trouble for the chickens. “You threw them in the SEA?” “They started it.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Battle of Drepana, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Drepana"
+  },
+  {
+   "label": "Publius Claudius Pulcher, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Publius_Claudius_Pulcher_(consul_249_BC)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The holy chickens will not eat. What does the admiral do?",
+  "options": [
+   "Goes home",
+   "Throws them in the sea",
+   "Eats them"
+  ],
+  "answer": 1,
+  "explain": "If they will not eat, let them drink."
+ },
+ "recap": [
+  "The holy chickens had their own keeper, called the pullarius.",
+  "Clever keepers did not feed the chickens the day before, so that they were always hungry.",
+  "A few years later his sister got stuck in a crowd, and said that she wished her brother would lose another fleet, so there would be fewer people. She was fined as well."
+ ],
+ "note": "The defeat at Drepana is history. The chicken story comes from later Roman writers, who loved it. The dialogue is invented, apart from his famous line.",
+ "quiz": [
+  {
+   "q": "What were the chickens for?",
+   "options": [
+    "Eggs",
+    "To show what the gods wanted",
+    "Racing"
+   ],
+   "answer": 1,
+   "explain": "Hungry was good."
+  },
+  {
+   "q": "Why might they not have been hungry?",
+   "options": [
+    "They were on a diet",
+    "They were seasick",
+    "They hated him"
+   ],
+   "answer": 1,
+   "explain": "They were on a boat."
+  },
+  {
+   "q": "What did he say?",
+   "options": [
+    "Let them drink",
+    "Let them go",
+    "Let them sing"
+   ],
+   "answer": 0,
+   "explain": "Then splash."
+  },
+  {
+   "q": "How did the battle go?",
+   "options": [
+    "It was a draw",
+    "Rome won easily",
+    "Rome lost 93 ships"
+   ],
+   "answer": 2,
+   "explain": "It was one of its worst days at sea."
+  },
+  {
+   "q": "What was the trouble about?",
+   "options": [
+    "The chickens",
+    "His hat",
+    "Being late"
+   ],
+   "answer": 0,
+   "explain": "They called it an insult to the gods."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "The Baron Who Could Not Stop Swearing",
+ "background": "#f2e6e2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BARON WHO COULD NOT STOP SWEARING. Valley Forge, February 1778. The army is cold, starving and a complete mess. A Prussian nobleman arrives in a sleigh with bells on it, in a silk coat, with his greyhound. “I am BARON VON STEUBEN!” “Have you got any food?”",
+  "Franklin had sent him. His letter said that he was a lieutenant general, and a friend of the king of Prussia. That was a big lie. He had been a captain, and he had been out of work for 14 years. “A tiny spelling mistake.” “I may have helped.”",
+  "The soldiers could not march in step. They used their bayonets to cook meat. And they went to the toilet wherever they liked. He put the toilets on the other side of camp from the kitchens. Nobody had thought of it. “You poo next to the SOUP?” “It saves walking.”",
+  "He got up at three in the morning, and drilled them himself. Generals did not do that. He hardly spoke any English. So he screamed at them in German, and then in French. “SACRÉ! DONNERWETTER! LEFT! LEFT!” “Which one was \"left\"?”",
+  "When he ran out of bad words, he called his translator over, and asked him to swear at them in English. The men fell about laughing. They also learned. Fast. “Walker! Call them SHITHEADS for me!” “He says well done, lads.”",
+  "He gave a dinner party for young officers. To get in, you had to have a hole in your trousers. They ate bad beef and potatoes, and set their drinks on fire. “Lovely knees, Captain.” “Thank you, Baron.”",
+  "In June they met the British army in the open, and held their ground. He wrote the training book, and the American army used it for more than thirty years. “Since when can they MARCH?” “Since breakfast.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Baron von Steuben, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Friedrich_Wilhelm_von_Steuben"
+  },
+  {
+   "label": "Valley Forge, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Valley_Forge"
+  },
+  {
+   "label": "His training book, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Regulations_for_the_Order_and_Discipline_of_the_Troops_of_the_United_States"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The Baron has run out of swear words in German and French. What does he do?",
+  "options": [
+   "He apologises",
+   "He asks his translator to swear for him",
+   "He sings"
+  ],
+  "answer": 1,
+  "explain": "In English."
+ },
+ "recap": [
+  "He was given American citizenship, a pension and a farm. New York has a parade named after him every September.",
+  "Many historians believe that he was gay. He had left Prussia under a cloud of rumours. He left his property to two younger officers whom he had adopted as his sons.",
+  "Europeans obey orders, he wrote to a friend. Here I have to explain why, and then they do it."
+ ],
+ "note": "The swearing, the trousers and the burning drinks come from people who were there. We have made up the exact words.",
+ "quiz": [
+  {
+   "q": "What was the big lie about him?",
+   "options": [
+    "He was not really a general",
+    "He was a woman",
+    "He was from Ohio"
+   ],
+   "answer": 0,
+   "explain": "He had been a captain."
+  },
+  {
+   "q": "What did he do about the toilets?",
+   "options": [
+    "He painted them",
+    "He moved them away from the kitchens",
+    "He sold them"
+   ],
+   "answer": 1,
+   "explain": "It saved lives."
+  },
+  {
+   "q": "How did he swear in English?",
+   "options": [
+    "From a book",
+    "He never did",
+    "His translator did it for him"
+   ],
+   "answer": 2,
+   "explain": "The men loved it."
+  },
+  {
+   "q": "What did you need for his dinner party?",
+   "options": [
+    "Torn trousers",
+    "A crown",
+    "A horse"
+   ],
+   "answer": 0,
+   "explain": "Nobody was left out."
+  },
+  {
+   "q": "What happened in the end?",
+   "options": [
+    "The army got much better",
+    "He was sacked",
+    "Everybody quit"
+   ],
+   "answer": 0,
+   "explain": "They used his book for decades."
+  }
+ ]
+}

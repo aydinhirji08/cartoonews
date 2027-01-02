@@ -1,0 +1,110 @@
+{
+ "title": "The Man Who Put Letters in Your Maths",
+ "background": "#e2f2ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MAN WHO PUT LETTERS IN YOUR MATHS. Baghdad, about 820. This is the biggest brain factory in the world. A scholar called al-Khwarizmi has been asked by the caliph to write something useful. He is going to ruin your Tuesday mornings for ever. “They will LOVE this.”",
+  "People had real problems. If a man dies, and he has a wife, a mother and four sons, who gets how much? How do you share out a field, or dig a canal? It was all guesswork, and shouting. “I get the HOUSE!” “You got the CAMEL!”",
+  "So he made a system. Treat the thing that you do not know as a mystery guest. Do the same to both sides, and keep it balanced, until the mystery guest is standing there alone. “Whatever you do here, do it there.” “Like a seesaw?”",
+  "One of his steps was called \"al-jabr\". It means putting broken things back together. That is where the word ALGEBRA comes from. In Spain, for a long time, an \"algebrista\" was a man who fixed broken bones. “My LEG!” “Sorry, wrong kind.”",
+  "He did not use letters, though. He wrote every single thing out in words. \"A square and ten roots are equal to thirty-nine.\" The letters came later, from other people. So do not blame him for the x. “This is even WORSE.” “You are welcome.”",
+  "Three hundred years later his books were put into Latin. Europeans could not say \"al-Khwarizmi\". They wrote it as \"Algoritmi\". And that is where we get the word ALGORITHM. “Al... Algo... Algorithm?” “Close enough.”",
+  "So the thing that picks your videos, finds your way home and keeps you up until 2 a.m. is named after a man from Baghdad who wanted to divide up fields fairly. And you DO use it after school. All day long. “He invented my PHONE?” “Well. I started it.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Al-Khwarizmi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Al-Khwarizmi"
+  },
+  {
+   "label": "Algebra, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Algebra"
+  },
+  {
+   "label": "Algorithm, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Algorithm"
+  },
+  {
+   "label": "House of Wisdom, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/House_of_Wisdom"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "\"Al-jabr\" gives us the word algebra. What does it mean?",
+  "options": [
+   "Torture",
+   "Putting broken things back together",
+   "Counting camels"
+  ],
+  "answer": 1,
+  "explain": "Just like mending a bone."
+ },
+ "recap": [
+  "His name means \"the man from Khwarazm\". That is a region in today's Uzbekistan and Turkmenistan.",
+  "He also made a better map of the world, and fixed a lot of mistakes in the older Greek one.",
+  "There is a crater on the far side of the Moon named after him."
+ ],
+ "note": "The sum about the square and ten roots is one of his own examples. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What kind of problems was he solving?",
+   "options": [
+    "Real ones, like sharing out land",
+    "Crosswords",
+    "Ghost stories"
+   ],
+   "answer": 0,
+   "explain": "It was meant to be useful."
+  },
+  {
+   "q": "What is the big rule?",
+   "options": [
+    "Guess",
+    "Do the same to both sides",
+    "Shout louder"
+   ],
+   "answer": 1,
+   "explain": "Keep it balanced."
+  },
+  {
+   "q": "What did an algebrista do in Spain?",
+   "options": [
+    "He sold cheese",
+    "He danced",
+    "He mended bones"
+   ],
+   "answer": 2,
+   "explain": "It is the same word."
+  },
+  {
+   "q": "What other word comes from his name?",
+   "options": [
+    "Algorithm",
+    "Alligator",
+    "Alphabet"
+   ],
+   "answer": 0,
+   "explain": "Algoritmi."
+  },
+  {
+   "q": "What did he NOT use?",
+   "options": [
+    "Words",
+    "Letters like x",
+    "Numbers"
+   ],
+   "answer": 1,
+   "explain": "He wrote it all out in full."
+  }
+ ]
+}

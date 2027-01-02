@@ -1,0 +1,106 @@
+{
+ "title": "The Woman Who Went Everywhere",
+ "background": "#e2f2ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WOMAN WHO WENT EVERYWHERE. Iceland, about 985. This is Gudrid. She is going to walk and sail further than almost any other person in the whole Viking Age. And hardly anybody has heard of her. Shall we fix that? “Where does that go?” “That is the sea, love.”",
+  "First, Greenland. Her ship was wrecked on the way. They sat on a rock in the middle of the sea until a man sailed by, and picked up all 15 of them. It was Leif Erikson. He got a new nickname from it: Leif the Lucky. “Hello? HELLO?”",
+  "She married Leif's brother. He died in the winter. She was still in her twenties, and she had lost nearly everybody. So she did what she always did. She looked at the sea. “What else is out there?”",
+  "She married again, to a trader called Thorfinn. About 1010 they took a ship, 60 or more people, and some cows, and sailed to America. They meant to stay for good. “Our own COUNTRY!” “Mind the cow.”",
+  "There, she had a baby boy, Snorri. He is the first European that we know of who was born in America. That was about 580 years before the English managed it. “Say hello to America.” “WAAAAAH!”",
+  "They went home after three years. She ran a farm in Iceland, and her husband died. Snorri grew up. So she went travelling again. She went to Rome. Much of the way, you had to walk. She was about 60. “Nearly there. Probably.”",
+  "Then she came home, became a nun, and finally sat down. She had been to Norway, Greenland, America and Rome. Nobody else would do all of that for hundreds of years. They called her Gudrid the Far-Travelled. “Gran, did you go to AMERICA?” “Twice round the block, dear.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Gudrid Thorbjarnardottir, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gudrid_Thorbjarnardóttir"
+  },
+  {
+   "label": "Snorri Thorfinnsson, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Snorri_Thorfinnsson"
+  },
+  {
+   "label": "Thorfinn Karlsefni, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thorfinn_Karlsefni"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Her baby, Snorri, was the first European we know of to be born where?",
+  "options": [
+   "In Rome",
+   "In America",
+   "On a boat"
+  ],
+  "answer": 1,
+  "explain": "About 1,000 years ago."
+ },
+ "recap": [
+  "Three bishops of Iceland were her descendants. Lots of Icelanders today can trace their family back to her.",
+  "There is a statue of her in Iceland. She is standing on a ship, with baby Snorri on her shoulder.",
+  "One of the oldest sagas was probably written down because her family was so proud of her."
+ ],
+ "note": "Her story is in two sagas, written about 200 years later. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was her nickname?",
+   "options": [
+    "The Far-Travelled",
+    "The Loud",
+    "The Lucky"
+   ],
+   "answer": 0,
+   "explain": "She earned it."
+  },
+  {
+   "q": "Who rescued her from the rock?",
+   "options": [
+    "Erik Bloodaxe",
+    "Leif Erikson",
+    "A whale"
+   ],
+   "answer": 1,
+   "explain": "That is how he became Lucky."
+  },
+  {
+   "q": "What was special about Snorri?",
+   "options": [
+    "He was a giant",
+    "He could fly",
+    "He was born in America"
+   ],
+   "answer": 2,
+   "explain": "The first European that we know of."
+  },
+  {
+   "q": "Where did she go when she was old?",
+   "options": [
+    "To Rome",
+    "To bed",
+    "To China"
+   ],
+   "answer": 0,
+   "explain": "And much of it was on foot."
+  },
+  {
+   "q": "What did she do in the end?",
+   "options": [
+    "She became a nun",
+    "She became a king",
+    "She bought a horse"
+   ],
+   "answer": 0,
+   "explain": "She finally sat down."
+  }
+ ]
+}

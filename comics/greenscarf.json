@@ -1,0 +1,106 @@
+{
+ "title": "The Man in the Green Scarf",
+ "background": "#e6f0e2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MAN IN THE GREEN SCARF. Philadelphia, 1 July 1776. Congress is about to vote on leaving Britain. They want every colony to agree. Delaware has two men in the room, and one of them says no. “So it is a tie.” “We need Caesar.”",
+  "Caesar Rodney was the third man from Delaware. He was 80 miles away, at home. He had asthma. He also had cancer on his face, and wore a green silk scarf over it. “I am meant to be resting.”",
+  "A rider came with the news. Rodney left that same night. It was thundering, the roads were mud, and he rode or was driven for 80 miles without going to bed. “I hate this. I HATE this.”",
+  "On 2 July, just as the vote was starting, he walked in. He was still wearing his boots and his spurs, and he was covered in mud. “Am I... am I LATE?” “CAESAR!”",
+  "Delaware was called. He said that his people were for independence, and so was he. That made it two against one. Delaware voted yes. “Yes. Can I sit down?” “Somebody get this man a CHAIR!”",
+  "Twelve colonies voted yes, and not one voted no. New York did not vote, because its men were still waiting for a letter to tell them if they were allowed to. “Anything from New York?” “Still waiting, sir.”",
+  "The best doctors for his cancer were in Britain. He had just made himself a traitor there. He lived for eight more years, kept working, and never had a portrait painted, because of his face. “He had the oddest face in the world. And the kindest.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Caesar Rodney, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Caesar_Rodney"
+  },
+  {
+   "label": "Lee Resolution, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lee_Resolution"
+  },
+  {
+   "label": "Thomas McKean, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thomas_McKean"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The vote is tied, and he is ill and 80 miles away. Does he make it in time?",
+  "options": [
+   "No",
+   "Yes, still wearing his spurs",
+   "He sends a pigeon"
+  ],
+  "answer": 1,
+  "explain": "Covered in mud."
+ },
+ "recap": [
+  "Rodney's ride was put on the back of a quarter in 1999. People kept asking why there was a picture of Paul Revere on it.",
+  "John Adams really did write that he was \"the oddest looking man in the world\", with sense, fire and humour in his face.",
+  "Rodney owned about 200 enslaved people. He tried to stop more from being brought into Delaware, and said in his will that his own should be freed over time."
+ ],
+ "note": "The ride and the spurs are real. Nobody is sure if he rode a horse all the way, or took a carriage for part of it. Adams's last line is based on what he wrote in his diary. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was Rodney needed?",
+   "options": [
+    "To break a tie",
+    "To bring snacks",
+    "To sing"
+   ],
+   "answer": 0,
+   "explain": "Delaware had one yes and one no."
+  },
+  {
+   "q": "How far did he have to go?",
+   "options": [
+    "Across the road",
+    "About 80 miles",
+    "To London"
+   ],
+   "answer": 1,
+   "explain": "Overnight, in a storm."
+  },
+  {
+   "q": "Why did he wear a green scarf?",
+   "options": [
+    "For luck",
+    "It was cold",
+    "He had cancer on his face"
+   ],
+   "answer": 2,
+   "explain": "It was very painful."
+  },
+  {
+   "q": "What was he still wearing when he walked in?",
+   "options": [
+    "His boots and spurs",
+    "His pyjamas",
+    "A crown"
+   ],
+   "answer": 0,
+   "explain": "And a lot of mud."
+  },
+  {
+   "q": "Why did New York not vote?",
+   "options": [
+    "They were asleep",
+    "They were waiting for permission",
+    "They voted no"
+   ],
+   "answer": 1,
+   "explain": "The letter came a week later."
+  }
+ ]
+}

@@ -309,6 +309,501 @@
    "name": "The King's Elephant",
    "line": "Never forgets",
    "fact": "King Porus fought Alexander from the top of an elephant, and got his kingdom back."
+  },
+  "shockturkey": {
+   "name": "Sparky",
+   "line": "Medium rare",
+   "fact": "Benjamin Franklin tried to kill a turkey with electricity, and knocked himself out instead."
+  },
+  "teaparty": {
+   "name": "The Soggy Chest",
+   "line": "Needs milk",
+   "fact": "In 1773, protesters threw 342 chests of tea into Boston Harbour."
+  },
+  "meltedking": {
+   "name": "King Bullet",
+   "line": "Long may he roll",
+   "fact": "New Yorkers pulled down a lead statue of George III, and most of it was melted into musket balls."
+  },
+  "woodenturtle": {
+   "name": "The Turtle",
+   "line": "Holding my breath",
+   "fact": "In 1776 the Turtle became the first submarine to attack a ship. It did not sink it."
+  },
+  "thebootstatue": {
+   "name": "The Left Boot",
+   "line": "No name on me",
+   "fact": "There is a statue at Saratoga of just a boot. It honours Benedict Arnold's leg, and does not say his name."
+  },
+  "generalsdog": {
+   "name": "The General's Dog",
+   "line": "Wrong army",
+   "fact": "Washington found the British general's dog, and sent it back with a polite note."
+  },
+  "raccoonhat": {
+   "name": "The Fur Hat",
+   "line": "Big in Paris",
+   "fact": "Franklin wore a plain fur hat in Paris, and it became a fashion."
+  },
+  "bigmoose": {
+   "name": "Jefferson's Moose",
+   "line": "Sorry about the smell",
+   "fact": "Jefferson had a dead moose sent to France to prove that American animals were not small."
+  },
+  "hugecheese": {
+   "name": "The Mammoth Cheese",
+   "line": "Aged two years",
+   "fact": "A town in Massachusetts sent President Jefferson a cheese that weighed 1,235 pounds."
+  },
+  "taxiwar": {
+   "name": "The Paris Taxi",
+   "line": "The meter is running",
+   "fact": "In 1914, hundreds of Paris taxis drove soldiers to the Battle of the Marne. The army paid the fares."
+  },
+  "beesbattle": {
+   "name": "Private Buzz",
+   "line": "On nobody's side",
+   "fact": "At Tanga in 1914, angry bees attacked soldiers of both sides in the middle of a battle."
+  },
+  "winniebear": {
+   "name": "Winnie",
+   "line": "Bought for 20 dollars",
+   "fact": "A Canadian army vet bought a bear cub at a train station, and named her after Winnipeg."
+  },
+  "faketree": {
+   "name": "The Spy Tree",
+   "line": "Act natural",
+   "fact": "Armies swapped real dead trees for hollow steel copies at night, with a lookout inside."
+  },
+  "calledtank": {
+   "name": "The Water Tank",
+   "line": "Nothing to see here",
+   "fact": "Tanks got their name from a cover story: the workers were told they were making water tanks."
+  },
+  "sausageban": {
+   "name": "Sausage and Zeppelin",
+   "line": "The wurst idea",
+   "fact": "Each Zeppelin needed the guts of about 250,000 cows, so Germany limited sausage making."
+  },
+  "corporaljackie": {
+   "name": "Corporal Jackie",
+   "line": "Saluting since 1915",
+   "fact": "Jackie the baboon joined a South African regiment with his owner. He had a uniform and drew rations."
+  },
+  "secretnote": {
+   "name": "The Secret Telegram",
+   "line": "Please do not read",
+   "fact": "Britain decoded a German telegram that offered Mexico three American states. It helped bring America into the war."
+  },
+  "sergeantstubby": {
+   "name": "Stubby",
+   "line": "Good boy",
+   "fact": "A stray dog went to France with the American army, and warned the men of gas attacks."
+  },
+  "lastpigeon": {
+   "name": "Cher Ami",
+   "line": "Special delivery",
+   "fact": "A wounded pigeon carried the message that helped to save the Lost Battalion in 1918."
+  },
+  "wolftwins": {
+   "name": "Mum the Wolf",
+   "line": "Best mum in Rome",
+   "fact": "In the legend, a wolf fed Romulus and Remus, and Romulus went on to start the city of Rome."
+  },
+  "thirstychickens": {
+   "name": "The Holy Chicken",
+   "line": "Not hungry",
+   "fact": "An admiral threw the holy chickens into the sea for not eating, and then lost 93 ships."
+  },
+  "alpselephant": {
+   "name": "Surus",
+   "line": "Afraid of boats",
+   "fact": "Hannibal took 37 elephants over the Alps. Surus was one of the last of them left alive."
+  },
+  "flamingcows": {
+   "name": "Flaming Daisy",
+   "line": "Decoy of the year",
+   "fact": "Hannibal escaped from a trap by sending out 2,000 cows with burning sticks on their horns."
+  },
+  "senatorhorse": {
+   "name": "Incitatus",
+   "line": "Vote for me",
+   "fact": "People said that the emperor Caligula planned to give his racehorse the top job in Rome."
+  },
+  "seashellwar": {
+   "name": "The Shell",
+   "line": "Prisoner of war",
+   "fact": "Caligula is said to have ordered his army to collect seashells, as treasure from the ocean."
+  },
+  "sockspants": {
+   "name": "The Vindolanda Sock",
+   "line": "1,900 years in the wash",
+   "fact": "A letter found in the mud in Britain tells a soldier that somebody has sent him socks and underpants."
+  },
+  "spongestick": {
+   "name": "The Sponge",
+   "line": "Please rinse",
+   "fact": "Romans are thought to have shared a sponge on a stick in the public toilets."
+  },
+  "ostrichemperor": {
+   "name": "The Ostrich",
+   "line": "Did nothing wrong",
+   "fact": "Commodus waved an ostrich head at the senators. One of them had to chew leaves so that he would not laugh."
+  },
+  "stolengloves": {
+   "name": "The Stolen Glove",
+   "line": "Cursed",
+   "fact": "A man in Bath asked a goddess to make the thief who took his gloves lose his mind and his eyes."
+  },
+  "cabbageking": {
+   "name": "The Royal Cabbage",
+   "line": "Grown by an emperor",
+   "fact": "Diocletian quit as emperor, and said that he was happier growing cabbages."
+  },
+  "nicehair": {
+   "name": "The Comb",
+   "line": "Every day, twice on Saturday",
+   "fact": "Vikings were proud of their hair. Combs are among the most common things found in their graves."
+  },
+  "bluetoothking": {
+   "name": "The Blue Tooth",
+   "line": "Now pairing",
+   "fact": "Bluetooth is named after a Viking king, Harald Bluetooth, who united Denmark and Norway."
+  },
+  "danegeld": {
+   "name": "The Bag of Silver",
+   "line": "See you next year",
+   "fact": "King Ethelred paid the Vikings to go away. They kept coming back for more."
+  },
+  "burntcakes": {
+   "name": "The Burnt Cake",
+   "line": "You had one job",
+   "fact": "In the legend, King Alfred was told to watch the cakes, and let them burn."
+  },
+  "shieldbiter": {
+   "name": "The Lewis Chessman",
+   "line": "Just having a snack",
+   "fact": "Some of the walrus-tusk chess pieces found in Scotland are biting their shields, like berserkers."
+  },
+  "thorbride": {
+   "name": "The Bridal Hammer",
+   "line": "Do not call me pretty",
+   "fact": "In the myth, Thor dressed up as a bride to get his stolen hammer back from a giant."
+  },
+  "lokisgoat": {
+   "name": "Loki's Goat",
+   "line": "Still laughing",
+   "fact": "In the myth, Loki made an angry giantess laugh by playing tug of war with a goat."
+  },
+  "shirtdivorce": {
+   "name": "The Low-Cut Shirt",
+   "line": "Very airy",
+   "fact": "In a saga, Gudrun got a divorce by making her husband a shirt that showed his chest."
+  },
+  "thebigpoo": {
+   "name": "The Lloyds Bank Coprolite",
+   "line": "Irreplaceable",
+   "fact": "One of the biggest human poos ever found was made by a Viking in York about 1,100 years ago."
+  },
+  "threeravens": {
+   "name": "Raven Number Three",
+   "line": "Follow me",
+   "fact": "Floki let three ravens go to find land. The third one led him to Iceland."
+  },
+  "greenlie": {
+   "name": "The Iceberg",
+   "line": "Welcome to Greenland",
+   "fact": "Erik the Red called the icy island Greenland, so that more people would want to move there."
+  },
+  "angryfreydis": {
+   "name": "Gerald the Bull",
+   "line": "Only being friendly",
+   "fact": "In a saga, a Viking bull scared the local people in America, who had never seen one."
+  },
+  "zerohero": {
+   "name": "The Zero",
+   "line": "Worth nothing. Priceless.",
+   "fact": "In 1299, Florence banned bankers from using the new numbers, partly because a 0 was so easy to change."
+  },
+  "elephantpost": {
+   "name": "Abul-Abbas",
+   "line": "Long-distance walker",
+   "fact": "The caliph in Baghdad sent this elephant to Charlemagne. He walked, and sailed, all the way to Germany."
+  },
+  "rottenmeat": {
+   "name": "The Chop",
+   "line": "Smells like science",
+   "fact": "Al-Razi is said to have hung meat around Baghdad to find the cleanest place for a hospital."
+  },
+  "robotband": {
+   "name": "The Robot Drummer",
+   "line": "On tour since 1206",
+   "fact": "Al-Jazari built a boat with four robot musicians. You could change the drummer's beat by moving pegs."
+  },
+  "battutago": {
+   "name": "The Travel Bag",
+   "line": "24 years of laundry",
+   "fact": "Ibn Battuta left home at 21, and travelled about 117,000 kilometres."
+  },
+  "goldking": {
+   "name": "The Royal Nugget",
+   "line": "Too much of a good thing",
+   "fact": "Mansa Musa gave away so much gold in Cairo that its price went down."
+  },
+  "upsidedownmap": {
+   "name": "The Upside-Down Globe",
+   "line": "Which way is up?",
+   "fact": "Al-Idrisi's great map of 1154 had south at the top."
+  },
+  "flyingman": {
+   "name": "The Missing Tail",
+   "line": "Should have packed me",
+   "fact": "Abbas ibn Firnas tried to fly in Spain in about 875. He said that he forgot to make a tail."
+  },
+  "admiralgiraffe": {
+   "name": "The Emperor's Giraffe",
+   "line": "Definitely magic",
+   "fact": "In 1414 a giraffe arrived in China, and people said that it was a magical animal called a qilin."
+  },
+  "coffeeban": {
+   "name": "The Banned Coffee",
+   "line": "Wide awake",
+   "fact": "Coffee was banned in Mecca in 1511, and in London in 1675. Neither ban lasted long."
+  },
+  "bloodcircle": {
+   "name": "The Heart",
+   "line": "Goes the long way round",
+   "fact": "Ibn al-Nafis worked out in 1242 that blood goes from the heart, through the lungs, and back."
+  },
+  "overthewall": {
+   "name": "Timur's Mule",
+   "line": "Paid for in full",
+   "fact": "The conqueror Timur asked Ibn Khaldun for his mule, and later sent him the money for it."
+  },
+  "nutshellcure": {
+   "name": "The Nutshell",
+   "line": "Small but mighty",
+   "fact": "In Turkey, women protected children from smallpox with a tiny amount of it, carried in a nutshell."
+  },
+  "fartjester": {
+   "name": "Roland's Hat",
+   "line": "Bumbulum!",
+   "fact": "Roland the Farter got a house and land from the king for one jump, one whistle and one fart each Christmas."
+  },
+  "roosteregg": {
+   "name": "The Guilty Rooster",
+   "line": "I want my lawyer",
+   "fact": "In 1474, a rooster in Basel was put on trial, and found guilty of laying an egg."
+  },
+  "fortypigs": {
+   "name": "The Castle Pig",
+   "line": "Least good for eating",
+   "fact": "King John used the fat of 40 pigs to bring down a corner of Rochester Castle in 1215."
+  },
+  "lostjewels": {
+   "name": "The Muddy Crown",
+   "line": "Last seen in a bog",
+   "fact": "King John lost his treasure when the tide came in over the sands of the Wash."
+  },
+  "bucketwar": {
+   "name": "The Bucket",
+   "line": "Not giving it back",
+   "fact": "Modena still keeps the bucket that it took from Bologna around the time of a war in 1325."
+  },
+  "weewheel": {
+   "name": "The Doctor's Bottle",
+   "line": "Notes of camel",
+   "fact": "Medieval doctors checked the colour, the smell and even the taste of your wee."
+  },
+  "bannedfootball": {
+   "name": "The Bladder Ball",
+   "line": "Banned since 1314",
+   "fact": "Football was banned in Britain more than 30 times in about 400 years. Nobody stopped playing."
+  },
+  "pointyshoes": {
+   "name": "The Crakow",
+   "line": "Going places first",
+   "fact": "In 1463, a law in England said that ordinary people could not wear shoes with points longer than two inches."
+  },
+  "eelrent": {
+   "name": "Rent Eel",
+   "line": "Worth one 25th of a stick",
+   "fact": "In medieval England, people paid hundreds of thousands of eels each year as rent."
+  },
+  "bookmachine": {
+   "name": "The Letter Block",
+   "line": "Good type",
+   "fact": "Gutenberg's metal letters could be used again and again. Then he lost his print shop in court."
+  },
+  "wonkytower": {
+   "name": "The Wonky Tower",
+   "line": "Nobody will notice",
+   "fact": "The Leaning Tower of Pisa took 199 years to finish. It was already leaning by the third floor."
+  },
+  "bigcannon": {
+   "name": "The Giant Cannon",
+   "line": "PARDON?",
+   "fact": "It took about 60 oxen to pull the cannon that was built to break the walls of Constantinople."
+  },
+  "carparkking": {
+   "name": "The Royal Parking Space",
+   "line": "Reserved",
+   "fact": "Richard III was found under a car park in Leicester in 2012, close to a painted letter R."
+  },
+  "fartbattle": {
+   "name": "The Great Scroll",
+   "line": "Hold your nose",
+   "fact": "A real Japanese scroll shows men fighting a war with farts. They even save them up in bags."
+  },
+  "sandalguy": {
+   "name": "The Warm Sandal",
+   "line": "Cosy toes",
+   "fact": "The story says that Hideyoshi kept his lord's sandals warm inside his shirt. He ended up ruling Japan."
+  },
+  "latewithanoar": {
+   "name": "The Oar",
+   "line": "Used to be in a boat",
+   "fact": "Musashi is said to have won his most famous duel with a sword that he had carved from an oar."
+  },
+  "dogshogun": {
+   "name": "Honourable Dog",
+   "line": "Please bow",
+   "fact": "The shogun Tsunayoshi made so many laws to protect dogs that people called him the Dog Shogun."
+  },
+  "goldtearoom": {
+   "name": "The Golden Cup",
+   "line": "Less is more. I am more.",
+   "fact": "Hideyoshi had a tea room made of gold. It came apart, so that he could take it with him."
+  },
+  "catfishquake": {
+   "name": "The Giant Catfish",
+   "line": "Do NOT wake me",
+   "fact": "People in old Japan said that earthquakes came from a giant catfish under the ground."
+  },
+  "elephantrank": {
+   "name": "Lord Elephant",
+   "line": "Junior fourth rank",
+   "fact": "In 1729 an elephant was given a noble rank, so that he could meet the emperor of Japan."
+  },
+  "tinytrain": {
+   "name": "The Tiny Train",
+   "line": "Roof seats only",
+   "fact": "The Americans gave Japan a small steam train in 1854. A samurai rode on the roof."
+  },
+  "chushingirl": {
+   "name": "The Naginata",
+   "line": "Watch your ears",
+   "fact": "Nakano Takeko led a group of women fighters in 1868. She used a naginata: a blade on a long pole."
+  },
+  "fishcart": {
+   "name": "The Royal Fish",
+   "line": "It is not me",
+   "fact": "When the First Emperor died, his men hid the smell with carts of rotten fish."
+  },
+  "stickywall": {
+   "name": "The Rice Brick",
+   "line": "Extra sticky",
+   "fact": "The builders of the Ming Great Wall mixed sticky rice into the mortar. It made it very strong."
+  },
+  "dragontoads": {
+   "name": "The Hungry Toad",
+   "line": "Clang",
+   "fact": "Zhang Heng's earthquake machine dropped a ball into the mouth of a bronze toad."
+  },
+  "wormsmugglers": {
+   "name": "The Secret Stick",
+   "line": "Nothing to declare",
+   "fact": "In about 552, monks are said to have smuggled silkworm eggs out of the East in hollow walking sticks."
+  },
+  "toiletpaper": {
+   "name": "The First Roll",
+   "line": "Soft and wise",
+   "fact": "By 1393 the palace in China used 720,000 sheets of toilet paper a year. The royal family's was perfumed."
+  },
+  "porkpoet": {
+   "name": "Dongpo Pork",
+   "line": "Do not rush me",
+   "fact": "The poet Su Shi wrote a poem about cooking pork slowly. The dish is still named after him."
+  },
+  "rocketchair": {
+   "name": "The Rocket Chair",
+   "line": "Is it ON three?",
+   "fact": "In a legend, Wan Hu tied 47 rockets to a chair, to fly to the Moon. There is a crater named after him."
+  },
+  "wrestleprincess": {
+   "name": "Khutulun",
+   "line": "10,000 horses and counting",
+   "fact": "Princess Khutulun said that she would only marry a man who could beat her at wrestling."
+  },
+  "lastemperorbike": {
+   "name": "The Emperor's Bike",
+   "line": "Mind the step",
+   "fact": "Puyi, the last emperor of China, had the palace doorsteps sawn off, so that he could ride his bike."
+  },
+  "monkeybudget": {
+   "name": "The Secret Notebook",
+   "line": "Partly eaten",
+   "fact": "Henry VII kept a notebook of secrets about his court. His pet monkey tore it to bits."
+  },
+  "trumpetraise": {
+   "name": "John Blanke's Trumpet",
+   "line": "Parp!",
+   "fact": "John Blanke was a Black trumpeter at the Tudor court. He asked Henry VIII for double pay, and got it."
+  },
+  "groomofstool": {
+   "name": "The Velvet Stool",
+   "line": "A very fair siege",
+   "fact": "One of the best jobs at court was to help Henry VIII on the toilet."
+  },
+  "dogoftheship": {
+   "name": "The Ship's Dog",
+   "line": "Good boy, Hatch",
+   "fact": "A little dog was found in the wreck of the Mary Rose. He had been the ship's rat catcher."
+  },
+  "armadaweather": {
+   "name": "Drake's Bowl",
+   "line": "Time to finish the game",
+   "fact": "The story says that Francis Drake finished his game of bowls before he went to fight the Spanish Armada."
+  },
+  "ajaxflush": {
+   "name": "The Ajax",
+   "line": "WHOOSH",
+   "fact": "Sir John Harington made a flushing toilet in the 1590s. Queen Elizabeth had one put in."
+  },
+  "ninedaydance": {
+   "name": "Kempe's Hat",
+   "line": "Jingle jingle",
+   "fact": "In 1600 the actor Will Kempe danced all the way from London to Norwich."
+  },
+  "lostcolony": {
+   "name": "The Carved Post",
+   "line": "One word",
+   "fact": "In 1590 the people of the Roanoke colony had gone. They had left the word CROATOAN on a post."
+  },
+  "foolsgoldcanada": {
+   "name": "The \"Gold\"",
+   "line": "It is a nice rock",
+   "fact": "Martin Frobisher took more than 1,000 tonnes of rock home from the Arctic. He thought that it was gold."
+  },
+  "pumphandle": {
+   "name": "The Broad Street Pump",
+   "line": "Handle not included",
+   "fact": "In 1854 Dr John Snow worked out that one water pump in Soho was giving people cholera."
+  },
+  "spendapenny": {
+   "name": "The Monkey Closet",
+   "line": "One penny, please",
+   "fact": "827,280 people paid a penny to use the flushing toilets at the Great Exhibition of 1851."
+  },
+  "steamtube": {
+   "name": "The First Tube Train",
+   "line": "*cough*",
+   "fact": "The first underground railway opened in London in 1863. The trains ran on steam, in a tunnel."
+  },
+  "adacomputer": {
+   "name": "The Brass Gear",
+   "line": "It does tax tables",
+   "fact": "Ada Lovelace saw that a computer could make music and pictures. That was in 1843."
   }
  },
  "crew": {
@@ -600,6 +1095,38 @@
    "lines": {
     "soon": [
      "We hold this truth to be self-evident: the comics aren't drawn yet."
+    ],
+    "start": [
+     "Welcome to America. It does not exist yet. Start with {next}."
+    ],
+    "going": [
+     "{left} to go. Liberty waits for no bird.",
+     "Next is {next}. Bring a hat with three corners."
+    ],
+    "test": [
+     "You have read them all. Take the test. 7 right and you may sign the big paper."
+    ],
+    "waiting": [
+     "That is the whole country so far. They keep adding bits."
+    ],
+    "passed": [
+     "Independence! Ring the bell. Gently. It cracks."
+    ],
+    "locked": [
+     "Hold your horses. Pass the test before this one first."
+    ],
+    "win": [
+     "Huzzah! That is a real word they used.",
+     "I would salute, but I only have wings."
+    ],
+    "lose": [
+     "Washington lost more battles than he won. Try again.",
+     "Not a great day for the colonies."
+    ],
+    "tap": [
+     "Yes, I am bald. No, I am not.",
+     "Franklin wrote that I was a lazy thief. I read it.",
+     "Careful. This is my good wing."
     ]
    }
   },
@@ -678,6 +1205,310 @@
      "We were bought from a farm. We rose up."
     ]
    }
+  },
+  "rat": {
+   "name": "Lance Corporal Nibbles",
+   "role": "WW1",
+   "lines": {
+    "start": [
+     "Welcome to the trench. Mind the puddle. That is not a puddle. Start with {next}."
+    ],
+    "going": [
+     "{left} to go. Keep your head down and your biscuit hidden.",
+     "Next is {next}. I read it while I ate it."
+    ],
+    "test": [
+     "You have read them all. Take the test. Get 7 right and I will give your sock back."
+    ],
+    "waiting": [
+     "That is all the post for now. Put the kettle on."
+    ],
+    "passed": [
+     "Brilliant! Extra jam for you. It is plum. It is always plum."
+    ],
+    "locked": [
+     "Halt! Pass the test before this one first."
+    ],
+    "win": [
+     "Top marks! I am telling the other rats.",
+     "Good work. Here is half a biscuit. I had the other half."
+    ],
+    "lose": [
+     "Never mind. Generals got it wrong for four years.",
+     "Back to the trench. Have another read."
+    ],
+    "tap": [
+     "Is that cheese?",
+     "I have been promoted twice. I also ate the paperwork.",
+     "These army biscuits broke my tooth."
+    ]
+   }
+  },
+  "goose": {
+   "name": "Honkus Maximus",
+   "role": "Ancient Rome",
+   "lines": {
+    "start": [
+     "HONK. I saved Rome once. Nobody has thanked me since. Start with {next}."
+    ],
+    "going": [
+     "{left} to go. Forward! In a straight line! Like a road!",
+     "Next is {next}. I have read it in Latin. Showing off."
+    ],
+    "test": [
+     "You have read them all. Now the test. Get 7, or I will tell Jupiter."
+    ],
+    "waiting": [
+     "That is all we have built so far. Rome was not built in a day."
+    ],
+    "passed": [
+     "HONK! A parade for you! I get the purple cushion, though."
+    ],
+    "locked": [
+     "Halt! Pass the test before this one first."
+    ],
+    "win": [
+     "Magnificus! That is probably Latin.",
+     "Thumbs up. Or is it down? Nobody knows."
+    ],
+    "lose": [
+     "Even Caesar had a bad day. In March.",
+     "The chickens did say no. Try again."
+    ],
+    "tap": [
+     "Do NOT eat me. I am holy.",
+     "I was awake. The dogs were not.",
+     "Honk."
+    ]
+   }
+  },
+  "walrus": {
+   "name": "Olaf Tusk",
+   "role": "Vikings",
+   "lines": {
+    "start": [
+     "Welcome aboard! No horns on the hat, please. Start with {next}."
+    ],
+    "going": [
+     "{left} to go. Row! ROW! I am steering.",
+     "Next is {next}. I heard it round the fire. Twice."
+    ],
+    "test": [
+     "You have read them all. Take the test. Get 7, and I will carve your name on a rock."
+    ],
+    "waiting": [
+     "That is the whole saga so far. The poet is asleep."
+    ],
+    "passed": [
+     "SKOL! A feast for you! It is fish. It is always fish."
+    ],
+    "locked": [
+     "Not so fast. Pass the test before this one first."
+    ],
+    "win": [
+     "By Thor's wedding dress, you did it!",
+     "They will sing songs about you. I will do the low bits."
+    ],
+    "lose": [
+     "Bad luck. Blame Loki. I always do.",
+     "Comb your hair, and try again."
+    ],
+    "tap": [
+     "Do NOT carve me into a chess set.",
+     "It is Saturday. Have you had your bath?",
+     "My nickname was not my idea."
+    ]
+   }
+  },
+  "peacock": {
+   "name": "Professor Tock",
+   "role": "The Islamic World",
+   "lines": {
+    "start": [
+     "Tick. Tock. I am a clockwork peacock. I was built to impress a king. Start with {next}."
+    ],
+    "going": [
+     "{left} to go. I have wound myself up specially.",
+     "Next is {next}. I have checked it twice. Always check."
+    ],
+    "test": [
+     "You have read them all. Take the test. Get 7 right, and I will show you my tail."
+    ],
+    "waiting": [
+     "That is everything so far. The ink is still drying."
+    ],
+    "passed": [
+     "Magnificent! Full tail! You do not see that every day."
+    ],
+    "locked": [
+     "Patience. Pass the test before this one first."
+    ],
+    "win": [
+     "Shah mat! That is checkmate.",
+     "You could run a library. I mean it kindly."
+    ],
+    "lose": [
+     "Not quite. Test it, check it, try again. That is science.",
+     "Even al-Biruni was out by one per cent."
+    ],
+    "tap": [
+     "Please do not pull the tail. Water comes out.",
+     "I run on gears and compliments.",
+     "Algebra is not my fault."
+    ]
+   }
+  },
+  "snailc": {
+   "name": "Sir Slowly",
+   "role": "Medieval Europe",
+   "lines": {
+    "start": [
+     "Halt! Who goes there? Oh, it is you. Start with {next}. Take your time. I do."
+    ],
+    "going": [
+     "{left} to go. I am right behind you. Well, I will be by Thursday.",
+     "Next is {next}. Have at thee!"
+    ],
+    "test": [
+     "You have read them all. Take the test. Get 7, and I shall knight you."
+    ],
+    "waiting": [
+     "That is all of it so far. The monks are drawing as fast as they can."
+    ],
+    "passed": [
+     "Arise, Sir Reader! A feast! There will be lettuce."
+    ],
+    "locked": [
+     "None shall pass! Not until you pass the test before this one."
+    ],
+    "win": [
+     "Victory! The knights are running away. Again.",
+     "By my shell, that was good."
+    ],
+    "lose": [
+     "A scratch. Only a scratch. Try again.",
+     "Slow down. It works for me."
+    ],
+    "tap": [
+     "No salt, please.",
+     "Knights are terrified of me. Look it up.",
+     "This is my castle. I carry it."
+    ]
+   }
+  },
+  "tanuki": {
+   "name": "Ponta",
+   "role": "Samurai Japan",
+   "lines": {
+    "start": [
+     "Psst. Hey. You did not see me. I am a pot. Start with {next}."
+    ],
+    "going": [
+     "{left} to go. I have only eaten two of them.",
+     "Next is {next}. Trust me. Would this face lie?"
+    ],
+    "test": [
+     "You have read them all. Now there is a test. Get 7. I can be a cushion, if it helps."
+    ],
+    "waiting": [
+     "That is all for now. I am going to be a tree until there is more."
+    ],
+    "passed": [
+     "YES! Drum on your tummy! Everybody! Pom pom pom!"
+    ],
+    "locked": [
+     "Nope. A wise old monk said no. The monk was me. Pass the one before first."
+    ],
+    "win": [
+     "Beautiful! You should have a tea house.",
+     "Even the cat bowed."
+    ],
+    "lose": [
+     "Ah. Fell in a hole? I dug that hole. Sorry. Try again.",
+     "Do not worry. The general was late, too."
+    ],
+    "tap": [
+     "I am a teapot. Do not put me on the fire.",
+     "People think that I am a raccoon. I am a DOG. Sort of.",
+     "The hat is for the rain. And for snacks."
+    ]
+   }
+  },
+  "cricket": {
+   "name": "Thunder",
+   "role": "Ancient China",
+   "lines": {
+    "start": [
+     "CHIRP! Silence! I am Thunder, champion of the emperor's pots! Begin with {next}!"
+    ],
+    "going": [
+     "{left} to go! I have never lost a fight! Except one. There was a chicken.",
+     "Next is {next}! Get in the POT!"
+    ],
+    "test": [
+     "You have read them all! Now FIGHT! Get 7, and I will sing."
+    ],
+    "waiting": [
+     "That is everything so far! I shall sharpen my legs."
+    ],
+    "passed": [
+     "VICTORY! Chirp chirp CHIRP! Bring me a tiny cup of tea!"
+    ],
+    "locked": [
+     "HALT! You have not beaten the one before this! Rules are rules!"
+    ],
+    "win": [
+     "A true champion! You may share my leaf.",
+     "The emperor is clapping! With both hands!"
+    ],
+    "lose": [
+     "You were bitten! Shake it off! Back in the pot!",
+     "A champion falls seven times. Then there is a chicken. Then he gets up."
+    ],
+    "tap": [
+     "I have my own BED.",
+     "Do not call me a grasshopper.",
+     "Shh. Is that a chicken?"
+    ]
+   }
+  },
+  "monkey": {
+   "name": "Lord Nibbles",
+   "role": "The Tudors",
+   "lines": {
+    "start": [
+     "Good day. I am Lord Nibbles. I ate the king's notebook. Start with {next}. Do not let me hold it."
+    ],
+    "going": [
+     "{left} to go. They all look delicious.",
+     "Next is {next}. It is rather crunchy."
+    ],
+    "test": [
+     "You have read them all. Sit the test. Get 7, or it is the Tower. I am joking. I think."
+    ],
+    "waiting": [
+     "That is all of it. I have licked the rest clean."
+    ],
+    "passed": [
+     "Huzzah! A banana for everybody! And a very small crown!"
+    ],
+    "locked": [
+     "Not yet! You must pass the test before this. The king says so. The king is in a MOOD."
+    ],
+    "win": [
+     "You are wittier than Shakespeare. He does not share his nuts.",
+     "I would trust you with my ruff."
+    ],
+    "lose": [
+     "Oh dear. Off with its... no. Just try again.",
+     "Chin up. Henry lost at wrestling."
+    ],
+    "tap": [
+     "Is this page important? It was lovely.",
+     "The ruff is to catch the crumbs.",
+     "I bite accountants."
+    ]
+   }
   }
  },
  "courses": {
@@ -711,6 +1542,30 @@
   ],
   "Ancient Egypt": [
    "mummy"
+  ],
+  "WW1": [
+   "rat"
+  ],
+  "Ancient Rome": [
+   "goose"
+  ],
+  "Vikings": [
+   "walrus"
+  ],
+  "The Islamic World": [
+   "peacock"
+  ],
+  "Medieval Europe": [
+   "snailc"
+  ],
+  "Samurai Japan": [
+   "tanuki"
+  ],
+  "Ancient China": [
+   "cricket"
+  ],
+  "The Tudors": [
+   "monkey"
   ]
  }
 }

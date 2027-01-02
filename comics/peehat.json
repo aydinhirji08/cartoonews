@@ -1,0 +1,106 @@
+{
+ "title": "He Peed in a Hat. He Became Emperor",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HE PEED IN A HAT. HE BECAME EMPEROR. China, about 215 BC. This is Liu Bang. He is a farmer's son who does not farm. He is a sort of policeman. He drinks. He owes money in every bar. His dad says that he will come to nothing. “Put it on my bill.” “Your bill is a BOOK.”",
+  "He hated clever people. They wore special hats. If a scholar came to see him, and he was wearing one, Liu Bang would take it off his head, and pee in it. This is in the official history. “Nice hat.” “Please do not.”",
+  "One day he had to take some prisoners to work on the First Emperor's tomb. They kept running away. He would be killed for that. So he got drunk, and let them ALL go. You run, he said. I will run, too. A dozen of them stayed with him. “You are all FREE!” “Can we come with you?”",
+  "That was his army. When the empire fell apart, he was up against Xiang Yu: a giant, a noble, and the best fighter alive. Xiang Yu once threatened to boil Liu Bang's dad. Liu Bang said: save me a bowl of the soup. “I WILL DO IT!” “...With noodles?”",
+  "He lost to him again and again. He threw his own kids out of a cart, to make it go faster. His driver kept getting out, and putting them back in. But he had one good trick: he listened to people who were better than him. “DAD!” “Get IN, kids.”",
+  "In 202 BC he had Xiang Yu surrounded. That night he got his men to sing songs from Xiang Yu's home. Xiang Yu heard them, and thought: have they taken my whole country? He cried. His army melted away in the dark. He was dead by the next day. “La la la, home...” “I know this one.”",
+  "So the man who owed money in every bar was emperor. His family ran China for about 400 years. Most Chinese people today still call themselves \"Han\", after him. A scholar had to teach him table manners. Nobody knows what hat he wore. “Not the hat. NOT the hat.” “Relax. I have people for that now.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Emperor Gaozu of Han, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Gaozu_of_Han"
+  },
+  {
+   "label": "Xiang Yu, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Xiang_Yu"
+  },
+  {
+   "label": "Battle of Gaixia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Gaixia"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "A clever man in a special hat comes to see Liu Bang. What happens to the hat?",
+  "options": [
+   "He buys it",
+   "He pees in it",
+   "He eats it"
+  ],
+  "answer": 1,
+  "explain": "This is in the official history."
+ },
+ "recap": [
+  "At a party with 1,000 coins as the entry fee, he wrote \"I have brought 10,000\", and walked in. He had brought nothing.",
+  "He was the first man from a poor family ever to become emperor of China.",
+  "Chinese chess has the line between the two men's armies in the middle of the board."
+ ],
+ "note": "The hat, the soup, the kids and the songs are all in Sima Qian's history, written about 100 years later. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did his dad think of Liu Bang?",
+   "options": [
+    "He would come to nothing",
+    "He was a genius",
+    "He was a horse"
+   ],
+   "answer": 0,
+   "explain": "Oops."
+  },
+  {
+   "q": "Why did he let the prisoners go?",
+   "options": [
+    "They paid him",
+    "He would be killed anyway",
+    "They were cousins"
+   ],
+   "answer": 1,
+   "explain": "You run. I will run, too."
+  },
+  {
+   "q": "What did his men do on the last night?",
+   "options": [
+    "Sleep",
+    "Dance",
+    "Sing"
+   ],
+   "answer": 2,
+   "explain": "La la la, home."
+  },
+  {
+   "q": "What was his one good trick?",
+   "options": [
+    "He listened to clever people",
+    "He could fly",
+    "He was tall"
+   ],
+   "answer": 0,
+   "explain": "Even the ones with hats."
+  },
+  {
+   "q": "What do most Chinese people call themselves?",
+   "options": [
+    "Bang",
+    "Han",
+    "Hat"
+   ],
+   "answer": 1,
+   "explain": "After his empire."
+  }
+ ]
+}

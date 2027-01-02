@@ -1,0 +1,106 @@
+{
+ "title": "The Pirate Who Would Not Bow",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE PIRATE WHO WOULD NOT BOW. Ireland, about 1550. This is Grace O'Malley. When she was a girl, she wanted to go to sea with her dad. He said that her long hair would catch in the ropes. So she cut it all off. They called her Granuaile: Bald Grace. “Can I come NOW?” “...Get in.”",
+  "She grew up, and ran the fleet. She had 20 ships and 200 men. If you sailed past her castle, you paid her. If you did not pay her, she took the ship. She called it \"maintenance by land and sea\". “That will be half.” “Half of WHAT?”",
+  "One day she had a baby on board. The very next day, pirates attacked. Her captain ran down, and said that they were losing. She swore at him, wrapped herself in a blanket, went up on deck, and fired a gun at them. They left. “Can you not manage ONE DAY without me?” “Sorry, Grace.”",
+  "Then the English sent a governor, called Bingham. He took her cattle. He killed one of her sons. He locked up another one. She was about 63. She had no money left. So she wrote a letter. To his boss. “Nobody is above ME.” “Is that right?”",
+  "In September 1593 she sailed up the Thames to London herself. At Greenwich she walked in to see Queen Elizabeth I. They were both about 60. They were both in charge, in a world of men who said that they could not be. “There is a PIRATE in the hall.” “Send her in.”",
+  "She would not bow. She was a queen in her own land, she said. They had no language in common, so they talked in LATIN. The story goes that she sneezed, and a lady gave her a lace hanky. She used it, and threw it on the fire. That is what WE do with them, she said. “You keep it in your POCKET?” “...We do, yes.”",
+  "The queen liked her. She wrote to Bingham, and told him to let her son go, and leave her alone. He hated it. Grace went home, and, more or less, back to work. They both died in about 1603. There are no statues of Bingham in Ireland. There is one of her. “Half, please.” “AGAIN?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Grace O'Malley, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Grace_O%27Malley"
+  },
+  {
+   "label": "Richard Bingham, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Richard_Bingham_(soldier)"
+  },
+  {
+   "label": "Howth Castle, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Howth_Castle"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Grace had a baby yesterday. Today pirates attack. What does she do?",
+  "options": [
+   "She hides",
+   "She goes up and fights them",
+   "She faints"
+  ],
+  "answer": 1,
+  "explain": "Can you not manage one day?"
+ },
+ "recap": [
+  "She once asked for dinner at Howth Castle. They said no, so she took the lord's grandson. To this day they set an extra place at the table there.",
+  "When she got tired of her second husband, she locked him out of the castle, and shouted: I dismiss you.",
+  "The questions that the queen sent her, and her answers, still exist."
+ ],
+ "note": "The fleet, the letters and the meeting are real. The hair, the baby and the hanky are old stories told about her. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why was she called \"Bald Grace\"?",
+   "options": [
+    "She cut off her hair to go to sea",
+    "She was born that way",
+    "She lost a bet"
+   ],
+   "answer": 0,
+   "explain": "Can I come now?"
+  },
+  {
+   "q": "What did she do to passing ships?",
+   "options": [
+    "Waved",
+    "Made them pay",
+    "Painted them"
+   ],
+   "answer": 1,
+   "explain": "That will be half."
+  },
+  {
+   "q": "Who did she go to see in London?",
+   "options": [
+    "Shakespeare",
+    "Her dentist",
+    "Queen Elizabeth"
+   ],
+   "answer": 2,
+   "explain": "Send her in."
+  },
+  {
+   "q": "What language did they speak?",
+   "options": [
+    "Latin",
+    "Spanish",
+    "Mime"
+   ],
+   "answer": 0,
+   "explain": "It was all that they had."
+  },
+  {
+   "q": "What did she do with the hanky?",
+   "options": [
+    "Kept it",
+    "Threw it on the fire",
+    "Ate it"
+   ],
+   "answer": 1,
+   "explain": "You keep it in your pocket?"
+  }
+ ]
+}

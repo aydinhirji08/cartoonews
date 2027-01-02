@@ -1,0 +1,106 @@
+{
+ "title": "The Elephant Clock and the Robot Band",
+ "background": "#fbecd2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE ELEPHANT CLOCK AND THE ROBOT BAND. South-east Turkey, 1206. Al-Jazari has been chief engineer at the palace for about 25 years. He makes toys for a king. They are the best toys that anybody has ever made. “I have finished something, sire.” “Is it the DUCK?”",
+  "It was a clock. It was an elephant. On its back was a tower. Every half hour, a bird sang, a ball dropped out of a falcon's mouth, a dragon swung down with it, and a little man hit the elephant with a stick. BONG. “Do it AGAIN!” “In half an hour, sire.”",
+  "He said that it was for the whole world. The elephant was from India and Africa. The dragons were from China. The water works were Greek. The carpet was Persian. The little men were dressed as Arabs. It was a clock with friends. “Everybody helped.” “Even the DRAGONS?”",
+  "For parties, he built a boat with a band on it. Four robots played the drums, the harp and the flute, on a lake. Move the pegs, and the drummer played a new beat. It was a drum machine, in 1206. “I LOVE this one!”",
+  "He made a robot that helped you to wash your hands. You pulled a peacock's tail, and water came out. Then a little servant popped out with the soap, and another one with a towel. The king did not like to make his real servants stand there. “Thank you, tiny man.” “You do not need to THANK it.”",
+  "It was not only toys. To lift water for farms he used a crank, which turns round-and-round into up-and-down. You have one in every car engine. He wrote it all down so clearly that you can still build them today. “Pull this. NOT that.” “What does that one d-”",
+  "\"I found that earlier scholars had made machines, and described them,\" he wrote, more or less, \"but had not checked them all.\" So he only put in the ones that he had built himself. People do build them. They still work. “Eight hundred years old, and it WORKS!” “My printer is two.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Al-Jazari, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ismail_al-Jazari"
+  },
+  {
+   "label": "Elephant clock, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Elephant_clock"
+  },
+  {
+   "label": "Crank, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Crank_(mechanism)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The king is having a party on the lake. What does al-Jazari build?",
+  "options": [
+   "A bouncy castle",
+   "A boat with a robot band",
+   "A giant cake"
+  ],
+  "answer": 1,
+  "explain": "And you could change the beat."
+ },
+ "recap": [
+  "His book is called \"The Book of Knowledge of Ingenious Mechanical Devices\". He finished it in the year he died.",
+  "There is a full-size copy of the elephant clock in a shopping mall in Dubai.",
+  "He also invented a lock with four dials on it, like the one on your bike."
+ ],
+ "note": "All of the machines are in his book. The words from the book are in our own version. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the clock look like?",
+   "options": [
+    "A cat",
+    "An elephant",
+    "A ship"
+   ],
+   "answer": 1,
+   "explain": "With a bird, a falcon and dragons."
+  },
+  {
+   "q": "Who was on the boat?",
+   "options": [
+    "Four robot musicians",
+    "Real ducks",
+    "The king's mum"
+   ],
+   "answer": 0,
+   "explain": "In 1206."
+  },
+  {
+   "q": "What did the peacock help you to do?",
+   "options": [
+    "Dance",
+    "Sleep",
+    "Wash your hands"
+   ],
+   "answer": 2,
+   "explain": "It even brought a towel."
+  },
+  {
+   "q": "Where can you find a crank today?",
+   "options": [
+    "In a car engine",
+    "In a sandwich",
+    "In a shoe"
+   ],
+   "answer": 0,
+   "explain": "It turns round-and-round into up-and-down."
+  },
+  {
+   "q": "What was special about his book?",
+   "options": [
+    "It rhymed",
+    "He had built everything in it himself",
+    "It was tiny"
+   ],
+   "answer": 1,
+   "explain": "So we can build them too."
+  }
+ ]
+}

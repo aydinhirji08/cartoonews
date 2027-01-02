@@ -1,0 +1,106 @@
+{
+ "title": "The First Computer Nerd",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE FIRST COMPUTER NERD. England, 1828. Ada is 12. Her dad was Lord Byron, the wildest poet in Europe. Her mum thinks that poetry is dangerous. So she makes Ada do MATHS. All day. Ada has designed a flying horse, with a steam engine in it. “It is called FLYOLOGY.” “Do your sums.”",
+  "When she was 17 she went to a party. An odd man called Charles Babbage had a machine there. It was made of brass wheels, and it could do sums. Most of the guests said: how nice. Ada looked at it, and understood how it worked. “Can I turn the HANDLE?” “At LAST!”",
+  "He was planning a bigger one. It would be as big as a steam engine. It had a \"mill\", to do the work, and a \"store\", for the numbers. It would take its orders from cards with holes in. He had invented the computer. It was 1837. It would run on STEAM. “It only needs a bit more money.” “You said that ten YEARS ago.”",
+  "In 1843 Ada translated an article about it from French. She added some notes at the end. They were three times as long as the article. In note G she wrote out, step by step, how to make the machine work out some very hard numbers. It was a computer PROGRAM. “Just a little note.” “It is 40 PAGES.”",
+  "And she saw something that he had not. It did not have to be just for sums. If you could turn music into numbers, she said, it could write MUSIC. Or pictures. Or anything. Nobody else thought of that for about 100 years. “It could make SONGS!” “It does tax tables, Ada.”",
+  "She was often ill, and in pain. She also loved horse racing. She tried to use maths to win, and lost a fortune. She died of cancer when she was 36. She asked to be buried next to the father that she had never known.",
+  "The machine was never built. The money ran out. He shouted at everybody. But in the 1940s people found her notes again, and their jaws dropped. There is a computer language called Ada. There is a day for her every October. Somebody is listening to a song on their phone right now. “She KNEW.” “She really did.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Ada Lovelace, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ada_Lovelace"
+  },
+  {
+   "label": "Charles Babbage, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charles_Babbage"
+  },
+  {
+   "label": "Analytical engine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Analytical_engine"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Babbage thinks that his machine is for sums. What does Ada say that it could do?",
+  "options": [
+   "Make tea",
+   "Write music",
+   "Fly"
+  ],
+  "answer": 1,
+  "explain": "It does tax tables, Ada."
+ },
+ "recap": [
+  "The Science Museum in London built one of his smaller machines from the plans, in 1991. It worked.",
+  "Babbage hated street music so much that he tried to have it banned.",
+  "Some historians say that Babbage wrote some programs first. Everybody agrees that she saw further."
+ ],
+ "note": "The horse, the party, the notes and the music are all real. People argue about who wrote the very first program. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who was Ada's dad?",
+   "options": [
+    "Charles Babbage",
+    "Lord Byron",
+    "A horse"
+   ],
+   "answer": 1,
+   "explain": "The wildest poet in Europe."
+  },
+  {
+   "q": "What did she design when she was 12?",
+   "options": [
+    "A flying steam horse",
+    "A phone",
+    "A castle"
+   ],
+   "answer": 0,
+   "explain": "Flyology."
+  },
+  {
+   "q": "What would Babbage's big machine run on?",
+   "options": [
+    "Batteries",
+    "Cheese",
+    "Steam"
+   ],
+   "answer": 2,
+   "explain": "In 1837."
+  },
+  {
+   "q": "What is in her \"note G\"?",
+   "options": [
+    "A computer program",
+    "A recipe",
+    "A love letter"
+   ],
+   "answer": 0,
+   "explain": "Just a little note."
+  },
+  {
+   "q": "What is named after her?",
+   "options": [
+    "A bus",
+    "A computer language",
+    "A moon"
+   ],
+   "answer": 1,
+   "explain": "And a day in October."
+  }
+ ]
+}

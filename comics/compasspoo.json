@@ -1,0 +1,106 @@
+{
+ "title": "The Spoon That Knew the Way",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE SPOON THAT KNEW THE WAY. China, about 2,000 years ago. A man has a spoon. It is made of a strange black rock. He spins it on a plate. It stops. The handle points south. He spins it again. South. Again. South. “The spoon KNOWS.” “It is a spoon.”",
+  "Nobody thought: brilliant, now we can cross the ocean. They thought: brilliant, now we can work out where to put the sofa. It was used for feng shui, to find a lucky spot for your house, or your grave. “The bed is facing the wrong way.” “I JUST moved it.”",
+  "Then the army made a fish. It was a flat iron one, which floated in a bowl of water, and turned its head to the south. It was for finding your way in the dark. The recipe is from 1044. It is in the same book as the poo bomb. “Follow that fish!” “Yes, sir?”",
+  "A clever man called Shen Kuo hung a needle from a silk thread, in about 1088. He saw something very odd. It does not point EXACTLY south. It is always a bit off. He had found out that the top of the world is not quite where we think. Europe worked that out about 400 years later. “It is a LITTLE bit wrong.” “Like you, then.”",
+  "And THEN somebody took it on a boat. A book from about 1119 says: the captain looks at the stars at night, and the sun by day. When it is cloudy, he looks at the needle. Nobody ever had to get lost in a fog again. “South is that way.” “I cannot see my FEET.”",
+  "The idea got to Europe by about 1190. Nobody is sure how, or if they thought of it themselves. They painted the NORTH end, because they are like that. Then they used it to sail all over the world, and bother everybody. “Follow the north bit!” “It points SOUTH.”",
+  "Today there is one in your phone. It knows where the pizza is. It all started with a man, a rock, and a spoon. In Chinese it is still called a \"south-pointing needle\". “Turn left at the spoon!” “Your phone is upside down.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "History of the compass, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_the_compass"
+  },
+  {
+   "label": "Shen Kuo, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shen_Kuo"
+  },
+  {
+   "label": "South-pointing chariot, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/South-pointing_chariot"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "They have found a spoon that always points south. What do they use it for?",
+  "options": [
+   "Crossing the sea",
+   "Working out where the furniture goes",
+   "Soup"
+  ],
+  "answer": 1,
+  "explain": "I just moved it."
+ },
+ "recap": [
+  "The black rock is called lodestone. It is a natural magnet.",
+  "Some experts are not sure about the spoon. It is a modern guess, from one line in an old book.",
+  "China has a list of its Four Great Inventions: paper, printing, gunpowder and the compass."
+ ],
+ "note": "The fish, the needle on a thread and the cloudy days are all in old books. The spoon is a good guess. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What does a Chinese compass point to?",
+   "options": [
+    "North",
+    "South",
+    "Lunch"
+   ],
+   "answer": 1,
+   "explain": "Or both, really."
+  },
+  {
+   "q": "What was it first used for?",
+   "options": [
+    "Finding lucky spots",
+    "War",
+    "Fishing"
+   ],
+   "answer": 0,
+   "explain": "The bed is facing the wrong way."
+  },
+  {
+   "q": "What shape was the army's one?",
+   "options": [
+    "A dog",
+    "A star",
+    "A fish"
+   ],
+   "answer": 2,
+   "explain": "Follow that fish!"
+  },
+  {
+   "q": "What did Shen Kuo notice?",
+   "options": [
+    "The needle is a bit off",
+    "The needle is pink",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "It is a little bit wrong."
+  },
+  {
+   "q": "When did sailors look at the needle?",
+   "options": [
+    "On Mondays",
+    "When it was cloudy",
+    "Never"
+   ],
+   "answer": 1,
+   "explain": "I cannot see my feet."
+  }
+ ]
+}

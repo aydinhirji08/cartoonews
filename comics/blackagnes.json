@@ -1,0 +1,106 @@
+{
+ "title": "She Dusted the Castle",
+ "background": "#ececec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SHE DUSTED THE CASTLE. Dunbar, Scotland, January 1338. An English army with 20,000 men has turned up outside the castle. The lord is away. There is only his wife, some servants, and a few guards. She is called Agnes. “Open up, love.” “Oh, I do not THINK so.”",
+  "The Earl of Salisbury brought out his catapults. All day long, huge rocks smashed into the walls. BOOM. BOOM. BOOM. Then it stopped. Everything went quiet. And out came Agnes, with her maids, in their Sunday best. “Had ENOUGH?” “Is that it?”",
+  "They took out their white handkerchiefs. They leaned over the edge. And they DUSTED the places where the rocks had hit. Very slowly. So that everybody could see. “Missed a bit, my lady.” “Thank you, Jean.”",
+  "He sent in a machine called a \"sow\". It was a big wooden shed on wheels, to hide his men while they bashed in the gate. Agnes had kept one of his own giant rocks. She dropped it on the roof. It was flattened, and the men ran. “Look! Your pig has had PIGLETS!” “RUN!”",
+  "He tried paying a guard to leave the gate open. The guard told Agnes. She nearly caught him in it. Then he brought her brother, the Earl of Moray, and said that he would hang him. She shrugged. Go on, then, she said. I will get all his land. “AGNES!” “Sorry, John. It is a LOT of land.”",
+  "It was a bluff, and it worked. They did not kill him. Winter turned to spring, and then to summer. One night, a boat got in with fresh food. The next morning she sent the earl a nice new loaf of bread, and a bottle of wine. “Is that... warm?” “We have got plenty.”",
+  "After five months, he gave up, and went home. It had cost a fortune. There was a song about it. Came I early, came I late, it went, I found Agnes at the gate. He is said to have hummed it himself. Nobody knows if that is true. We hope so. “Hmm-hmm... Agnes at the gate...” “Catchy, is it not?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Black Agnes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Agnes,_Countess_of_Dunbar"
+  },
+  {
+   "label": "Dunbar Castle, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dunbar_Castle"
+  },
+  {
+   "label": "The Earl of Salisbury, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/William_Montagu,_1st_Earl_of_Salisbury"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "They have thrown rocks at her castle all day. What does Agnes do?",
+  "options": [
+   "She cries",
+   "She gets her maids to dust the walls",
+   "She opens the gate"
+  ],
+  "answer": 1,
+  "explain": "Missed a bit."
+ },
+ "recap": [
+  "She was called Black Agnes because of her dark hair and eyes.",
+  "Her family was used to this. Her father had captured Edinburgh Castle by climbing up the cliff at night.",
+  "Only a few bits of the castle are left now, by the harbour. Seagulls live in it."
+ ],
+ "note": "The siege is history. Most of the best details are from Scottish writers who came later, and who were enjoying themselves. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where was her husband?",
+   "options": [
+    "Asleep",
+    "Away",
+    "In France, on holiday"
+   ],
+   "answer": 1,
+   "explain": "So she was in charge."
+  },
+  {
+   "q": "What did the maids do?",
+   "options": [
+    "They dusted the walls",
+    "They fainted",
+    "They cooked"
+   ],
+   "answer": 0,
+   "explain": "In their best clothes."
+  },
+  {
+   "q": "What was the \"sow\"?",
+   "options": [
+    "A pig",
+    "A song",
+    "A shed on wheels, to hide soldiers"
+   ],
+   "answer": 2,
+   "explain": "She dropped a rock on it."
+  },
+  {
+   "q": "What did she say about her brother?",
+   "options": [
+    "Go on, hang him",
+    "Please stop",
+    "Who?"
+   ],
+   "answer": 0,
+   "explain": "It was a bluff."
+  },
+  {
+   "q": "What did she send the earl?",
+   "options": [
+    "A bill",
+    "Fresh bread and wine",
+    "A handkerchief"
+   ],
+   "answer": 1,
+   "explain": "Just to show that she could."
+  }
+ ]
+}

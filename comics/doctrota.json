@@ -1,0 +1,106 @@
+{
+ "title": "They Said That She Was a Man",
+ "background": "#f8e6ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THEY SAID THAT SHE WAS A MAN. Salerno, Italy, about 1100. This is the best medical school in Europe. Students come from everywhere. And something here is very unusual. Some of the doctors are women. The most famous one is called Trota. “Next, please.” “Oh! A LADY!”",
+  "Women had a big problem. They got ill, and they were too embarrassed to tell a man about it. So they just suffered. Trota thought that this was ridiculous. She asked them questions. She listened. She wrote it down. “It is... you know. Down THERE.” “Right. Tell me about it.”",
+  "Once, they were about to operate on a young woman. They said that something had burst inside her. Trota was called in, \"like a master\". She was not sure. She took the girl home, and gave her a warm bath. It was wind. The girl was fine. “It is a FART, gentlemen.” “Put the knife down, Paolo.”",
+  "She said things that were shocking. If a couple cannot have a baby, it might be the MAN. She wrote about how to make a birth less painful, and how to sew up the mother afterwards. She had recipes for lipstick, toothpaste and hair dye as well. “It might be WHO?” “You heard.”",
+  "Her work was put in a set of books called the \"Trotula\". It went all over Europe, for 400 years. Monks copied it. Chaucer joked about it. There are more than 100 copies left. And then, slowly, people started to forget about HER. “Who wrote this?” “Some woman. \"Trotula\".”",
+  "In 1566 a man put out a new edition. A woman could not have written this, he said. It was obviously a man, called Eros. In the 1900s, some people said that there had never been a Trota at all. She was just a name. “It was by EROS. A chap.” “I BEG your pardon?”",
+  "Then, in 1985, a historian found an old book in Madrid. It was the \"Practical Medicine\" of Trota. It had her name on it. She WAS real. There is a crater on Venus called Trotula. All of the craters there are named after women. “FOUND you!” “About time.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Trota of Salerno, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Trota_of_Salerno"
+  },
+  {
+   "label": "Trotula, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Trotula"
+  },
+  {
+   "label": "Schola Medica Salernitana, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Schola_Medica_Salernitana"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The doctors think that something has burst inside a girl. What does Trota find out?",
+  "options": [
+   "They are right",
+   "It is just wind",
+   "She is a ghost"
+  ],
+  "answer": 1,
+  "explain": "Put the knife down, Paolo."
+ },
+ "recap": [
+  "Three different people wrote the books that we call the \"Trotula\". Trota wrote one of them.",
+  "She told women who had just had a baby to stay out of the cold, and to eat light food. That was good advice.",
+  "Women were later kept out of most universities in Europe until the 1800s."
+ ],
+ "note": "The story of the girl is in the \"Trotula\" books. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where did Trota work?",
+   "options": [
+    "Salerno",
+    "London",
+    "Salzburg"
+   ],
+   "answer": 0,
+   "explain": "The best medical school in Europe."
+  },
+  {
+   "q": "Why did women not see male doctors?",
+   "options": [
+    "It was too far",
+    "They were too embarrassed",
+    "They were too busy"
+   ],
+   "answer": 1,
+   "explain": "So they suffered."
+  },
+  {
+   "q": "What was wrong with the girl?",
+   "options": [
+    "A broken leg",
+    "Nothing that a knife could fix: it was wind",
+    "Plague"
+   ],
+   "answer": 1,
+   "explain": "A warm bath helped."
+  },
+  {
+   "q": "What did an editor say in 1566?",
+   "options": [
+    "It was written by a man",
+    "It was very funny",
+    "It was for cats"
+   ],
+   "answer": 0,
+   "explain": "A chap called Eros."
+  },
+  {
+   "q": "What proved that she was real?",
+   "options": [
+    "A photo",
+    "A song",
+    "An old book with her name on it"
+   ],
+   "answer": 2,
+   "explain": "In Madrid."
+  }
+ ]
+}

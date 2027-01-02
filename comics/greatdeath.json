@@ -1,0 +1,110 @@
+{
+ "title": "The Year the World Stopped",
+ "background": "#e8e8e8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE YEAR THE WORLD STOPPED. Messina, in Sicily, October 1347. Twelve ships come in from the Black Sea. Most of the sailors are dead. The others have black swellings under their arms. The town sends the ships away. It is too late. “What is wrong with them?”",
+  "People got a fever in the morning, and some were dead by the next day. It went from town to town, as fast as a person can walk. It went to Italy, France, Spain, England, Norway. Nobody was safe: bishops, babies, farmers, a king.",
+  "A man in Siena, called Agnolo, wrote about it. There were not enough people left to bury the dead. \"And I buried my five children with my own hands,\" he said. \"And so many died that all believed it was the end of the world.\"",
+  "Nobody knew why. Doctors blamed the planets, or bad air. Some people blamed strangers. In many towns in Germany and France they said that Jewish people had poisoned the wells. It was a lie. Thousands of them were murdered.",
+  "One city had a good idea. Ragusa, which is now Dubrovnik, made every ship wait on an island before it could land. First it was 30 days, and then 40. The Italian for 40 is \"quaranta\". That is where we get the word quarantine. “Forty days. Then you can come in.” “I have got a family at home.”",
+  "In five years it killed between a third and a half of all the people in Europe. Whole villages were empty. Wolves walked in the streets. It had a surprising end. There were so few workers left that they could ask for more money. “I want to be paid. Properly.” “You WHAT?”",
+  "It was the beginning of the end for lords who owned people. The world that came out of it was a different one. In the 1890s a scientist, Yersin, found out what had caused it. It was a tiny germ, carried by fleas. Today, medicine can cure it. “It was this small.” “And they never knew.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Black Death, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Black_Death"
+  },
+  {
+   "label": "Agnolo di Tura, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Agnolo_di_Tura"
+  },
+  {
+   "label": "Quarantine, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Quarantine"
+  },
+  {
+   "label": "How Jewish people were blamed, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Persecution_of_Jews_during_the_Black_Death"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "What does the word \"quarantine\" come from?",
+  "options": [
+   "A kind of boat",
+   "The Italian word for 40",
+   "A doctor's name"
+  ],
+  "answer": 1,
+  "explain": "Forty days on an island."
+ },
+ "recap": [
+  "People at the time called it the Great Death. The name \"Black Death\" came later.",
+  "In England 1,000 or more villages were left empty, in the end. You can still see the bumps in the fields.",
+  "Doctors in bird masks came about 300 years after this, in later outbreaks."
+ ],
+ "note": "Agnolo's words are real, and shortened. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How did it come to Sicily?",
+   "options": [
+    "On ships",
+    "By post",
+    "On horses"
+   ],
+   "answer": 0,
+   "explain": "From the Black Sea."
+  },
+  {
+   "q": "Who did some people blame, wrongly?",
+   "options": [
+    "Cats",
+    "Jewish people",
+    "The moon"
+   ],
+   "answer": 1,
+   "explain": "Thousands were murdered for a lie."
+  },
+  {
+   "q": "What did Ragusa do?",
+   "options": [
+    "It burned its ships",
+    "It closed for ever",
+    "It made ships wait"
+   ],
+   "answer": 2,
+   "explain": "For 40 days."
+  },
+  {
+   "q": "What changed for the workers who were left?",
+   "options": [
+    "They could ask for more pay",
+    "They all left",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "There were not enough of them."
+  },
+  {
+   "q": "What really caused it?",
+   "options": [
+    "The planets",
+    "A germ carried by fleas",
+    "Bad air"
+   ],
+   "answer": 1,
+   "explain": "They found it in the 1890s."
+  }
+ ]
+}

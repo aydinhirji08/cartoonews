@@ -1,0 +1,102 @@
+{
+ "title": "The Dog Shogun",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE DOG SHOGUN. Edo, Japan, 1687. This is Tsunayoshi, the shogun. He was born in the Year of the Dog. He thinks that people should be kinder. To everything. Starting with dogs. “Who is a good boy?” “Is he asking ME?”",
+  "He made a law. Do not hurt dogs. And then another one. He made about 135. Be polite to dogs, people said. Call them \"honourable dog\". It was a joke. Sort of. “Excuse me, Mr Dog.” “MISTER Honourable Dog.”",
+  "You could get into real trouble. One man was sent away for killing a dog. A boy was punished for a mosquito, they say. When your horse died, you had to report it. “It BIT me!” “Name. Address.”",
+  "So now nobody dared to stop them. The dogs had puppies. The puppies had puppies. They ran in gangs. Edo was FULL of dogs. “They have got my FISH!” “They have got my HAT!”",
+  "So he built dog homes outside the city. One of them was huge. It had about 100,000 dogs. They got rice and dried fish, every day. The people paid for it, with a new tax. They got no fish. “He is having SALMON.” “I had a turnip.”",
+  "He told his family: keep my dog laws for 100 years. He died early in 1709. They dropped them in about a week. “Oh, what a shame.” “Dear oh dear.”",
+  "For 300 years, everybody laughed at him. But he did not only help dogs. He also said that you must not leave babies, old people, or sick travellers by the road. Before that, people did. Maybe he had a point. “So he was... nice?” “Good boy.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Tokugawa Tsunayoshi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_Tsunayoshi"
+  },
+  {
+   "label": "Edo, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edo"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The shogun says: keep my dog laws for 100 years. What happens?",
+  "options": [
+   "They keep them",
+   "They drop them in about a week",
+   "The dogs take over"
+  ],
+  "answer": 1,
+  "explain": "What a shame."
+ },
+ "recap": [
+  "People called him \"Inu-kubo\": the Dog Shogun.",
+  "Prisons were cleaned up as well, and prisoners got baths.",
+  "He is the same shogun who made the Dutch doctor dance."
+ ],
+ "note": "The laws and the dog homes are real. Stories about how harsh they were got bigger later on. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Tsunayoshi like dogs?",
+   "options": [
+    "He was born in the Year of the Dog",
+    "He was a dog",
+    "A dog saved him"
+   ],
+   "answer": 0,
+   "explain": "So people say."
+  },
+  {
+   "q": "How many of these laws did he make?",
+   "options": [
+    "One",
+    "About 135",
+    "None"
+   ],
+   "answer": 1,
+   "explain": "He kept going."
+  },
+  {
+   "q": "What did the dogs in the dog home get?",
+   "options": [
+    "Turnips",
+    "Nothing",
+    "Rice and dried fish"
+   ],
+   "answer": 2,
+   "explain": "Every day."
+  },
+  {
+   "q": "Who paid for it?",
+   "options": [
+    "The dogs",
+    "The people",
+    "The Dutch"
+   ],
+   "answer": 1,
+   "explain": "With a new tax."
+  },
+  {
+   "q": "Who else did he try to protect?",
+   "options": [
+    "Babies and sick people",
+    "Pirates",
+    "Dragons"
+   ],
+   "answer": 0,
+   "explain": "Maybe he had a point."
+  }
+ ]
+}

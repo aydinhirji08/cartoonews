@@ -1,0 +1,106 @@
+{
+ "title": "Under the Oak Tree",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: UNDER THE OAK TREE. Norfolk, England, July 1549. Poor people have always kept a cow or two on the common land. Now rich people are putting up fences, to keep sheep. No land, no cow. No cow, no milk. One night a crowd goes out, and pulls the fences down. “One, two, HEAVE!” “That one was UGLY.”",
+  "They got to the land of a man called Robert Kett. He was 57, and rich. They said: YOU have got fences. He thought about it. Then he said: you are right. He helped them to pull down his own. And he said: I will be your leader. “...Really?” “It was a bad fence.”",
+  "In a few days there were 16,000 of them, camped on a hill above Norwich. They were not wild. Kett sat under a big oak tree, and held a court. They cooked together. They prayed. Anybody could speak. They called it the Oak of Reformation. “One at a time, please.” “It is about my GOAT.”",
+  "They wrote the king a list. There were 29 things on it. Nobody should own more than a fair share of sheep. Priests should teach poor children. And number 16: \"We pray that all bond men may be made free, for God made all free with his precious blood-shedding.\" “Put in a bit about rabbits.” “Already in.”",
+  "The king's man offered them a pardon. Kett said: kings pardon bad people. We have done nothing wrong. They took Norwich, which was the second-biggest city in England. They beat the first army that was sent. Boys ran out to pick up the arrows, and gave them back to their archers. “Here is another one!” “Those are OURS!”",
+  "Then came the Earl of Warwick, with 12,000 men, and cannons. On 27 August about 3,000 of Kett's people were killed. He was hanged from the walls of Norwich Castle in December. His brother was hanged from a church. The fences went back up.",
+  "In 1949, 400 years later, Norwich put up a sign on the castle wall. It does not call him a traitor. It says that it is there in honour of \"a notable and courageous leader in the long struggle of the common people\". And one of his oak trees is still alive. “Can you hug it?” “Everybody does.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Kett's Rebellion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kett%27s_Rebellion"
+  },
+  {
+   "label": "Robert Kett, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Robert_Kett"
+  },
+  {
+   "label": "Kett's Oak, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kett%27s_Oak"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The angry crowd comes to pull down a rich man's fences. What does he do?",
+  "options": [
+   "Calls the army",
+   "Helps them, and becomes their leader",
+   "Hides"
+  ],
+  "answer": 1,
+  "explain": "It was a bad fence."
+ },
+ "recap": [
+  "They did have a feast. They ate about 20,000 sheep. They were the rich people's sheep.",
+  "The boys who picked up arrows were called \"country boys\". Some of them showed the army their bottoms.",
+  "The oak by the road at Hethersett has iron bands round it, to hold it up."
+ ],
+ "note": "The list, the tree, the battle and the sign are real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What were the rich people putting up?",
+   "options": [
+    "Statues",
+    "Fences",
+    "Shops"
+   ],
+   "answer": 1,
+   "explain": "For sheep."
+  },
+  {
+   "q": "Where did Kett hold his court?",
+   "options": [
+    "Under an oak tree",
+    "In a castle",
+    "In a pub"
+   ],
+   "answer": 0,
+   "explain": "One at a time."
+  },
+  {
+   "q": "How many things were on the list?",
+   "options": [
+    "One",
+    "1,000",
+    "29"
+   ],
+   "answer": 2,
+   "explain": "One was about rabbits."
+  },
+  {
+   "q": "What did the boys collect?",
+   "options": [
+    "Arrows",
+    "Stamps",
+    "Eggs"
+   ],
+   "answer": 0,
+   "explain": "Here is another one!"
+  },
+  {
+   "q": "What does the sign on the castle call him?",
+   "options": [
+    "A traitor",
+    "A courageous leader",
+    "A fence expert"
+   ],
+   "answer": 1,
+   "explain": "400 years later."
+  }
+ ]
+}

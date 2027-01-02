@@ -1,0 +1,106 @@
+{
+ "title": "She Wrote Back",
+ "background": "#e4ecf8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SHE WROTE BACK. Paris, 1389. Christine de Pizan is 25. Her husband has died. She has three children and a mother to feed. She has two choices: get married again, or become a nun. “Is there a number three?”",
+  "She picked up a pen. Nobody did that. No woman in Europe had made a living just from writing. She wrote love poems. Dukes liked them. She wrote a book about a king. She wrote one about WAR. Soldiers used it for a hundred years. “Chapter 4: how to knock down a wall.” “A LADY wrote this?”",
+  "The most popular book in France was the \"Romance of the Rose\". It was 22,000 lines long. Lots of it was about how all women are liars, and how to trick them. All the clever men said that it was a masterpiece. Christine wrote them a letter. “Dear Sirs. It is RUBBISH.” “How DARE she?”",
+  "They told her to apologise. They said that she was like a crow who sings because somebody told her once that she had a nice voice. So she put all of the letters together, and gave them to the QUEEN. It was the first big public argument about how books talk about women. “Know your PLACE, madam!” “It is right here, sir.”",
+  "In 1405 she wrote her best one: \"The Book of the City of Ladies\". In it, three queens come to her, and tell her to build a city. Every stone is the story of a brave or clever woman. There are warriors, scientists, queens and painters. Nobody can knock it down. “Another brick, please.” “This one invented WRITING.”",
+  "If girls were sent to school like boys, she wrote, they would understand things just as well. It was 1405. People were still saying that it was not true 500 years later. She got tired of France and its wars, and went to live quietly in a convent. “Did you bring your books?” “ALL of them.”",
+  "For 11 years she did not write a word. Then, in 1429, the news came. A girl of about 17, from nowhere, had put on armour and was beating the English. Christine was 65. She picked up her pen one last time. It was the first poem ever about Joan of Arc. “I KNEW it!”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Christine de Pizan, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Christine_de_Pizan"
+  },
+  {
+   "label": "The Book of the City of Ladies, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Book_of_the_City_of_Ladies"
+  },
+  {
+   "label": "The Romance of the Rose, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Roman_de_la_Rose"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The most popular book in France says that women are all liars. What does Christine do?",
+  "options": [
+   "She buys it",
+   "She writes back to say that it is rubbish",
+   "She cries"
+  ],
+  "answer": 1,
+  "explain": "And then she gave the letters to the queen."
+ },
+ "recap": [
+  "She checked every picture in her books herself. She said that the best artist in Paris was a woman called Anastasia.",
+  "She was born in Venice. Her father was the king's astrologer, and he let her read anything she wanted.",
+  "Henry VII of England had her book about war put into English. He did not hide who wrote it."
+ ],
+ "note": "What she says about girls and school is from her book, in our words. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did she start writing?",
+   "options": [
+    "For fun",
+    "To feed her family",
+    "For a bet"
+   ],
+   "answer": 1,
+   "explain": "And nobody had done that before."
+  },
+  {
+   "q": "What was one of her books about?",
+   "options": [
+    "How to fight a war",
+    "How to knit",
+    "Cats"
+   ],
+   "answer": 0,
+   "explain": "Soldiers used it."
+  },
+  {
+   "q": "What did she do with the angry letters?",
+   "options": [
+    "She burned them",
+    "She ate them",
+    "She gave them to the queen"
+   ],
+   "answer": 2,
+   "explain": "In one nice book."
+  },
+  {
+   "q": "What is the City of Ladies built from?",
+   "options": [
+    "Stories about great women",
+    "Bricks",
+    "Gold"
+   ],
+   "answer": 0,
+   "explain": "Nobody can knock it down."
+  },
+  {
+   "q": "Who was her last poem about?",
+   "options": [
+    "Cleopatra",
+    "Joan of Arc",
+    "Her cat"
+   ],
+   "answer": 1,
+   "explain": "It was the first one ever."
+  }
+ ]
+}

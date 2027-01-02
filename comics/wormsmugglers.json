@@ -1,0 +1,106 @@
+{
+ "title": "The Worm in the Walking Stick",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WORM IN THE WALKING STICK. For about 3,000 years, China had the best secret in the world. Everybody wanted silk. It was soft, and shiny, and it cost as much as gold. Nobody else knew how it was made. “Is it from a TREE?” “No comment.”",
+  "The story goes that an empress was having tea, in the garden, under a tree. Something fell in her cup. It was a cocoon. She pulled at it. It came undone, and it was one long, long thread. “There is a BUG in my tea.” “Keep pulling!”",
+  "It was all from a worm. It is a fussy little worm. It only eats one kind of leaf. It hates noise, and smells. If you told a foreigner, you could be killed. “Shhh. They are eating.” “Munch munch munch.”",
+  "In Rome, people went mad for it. One writer was very cross: it is so thin that you can see EVERYTHING, he said. He also explained that it was a fluffy stuff that they combed off leaves. He was SO sure. “It grows on TREES. Write that down.” “It feels gorgeous.”",
+  "In about 552, two monks came to see the emperor Justinian, in Constantinople. They had been in the East. They knew the secret. We can get you some worms, they said. He offered them a LOT of money. “It is a worm.” “It is a WORM?”",
+  "They walked all the way back. They got the eggs. But how do you get them past the guards? They hid them inside their walking sticks. They were hollow. It took about two years. “Anything to declare?” “Just our sticks.”",
+  "It worked. The eggs hatched. They ate. They spun. Europe had silk. The best secret in the world had been beaten by two old men with sticks. To this day a silkworm moth cannot fly. It has been looked after for so long that it forgot how. “We did it for the worms.” “Can I KEEP one?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The silkworm smugglers, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Smuggling_of_silkworm_eggs_into_the_Byzantine_Empire"
+  },
+  {
+   "label": "History of silk, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_silk"
+  },
+  {
+   "label": "Leizu, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Leizu"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "The monks have got the silkworm eggs. How do they get them out?",
+  "options": [
+   "In a hat",
+   "In hollow walking sticks",
+   "They eat them"
+  ],
+  "answer": 1,
+  "explain": "Just our sticks."
+ },
+ "recap": [
+  "One cocoon can be a single thread about 900 metres long.",
+  "There is another smuggling story, about a princess who hid the eggs in her hair.",
+  "The writer who was so sure about the leaves was Pliny the Elder. He was wrong about a lot of things."
+ ],
+ "note": "The monks and their eggs are in a history book from the time. The empress and the tea is a legend. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What makes silk?",
+   "options": [
+    "A tree",
+    "A worm",
+    "A sheep"
+   ],
+   "answer": 1,
+   "explain": "A fussy one."
+  },
+  {
+   "q": "What did the empress find in her tea?",
+   "options": [
+    "A cocoon",
+    "A frog",
+    "A ring"
+   ],
+   "answer": 0,
+   "explain": "So the story goes."
+  },
+  {
+   "q": "What did the Roman writer think?",
+   "options": [
+    "That it was fish skin",
+    "That it was spider web",
+    "That it came from leaves"
+   ],
+   "answer": 2,
+   "explain": "He was so sure."
+  },
+  {
+   "q": "Where were the eggs hidden?",
+   "options": [
+    "In walking sticks",
+    "In a cake",
+    "In a shoe"
+   ],
+   "answer": 0,
+   "explain": "They were hollow."
+  },
+  {
+   "q": "What can silkworm moths not do any more?",
+   "options": [
+    "Eat",
+    "Fly",
+    "See"
+   ],
+   "answer": 1,
+   "explain": "They forgot."
+  }
+ ]
+}

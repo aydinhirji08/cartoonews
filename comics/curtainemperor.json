@@ -1,0 +1,106 @@
+{
+ "title": "The Man Behind the Curtain",
+ "background": "#f8e8e4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MAN BEHIND THE CURTAIN. Rome, 24 January AD 41. Claudius is 50. He limps, he stammers, and he dribbles. His own mother called him a monster. His family has hidden him away for his whole life. “Sit at the back, Claudius.” “Y-yes, dear.”",
+  "He loved books. He wrote history, and a book about how to win at dice. His nephew, the emperor Caligula, kept him around to laugh at. At dinner, people threw olive stones at him. “Bullseye!” “One day I will write all this down.”",
+  "Then Caligula was murdered by his own guards, in a tunnel under the palace. Soldiers ran through the rooms. Claudius was terrified. He did the only thing he could think of. “Search EVERYWHERE!” “Eek.”",
+  "He hid behind a curtain. A soldier called Gratus walked past. He stopped. He looked down. “Curtain has got feet.”",
+  "Gratus pulled back the curtain. Claudius fell on his knees, and begged for his life. And then the soldier did something very strange. He saluted. “Hail, Emperor!” “W-what? WHO? ME?”",
+  "The guards needed an emperor. If there was no emperor, they had no job. They carried him to their camp. He promised each of them a huge pile of money. They voted yes very quickly. “We love him!” “We have ALWAYS loved him!”",
+  "Everybody thought it was hilarious. But he built ports and aqueducts, he conquered Britain, and he ruled for 13 years. He said later that he had acted stupid on purpose. It was how he had stayed alive. “He is... GOOD at this?” “S-surprise.”"
+ ],
+ "sources": "Suetonius, Wikipedia",
+ "links": [
+  {
+   "label": "Claudius, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Claudius"
+  },
+  {
+   "label": "Praetorian Guard, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Praetorian_Guard"
+  },
+  {
+   "label": "Claudian letters, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Claudian_letters"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "A soldier finds Claudius hiding behind a curtain. What does he do?",
+  "options": [
+   "Arrests him",
+   "Makes him emperor",
+   "Closes the curtain"
+  ],
+  "answer": 1,
+  "explain": "Nobody was more surprised than Claudius."
+ },
+ "recap": [
+  "He tried to add three new letters to the alphabet. They died when he did.",
+  "When he invaded Britain he brought elephants to show off. He stayed for 16 days.",
+  "People say that his fourth wife, Agrippina, killed him with a plate of mushrooms. Her son was Nero."
+ ],
+ "note": "The curtain story is from Suetonius. Some historians think that Claudius knew more about the plot than he let on. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did his family hide him?",
+   "options": [
+    "They were ashamed of how he walked and spoke",
+    "He was too tall",
+    "He was a spy"
+   ],
+   "answer": 0,
+   "explain": "They were wrong about him."
+  },
+  {
+   "q": "What did he love?",
+   "options": [
+    "Fighting",
+    "Books",
+    "Fish"
+   ],
+   "answer": 1,
+   "explain": "He wrote lots of history."
+  },
+  {
+   "q": "Where did he hide?",
+   "options": [
+    "Behind a curtain",
+    "In a well",
+    "Under a horse"
+   ],
+   "answer": 0,
+   "explain": "His feet were sticking out."
+  },
+  {
+   "q": "Why did the guards want an emperor?",
+   "options": [
+    "They were bored",
+    "It was the law",
+    "To keep their jobs, and get paid"
+   ],
+   "answer": 2,
+   "explain": "He paid them very well."
+  },
+  {
+   "q": "What did he conquer?",
+   "options": [
+    "China",
+    "Britain",
+    "The sea"
+   ],
+   "answer": 1,
+   "explain": "With elephants."
+  }
+ ]
+}

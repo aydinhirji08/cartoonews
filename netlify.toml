@@ -1,7 +1,8 @@
+# tools/pack.cjs joins all the comic text into one file, so a visit needs one request, not hundreds.
 # Copies the public files into dist, so tools, notes and packages are never served.
 [build]
   publish = "dist"
-  command = "rm -rf dist && mkdir dist && cp -r index.html privacy.html characters.json courses.json css js img comics dist/"
+  command = "rm -rf dist && mkdir dist && cp -r index.html privacy.html characters.json courses.json css js img comics dist/ && node tools/pack.cjs"
 
 [functions]
   directory = "netlify/functions"

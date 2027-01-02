@@ -1,0 +1,110 @@
+{
+ "title": "The Day the Dragons Came",
+ "background": "#e6ecf0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE DAY THE DRAGONS CAME. Lindisfarne, a holy island off the north of England, June 793. The monks here grow beans, pray, and make some of the most beautiful books in the world. There are no walls. Who would attack a monk? “Lovely morning.” “Is that a boat?”",
+  "Later, people said that there had been signs. Huge storms. Flashes of light. Dragons of fire in the sky. But that morning, it was just ships, and they came in fast.",
+  "They were men from Norway or Denmark. They stole the gold and silver. They killed some of the monks. Some were drowned in the sea, and some were taken away in chains, to be sold.",
+  "The news went round Europe. An English scholar called Alcuin wrote: never before has such terror come to Britain. Nobody had thought that you could even sail here from there. “From the SEA?” “From the sea.”",
+  "Why did they come? They had too little farmland. They had too many younger sons with nothing to do. And they had just built the best ships in the world. Monks had gold, and no swords. “They just LEFT it there?” “In a shed. With a cross on it.”",
+  "The monks who lived came back, and carried on. But the ships came back as well. In 875 they left, with the bones of their saint, Cuthbert, in a wooden coffin. They carried him about for years. “He is heavier than he looks.” “Keep walking, brother.”",
+  "They took their book too. It is called the Lindisfarne Gospels. It is in the British Library, and the colours are still bright. Most people say that the Viking Age began on that morning in June. “They took the gold. They missed the treasure.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Lindisfarne, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lindisfarne"
+  },
+  {
+   "label": "The raid on Lindisfarne, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Viking_raid_on_Lindisfarne"
+  },
+  {
+   "label": "Lindisfarne Gospels, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lindisfarne_Gospels"
+  },
+  {
+   "label": "Alcuin, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alcuin"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Why did the raiders pick on monks?",
+  "options": [
+   "They hated books",
+   "Monks had gold, and no soldiers",
+   "They were lost"
+  ],
+  "answer": 1,
+  "explain": "And it was right next to the sea."
+ },
+ "recap": [
+  "A stone carved at Lindisfarne soon afterwards shows a row of men with swords and axes. You can still see it.",
+  "There was an earlier fight in 789, when three ships landed in the south. A local official went to tell them to pay their taxes. They killed him.",
+  "\"Viking\" was more like a job than a nation. Most people in Scandinavia were farmers."
+ ],
+ "note": "The dragons are in the Anglo-Saxon Chronicle, and we describe Alcuin's letter closely. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was special about Lindisfarne?",
+   "options": [
+    "It was a holy island with a monastery",
+    "It had a castle",
+    "It was a port"
+   ],
+   "answer": 0,
+   "explain": "It was famous for its books."
+  },
+  {
+   "q": "What did the raiders take?",
+   "options": [
+    "Beans",
+    "Gold, silver and people",
+    "Sheep"
+   ],
+   "answer": 1,
+   "explain": "People were sold as slaves."
+  },
+  {
+   "q": "Why were people so shocked?",
+   "options": [
+    "They did not think anyone could come from the sea",
+    "It was Christmas",
+    "They liked dragons"
+   ],
+   "answer": 0,
+   "explain": "It was a new kind of danger."
+  },
+  {
+   "q": "What did the monks carry away later?",
+   "options": [
+    "A bell",
+    "A boat",
+    "The bones of a saint"
+   ],
+   "answer": 2,
+   "explain": "For years."
+  },
+  {
+   "q": "What can you still see today?",
+   "options": [
+    "The Lindisfarne Gospels",
+    "The dragons",
+    "The gold"
+   ],
+   "answer": 0,
+   "explain": "In the British Library."
+  }
+ ]
+}

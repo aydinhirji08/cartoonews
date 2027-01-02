@@ -1,0 +1,102 @@
+{
+ "title": "Divorced Because of a Shirt",
+ "background": "#fae4f0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: DIVORCED BECAUSE OF A SHIRT. Iceland, about the year 1000. Gudrun is clever, rich and stubborn. Her father has married her to a man called Thorvald. She cannot stand him. He is rich, and boring. “I counted my sheep again.” “Wow.”",
+  "In most of Europe, a woman would be stuck. Not here. A Viking wife could get divorced. She just had to have a reason, and say it out loud in front of witnesses, a few times. “So I only need a REASON?” “Oh, we can find a reason.”",
+  "One day he slapped her. That was it. She went to see her friend Thord, who was good with the law. He told her about a very odd one. Here is what you do, he said. Make him a shirt. “A really LOW-cut one.” “...Go on.”",
+  "You see, if a man wore women's clothes, his wife could divorce him. And a shirt that showed his nipples counted as women's clothes. So Gudrun started sewing. “Sew, sew, sew.” “For ME? You shouldn't have!”",
+  "He wore it. He really liked it. There was a nice breeze. “It is very... airy.” “WITNESSES!”",
+  "She went to the spring meeting and told everybody. It was legal. She was divorced, and got half of everything he owned. He had to stand there in the shirt. “Half the sheep, please.” “But it was a PRESENT!”",
+  "Gudrun got married three more times, and it all got very sad and bloody. When she was old, her son asked her which man she had loved the most. \"I was worst to him I loved best,\" she said. People have argued for 800 years about who she meant. “But WHICH ONE, Mum?” “I said what I said.”"
+ ],
+ "sources": "Laxdæla saga, Wikipedia",
+ "links": [
+  {
+   "label": "Laxdæla saga, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Laxdæla_saga"
+  },
+  {
+   "label": "Gudrun Osvifsdottir, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Guðrún_Ósvífrsdóttir"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "How does she get a divorce from her boring husband?",
+  "options": [
+   "She runs away",
+   "She makes him a shirt that shows too much",
+   "She hides"
+  ],
+  "answer": 1,
+  "explain": "It was a very low neckline."
+ },
+ "recap": [
+  "If her husband hit her in front of other people, a Viking woman could leave, and take her money.",
+  "Women could own land and run farms. But they could not vote at the parliament, or be a judge.",
+  "The story is in the Laxdæla saga. Some experts think that a woman may have written it."
+ ],
+ "note": "This is from the Laxdæla saga, written about 250 years later, so the shirt may be a tall tale. Her last words are from the saga. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Gudrun not like her husband?",
+   "options": [
+    "He was boring, and he hit her",
+    "He was too tall",
+    "He was a Roman"
+   ],
+   "answer": 0,
+   "explain": "And the sheep."
+  },
+  {
+   "q": "What could Viking women do?",
+   "options": [
+    "Fly",
+    "Get a divorce",
+    "Vote"
+   ],
+   "answer": 1,
+   "explain": "With witnesses."
+  },
+  {
+   "q": "What was wrong with the shirt?",
+   "options": [
+    "It was blue",
+    "It was itchy",
+    "It showed his chest, like a woman's dress"
+   ],
+   "answer": 2,
+   "explain": "So it counted as women's clothes."
+  },
+  {
+   "q": "What did she get?",
+   "options": [
+    "Half of what he owned",
+    "Nothing",
+    "A new shirt"
+   ],
+   "answer": 0,
+   "explain": "Including the sheep."
+  },
+  {
+   "q": "What did she say when she was old?",
+   "options": [
+    "She loved nobody",
+    "She was worst to the one she loved best",
+    "She loved the sheep"
+   ],
+   "answer": 1,
+   "explain": "But not who it was."
+  }
+ ]
+}

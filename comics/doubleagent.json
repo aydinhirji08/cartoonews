@@ -1,0 +1,106 @@
+{
+ "title": "The Spy Called James",
+ "background": "#e4eee6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE SPY CALLED JAMES. Virginia, 1781. James is about 30 years old. He belongs to a man called William Armistead. That is how the law puts it. James asks if he can go and help the army. “I want to serve.” “As what?”",
+  "A young French general, Lafayette, needed somebody to get inside the British camp. James said that he would do it. He pretended that he had run away, and asked the British for work. “If they catch you, they will hang you.” “I know, sir.”",
+  "They let him in at once. He served food at the table of General Cornwallis, the top British commander. The officers went on talking about their plans, as if he was not there. “So, we will move everybody to... more potatoes.” “Of course, sir.”",
+  "They trusted him so much that they asked him to spy on the Americans. He said yes. So now he was a double agent. He took the British fake news, and took Lafayette the real thing. “You are a good man, James.” “So people say, sir.”",
+  "He reported that the British were digging in at a small port called Yorktown. Washington and the French rushed there and trapped them. It was the last big battle of the war. “YOU work for LAFAYETTE?” “Yes, sir. I do.”",
+  "America was free. James was not. A law freed enslaved men who had fought as soldiers. He had been a spy, so it did not count. He had to go back. “I did what they asked of me.”",
+  "Lafayette wrote him a letter. In January 1787 Virginia finally set him free. He took a new name: James Lafayette. In 1824 the old general came back, saw him in a crowd, stopped his carriage and hugged him. “James!” “General.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "James Armistead Lafayette, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/James_Armistead_Lafayette"
+  },
+  {
+   "label": "The Marquis de Lafayette, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gilbert_du_Motier,_Marquis_de_Lafayette"
+  },
+  {
+   "label": "Siege of Yorktown, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Yorktown"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The British ask James to spy on the Americans. What do they not know?",
+  "options": [
+   "He cannot read",
+   "He is already spying on THEM",
+   "He is a prince"
+  ],
+  "answer": 1,
+  "explain": "He told Lafayette everything."
+ },
+ "recap": [
+  "He bought a farm, raised a big family, and was given an army pension in 1819. Records show that he owned enslaved people himself.",
+  "Thousands of black men fought for America. Even more ran to the British, who had promised to free them.",
+  "We have Lafayette's letter. It says that James \"properly acquitted himself with some important commissions\"."
+ ],
+ "note": "This one is mostly serious. What he did is recorded in letters and his petition. Cornwallis is said to have recognised him later, at Lafayette's headquarters. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How did James get into the British camp?",
+   "options": [
+    "He dug a tunnel",
+    "He pretended to have run away",
+    "He was invited to a party"
+   ],
+   "answer": 1,
+   "explain": "They gave him a job."
+  },
+  {
+   "q": "Why did the officers talk in front of him?",
+   "options": [
+    "They did not think that he mattered",
+    "They liked him",
+    "They were drunk"
+   ],
+   "answer": 0,
+   "explain": "It cost them the war."
+  },
+  {
+   "q": "What is a double agent?",
+   "options": [
+    "A twin",
+    "A very big agent",
+    "A spy who pretends to work for the other side"
+   ],
+   "answer": 2,
+   "explain": "James was a very good one."
+  },
+  {
+   "q": "Why was he not freed straight after the war?",
+   "options": [
+    "He had been a spy, not a soldier",
+    "He did not ask",
+    "They forgot"
+   ],
+   "answer": 0,
+   "explain": "It took until 1787."
+  },
+  {
+   "q": "What name did he choose?",
+   "options": [
+    "James Washington",
+    "James Lafayette",
+    "James Bond"
+   ],
+   "answer": 1,
+   "explain": "After his friend."
+  }
+ ]
+}

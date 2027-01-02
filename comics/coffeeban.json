@@ -1,0 +1,110 @@
+{
+ "title": "The Drink That Kept Getting Banned",
+ "background": "#f4e6d6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE DRINK THAT KEPT GETTING BANNED. Ethiopia, a very long time ago. The story goes that a boy called Kaldi notices something odd. His goats have been eating red berries off a bush. Now they will not stop DANCING. “Are you lot OK?”",
+  "In the 1400s, people in Yemen worked out what to do with the beans: roast them, crush them, and boil them. Scholars drank it, so that they could stay up all night with their books. They called it \"qahwa\". “It is 4 a.m. and I have cleaned the KITCHEN.” “I can hear COLOURS.”",
+  "Then there were coffee houses. There was nothing like them. You could sit for hours with one cup, play chess, hear a story, and complain about the government. You can see the problem. The government could. “And ANOTHER thing!” “Ooh, go on.”",
+  "In 1511, the governor of Mecca heard that people were making jokes about him in the coffee houses. He called a meeting of experts. He had all the coffee shut down, and the beans were burned in the street. “It is BAD for you.” “Is it bad for US, or bad for YOU?”",
+  "He proudly told his boss, the sultan in Cairo. But Cairo was full of people who LOVED coffee. So was the sultan's palace. The order came back very quickly. Un-ban it. Now. “You did WHAT to the coffee?” “...I can explain.”",
+  "It reached London in 1652. In 1675 King Charles II tried the same thing, for the same reason: people were being rude about him. It lasted for about 11 days. Then he gave up. You do not get between a Londoner and his coffee. “No more COFFEE!” “Try it, mate.”",
+  "Insurance, newspapers and the stock market all started in coffee houses. Today we drink about two billion cups a day. The word went from qahwa, to kahve, to koffie, to coffee. And the goats never got a penny. “Large. Oat milk. Hurry.” “It was my GOATS.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Coffee, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coffee"
+  },
+  {
+   "label": "History of coffee, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_coffee"
+  },
+  {
+   "label": "Coffeehouse, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coffeehouse"
+  },
+  {
+   "label": "Kaldi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kaldi"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The governor has banned coffee. What does the sultan say?",
+  "options": [
+   "Well done",
+   "Un-ban it. Now.",
+   "Ban tea as well"
+  ],
+  "answer": 1,
+  "explain": "The palace was full of coffee drinkers."
+ },
+ "recap": [
+  "\"Mocha\" is the name of the port in Yemen that the coffee was shipped from.",
+  "One Ottoman sultan, Murad IV, really did have people killed for drinking coffee. He is said to have drunk quite a lot of wine himself.",
+  "For 200 years Yemen tried to keep coffee a secret. You were not allowed to take out a bean that could grow. People smuggled them out anyway."
+ ],
+ "note": "The goats are a legend. The bans are real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who found coffee, in the story?",
+   "options": [
+    "Some goats",
+    "A king",
+    "A cat"
+   ],
+   "answer": 0,
+   "explain": "They would not stop dancing."
+  },
+  {
+   "q": "Why did scholars like it?",
+   "options": [
+    "It was sweet",
+    "It kept them awake to read",
+    "It was cheap"
+   ],
+   "answer": 1,
+   "explain": "All night."
+  },
+  {
+   "q": "Why did rulers not like coffee houses?",
+   "options": [
+    "They smelled",
+    "They were cold",
+    "People sat there and complained about them"
+   ],
+   "answer": 2,
+   "explain": "For hours."
+  },
+  {
+   "q": "How long did the London ban last?",
+   "options": [
+    "About 11 days",
+    "100 years",
+    "One hour"
+   ],
+   "answer": 0,
+   "explain": "He gave up."
+  },
+  {
+   "q": "What word does \"coffee\" come from?",
+   "options": [
+    "Cough",
+    "Qahwa",
+    "Café"
+   ],
+   "answer": 1,
+   "explain": "It is Arabic."
+  }
+ ]
+}

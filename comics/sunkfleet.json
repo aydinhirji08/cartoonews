@@ -1,0 +1,110 @@
+{
+ "title": "The School Trip That Went Wrong",
+ "background": "#e0eef0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE SCHOOL TRIP THAT WENT WRONG. Scapa Flow, Orkney, Scotland, June 1919. The fighting is over, but the peace is not signed yet. The whole German navy is parked here: 74 warships. They have been waiting for seven months. The food is terrible. “Fish again?” “We are catching it out of the WINDOW.”",
+  "The Germans still had their own crews on board. Their admiral, von Reuter, was sure that the British were about to take his ships. He would rather lose them. So he wrote a secret plan, and got the British to deliver the letters for him. “Could you post these?” “Of course, sir.”",
+  "On 21 June the British fleet went out to sea for the day, to practise. Von Reuter looked around. He put up some flags. They said: \"Paragraph Eleven. Confirm.\" “Paragraph eleven, lads.” “Oh, FINALLY.”",
+  "It meant: sink everything. They opened all of the taps, smashed the pipes, and threw the keys into the sea. For about an hour it looked as if nothing was happening. Then the ships started to lean. “Is it me, or is the floor...” “It is the floor.”",
+  "And now for the unlucky part. That same morning, about 200 children from a local school were on a boat trip, to look at the big German ships. They were right in the middle of it. “Miss! MISS! They are all SINKING!” “That is not in the PROGRAMME!”",
+  "The British came racing back. They tried to drag some of the ships onto the beach. They were furious. They fired at some of the Germans in the lifeboats. Nine were killed. They were the last men to die in that war by gunfire, a week before the peace.",
+  "52 ships went to the bottom in one afternoon. Most of them were pulled up again, and turned into razors and toys. The steel that is left is special. It was made before the atom bomb, so it is not radioactive. Scientists have used it for delicate machines. “So bits of it have been in HOSPITALS?” “It was a very good school trip.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Scuttling of the German fleet at Scapa Flow, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Scuttling_of_the_German_fleet_at_Scapa_Flow"
+  },
+  {
+   "label": "Ludwig von Reuter, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ludwig_von_Reuter"
+  },
+  {
+   "label": "Ernest Cox, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ernest_Cox"
+  },
+  {
+   "label": "Low-background steel, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Low-background_steel"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The admiral puts up some flags that say \"Paragraph Eleven\". What does it mean?",
+  "options": [
+   "Lunch is ready",
+   "Sink everything",
+   "Go home"
+  ],
+  "answer": 1,
+  "explain": "All 74 ships."
+ },
+ "recap": [
+  "Some of the children wrote about it when they were old. One boy had thought that it was a show, put on for them.",
+  "A scrap dealer called Ernest Cox bought the wrecks. He had never lifted a ship before. He pulled up more than 30 of them.",
+  "Seven of the big ships are still down there. Divers come from all over the world to see them."
+ ],
+ "note": "The letters, the flags and the school trip are real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What were the German ships doing in Scotland?",
+   "options": [
+    "They were being held until the peace was signed",
+    "They were on holiday",
+    "They were lost"
+   ],
+   "answer": 0,
+   "explain": "For seven months."
+  },
+  {
+   "q": "Who delivered the secret letters?",
+   "options": [
+    "Pigeons",
+    "The British",
+    "The children"
+   ],
+   "answer": 1,
+   "explain": "They had no idea."
+  },
+  {
+   "q": "What did the flags mean?",
+   "options": [
+    "Happy birthday",
+    "Help",
+    "Sink your ships"
+   ],
+   "answer": 2,
+   "explain": "Paragraph Eleven."
+  },
+  {
+   "q": "Who was there by accident?",
+   "options": [
+    "A school trip",
+    "The king",
+    "A film crew"
+   ],
+   "answer": 0,
+   "explain": "About 200 children."
+  },
+  {
+   "q": "What is special about the steel?",
+   "options": [
+    "It was made before the atom bomb",
+    "It is gold",
+    "It floats"
+   ],
+   "answer": 1,
+   "explain": "So it is good for very delicate instruments."
+  }
+ ]
+}

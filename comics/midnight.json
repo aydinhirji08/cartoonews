@@ -1,0 +1,110 @@
+{
+ "title": "The British Are... Shh!",
+ "background": "#dce0f0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BRITISH ARE... SHH!. Boston, 18 April 1775, late at night. British soldiers are about to march out to grab some hidden weapons. Paul Revere, a silversmith, sets off to warn everybody. “I will tell EVERYONE!” “Quietly, Paul. QUIETLY.”",
+  "He did not shout \"The British are coming!\" It was a secret mission, and there were soldiers all over the place. Anyway, most people there still thought that they were British. “Psst. The regulars are coming out.” “The WHO? Speak up.”",
+  "He was not alone, either. A tanner called William Dawes took a different road. By the end of the night there were about 40 riders, passing it on. “I am Dawes.” “Never heard of you.”",
+  "In Lexington, Revere got to the house where two of the leaders were sleeping. A guard told him to stop making so much noise. \"Noise!\" he said. \"You will have noise enough before long!\" “SHHH! People are ASLEEP!” “NOISE?”",
+  "On the road to Concord, Revere, Dawes and a doctor called Prescott ran into a British patrol. Revere was caught. Dawes got away, and then fell off his horse. “Going somewhere?” “...Out for a walk.”",
+  "Only Prescott made it. He had just been visiting his girlfriend, and had joined them on the way home. He jumped a wall, and got the warning to Concord. “I only came out for a KISS!”",
+  "So why do we only remember Revere? Because 85 years later a poet needed a hero. \"Revere\" rhymes with \"hear\". Almost nothing rhymes with \"Dawes\" or \"Prescott\". “Lucky, really.” “What about \"doors\"? \"CLAWS\"?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Paul Revere's Midnight Ride, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Paul_Revere%27s_Midnight_Ride"
+  },
+  {
+   "label": "William Dawes, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/William_Dawes"
+  },
+  {
+   "label": "Samuel Prescott, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Samuel_Prescott"
+  },
+  {
+   "label": "Paul Revere's Ride, the poem, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Paul_Revere%27s_Ride"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Three riders head for Concord. How many of them get there?",
+  "options": [
+   "All three",
+   "One",
+   "None"
+  ],
+  "answer": 1,
+  "explain": "And it was not Revere."
+ },
+ "recap": [
+  "The fighting started the next morning at Lexington, and nobody knows who fired first.",
+  "The two lanterns in the church were not for Revere. They were his message to people on the other side of the river.",
+  "A girl called Sybil Ludington is said to have ridden 40 miles to raise soldiers in 1777, when she was 16. There is not much proof of it."
+ ],
+ "note": "The argument about the noise comes from people who were there. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Revere NOT shout?",
+   "options": [
+    "\"The British are coming!\"",
+    "\"Hello!\"",
+    "\"Ouch!\""
+   ],
+   "answer": 0,
+   "explain": "It was meant to be a secret."
+  },
+  {
+   "q": "What did the guard tell him?",
+   "options": [
+    "To go faster",
+    "To stop making so much noise",
+    "To buy a hat"
+   ],
+   "answer": 1,
+   "explain": "People were asleep."
+  },
+  {
+   "q": "What happened to Revere?",
+   "options": [
+    "He got lost",
+    "He fell in a river",
+    "He was caught by a patrol"
+   ],
+   "answer": 2,
+   "explain": "They let him go later, without his horse."
+  },
+  {
+   "q": "Who got to Concord?",
+   "options": [
+    "Dr Prescott",
+    "Dawes",
+    "Revere"
+   ],
+   "answer": 0,
+   "explain": "He had been out on a date."
+  },
+  {
+   "q": "Why is Revere the famous one?",
+   "options": [
+    "He had a big hat",
+    "Someone wrote a poem about him",
+    "He wrote a book"
+   ],
+   "answer": 1,
+   "explain": "In 1860."
+  }
+ ]
+}

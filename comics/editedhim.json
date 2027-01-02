@@ -1,0 +1,106 @@
+{
+ "title": "The Worst Group Project Ever",
+ "background": "#f0eedc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WORST GROUP PROJECT EVER. Philadelphia, June 1776. America needs a letter to tell the king that it is leaving. Five men are picked to write it. Like in every group project, one person ends up doing all of it. “You do it.” “Why me?”",
+  "John Adams gave him three reasons. You are from Virginia. Everybody hates me. And you can write ten times better than I can. “Everybody hates you?” “EVERYBODY.”",
+  "Thomas Jefferson was 33. He rented a room, and wrote for about 17 days, on a little desk that he had designed himself. “\"We hold these truths...\" No. \"Hey, George...\" No.”",
+  "Then he had to show it to Congress. They spent two days going through it, line by line, and crossing things out. They cut about a quarter. Jefferson sat there and suffered. “Do we need this bit?” “That was my FAVOURITE bit.”",
+  "One thing that they cut was an attack on the slave trade. Some of the southern men would not sign with it in. Jefferson himself owned more than 600 people in his life. \"All men are created equal\" did not mean them. They noticed. “We heard every word.”",
+  "Franklin tried to cheer him up. A friend of his, he said, was a hatter. He wrote a long sign for his shop. All of his friends wanted to cut something. In the end all that was left was his name, and a picture of a hat. “So it could be worse.” “How is that HELPING?”",
+  "They voted to leave on 2 July. Adams said that people would celebrate that day for ever, with fireworks. They agreed the words on 4 July, and that is the date at the top. Most of them signed it in August. “Happy 2nd of July!” “Oh, John.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The Declaration of Independence, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence"
+  },
+  {
+   "label": "Committee of Five, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Committee_of_Five"
+  },
+  {
+   "label": "Thomas Jefferson, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Jefferson"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Jefferson has finished. What does Congress do with his beautiful writing?",
+  "options": [
+   "Claps",
+   "Cuts about a quarter of it",
+   "Sets it to music"
+  ],
+  "answer": 1,
+  "explain": "He never got over it."
+ },
+ "recap": [
+  "There is a message on the back. It says: \"Original Declaration of Independence dated 4th July 1776\". It was just a label for when it was rolled up. No treasure map.",
+  "Jefferson sent his friends copies of his own version, so that they could see how much better it was.",
+  "Later people used his words against slavery. In 1852 Frederick Douglass asked: what, to the slave, is the Fourth of July?"
+ ],
+ "note": "Adams's three reasons come from a letter that he wrote many years later. Jefferson remembered it differently. The hatter story is from Jefferson. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did Adams not want to write it?",
+   "options": [
+    "He said that everybody hated him",
+    "He could not spell",
+    "He was on holiday"
+   ],
+   "answer": 0,
+   "explain": "He was a bit dramatic."
+  },
+  {
+   "q": "How long did Jefferson take?",
+   "options": [
+    "One night",
+    "About 17 days",
+    "A year"
+   ],
+   "answer": 1,
+   "explain": "In a rented room."
+  },
+  {
+   "q": "What was the big thing that Congress cut?",
+   "options": [
+    "A joke",
+    "A recipe",
+    "An attack on the slave trade"
+   ],
+   "answer": 2,
+   "explain": "Some of them would not sign it."
+  },
+  {
+   "q": "What was Franklin's story about?",
+   "options": [
+    "A hatter and his sign",
+    "A turkey",
+    "A lost dog"
+   ],
+   "answer": 0,
+   "explain": "It was meant to help."
+  },
+  {
+   "q": "When did they really vote to leave?",
+   "options": [
+    "4 July",
+    "2 July",
+    "Christmas Day"
+   ],
+   "answer": 1,
+   "explain": "Adams got the date right, sort of."
+  }
+ ]
+}

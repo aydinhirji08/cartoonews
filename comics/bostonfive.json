@@ -1,0 +1,106 @@
+{
+ "title": "Five Men in the Snow",
+ "background": "#e4e8ec",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: FIVE MEN IN THE SNOW. Boston, 5 March 1770. There are 2,000 British soldiers in a town of about 16,000 people. Nobody wants them there. It is cold, it is dark, and everybody is angry. “Go HOME, redcoats!” “I wish I could.”",
+  "It started with one guard and some boys with snowballs. Then a crowd came. Then eight more soldiers came to help. People threw ice, oyster shells and insults. Somebody rang the church bells. “You will not DARE!” “Stand BACK! Please!”",
+  "A soldier was knocked down. Somebody shouted \"Fire!\" Nobody knows who. The soldiers shot into the crowd, and five people died.",
+  "The first was Crispus Attucks, a sailor. His family were African and Native American. The others were Samuel Gray, James Caldwell, Samuel Maverick, who was 17, and Patrick Carr. “Remember their names.”",
+  "The soldiers were arrested. No lawyer would defend them. Then John Adams said yes. He hated the soldiers being there. But he thought that everybody deserves a fair trial. “If nobody defends them, it is not a trial.” “They will break our windows, John.”",
+  "They did. He lost half of his clients. But he won. \"Facts are stubborn things,\" he told the jury. Six of the soldiers were set free, and two were found guilty of a smaller crime. “I would do it again.” “Thank you, sir.”",
+  "Paul Revere sold a picture of it, with the soldiers standing in a neat line, and smiling. It did not happen like that. But everyone saw the picture, and soon everyone was sure. “Is this true?” “It is a picture.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Boston Massacre, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Boston_Massacre"
+  },
+  {
+   "label": "Crispus Attucks, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Crispus_Attucks"
+  },
+  {
+   "label": "John Adams, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Adams"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Everybody wants the soldiers punished. Who defends them in court?",
+  "options": [
+   "Nobody",
+   "John Adams, who was against the British",
+   "The king"
+  ],
+  "answer": 1,
+  "explain": "He thought that everybody deserves a fair trial."
+ },
+ "recap": [
+  "Patrick Carr lived for nine more days. He told his doctor that he forgave the man who shot him.",
+  "John Adams became the second president. He said that this case was one of the best things he ever did for his country.",
+  "The crowd called it a massacre. In London it was called an unhappy disturbance. Words matter."
+ ],
+ "note": "This is a serious one. The line about facts is from Adams's speech in court. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What were the soldiers doing in Boston?",
+   "options": [
+    "They had been sent to keep control",
+    "They were on holiday",
+    "They were lost"
+   ],
+   "answer": 0,
+   "explain": "People hated it."
+  },
+  {
+   "q": "How many people died?",
+   "options": [
+    "One",
+    "Five",
+    "A hundred"
+   ],
+   "answer": 1,
+   "explain": "Their names are on a monument."
+  },
+  {
+   "q": "Who defended the soldiers?",
+   "options": [
+    "Paul Revere",
+    "George III",
+    "John Adams"
+   ],
+   "answer": 2,
+   "explain": "It cost him a lot."
+  },
+  {
+   "q": "Why did he do it?",
+   "options": [
+    "He believed in fair trials",
+    "For the money",
+    "He lost a bet"
+   ],
+   "answer": 0,
+   "explain": "Even for people he disagreed with."
+  },
+  {
+   "q": "What was wrong with the famous picture?",
+   "options": [
+    "It was too small",
+    "It did not show what really happened",
+    "It was upside down"
+   ],
+   "answer": 1,
+   "explain": "It was made to make people angry."
+  }
+ ]
+}

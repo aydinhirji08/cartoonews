@@ -1,0 +1,106 @@
+{
+ "title": "The Queen's Wizard",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE QUEEN'S WIZARD. England, 1583. This is John Dee. He has a long white beard, and a black robe. He has the biggest library in England. He is an expert in maths, maps and stars. And he also thinks that he can talk to angels. “They are quite chatty.” “Are they here NOW?”",
+  "When he was a student he put on a play, and made a giant beetle fly up to the ceiling with a man on its back. Nobody could work out how he did it. Everybody decided that he must be a wizard. He never got rid of that. “It is ALIVE!” “It is a pulley.”",
+  "The queen asked him to pick a lucky day for her to be crowned. He looked at the stars. 15 January 1559, he said. She ruled for 44 years. So that was a good one. She called him \"my philosopher\". She often forgot to pay him. “What do the stars say?” “They say that you owe me 40 pounds.”",
+  "He had a black mirror, made of volcanic glass. He could not see anything in it himself. So he hired a man called Edward Kelley, who said that HE could. Kelley had probably had his ears cut off, for faking money. Dee did not think that this mattered. “I see... an angel.” “What is it WEARING?”",
+  "They wrote down a whole new language, which the angels spoke. It went on for years. Then one day Kelley said: the angels say that we should swap wives. Mrs Dee had a LOT to say about that. “The angels said WHAT?” “It was not ME. It was the ANGELS.”",
+  "When he got home from abroad, his house had been broken into. About 500 of his books were gone. Some of the thieves were his own students. He spent the rest of his life trying to get them back. He died poor. “They took the one about BEES.”",
+  "He taught English sailors how to find their way. He thought up the words \"British Empire\". Shakespeare's wizard, Prospero, may be based on him. And the black mirror is in the British Museum. Scientists tested it. It is Aztec. It came all the way from Mexico. “Can you see anything?” “I can see that you have got spinach.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "John Dee, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Dee"
+  },
+  {
+   "label": "Edward Kelley, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edward_Kelley"
+  },
+  {
+   "label": "Enochian, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Enochian"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The \"angels\" give John Dee some advice. What is it?",
+  "options": [
+   "Eat more fruit",
+   "Swap wives with Kelley",
+   "Buy a cat"
+  ],
+  "answer": 1,
+  "explain": "Mrs Dee had a lot to say."
+ },
+ "recap": [
+  "People say that he signed his letters to the queen \"007\". It is a great story. There is no good proof.",
+  "He wanted England to start a national library. Nobody listened.",
+  "About 100 of his stolen books are in one library in London. They have doodles in them."
+ ],
+ "note": "The beetle, the mirror, the angels and the wife-swap are all in his own diaries. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did John Dee have the most of in England?",
+   "options": [
+    "Cats",
+    "Books",
+    "Hats"
+   ],
+   "answer": 1,
+   "explain": "And then somebody took them."
+  },
+  {
+   "q": "What flew to the ceiling in his play?",
+   "options": [
+    "A giant beetle",
+    "A cow",
+    "The king"
+   ],
+   "answer": 0,
+   "explain": "It is a pulley."
+  },
+  {
+   "q": "What was the black mirror made of?",
+   "options": [
+    "Coal",
+    "Chocolate",
+    "Volcanic glass"
+   ],
+   "answer": 2,
+   "explain": "It is Aztec."
+  },
+  {
+   "q": "Who said that he could see angels?",
+   "options": [
+    "Edward Kelley",
+    "The queen",
+    "A dog"
+   ],
+   "answer": 0,
+   "explain": "He had no ears."
+  },
+  {
+   "q": "What did Dee teach sailors?",
+   "options": [
+    "How to sing",
+    "How to find their way",
+    "How to cook"
+   ],
+   "answer": 1,
+   "explain": "He loved maps."
+  }
+ ]
+}

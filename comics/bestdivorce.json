@@ -1,0 +1,106 @@
+{
+ "title": "The Queen Who Won By Losing",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE QUEEN WHO WON BY LOSING. England, 1539. Henry VIII has had three wives. He needs a new one. He is 48 now. He is not the handsome one any more. He sends his best painter to Germany, to paint a duke's sister. “Make it ACCURATE.” “Yes, sire.”",
+  "The picture came. Ooh, said Henry. She was called Anne of Cleves. He said yes. She packed 263 people, and set off. She could not speak English. She could not sing. Nobody had told her about him. “THAT one.” “A fine choice, sire.”",
+  "He could not wait. He dressed up as a poor messenger, burst into her room, and KISSED her. That was meant to be romantic. In a love story, she would know it was him. She had a good look at this big, smelly stranger. Then she turned back to the window. “SURPRISE!” “HELP?”",
+  "He was so insulted. \"I like her not!\" he shouted, all the way home. He married her anyway, on 6 January 1540. It was that, or a fight with Germany. In bed, he told everybody, nothing happened. “I LIKE HER NOT.” “It was a good PAINTING.”",
+  "After six months he wanted a divorce. She knew what had happened to the others. One had died alone. One had lost her head. Everybody watched her. She said: yes. Of course. No problem at all. “Whatever you like, dear.” “...Really?”",
+  "He was so happy that he gave her two palaces, a castle, jewels, servants and a huge income. He called her his \"beloved sister\". She came round for Christmas. She played cards with him. She danced with the next wife. They shared a dog. “Same time next year?” “Sis!”",
+  "She bought a new dress every day, they said. She learned to love English beer. She never had to marry anybody again. Henry died. All of his other wives died. She was still here. She had six months of bother, and then she WON. “Best. Divorce. EVER.” “Cheers.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Anne of Cleves, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Anne_of_Cleves"
+  },
+  {
+   "label": "Hans Holbein the Younger, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hans_Holbein_the_Younger"
+  },
+  {
+   "label": "Wives of Henry VIII, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wives_of_Henry_VIII"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Henry bursts in, in disguise, and kisses Anne. What does she do?",
+  "options": [
+   "She faints with love",
+   "She looks out of the window",
+   "She kisses him back"
+  ],
+  "answer": 1,
+  "explain": "Help?"
+ },
+ "recap": [
+  "Henry is said to have called her a horse. But that was written down more than 100 years later.",
+  "Her portrait by Holbein is in the Louvre in Paris.",
+  "The man who had set up the wedding, Thomas Cromwell, lost his head on the day that Henry got married again."
+ ],
+ "note": "The kiss, the quote, the palaces and the Christmas visit are all real. The dialogue is mostly invented.",
+ "quiz": [
+  {
+   "q": "How did Henry choose Anne?",
+   "options": [
+    "From a painting",
+    "In a race",
+    "By her shoes"
+   ],
+   "answer": 0,
+   "explain": "That one."
+  },
+  {
+   "q": "What did he dress up as?",
+   "options": [
+    "A horse",
+    "A messenger",
+    "A nun"
+   ],
+   "answer": 1,
+   "explain": "Surprise!"
+  },
+  {
+   "q": "What did he shout on the way home?",
+   "options": [
+    "\"I am hungry\"",
+    "\"What a girl\"",
+    "\"I like her not\""
+   ],
+   "answer": 2,
+   "explain": "All the way."
+  },
+  {
+   "q": "What did she say about the divorce?",
+   "options": [
+    "Yes, of course",
+    "Never",
+    "What?"
+   ],
+   "answer": 0,
+   "explain": "That was very clever."
+  },
+  {
+   "q": "What did she get?",
+   "options": [
+    "Nothing",
+    "Palaces and money",
+    "A goat"
+   ],
+   "answer": 1,
+   "explain": "And she became his \"sister\"."
+  }
+ ]
+}

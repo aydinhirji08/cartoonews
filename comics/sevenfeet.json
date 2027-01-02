@@ -1,0 +1,110 @@
+{
+ "title": "Seven Feet of England",
+ "background": "#e8e8ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: SEVEN FEET OF ENGLAND. Norway, 1066. Harald is now called Hardrada, the Hard Ruler. He is 51, and he has fought his whole life. He thinks that he should be king of England as well. He takes 300 ships. “One last job.”",
+  "They landed, and won the first battle easily. Then the English agreed to meet them, and hand over some hostages. It was 25 September, and it was really hot. A third of his men stayed with the ships. The others left their armour there. “Aaah. Sunbathing.” “What could go wrong?”",
+  "Then they saw a cloud of dust. Something in it was shining, like ice. It was the English army. Their king, Harold, had marched 300 kilometres in about four days. Nobody had thought that it could be done. “Is that... armour?” “Yes. And we have got none.”",
+  "A man rode up to talk. What would your king give me? asked Hardrada. \"Seven feet of English ground,\" the man said. \"Or a bit more, as you are so tall.\" It was a grave. It was King Harold himself, and Hardrada only found out later. “Seven feet. As you are tall.” “He stood well in his stirrups.”",
+  "The Vikings needed time. One man stood alone on the narrow bridge with a huge axe, and held back the whole English army. In the end somebody floated under it in a barrel, and stabbed him from below. Nobody wrote down his name.",
+  "Harald Hardrada fought with no armour, holding his axe in both hands. An arrow hit him in the throat. His men would not give up, and most of them died there too. 300 ships had come. They only needed 24 to take home the men who were left.",
+  "That is where most people say that the Viking Age stopped. Three days later, more ships landed, in the south. They belonged to William of Normandy. He was Rollo's great-great-great-grandson. So, in a way, the Vikings won after all. “Told you. That is my BOY.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Battle of Stamford Bridge, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge"
+  },
+  {
+   "label": "Harald Hardrada, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Harald_Hardrada"
+  },
+  {
+   "label": "Harold Godwinson, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Harold_Godwinson"
+  },
+  {
+   "label": "Norman Conquest, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Norman_Conquest"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "What does the English king offer Hardrada?",
+  "options": [
+   "Half the country",
+   "Seven feet of ground, for a grave",
+   "A boat"
+  ],
+  "answer": 1,
+  "explain": "A bit more, as he was so tall."
+ },
+ "recap": [
+  "The battle was at Stamford Bridge. Chelsea's football ground has the same name, but that is just a coincidence. It is named after a different bridge, in London.",
+  "King Harold had to march straight back to fight William at Hastings. He was killed there, 19 days after this battle.",
+  "For 50 years afterwards, people could still see the bones of the dead at the battlefield."
+ ],
+ "note": "The talk before the battle is from an Icelandic saga, written about 160 years later. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why did the Vikings have no armour?",
+   "options": [
+    "It was hot, and they left it at the ships",
+    "They had sold it",
+    "It was pink"
+   ],
+   "answer": 0,
+   "explain": "They thought that it was over."
+  },
+  {
+   "q": "How did the English surprise them?",
+   "options": [
+    "They flew",
+    "They marched there incredibly fast",
+    "They hid in a hole"
+   ],
+   "answer": 1,
+   "explain": "300 kilometres in about four days."
+  },
+  {
+   "q": "What does \"seven feet of ground\" mean?",
+   "options": [
+    "A garden",
+    "A farm",
+    "A grave"
+   ],
+   "answer": 2,
+   "explain": "He was very tall."
+  },
+  {
+   "q": "How many ships did they need to get home?",
+   "options": [
+    "24, out of 300",
+    "All of them",
+    "None"
+   ],
+   "answer": 0,
+   "explain": "It was a terrible loss."
+  },
+  {
+   "q": "Who landed three days later?",
+   "options": [
+    "Napoleon",
+    "William of Normandy",
+    "Cnut"
+   ],
+   "answer": 1,
+   "explain": "He was part Viking too."
+  }
+ ]
+}

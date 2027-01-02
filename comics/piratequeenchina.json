@@ -1,0 +1,106 @@
+{
+ "title": "The Pirate Queen Who Won",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE PIRATE QUEEN WHO WON. China, 1801. A woman works on a floating bar in Canton. A pirate asks her to marry him. She says: all right. But I want half. Half of everything. He says yes. That was the best thing that he ever did. “HALF.” “Deal!”",
+  "We know her as Zheng Yi Sao. That just means \"Zheng Yi's wife\". In 1807 he was blown off his ship in a storm. His captains looked at each other. Who was the boss now? She stood up. “Does anybody have a problem?” “No, ma'am.”",
+  "At the top, she had hundreds of ships, and maybe 50,000 pirates. Some say 80,000. Blackbeard had four ships. She had a bigger navy than most countries. “How many has HE got?” “Four.”",
+  "She had rules. If you steal from the group, you lose your head. If you leave without asking, you lose your ears. If you hurt a woman prisoner, you lose your head. If you want a wife, you marry her, and you are good to her. “What if I am LATE?” “Guess.”",
+  "The Chinese navy tried to stop her. She took 63 of their ships. So they asked the British and the Portuguese for help. The Portuguese won some fights, but nobody could finish her off. The navy tried fire ships. The wind changed, and blew them back. “It is coming TOWARDS us!” “ROW!”",
+  "In the end the government said: please stop. What do you want? She walked into the governor's office. She had no guns. She brought 17 women and children. And she bargained. She got a pardon for nearly everybody. They could keep the money. Some of them got jobs in the navy. “And a horse for Steve.” “Fine. FINE.”",
+  "She opened a gambling house. She had a son. She died in bed when she was about 69. Nearly every famous pirate was hanged, shot or drowned. The best one of all retired, with cash. You have probably never heard of her until now. “Another cup of tea?” “Go on, then.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Zheng Yi Sao, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zheng_Yi_Sao"
+  },
+  {
+   "label": "Cheung Po Tsai, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cheung_Po_Tsai"
+  },
+  {
+   "label": "Piracy, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Piracy"
+  }
+ ],
+ "guess": {
+  "beforePanel": 1,
+  "q": "A pirate wants to marry her. What does she ask for?",
+  "options": [
+   "A ring",
+   "Half of everything",
+   "A parrot"
+  ],
+  "answer": 1,
+  "explain": "Deal!"
+ },
+ "recap": [
+  "About 126 of the worst pirates did not get a pardon. They were executed.",
+  "Later on, people in Canton still used her name to scare children.",
+  "She is a pirate lord in one of the \"Pirates of the Caribbean\" films, more or less."
+ ],
+ "note": "Her fleet, her rules and her deal are real. The numbers are estimates. Steve is invented, and so is the dialogue.",
+ "quiz": [
+  {
+   "q": "What did she get when she got married?",
+   "options": [
+    "Half of everything",
+    "A cat",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "The best deal ever."
+  },
+  {
+   "q": "About how many pirates did she have?",
+   "options": [
+    "40",
+    "50,000 or more",
+    "4 million"
+   ],
+   "answer": 1,
+   "explain": "Blackbeard had four ships."
+  },
+  {
+   "q": "What happened if you left without asking?",
+   "options": [
+    "You got cake",
+    "You had to swim",
+    "You lost your ears"
+   ],
+   "answer": 2,
+   "explain": "Guess."
+  },
+  {
+   "q": "How did she beat the governor?",
+   "options": [
+    "She bargained",
+    "She bit him",
+    "She set fire to him"
+   ],
+   "answer": 0,
+   "explain": "With no guns."
+  },
+  {
+   "q": "How did she die?",
+   "options": [
+    "In battle",
+    "In bed, when she was old",
+    "A shark"
+   ],
+   "answer": 1,
+   "explain": "With cash."
+  }
+ ]
+}

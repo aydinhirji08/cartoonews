@@ -1,0 +1,106 @@
+{
+ "title": "The Best Worst Job in England",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BEST WORST JOB IN ENGLAND. England, 1520s. You are young, rich and ambitious. You want the best job at court. You get to be alone with Henry VIII every day. He will tell you everything. There is just one thing that you need to know about the job. “I will take it!” “You will need a towel.”",
+  "You are the Groom of the Stool. This is the stool. It has a hole in it. It is covered in black velvet, and it has 2,000 gold nails. It is a TOILET. You help the king to use it. “...Help HOW?” “Ah, there you are.”",
+  "You bring the water. You bring the cloth. You stand there, and you chat. Historians argue about how much you wiped. Nobody has ever wanted to find the answer very much. “So. How is your mother?” “Fine, sire. Just... fine.”",
+  "You also have to look at it. Really look at it. And then tell the doctor. One groom wrote a letter about it to the prime minister. He said that the king had had \"a very fair siege\". A siege! It is still in the archives. “\"Very fair.\"” “I was having my LUNCH.”",
+  "And everybody was SO jealous. You knew all of the secrets. You held the king's money. If people wanted a favour, they came to you first. They bowed. They bowed a bit further away. “My lord! You look... fresh.” “That will be 20 pounds.”",
+  "But you had to be careful. In 1536 the groom was Henry Norris. He was the king's best friend. When the king wanted to get rid of Anne Boleyn, they said that Norris was in love with her. He said that it was a lie. He would not change his story. He was beheaded with four other men.",
+  "The job went on for about 400 years. In the end it was only a title, thank heavens. The last one worked for the future Edward VII. Next time you hate your job, think about the velvet. “That was a JOB?” “With a pension.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Groom of the Stool, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Groom_of_the_Stool"
+  },
+  {
+   "label": "Henry Norris, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Henry_Norris_(courtier)"
+  },
+  {
+   "label": "William Compton, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/William_Compton_(courtier)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "You get a very grand job with Henry VIII. What do you do?",
+  "options": [
+   "Carry his crown",
+   "Help him on the toilet",
+   "Feed his horse"
+  ],
+  "answer": 1,
+  "explain": "You will need a towel."
+ },
+ "recap": [
+  "The word \"stool\" still means poo to a doctor. Now you know why.",
+  "The groom got the king's old clothes and bedroom furniture, too.",
+  "Elizabeth I did not have one. She had a First Lady of the Bedchamber."
+ ],
+ "note": "The velvet, the nails and the letter about the \"siege\" are all real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the \"stool\"?",
+   "options": [
+    "A hat",
+    "A toilet",
+    "A horse"
+   ],
+   "answer": 1,
+   "explain": "With 2,000 gold nails."
+  },
+  {
+   "q": "What did the groom have to look at?",
+   "options": [
+    "The king's poo",
+    "The stars",
+    "Maps"
+   ],
+   "answer": 0,
+   "explain": "A very fair siege."
+  },
+  {
+   "q": "Why did people want the job?",
+   "options": [
+    "The smell",
+    "It was easy",
+    "You were close to the king"
+   ],
+   "answer": 2,
+   "explain": "You knew all the secrets."
+  },
+  {
+   "q": "Who was Henry Norris?",
+   "options": [
+    "A groom who was executed",
+    "A chef",
+    "A monkey"
+   ],
+   "answer": 0,
+   "explain": "He would not lie."
+  },
+  {
+   "q": "When did the job end?",
+   "options": [
+    "In 1536",
+    "About 400 years later",
+    "It did not"
+   ],
+   "answer": 1,
+   "explain": "Around 1901."
+  }
+ ]
+}

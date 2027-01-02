@@ -1,0 +1,110 @@
+{
+ "title": "A Poem to Save His Head",
+ "background": "#f4e4e0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: A POEM TO SAVE HIS HEAD. Iceland, about 915. Egil is seven, and already has anger problems. He has lost a ball game to an older boy. So he fetches an axe. It was not a game after that. “I do not like losing.”",
+  "His mother said that he would make a fine Viking one day. He grew up huge, bald and ugly, with one eyebrow that could go up while the other went down. He was also the best poet of the whole age. “It rhymes, too.” “His EYEBROWS.”",
+  "He made an enemy of a king, Eric Bloodaxe. You do not get a name like that for your cooking. Egil even set up a pole with a horse's head on it, to put a curse on him. “He did WHAT with a HORSE?” “It is pointing at us, sire.”",
+  "Then, in about 948, Egil was shipwrecked on the coast of England. He asked who was the king round here. It was Eric. It was Eric BLOODAXE. “Of all the kings. In all the world.”",
+  "They were going to cut off his head in the morning. His friend told him: write a poem about how great the king is. Tonight. It was the worst homework in history. A bird kept chirping at the window, too. “Shut UP! What rhymes with \"Eric\"?” “...\"Generic\"?”",
+  "In the morning he walked in, and shouted out 20 verses. The king was a hero. The king was generous. The king fed the wolves. Every line of it rhymed. In their language, hardly anybody had ever done that. “...brave as a bear! With excellent hair!” “...Go on.”",
+  "Eric hated him. But it was really, REALLY good. He let him go. Egil thanked him, in another poem. He said that he was glad to keep his head, even though it was an ugly one. “Get out before I change my mind.” “I am quite attached to it.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Egil Skallagrimsson, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Egill_Skallagrímsson"
+  },
+  {
+   "label": "Egil's Saga, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Egil%27s_Saga"
+  },
+  {
+   "label": "Eric Bloodaxe, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eric_Bloodaxe"
+  },
+  {
+   "label": "Head-Ransom, the poem, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Höfuðlausn"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "He will lose his head in the morning. What does he do all night?",
+  "options": [
+   "Digs a tunnel",
+   "Writes a poem about how great the king is",
+   "Cries"
+  ],
+  "answer": 1,
+  "explain": "It was very, very flattering."
+ },
+ "recap": [
+  "The poem is called \"Head-Ransom\". We still have it.",
+  "Egil lived to be about 80. He wanted to throw all his silver into a crowd at the parliament, just to watch everybody fight. His family stopped him. So he hid it. People are still looking for it.",
+  "When two of his sons died he wrote another poem, \"The Loss of My Sons\". It is one of the saddest and most beautiful things that we have from that time."
+ ],
+ "note": "This comes from Egil's Saga, written about 250 years later. The dialogue, and the terrible rhymes, are ours.",
+ "quiz": [
+  {
+   "q": "What was Egil brilliant at?",
+   "options": [
+    "Cooking",
+    "Poetry",
+    "Football"
+   ],
+   "answer": 1,
+   "explain": "And at fighting."
+  },
+  {
+   "q": "Who was his enemy?",
+   "options": [
+    "King Eric Bloodaxe",
+    "King Alfred",
+    "A horse"
+   ],
+   "answer": 0,
+   "explain": "It was not a nickname for cooking."
+  },
+  {
+   "q": "How did he end up in front of him?",
+   "options": [
+    "He was invited",
+    "He got lost in the woods",
+    "He was shipwrecked"
+   ],
+   "answer": 2,
+   "explain": "In the worst possible place."
+  },
+  {
+   "q": "How long did he have to write it?",
+   "options": [
+    "One night",
+    "One year",
+    "One minute"
+   ],
+   "answer": 0,
+   "explain": "With a bird outside."
+  },
+  {
+   "q": "What did he say about his head?",
+   "options": [
+    "It was pretty",
+    "It was ugly, but he was glad to keep it",
+    "It hurt"
+   ],
+   "answer": 1,
+   "explain": "In another poem."
+  }
+ ]
+}

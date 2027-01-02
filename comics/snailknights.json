@@ -1,0 +1,106 @@
+{
+ "title": "Knights Versus Snails",
+ "background": "#eaf2e0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: KNIGHTS VERSUS SNAILS. England, about 1300. Monks and artists are making beautiful books by hand. Each one takes months. There is gold on the pages. It is holy, serious work. Now look at the edge of the page. Go on. “Blessed are the...” “Hee hee.”",
+  "It is a knight. He is in full armour, with his sword out. He is fighting a SNAIL. The snail is as big as a horse. And the knight looks absolutely terrified. “It is coming RIGHT at me!” “VERY slowly.”",
+  "It is not just one book. There are more than 70 of these, in about 30 different books, from France, Belgium and England. Sometimes the knight has dropped his sword. Sometimes he is on his knees, begging the snail. “Please! I have got a FAMILY!”",
+  "Why? Nobody knows. Historians have argued about it for 170 years. Maybe the snail was an insult, for people who made money from loans. Maybe it was about the poor against the rich. Maybe it was because snails can hide behind their walls. “It is a symbol of the soul!” “It is a SNAIL, Peter.”",
+  "And then there are the rabbits. In one book they hunt the hunters. They catch a man, put him on trial, and cut off his head. In another, they roast a dog. These were real prayer books. People took them to church. “Is that one wearing a CROWN?”",
+  "There are also monkeys dressed up as doctors, bottoms playing trumpets, and a nun picking... something... off a tree. The bosses did complain. What are all these silly monsters doing here? wrote Saint Bernard. He did look at them long enough to make a list. “WHO drew this?” “It was like that when I got here.”",
+  "They wrote notes, too. \"Oh, my hand.\" \"Thank God, it will soon be dark.\" \"This page was a pig.\" In one book there is a cat's paw print, in ink, right across the page. It has been there since about 1445. People have not changed at all. “CAT! NO! BAD CAT!” “It is better with it.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Marginalia, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marginalia"
+  },
+  {
+   "label": "Smithfield Decretals, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Smithfield_Decretals"
+  },
+  {
+   "label": "Drollery, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Drollery"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "A knight in full armour is scared to death. What is he fighting?",
+  "options": [
+   "A dragon",
+   "A snail",
+   "Another knight"
+  ],
+  "answer": 1,
+  "explain": "It is coming VERY slowly."
+ },
+ "recap": [
+  "The artists who drew in the edges were often not monks at all. They were normal people with a shop, and they got paid for each picture.",
+  "The killer rabbits are in the Smithfield Decretals, a law book in the British Library.",
+  "The book with the cat's paws is in Dubrovnik. Another scribe had to draw round the place where a cat had weed."
+ ],
+ "note": "The pictures, the notes and the cat are all real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where are these pictures?",
+   "options": [
+    "On walls",
+    "In the edges of holy books",
+    "On plates"
+   ],
+   "answer": 1,
+   "explain": "They took months to make."
+  },
+  {
+   "q": "How do the knights usually look?",
+   "options": [
+    "Terrified",
+    "Happy",
+    "Bored"
+   ],
+   "answer": 0,
+   "explain": "Please, I have a family."
+  },
+  {
+   "q": "What do the rabbits do?",
+   "options": [
+    "They sleep",
+    "They eat carrots",
+    "They hunt the hunters"
+   ],
+   "answer": 2,
+   "explain": "It is very dark."
+  },
+  {
+   "q": "Why are there snails?",
+   "options": [
+    "Nobody knows for sure",
+    "The king liked them",
+    "They were cheap"
+   ],
+   "answer": 0,
+   "explain": "They have argued for 170 years."
+  },
+  {
+   "q": "What did a cat leave in one book?",
+   "options": [
+    "A mouse",
+    "Its paw prints",
+    "A poem"
+   ],
+   "answer": 1,
+   "explain": "In ink."
+  }
+ ]
+}

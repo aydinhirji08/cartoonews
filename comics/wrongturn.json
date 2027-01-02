@@ -1,0 +1,106 @@
+{
+ "title": "The Wrong Turn",
+ "background": "#eee4d4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WRONG TURN. Sarajevo, 28 June 1914. Archduke Franz Ferdinand, the next emperor of Austria-Hungary, is on a visit with his wife, Sophie. Six young men with bombs are in the crowd. “No ROOF?” “It is a lovely day, sir.”",
+  "The first man got scared, and did nothing. So did the next one. The third threw a bomb. It bounced off the back of the car, and blew up under the one behind. He jumped into the river to get away. It was about ten centimetres deep. “Ow. OW. My ankles.” “You are under arrest.”",
+  "The archduke got to the town hall, and shouted at the mayor. \"I come here on a visit, and I get bombs thrown at me! It is outrageous!\" Then he let the mayor finish his speech. The mayor had it in front of him, so he just read it out. “BOMBS!” “\"...so we welcome you with great joy...\"”",
+  "He wanted to visit the men who had been hurt, in hospital. So they changed the route, to be safe. Nobody told the driver. He turned right, down the old route. \"Stop!\" someone shouted. \"This is the wrong way!\" “WRONG WAY! Go BACK!” “Nobody TOLD me!”",
+  "The car stopped. It stood still right in front of a 19-year-old called Gavrilo Princip. He had given up, and was standing outside a shop. He fired twice. Franz Ferdinand and Sophie died within the hour.",
+  "Austria blamed Serbia. Russia backed Serbia. Germany backed Austria. France backed Russia. Britain had promised to look after Belgium. One month later, most of Europe was at war. “I do not know how to stop it.”",
+  "You may have heard that Princip had gone in to buy a sandwich. It is not true. Somebody made it up, about 90 years later. The wrong turn is true. So are the twenty million people who died. “All of that, from one turning?” “No. It was ready to burn. That was the match.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Assassination of Archduke Franz Ferdinand, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand"
+  },
+  {
+   "label": "Gavrilo Princip, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gavrilo_Princip"
+  },
+  {
+   "label": "Causes of World War I, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Causes_of_World_War_I"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The bomb has missed, and the route has been changed. What goes wrong next?",
+  "options": [
+   "It rains",
+   "Nobody tells the driver",
+   "The horse is ill"
+  ],
+  "answer": 1,
+  "explain": "So he took the wrong turning."
+ },
+ "recap": [
+  "Franz Ferdinand was against going to war with Serbia. He was one of the few people who might have stopped it.",
+  "Sophie was not from a royal family, so she was not usually allowed to sit next to him at big events. This trip was a treat. It was nearly their wedding anniversary.",
+  "Princip was too young to be executed. He died in prison in 1918."
+ ],
+ "note": "The bomb, the speech and the wrong turn were all seen by witnesses. His angry words are shortened. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What happened to the first bomb?",
+   "options": [
+    "It bounced off the car",
+    "It did not go off",
+    "It was a cake"
+   ],
+   "answer": 0,
+   "explain": "And hit the one behind."
+  },
+  {
+   "q": "Why did the car take the wrong road?",
+   "options": [
+    "The driver was drunk",
+    "Nobody had told him about the change",
+    "It was dark"
+   ],
+   "answer": 1,
+   "explain": "A very expensive mistake."
+  },
+  {
+   "q": "What is a myth?",
+   "options": [
+    "The bomb",
+    "The car",
+    "The sandwich"
+   ],
+   "answer": 2,
+   "explain": "It was made up about 90 years later."
+  },
+  {
+   "q": "Why did so many countries join in?",
+   "options": [
+    "They had all promised to help each other",
+    "They were bored",
+    "They liked sandwiches"
+   ],
+   "answer": 0,
+   "explain": "Like a row of dominoes."
+  },
+  {
+   "q": "How did the archduke feel about war with Serbia?",
+   "options": [
+    "He wanted it",
+    "He was against it",
+    "He had never heard of it"
+   ],
+   "answer": 1,
+   "explain": "That is the saddest part."
+  }
+ ]
+}

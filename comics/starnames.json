@@ -1,0 +1,114 @@
+{
+ "title": "Who Named the Stars?",
+ "background": "#e4e8f8",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WHO NAMED THE STARS?. Go outside tonight, and look up. That bright one is called Aldebaran. That one is Rigel. There are Altair, Vega and Deneb. What sort of names are those? They are Arabic. Most of the stars with names have Arabic ones. “Why not \"Steve\"?” “Good question.”",
+  "Persia, 964. Al-Sufi has an old Greek star book. It is 800 years old, and full of mistakes. He goes outside, and checks every single star himself. All of them. There are about a thousand. “One...” “Oh no.”",
+  "He drew each group of stars twice. Once as you see it from the ground, and once backwards, as it looks on a globe. He wrote down how bright they were, and what colour. And he put in the names that people in the desert used. “That is the Follower.” “Who is it following?”",
+  "They were very practical names. Aldebaran means \"the follower\", because it follows a group of stars. Deneb means \"tail\". Rigel means \"foot\". Fomalhaut is \"the mouth of the fish\". In the desert, it was your map. “Left at the Foot.” “Straight on at the Tail.”",
+  "He also noticed a \"little cloud\" that did not look like a star. He put it in the book. He had no idea. It was Andromeda: a whole other GALAXY, with a trillion suns. It was the first time that anybody had written down a galaxy outside our own. “It is a bit smudgy.” “Clean your glasses.”",
+  "Europe copied the names. They copied them badly. Somebody mixed up two letters that look nearly the same. So \"the hand of the giant\" turned into... Betelgeuse. Later, people said that it meant \"armpit\". It does not. Sorry. “Beetle... juice?” “Please stop.”",
+  "To use the stars you needed an astrolabe. It was a brass computer that told you the time, the date, and where you were. In Aleppo, a woman called al-Ijliyya made them for the ruler, in the 900s. Today an asteroid has her name. “It also works as a hat.” “Does it?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Al-Sufi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Abd_al-Rahman_al-Sufi"
+  },
+  {
+   "label": "Book of Fixed Stars, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Book_of_Fixed_Stars"
+  },
+  {
+   "label": "List of Arabic star names, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_Arabic_star_names"
+  },
+  {
+   "label": "Al-Ijliyya, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Al-ʻIjliyyah"
+  },
+  {
+   "label": "Betelgeuse, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Betelgeuse"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "He sees a smudgy little cloud. What is it really?",
+  "options": [
+   "A moth",
+   "Another galaxy",
+   "Smoke"
+  ],
+  "answer": 1,
+  "explain": "With a trillion suns."
+ },
+ "recap": [
+  "Lots of words about the sky are Arabic too: zenith, nadir and azimuth.",
+  "Al-Sufi has a crater on the Moon and an asteroid named after him.",
+  "An astrolabe could do about 1,000 different jobs, if you believe al-Sufi. He wrote a book with a chapter for each."
+ ],
+ "note": "Very little is known about al-Ijliyya, except that she made astrolabes. Experts are not certain how the name Betelgeuse got mixed up. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where do most star names come from?",
+   "options": [
+    "Arabic",
+    "Norwegian",
+    "French"
+   ],
+   "answer": 0,
+   "explain": "Like Aldebaran and Rigel."
+  },
+  {
+   "q": "What did al-Sufi do?",
+   "options": [
+    "He made them up",
+    "He checked the old star book himself",
+    "He slept"
+   ],
+   "answer": 1,
+   "explain": "One star at a time."
+  },
+  {
+   "q": "What does \"Deneb\" mean?",
+   "options": [
+    "Foot",
+    "Follower",
+    "Tail"
+   ],
+   "answer": 2,
+   "explain": "Straight on at the Tail."
+  },
+  {
+   "q": "What was the \"little cloud\"?",
+   "options": [
+    "The Andromeda galaxy",
+    "A cloud",
+    "A bird"
+   ],
+   "answer": 0,
+   "explain": "He had no idea."
+  },
+  {
+   "q": "What is an astrolabe?",
+   "options": [
+    "A hat",
+    "A brass tool to find the time and your place",
+    "A horse"
+   ],
+   "answer": 1,
+   "explain": "It is not a hat."
+  }
+ ]
+}

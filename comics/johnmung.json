@@ -1,0 +1,106 @@
+{
+ "title": "The Boy Who Fell into America",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE BOY WHO FELL INTO AMERICA. Japan, January 1841. Manjiro is 14. He is on a fishing boat with four friends. A storm blows up. It snaps the oars. They are blown right out into the Pacific Ocean. “Which way is home?” “Behind us.”",
+  "They landed on a tiny rock. They lived there for five months. They ate birds, and drank rain. Then a ship came. It was American. It hunted whales, but today they wanted turtles, for soup. “They are ENORMOUS.” “HEY! OVER HERE!”",
+  "The captain was called Whitfield. He could not take them home. Japan would shoot at his ship. So he took them to Hawaii. But he liked Manjiro, who was quick, and funny. He said: come to America. “What do you say, lad?” “Yes. What is America?”",
+  "So he went to school in Massachusetts. They called him John Mung. He learned English, and maths, and how to steer by the stars. When one church would not let him sit with everybody, the captain changed churches. “He sits at the back.” “Then we are leaving.”",
+  "He wanted to go home. So he went to California, for the gold rush. He dug for a few months, made 600 dollars, and bought a boat. In ten years he had been round the world. “GOLD! Boat! HOME!”",
+  "In 1851 he landed in Japan. They arrested him, and asked him questions for about a year and a half. What is a train? What is a button? Do they really sit on the toilet and READ? At last he got to his village. His mother had put up a gravestone for him. “...Manjiro?” “Hello, Mum.”",
+  "Then the black ships came. Suddenly, the whole of Japan needed somebody who spoke English. There was ONE. They made him a samurai. He taught, he wrote a phrase book, and he went back to hug the captain. The two families are still friends today. “What are they SAYING?” “Sit down. This will take a while.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Nakahama Manjirō, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nakahama_Manjirō"
+  },
+  {
+   "label": "Perry Expedition, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Perry_Expedition"
+  },
+  {
+   "label": "Torishima island, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Torishima_(Izu_Islands)"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "Manjiro is away for ten years. He comes home. What has his mother done?",
+  "options": [
+   "Sold his bed",
+   "Put up a gravestone for him",
+   "Moved"
+  ],
+  "answer": 1,
+  "explain": "Hello, Mum."
+ },
+ "recap": [
+  "He was probably the first Japanese person to live in America, and to ride on a train there.",
+  "His town in Japan and the captain's town in America still have a festival together.",
+  "He was the only man on the first Japanese ship to America who did not get seasick."
+ ],
+ "note": "The island, the captain, the church, the gold and the gravestone are all real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How old was Manjiro when he was lost?",
+   "options": [
+    "14",
+    "40",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "On a fishing boat."
+  },
+  {
+   "q": "Who found him?",
+   "options": [
+    "Pirates",
+    "An American ship",
+    "A whale"
+   ],
+   "answer": 1,
+   "explain": "Hunting turtles."
+  },
+  {
+   "q": "Where did he go to school?",
+   "options": [
+    "China",
+    "Hawaii",
+    "Massachusetts"
+   ],
+   "answer": 2,
+   "explain": "As John Mung."
+  },
+  {
+   "q": "How did he pay to get home?",
+   "options": [
+    "He dug for gold",
+    "He sold hats",
+    "He won a race"
+   ],
+   "answer": 0,
+   "explain": "600 dollars."
+  },
+  {
+   "q": "Why did Japan need him?",
+   "options": [
+    "He could cook",
+    "He spoke English",
+    "He had a boat"
+   ],
+   "answer": 1,
+   "explain": "There was one."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "Whose Side Are You on?",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: WHOSE SIDE ARE YOU ON?. Sekigahara, Japan, 21 October 1600. It is foggy. There are about 160,000 men in one small valley. The winner gets Japan. In the East is Ieyasu. In the West is everybody who hates Ieyasu. “Can you see anything?” “I can see fog.”",
+  "And up on a hill, with about 15,000 men, is Kobayakawa. He is about 20. He has told the West that he will help them. He has told the East that he will help them. He has told EVERYBODY yes. “It just came out!” “Both, sir? BOTH?”",
+  "At eight in the morning it began. By noon, nobody was winning. Both sides were looking up at the hill. He just sat there. He did nothing. “Is he COMING?” “Ask the OTHER side!”",
+  "The West lit a smoke signal: NOW! He did not move. The East sent a message: NOW! He did not move. He bit his nails. “They both look cross, sir.” “If I close my eyes, they will go away.”",
+  "Ieyasu had had enough. The story goes that he told his men to SHOOT at him. That is a mad way to make a friend. Bang! Bang! “AAH! Fine! FINE!” “Which one is fine, sir?”",
+  "He charged down the hill, into the side of the West. Then four other lords changed sides as well. By two o'clock it was over. Thousands of men were dead. It had taken six hours.",
+  "Ieyasu was the boss of Japan. His family ran it for 268 years. Kobayakawa got lots of land. Everybody hated him. He died two years later. People said that he was haunted. “Thank you for your help.” “I have got a headache.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Battle of Sekigahara, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Sekigahara"
+  },
+  {
+   "label": "Kobayakawa Hideaki, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kobayakawa_Hideaki"
+  },
+  {
+   "label": "Tokugawa Ieyasu, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_Ieyasu"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The young lord on the hill will not choose. What does Ieyasu do?",
+  "options": [
+   "Sends cake",
+   "Shoots at him",
+   "Goes home"
+  ],
+  "answer": 1,
+  "explain": "Fine! FINE!"
+ },
+ "recap": [
+  "Ieyasu's own son missed the battle. He had 38,000 men with him, and he was late. His dad would not talk to him for days.",
+  "It is the biggest samurai battle ever.",
+  "The families that lost never forgot. In 1868 two of them helped to throw out the shoguns."
+ ],
+ "note": "The battle and the last-minute switch are real. Historians now doubt that Ieyasu shot at him, and think that he may have moved quite early. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Who wanted to win Japan?",
+   "options": [
+    "Ieyasu",
+    "A farmer",
+    "The king of Spain"
+   ],
+   "answer": 0,
+   "explain": "And he did."
+  },
+  {
+   "q": "What had Kobayakawa promised?",
+   "options": [
+    "Nothing",
+    "To help both sides",
+    "To bring lunch"
+   ],
+   "answer": 1,
+   "explain": "It just came out."
+  },
+  {
+   "q": "What did he do all morning?",
+   "options": [
+    "He sang",
+    "He fought",
+    "He sat there"
+   ],
+   "answer": 2,
+   "explain": "And bit his nails."
+  },
+  {
+   "q": "How did Ieyasu get him to move?",
+   "options": [
+    "He fired at him",
+    "He said please",
+    "He sent a horse"
+   ],
+   "answer": 0,
+   "explain": "So the story goes."
+  },
+  {
+   "q": "How long did the battle take?",
+   "options": [
+    "Six hours",
+    "Six days",
+    "Six years"
+   ],
+   "answer": 0,
+   "explain": "Over by two o'clock."
+  }
+ ]
+}

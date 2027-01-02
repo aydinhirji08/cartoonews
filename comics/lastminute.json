@@ -1,0 +1,110 @@
+{
+ "title": "Eleven O'clock",
+ "background": "#e8e8ee",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ELEVEN O'CLOCK. France, 11 November 1918, 5.10 in the morning. In a railway carriage in a forest, they sign the paper that ends the war. But it will not stop straight away. It will stop at 11 o'clock. That is in six hours. “Eleven o'clock. Not before.”",
+  "The news went out by telephone and by motorbike. Nearly everybody knew by nine. Some officers told their men to sit down, and wait. Others told them to attack. “It is over at eleven. So why...?” “Those are the orders.”",
+  "Some wanted to win one last hill. Some wanted to fire off all of the shells, so that they would not have to carry them home. On that last morning nearly 11,000 men were killed, wounded or went missing.",
+  "George Price was from Saskatchewan. He was 25. In a village in Belgium he was hit by a sniper, and died at 10.58. People ran out of their houses to help him. There were two minutes left.",
+  "Henry Gunther was an American. He had lost his rank, and people say that he wanted to prove himself. At 10.59 he ran at two German machine guns. They knew what time it was. They waved at him, and shouted to him to go back. He kept coming. “GO HOME! It is FINISHED!”",
+  "Then it was eleven. The noise that had been going for four years stopped. One man said that you could hear your watch tick. Nobody cheered much, at first. Some men cried. Some just sat down. “What do we do now?” “I do not know.”",
+  "About nine million soldiers had died, and millions of ordinary people. In many countries everybody still stops, and is quiet, for two minutes, at eleven o'clock on that day. “What do you think about?” “How long two minutes is.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "The Armistice, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Armistice_of_11_November_1918"
+  },
+  {
+   "label": "George Lawrence Price, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/George_Lawrence_Price"
+  },
+  {
+   "label": "Henry Gunther, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Henry_Gunther"
+  },
+  {
+   "label": "Remembrance Day, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Remembrance_Day"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "The war is over. The paper was signed at 5.10. When do they stop fighting?",
+  "options": [
+   "At once",
+   "At 11 o'clock, nearly six hours later",
+   "The next day"
+  ],
+  "answer": 1,
+  "explain": "It had been agreed that way."
+ },
+ "recap": [
+  "George Price is thought to be the last soldier from the British Empire to be killed in the war. He is buried in the same cemetery as the first one, John Parr.",
+  "The German who signed the paper, Matthias Erzberger, was murdered in 1921 by people who blamed him for it.",
+  "The railway carriage became a museum. In 1940 Hitler made France surrender in it."
+ ],
+ "note": "This is a serious one. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "When was the paper signed?",
+   "options": [
+    "5.10 in the morning",
+    "11 o'clock",
+    "At midnight"
+   ],
+   "answer": 0,
+   "explain": "Six hours before the end."
+  },
+  {
+   "q": "Why did some of them keep fighting?",
+   "options": [
+    "They had not heard",
+    "They had been ordered to",
+    "They liked it"
+   ],
+   "answer": 1,
+   "explain": "Some officers wanted one last hill."
+  },
+  {
+   "q": "What did the Germans do when Henry Gunther ran at them?",
+   "options": [
+    "They ran away",
+    "They laughed",
+    "They shouted at him to go back"
+   ],
+   "answer": 2,
+   "explain": "They knew that it was nearly over."
+  },
+  {
+   "q": "What did it sound like at 11 o'clock?",
+   "options": [
+    "Silence",
+    "Bells",
+    "A band"
+   ],
+   "answer": 0,
+   "explain": "You could hear a watch."
+  },
+  {
+   "q": "What do people do on 11 November?",
+   "options": [
+    "They have a party",
+    "They stop for two minutes",
+    "They go to the beach"
+   ],
+   "answer": 1,
+   "explain": "To remember."
+  }
+ ]
+}

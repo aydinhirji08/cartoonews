@@ -1,0 +1,106 @@
+{
+ "title": "The Rock That Fixes Itself",
+ "background": "#eaeef2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE ROCK THAT FIXES ITSELF. Rome, about AD 125. The emperor Hadrian is building a temple for all of the gods, the Pantheon. He wants a roof the shape of half a ball, 43 metres wide, with nothing holding it up. “Nothing?” “Nothing.”",
+  "They had a secret weapon: concrete. It was made of volcano ash, lime, water and lumps of rock. It set hard like stone. It even set under water. “Volcano goes in. Temple comes out.”",
+  "They were clever about it. Heavy rock went at the bottom, and light, bubbly volcano rock went at the top. And right in the middle, they left a hole nine metres wide. “You forgot a bit!” “That is the window.”",
+  "When it rains, the rain comes in. There are little holes in the floor to let it out. They are nearly 2,000 years old, and they still work. “It is raining INSIDE!” “That is how you know that it is fancy.”",
+  "Modern concrete starts to crumble in 50 or 100 years. Roman concrete does not. Scientists could not work it out. They kept finding little white lumps inside. They thought that the Romans were just bad at mixing. “Sloppy. Amateurs.” “We are SO much better.”",
+  "In 2023, they got it. The lumps were the clever bit. When concrete cracks, rain gets in. The rain melts the white lumps. They run into the crack, and turn hard. The wall mends itself. “It... HEALS?!”",
+  "People have been trying to copy it ever since. It is still the biggest dome of its kind in the world, with no metal bars inside. It was made by people who thought that thunder was an angry man called Jupiter. “Took you long enough.” “Shut up, Hadrian.”"
+ ],
+ "sources": "MIT News, Wikipedia",
+ "links": [
+  {
+   "label": "Pantheon, Rome, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+  },
+  {
+   "label": "Roman concrete, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Roman_concrete"
+  },
+  {
+   "label": "Riddle solved: Why was Roman concrete so durable?, MIT News",
+   "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "A crack opens in Roman concrete. What happens when it rains?",
+  "options": [
+   "It falls down",
+   "The crack fills itself in",
+   "It turns green"
+  ],
+  "answer": 1,
+  "explain": "The white lumps were the secret."
+ },
+ "recap": [
+  "The name of an older builder, Agrippa, is still on the front. Hadrian left it there out of politeness, and it confused historians for centuries.",
+  "Roman harbour walls are harder now than when they were built. Seawater makes new crystals grow inside them.",
+  "The Pantheon has been in use for nearly 2,000 years. The painter Raphael is buried there."
+ ],
+ "note": "The dialogue is invented. Hadrian is having the last word.",
+ "quiz": [
+  {
+   "q": "What is odd about the roof of the Pantheon?",
+   "options": [
+    "It is made of wood",
+    "It has a big hole in it",
+    "It spins"
+   ],
+   "answer": 1,
+   "explain": "Nine metres wide."
+  },
+  {
+   "q": "What did they put in the concrete?",
+   "options": [
+    "Volcano ash",
+    "Eggs",
+    "Sand from the moon"
+   ],
+   "answer": 0,
+   "explain": "It was the perfect stuff."
+  },
+  {
+   "q": "What were the white lumps?",
+   "options": [
+    "Mistakes",
+    "Teeth",
+    "The part that fixes cracks"
+   ],
+   "answer": 2,
+   "explain": "Water melts them, and they go hard again."
+  },
+  {
+   "q": "How was the top of the dome different?",
+   "options": [
+    "It was made of lighter rock",
+    "It was heavier",
+    "It was painted"
+   ],
+   "answer": 0,
+   "explain": "So it would not fall in."
+  },
+  {
+   "q": "When did scientists work out the trick?",
+   "options": [
+    "1823",
+    "2023",
+    "AD 23"
+   ],
+   "answer": 1,
+   "explain": "It only took 1,900 years."
+  }
+ ]
+}

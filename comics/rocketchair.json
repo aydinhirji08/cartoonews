@@ -1,0 +1,106 @@
+{
+ "title": "47 Rockets and a Chair",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: 47 ROCKETS AND A CHAIR. China, about 1500. So the story goes. This is Wan Hu. He has a very good job, a very big chair, and a very, very bad idea. He has been looking at the Moon. “I could GO there.” “Could you, sir?”",
+  "He tied 47 rockets to the chair. They were the biggest fireworks that he could find. He made two kites, one for each hand, so that he could steer. “Is it safe?” “Is WHAT safe?”",
+  "He put on his best clothes. He sat down. He was calm. He had 47 servants, and every one had a burning torch. He counted to three. “One. Two.” “Is it ON three, or AFTER three?”",
+  "FWOOOOSH. There was a huge bang. There was a huge cloud of smoke. Everybody ran. “AFTER THREE!” “RUN!”",
+  "When the smoke cleared, there was nothing there. No chair. No kites. No Wan Hu. People looked at the ground. Then they looked up. “...Did it WORK?” “Let us say yes.”",
+  "Is it true? Almost certainly not. Nobody has found it in any old Chinese book. It turns up for the first time in an American magazine, in 1909. In THAT version, he was from 2000 BC, and there were fewer servants. “I have checked EVERYWHERE.” “I like it anyway.”",
+  "But space people love him. There is a crater on the far side of the Moon, and it is called Wan-Hoo. China has put people into space for real now. Every time, somebody makes the same joke about the chair. “Permission to sit down?” “Ha. Ha.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Wan Hu, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wan_Hu"
+  },
+  {
+   "label": "History of rockets, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_rockets"
+  },
+  {
+   "label": "Shenzhou 5, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shenzhou_5"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The servants light all 47 rockets. What happens?",
+  "options": [
+   "Nothing",
+   "A huge bang, and no more Wan Hu",
+   "It rains"
+  ],
+  "answer": 1,
+  "explain": "After three!"
+ },
+ "recap": [
+  "China really did invent rockets, about 800 years ago.",
+  "The TV show \"MythBusters\" tried the chair. It blew up. It did not go up.",
+  "The crater is 52 kilometres wide."
+ ],
+ "note": "This is a legend, and probably a modern one. The rockets, the crater and the magazine are real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Wan Hu want to do?",
+   "options": [
+    "Cook dinner",
+    "Go to the Moon",
+    "Scare his mum"
+   ],
+   "answer": 1,
+   "explain": "I could go there."
+  },
+  {
+   "q": "What did he sit on?",
+   "options": [
+    "A chair",
+    "A horse",
+    "A bomb"
+   ],
+   "answer": 0,
+   "explain": "A very big one."
+  },
+  {
+   "q": "What were the kites for?",
+   "options": [
+    "Fun",
+    "Shade",
+    "Steering"
+   ],
+   "answer": 2,
+   "explain": "One for each hand."
+  },
+  {
+   "q": "Is the story true?",
+   "options": [
+    "Almost certainly not",
+    "Yes",
+    "Every word"
+   ],
+   "answer": 0,
+   "explain": "It is from a magazine."
+  },
+  {
+   "q": "Where is there a crater called Wan-Hoo?",
+   "options": [
+    "On the Moon",
+    "In Canada",
+    "In his garden"
+   ],
+   "answer": 0,
+   "explain": "On the far side."
+  }
+ ]
+}

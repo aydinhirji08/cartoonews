@@ -1,0 +1,106 @@
+{
+ "title": "Give Me All of Your Swords",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: GIVE ME ALL OF YOUR SWORDS. Japan, 1588. Hideyoshi is in charge. He used to be a farmer's boy, and he fought his way to the top. Now he is worried that somebody else might do the same. “Anybody can do it.” “That is the PROBLEM, sire.”",
+  "So he made a law. All farmers must hand in their swords. And their spears. And their guns. All of them. Now. “Hand it over.” “It was my grandad's!”",
+  "But he was clever. He said: we are not just TAKING them. We are going to melt them, and make nails for a giant statue. It will be good for you, for ever. “You are all HELPING.” “Am I?”",
+  "They went to every village in Japan. From one small area they got about 4,000 weapons. From now on, if you had two swords, you were a samurai. If not, you were not. “That is a lot of nails.” “It is a big statue.”",
+  "He made a second law. Farmers must stay farmers. Samurai must stay samurai. Nobody can change. It is the ladder that he had just climbed. He pulled it up behind him. “Can I be a samurai?” “Not any more, kid.”",
+  "The statue was 19 metres high. It took years. Then, in 1596, there was an earthquake, and it fell to bits. Hideyoshi was FURIOUS. He shot an arrow at it. You could not even look after YOURSELF, he shouted. “You had ONE job!”",
+  "The law worked, though. For more than 250 years, hardly any farmer had a sword. Japan was at peace. It was also stuck. You can decide if that is a fair swap. “It IS quiet.” “Very quiet.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Sword hunt, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sword_hunt"
+  },
+  {
+   "label": "Toyotomi Hideyoshi, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi"
+  },
+  {
+   "label": "Azuchi–Momoyama period, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Azuchi–Momoyama_period"
+  }
+ ],
+ "guess": {
+  "beforePanel": 6,
+  "q": "An earthquake breaks the giant statue. What does Hideyoshi do?",
+  "options": [
+   "He cries",
+   "He shoots an arrow at it",
+   "He says sorry"
+  ],
+  "answer": 1,
+  "explain": "You had one job."
+ },
+ "recap": [
+  "Hideyoshi was never shogun. His family was not grand enough. He had to make up another title.",
+  "His own boss called him \"Monkey\", and \"Bald Rat\".",
+  "He also counted everybody in Japan, and measured all of the rice fields."
+ ],
+ "note": "The law, the statue and the earthquake are real. The story of the arrow was told soon after. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did farmers have to hand in?",
+   "options": [
+    "Their cows",
+    "Their weapons",
+    "Their hats"
+   ],
+   "answer": 1,
+   "explain": "All of them."
+  },
+  {
+   "q": "What did he say they were for?",
+   "options": [
+    "Nails for a statue",
+    "A bridge",
+    "Spoons"
+   ],
+   "answer": 0,
+   "explain": "You are all helping."
+  },
+  {
+   "q": "How did you know who was a samurai?",
+   "options": [
+    "A badge",
+    "A big nose",
+    "Two swords"
+   ],
+   "answer": 2,
+   "explain": "And nobody else had them."
+  },
+  {
+   "q": "What had Hideyoshi been as a boy?",
+   "options": [
+    "A prince",
+    "Poor",
+    "A monk"
+   ],
+   "answer": 1,
+   "explain": "Then he pulled up the ladder."
+  },
+  {
+   "q": "What broke the statue?",
+   "options": [
+    "An earthquake",
+    "A farmer",
+    "A cow"
+   ],
+   "answer": 0,
+   "explain": "In 1596."
+  }
+ ]
+}

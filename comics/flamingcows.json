@@ -1,0 +1,106 @@
+{
+ "title": "Two Thousand Flaming Cows",
+ "background": "#fbe8d4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: TWO THOUSAND FLAMING COWS. Italy, 217 BC. Hannibal keeps winning. So Rome picks a new leader, Fabius. He has a very odd plan. He is not going to fight at all. “We will follow him about.” “And then what?”",
+  "Wherever Hannibal went, Fabius sat on a hill nearby, and watched. No big battle. He just picked off anybody who went looking for food. The Romans were furious. They nicknamed him \"the Delayer\". “FIGHT HIM!” “No, thank you.”",
+  "Then Hannibal got stuck. He was in a valley with one way out, and Fabius was sitting on it. For once, the Delayer had him. “Got you.” “Hmm. How many cows have we got?”",
+  "It was night. Hannibal took about 2,000 cows that he had stolen. He tied dry sticks to their horns. Then his men lit the sticks. “Sorry, girls.” “Sir, this is NUTS.”",
+  "The Roman guards looked up. Thousands of lights were racing over the hills in the dark. It looked like the whole army was escaping that way. They left the pass, and ran after it. “THEY ARE GETTING AWAY!” “AFTER THEM!”",
+  "When they got there, they found cows. Very angry cows, on fire, running in every direction. They had no idea what the hell was going on. So they stayed still, and waited for morning. “Is that... a cow?” “Why is it a CANDLE?”",
+  "While everybody was looking at cows, Hannibal's army walked out through the empty pass. Rome laughed at Fabius. But his boring plan was right. When Rome went back to big battles, it lost one of the worst in its history. “COWS, Fabius?” “I would rather not talk about it.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Battle of Ager Falernus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ager_Falernus"
+  },
+  {
+   "label": "Fabius Maximus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Quintus_Fabius_Maximus_Verrucosus"
+  },
+  {
+   "label": "Battle of Cannae, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Cannae"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Hannibal is trapped, and he has 2,000 cows. What are they for?",
+  "options": [
+   "A big dinner",
+   "To set off as decoys, with fire on their horns",
+   "To ride"
+  ],
+  "answer": 1,
+  "explain": "It was dark. It looked like an army."
+ },
+ "recap": [
+  "We still call it a \"Fabian strategy\" when you win by waiting and wearing the other side out.",
+  "George Washington used the same plan against the British.",
+  "The next year, at Cannae, Rome lost perhaps 50,000 men or more in one day."
+ ],
+ "note": "Both of the main Roman histories tell the cow story, and most historians believe it. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the plan that Fabius had?",
+   "options": [
+    "To avoid a big battle",
+    "To attack every day",
+    "To run to Spain"
+   ],
+   "answer": 0,
+   "explain": "It was slow, and it was smart."
+  },
+  {
+   "q": "What was his nickname?",
+   "options": [
+    "The Lion",
+    "The Delayer",
+    "The Cow"
+   ],
+   "answer": 1,
+   "explain": "It was meant to be rude."
+  },
+  {
+   "q": "What was on the horns?",
+   "options": [
+    "Flowers",
+    "Burning sticks",
+    "Flags"
+   ],
+   "answer": 1,
+   "explain": "About 2,000 pairs of horns."
+  },
+  {
+   "q": "What did the guards think they saw?",
+   "options": [
+    "The army escaping",
+    "Stars",
+    "A party"
+   ],
+   "answer": 0,
+   "explain": "So they left the pass."
+  },
+  {
+   "q": "What happened when Rome stopped waiting?",
+   "options": [
+    "It won",
+    "Nothing",
+    "It lost badly at Cannae"
+   ],
+   "answer": 2,
+   "explain": "Then they remembered Fabius."
+  }
+ ]
+}

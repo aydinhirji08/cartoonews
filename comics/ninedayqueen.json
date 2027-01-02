@@ -1,0 +1,106 @@
+{
+ "title": "The Queen for Nine Days",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE QUEEN FOR NINE DAYS. England, about 1550. Everybody is out hunting. Lady Jane Grey is indoors, reading Plato. In Greek. For fun. She is about 13. She says that the hunters do not know what real pleasure is. “This bit is GREAT.” “Would you not like some air?”",
+  "Her cousin is the king. He is 15, and he is dying. His sister Mary is next, but she is Catholic, and he is not. So he crosses out both of his sisters. He writes in a different name. It is Jane's. Nobody tells Jane. “Scratch, scratch.” “Just there, sire.”",
+  "On 9 July 1553 they took her to a big house. Everybody knelt down. Her own mother knelt down. They told her that she was queen. She fell on the floor, and cried. The crown is not my right, she said. It pleases me not. “Your MAJESTY.” “No. It is MARY's.”",
+  "They took her to the Tower of London. That is where queens stay before they are crowned. She was 16, or 17. Her new husband wanted to be king. She said no. She would make him a duke. He told his mum. “Duke. Take it or leave it.” “MUUUUM!”",
+  "But the people wanted Mary. They hardly knew who Jane was. Mary rode towards London, and the crowd got bigger and bigger. In nine days it was all over. Her own father tore down the royal cloth from over her head. You are not queen any more, he said. “May I go home now?” “...No.”",
+  "She could not go home. Queen Mary did not want to hurt her. She kept her in the Tower. But then there was a rebellion, and Jane's silly father joined in. That was that. On 12 February 1554 she was beheaded. She put on her own blindfold. Then she could not find the block, and said: where is it?",
+  "She was clever, and brave, and she had never asked for any of it. Everybody had wanted something from her. There is a name cut into the wall in the Tower: \"IANE\". She did not do it herself. It may have been her husband. “She just wanted to READ.” “I know.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Lady Jane Grey, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lady_Jane_Grey"
+  },
+  {
+   "label": "Edward VI, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edward_VI"
+  },
+  {
+   "label": "Wyatt's rebellion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wyatt%27s_rebellion"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "They tell Jane that she is queen. What does she do?",
+  "options": [
+   "She dances",
+   "She cries, and says no",
+   "She asks for a horse"
+  ],
+  "answer": 1,
+  "explain": "It pleases me not."
+ },
+ "recap": [
+  "She could read Latin, Greek, French, Italian and some Hebrew.",
+  "Counting is hard: some people say nine days, and some say 13.",
+  "The night before she died, she wrote in her little prayer book. It is in the British Library."
+ ],
+ "note": "Her words come from letters and books of the time, in short form. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Jane like best?",
+   "options": [
+    "Hunting",
+    "Reading",
+    "Dancing"
+   ],
+   "answer": 1,
+   "explain": "Plato. In Greek."
+  },
+  {
+   "q": "Who put her name on the list?",
+   "options": [
+    "The king",
+    "She did",
+    "Her dog"
+   ],
+   "answer": 0,
+   "explain": "And nobody told her."
+  },
+  {
+   "q": "What did her husband want to be?",
+   "options": [
+    "A cook",
+    "A horse",
+    "King"
+   ],
+   "answer": 2,
+   "explain": "He told his mum."
+  },
+  {
+   "q": "How long was she queen?",
+   "options": [
+    "About nine days",
+    "Nine years",
+    "An hour"
+   ],
+   "answer": 0,
+   "explain": "May I go home now?"
+  },
+  {
+   "q": "Who did people want instead?",
+   "options": [
+    "Nobody",
+    "Mary",
+    "Her dad"
+   ],
+   "answer": 1,
+   "explain": "She was Henry's daughter."
+  }
+ ]
+}

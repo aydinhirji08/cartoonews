@@ -1,0 +1,110 @@
+{
+ "title": "The Parliament on a Rock",
+ "background": "#e6eff0",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE PARLIAMENT ON A ROCK. Iceland, 930. Everybody here has moved from Norway to get away from a bossy king. So they have no king. None. It is great. Except that now nobody can settle an argument. “That is MY sheep!” “Prove it!”",
+  "So they picked a beautiful place, where the ground is pulling apart: Thingvellir. Once a year, for two weeks in summer, everybody would meet there and sort things out. They called it the Althing. “Right. Who is first?” “Me. It is about his GOAT.”",
+  "Nobody had written the laws down. So one man had to know all of them BY HEART. He was the Lawspeaker. He stood on a big rock, and shouted them out to everybody: a third of them every year. “Is there a toilet break?” “Law number 412! Regarding WHALES!”",
+  "It was also the best party of the year. People sold food and beer, wrestled, told stories, got married and got drunk. It was parliament, a music festival and a wedding fair, all in one field. “Best. Court case. EVER.” “I am getting married at three!”",
+  "There was one big problem. They had judges. They had laws. But there were no police. If you won your case, you had to go and punish the other man yourself. Good luck. “You win! Off you go, then.” “Have you SEEN him?”",
+  "For the worst crimes you were made an outlaw. Nobody could give you food or a bed. Anyone who met you could kill you, and it was legal. Most people did not last a year. One man, Grettir, is said to have lasted for 19. “So... no dinner?”",
+  "The Althing has been stopped and started again, and it has moved indoors. But it is still Iceland's parliament. It is one of the oldest in the world. It has been arguing for nearly 1,100 years. “On the matter of whales...” “STILL?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Althing, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Althing"
+  },
+  {
+   "label": "Lawspeaker, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lawspeaker"
+  },
+  {
+   "label": "Thingvellir, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Þingvellir"
+  },
+  {
+   "label": "Grettir's saga, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Grettir%27s_saga"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "None of the laws are written down. How does anybody know them?",
+  "options": [
+   "They guess",
+   "One man knows them all by heart",
+   "They are on a T-shirt"
+  ],
+  "answer": 1,
+  "explain": "It took him three years to say them all."
+ },
+ "recap": [
+  "You can stand at Thingvellir today with one foot near America and the other near Europe. The two plates move apart by about two centimetres a year.",
+  "Women could not vote there. In 1980, though, Iceland became the first country in the world to elect a woman as president in a national vote: Vigdís Finnbogadóttir.",
+  "The word \"thing\" in English comes from the Viking word for a meeting."
+ ],
+ "note": "The dialogue is invented. There really were laws about whales.",
+ "quiz": [
+  {
+   "q": "Why did people move to Iceland?",
+   "options": [
+    "To get away from a king",
+    "For the beach",
+    "By mistake"
+   ],
+   "answer": 0,
+   "explain": "Many of them came from Norway."
+  },
+  {
+   "q": "What was the Lawspeaker's job?",
+   "options": [
+    "To sing",
+    "To know all the laws",
+    "To cook"
+   ],
+   "answer": 1,
+   "explain": "A third of them every year."
+  },
+  {
+   "q": "What did people do there as well?",
+   "options": [
+    "Ski",
+    "Sleep",
+    "Party, trade and get married"
+   ],
+   "answer": 2,
+   "explain": "It was the event of the year."
+  },
+  {
+   "q": "What did Iceland not have?",
+   "options": [
+    "Police",
+    "Sheep",
+    "Laws"
+   ],
+   "answer": 0,
+   "explain": "You had to do it yourself."
+  },
+  {
+   "q": "What happened to an outlaw?",
+   "options": [
+    "He got a hat",
+    "Nobody could help him",
+    "He became king"
+   ],
+   "answer": 1,
+   "explain": "Most of them did not last long."
+  }
+ ]
+}

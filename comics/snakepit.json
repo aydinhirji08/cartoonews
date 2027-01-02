@@ -1,0 +1,110 @@
+{
+ "title": "How the Piglets Will Grunt",
+ "background": "#ece6f2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: HOW THE PIGLETS WILL GRUNT. This is the story of Ragnar Lothbrok. His last name means \"hairy trousers\". He is said to have worn trousers made of fur, boiled in tar, to fight a giant snake. It is fashion and safety. “You like the trousers?” “They smell of road.”",
+  "He had a lot of sons, and they had amazing names: Ivar the Boneless, Björn Ironside, Sigurd Snake-in-the-Eye, and Halfdan. Ragnar got jealous, because they were more famous than he was. “Dad! I conquered another bit!” “That is... great, son.”",
+  "So he decided to attack England with just two ships. His wife said that it was the stupidest idea that she had ever heard. She was right. The ships were wrecked, and King Aella of Northumbria caught him. “TWO ships, Ragnar?” “It is more IMPRESSIVE!”",
+  "King Aella had him thrown into a pit full of snakes. As he died, they say, Ragnar sang. One line was about his boys: \"How the piglets would grunt, if they knew what the old boar suffers.\"",
+  "A messenger took the news to his sons. Björn squeezed his spear so hard that it kept the marks of his fingers. Halfdan crushed a chess piece until he bled. Ivar just asked questions. All the details. He went red, then blue, then white. “He went WHITE.” “Tell me about the snakes again.”",
+  "This part is real history. In 865 a giant Viking army landed in England. This time they did not want treasure. They wanted all of it. They took York, and King Aella was killed. They took kingdom after kingdom.",
+  "They stayed. They farmed. They named the streets of York, and some of them still have those names. Was there really a Ragnar? Maybe it is several men, mixed up into one. But his \"sons\" were very, very real. “Oink.” “Oh no.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Ragnar Lodbrok, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ragnar_Lodbrok"
+  },
+  {
+   "label": "Great Heathen Army, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Heathen_Army"
+  },
+  {
+   "label": "Ivar the Boneless, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ivar_the_Boneless"
+  },
+  {
+   "label": "Ælla of Northumbria, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ælla_of_Northumbria"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "Ragnar has died in the snake pit. Who should King Aella be worried about?",
+  "options": [
+   "The snakes",
+   "Ragnar's sons",
+   "The cook"
+  ],
+  "answer": 1,
+  "explain": "The piglets heard all about it."
+ },
+ "recap": [
+  "Nobody knows why Ivar was called \"the Boneless\". He may have been very bendy, or have had a disease, or it may be a rude joke.",
+  "In Repton, in England, the bones of about 264 people from the time of the Great Army were found in one burial mound.",
+  "In York, \"gate\" comes from the Viking word for a street. So Coppergate means \"the street of the cup makers\"."
+ ],
+ "note": "The snake pit comes from sagas written about 300 years later. The army, and the killing of Aella, are real history. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What does Lothbrok mean?",
+   "options": [
+    "Long beard",
+    "Hairy trousers",
+    "Big nose"
+   ],
+   "answer": 1,
+   "explain": "Boiled in tar."
+  },
+  {
+   "q": "Why did he go with only two ships?",
+   "options": [
+    "To impress people",
+    "He could not count",
+    "It was a holiday"
+   ],
+   "answer": 0,
+   "explain": "His wife did warn him."
+  },
+  {
+   "q": "Who did he say would grunt?",
+   "options": [
+    "The snakes",
+    "The king",
+    "The piglets, his sons"
+   ],
+   "answer": 2,
+   "explain": "They did a lot more than grunt."
+  },
+  {
+   "q": "What landed in England in 865?",
+   "options": [
+    "A huge Viking army",
+    "A giant snake",
+    "A circus"
+   ],
+   "answer": 0,
+   "explain": "It wanted the whole country."
+  },
+  {
+   "q": "What is true about Ragnar himself?",
+   "options": [
+    "He was a king of France",
+    "He may never have existed",
+    "He had no children"
+   ],
+   "answer": 1,
+   "explain": "He may be several men in one."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "title": "The Worst Disguise of the War",
+ "background": "#e0eef2",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE WORST DISGUISE OF THE WAR. The Atlantic, September 1914. The Cap Trafalgar is a posh German cruise ship, with a winter garden and a swimming pool. The navy has put guns on it. Now it has to hide from the British. “We need a disguise.” “A moustache?”",
+  "So they took down one of the three funnels, and painted the others red and black. Now it looked exactly like a British cruise ship, called the Carmania. It was perfect. Nobody would ever know. “Genius.” “We are SO clever.”",
+  "On 14 September they were loading coal, at a tiny island near Brazil. In the middle of the ocean. And another ship came round the corner. It was the Carmania. The real one. “Is that... US?” “Is that... US?”",
+  "The British had put guns on theirs as well. For a while they just looked at each other. Then one of them fired a warning shot, and it all kicked off. “Which one do I SHOOT, sir?” “The one that is not US!”",
+  "They fought for nearly two hours. The Carmania was hit 79 times, and its bridge burned down. The Cap Trafalgar rolled over and sank. Somewhere between 16 and 51 Germans died, and nine British sailors. About 280 Germans were picked up by their coal ship.",
+  "It was the first battle between two ocean liners in history. There has hardly been another one since. They were built for dancing, and they fought until one of them was gone. “They took our FACE.” “And they wore it badly.”",
+  "People later said that the Carmania had been disguised as the Cap Trafalgar at the time. That would have been even better. Sadly, it is not true. It did get a silver plate that had belonged to Admiral Nelson. “It was like a mirror with guns.” “Write that down.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "SMS Cap Trafalgar, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/SMS_Cap_Trafalgar"
+  },
+  {
+   "label": "RMS Carmania, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/RMS_Carmania_(1905)"
+  },
+  {
+   "label": "Battle of Trindade, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Trindade"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "The German ship is disguised as the Carmania. Who does it meet?",
+  "options": [
+   "Pirates",
+   "The real Carmania",
+   "A whale"
+  ],
+  "answer": 1,
+  "explain": "In the middle of nowhere."
+ },
+ "recap": [
+  "The island is called Trindade. Hardly anybody lives there, apart from sea turtles and the Brazilian navy.",
+  "The Carmania was repaired, and carried passengers again until 1931.",
+  "Disguising warships was allowed, as long as you put up your real flag before you started shooting."
+ ],
+ "note": "The ships, the disguise and the battle are real. All of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was the Cap Trafalgar before the war?",
+   "options": [
+    "A cruise ship",
+    "A fishing boat",
+    "A castle"
+   ],
+   "answer": 0,
+   "explain": "With a swimming pool."
+  },
+  {
+   "q": "How did they disguise it?",
+   "options": [
+    "With a big hat",
+    "They took off a funnel and repainted it",
+    "With trees"
+   ],
+   "answer": 1,
+   "explain": "To look like the Carmania."
+  },
+  {
+   "q": "What was the problem?",
+   "options": [
+    "The paint was wet",
+    "It sank at once",
+    "The real Carmania turned up"
+   ],
+   "answer": 2,
+   "explain": "What are the chances?"
+  },
+  {
+   "q": "Who won?",
+   "options": [
+    "The Carmania",
+    "The Cap Trafalgar",
+    "Nobody"
+   ],
+   "answer": 0,
+   "explain": "Only just."
+  },
+  {
+   "q": "What is not true?",
+   "options": [
+    "That they met",
+    "That the Carmania was in disguise as well",
+    "That there was a fight"
+   ],
+   "answer": 1,
+   "explain": "It makes a great story, though."
+  }
+ ]
+}

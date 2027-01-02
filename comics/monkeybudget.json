@@ -1,0 +1,106 @@
+{
+ "title": "The Monkey Who Ate the Budget",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE MONKEY WHO ATE THE BUDGET. England, about 1500. Henry VII is the first Tudor king. He won his crown in a battle. He found out that the country was broke. So he became the scariest thing in the world: an accountant. “Who bought THREE candles?” “It was dark, sire.”",
+  "He checked every page of the royal accounts himself. Every. Single. Page. Then he signed it at the bottom. The books are still there. You can see his little initial, thousands of times. “H. H. H. H. H.” “It is two in the morning.”",
+  "He also had a small notebook. He wrote secret things about everybody in it. Who he trusted. Who he did not. Who owed him money. People at court were terrified of that book. “How do you spell your name?” “Why?”",
+  "He kept a pet monkey. One day, the monkey got into his room. It found the notebook. It tore it into tiny, tiny pieces. They say that somebody at court had shown it how. “My LISTS!” “Oh. Oh no. What a pity.”",
+  "A writer said that the whole court was \"almost tickled with sport\". That is Tudor for: they had to leave the room, because they were laughing so much. “Hee hee hee.” “Give that monkey a BANANA.”",
+  "He was not only a grump. He had a wife, Elizabeth, and he loved her. When their eldest son died, they comforted each other. A year later she died, too. The king locked himself away, and would see nobody. He never married again.",
+  "When he died, in 1509, the country was rich. He left it all to his second son: tall, jolly and handsome. He would surely be careful with it. His name was Henry. He spent it in about three years. “PARTY!” “Bring back the monkey.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Henry VII of England, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Henry_VII_of_England"
+  },
+  {
+   "label": "Elizabeth of York, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_of_York"
+  },
+  {
+   "label": "Battle of Bosworth Field, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bosworth_Field"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The king has a secret notebook about everybody. What happens to it?",
+  "options": [
+   "A spy steals it",
+   "His monkey tears it up",
+   "It falls in a pond"
+  ],
+  "answer": 1,
+  "explain": "What a pity."
+ },
+ "recap": [
+  "Henry VII also had a pet leopard and some lions, at the Tower of London.",
+  "People say that the queens in a pack of cards are meant to be his wife, Elizabeth of York. Nobody can prove it.",
+  "When he won his crown at Bosworth, somebody is said to have found it in a bush."
+ ],
+ "note": "The accounts are real, and so is the monkey, according to Francis Bacon, who wrote it down about 100 years later. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did Henry VII do every night?",
+   "options": [
+    "Dance",
+    "Check the accounts",
+    "Sing"
+   ],
+   "answer": 1,
+   "explain": "H. H. H."
+  },
+  {
+   "q": "What was in his notebook?",
+   "options": [
+    "Secrets about people",
+    "Recipes",
+    "Drawings of cats"
+   ],
+   "answer": 0,
+   "explain": "How do you spell your name?"
+  },
+  {
+   "q": "Who tore it up?",
+   "options": [
+    "His wife",
+    "A dog",
+    "A monkey"
+   ],
+   "answer": 2,
+   "explain": "Almost tickled with sport."
+  },
+  {
+   "q": "How did the court feel?",
+   "options": [
+    "They laughed",
+    "They cried",
+    "They were asleep"
+   ],
+   "answer": 0,
+   "explain": "Hee hee."
+  },
+  {
+   "q": "What did his son do with all the money?",
+   "options": [
+    "Saved it",
+    "Spent it",
+    "Ate it"
+   ],
+   "answer": 1,
+   "explain": "In about three years."
+  }
+ ]
+}

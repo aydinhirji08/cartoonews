@@ -1,0 +1,106 @@
+{
+ "title": "The Queen Who Burned London",
+ "background": "#e4eee4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE QUEEN WHO BURNED LONDON. East Britain, AD 60. Boudica is queen of the Iceni. Her husband, the king, has just died. In his will he left half of everything to the emperor, hoping that Rome would leave his family alone. “He thought they would be fair.” “They are Romans.”",
+  "Rome took all of it. When Boudica complained, they whipped her in front of her people, and they attacked her two daughters.",
+  "She went to the other tribes. Everybody had a reason to be angry. She was very tall, with a loud, rough voice, and hair down to her hips. About 100,000 people followed her. “Win this, or die here. That is what THIS woman will do.”",
+  "They burned Colchester. They burned London. They burned St Albans. They did not take prisoners. Roman writers say that 70,000 people were killed, Romans and Britons who lived with them.",
+  "The Roman governor had only about 10,000 men. He picked his spot with care: a narrow place, with woods behind it. Boudica's people were so sure that they brought their families to watch, in carts. “Stay in line. Do not listen to the noise.” “There are so MANY.”",
+  "There was no room for a huge army to fight. The Romans pushed forward like a wall. When the Britons tried to run, their own carts were in the way. Tens of thousands died. Boudica died soon after. It may have been poison.",
+  "London was built again. If you dig down under the city today, you still hit a layer of red, burned earth. It is from her fire. And by the river, next to Parliament, there is a statue of Boudica. “I am still here.”"
+ ],
+ "sources": "Tacitus, Cassius Dio, Wikipedia",
+ "links": [
+  {
+   "label": "Boudica, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Boudica"
+  },
+  {
+   "label": "Boudican revolt, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Boudican_revolt"
+  },
+  {
+   "label": "Gaius Julius Alpinus Classicianus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gaius_Julius_Alpinus_Classicianus"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "She has far more people. How do the Romans deal with that?",
+  "options": [
+   "They run",
+   "They fight in a narrow place",
+   "They hide in London"
+  ],
+  "answer": 1,
+  "explain": "It took away her biggest advantage."
+ },
+ "recap": [
+  "After the revolt a new Roman official, Classicianus, told the emperor to be kinder to the Britons. His gravestone is in the British Museum.",
+  "We do not know where the last battle was. People have been looking for it for centuries.",
+  "Her name probably means \"victory\"."
+ ],
+ "note": "Only Roman writers told this story, and their numbers are probably too big. Part of her speech is from Tacitus. The rest of the dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What did the king leave in his will?",
+   "options": [
+    "Half to Rome",
+    "Nothing",
+    "All of it to his dog"
+   ],
+   "answer": 0,
+   "explain": "He hoped that it would be enough."
+  },
+  {
+   "q": "What did Rome do?",
+   "options": [
+    "Said thank you",
+    "Took everything, and hurt his family",
+    "Went home"
+   ],
+   "answer": 1,
+   "explain": "That started it all."
+  },
+  {
+   "q": "Which city did she burn?",
+   "options": [
+    "Paris",
+    "Rome",
+    "London"
+   ],
+   "answer": 2,
+   "explain": "And two others."
+  },
+  {
+   "q": "Why did her big army lose?",
+   "options": [
+    "It was too narrow to fight",
+    "It was too sunny",
+    "They were asleep"
+   ],
+   "answer": 0,
+   "explain": "And the carts blocked the way out."
+  },
+  {
+   "q": "How do we know that the fire was real?",
+   "options": [
+    "There is a film",
+    "There is a burned layer in the ground",
+    "She wrote a book"
+   ],
+   "answer": 1,
+   "explain": "It is right under London."
+  }
+ ]
+}

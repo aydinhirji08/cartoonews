@@ -1,0 +1,106 @@
+{
+ "title": "Fake King, Real Washing-Up",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: FAKE KING, REAL WASHING-UP. Oxford, England, about 1486. This is Lambert Simnel. He is about ten. His dad is a baker, or maybe a carpenter. A priest is staring at him. The priest has had an idea. “You look like a PRINCE.” “I look like a Lambert.”",
+  "Some princes had gone missing a few years before. Nobody knew what had happened. So the priest taught the boy how to talk, and bow, and eat with a fork. Well, a knife. They did not have forks. “Repeat after me. \"I am royal.\"” “I am royal hungry.”",
+  "They took him to Ireland. Lots of people there did not like Henry VII. They said: that will do. In May 1487, they crowned him KING, in Dublin cathedral. They borrowed the crown from a statue. “Do I get a horse?” “Long live... er...”",
+  "He landed in England with 2,000 German soldiers. Henry VII was ready. On 16 June they fought, at Stoke. It lasted for about three hours. It was the last real battle of the Wars of the Roses. Thousands of men were killed for a boy from a bakery.",
+  "They caught him. He was about 11. Everybody waited to see what the king would do. Kings did horrible things to people who stole crowns. Henry looked at him for a long time. “Can you cook?” “...I can carry things?”",
+  "He gave him a job. In the royal kitchen. Lambert Simnel had been king for about a month. Now he stood by the fire, and turned the meat round and round. “I had a CROWN.” “Less talking. More turning.”",
+  "Once, some Irish lords came to dinner. The same ones. Guess who brought the wine? \"You will crown apes next,\" the king told them. Lambert did well. He ended up in charge of the king's hawks. He lived for about 40 more years. Not bad, for a fake. “Wine, my lord?” “Oh no.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Lambert Simnel, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lambert_Simnel"
+  },
+  {
+   "label": "Battle of Stoke Field, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Stoke_Field"
+  },
+  {
+   "label": "Perkin Warbeck, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Perkin_Warbeck"
+  }
+ ],
+ "guess": {
+  "beforePanel": 5,
+  "q": "The king has caught a boy who pretended to be king. What does he do?",
+  "options": [
+   "Gives him a job in the kitchen",
+   "Sends him to the moon",
+   "Makes him a prince"
+  ],
+  "answer": 0,
+  "explain": "Can you cook?"
+ },
+ "recap": [
+  "The real boy that he was pretending to be was in the Tower of London. Henry took him out, and showed him to people.",
+  "Another fake came along soon after: Perkin Warbeck. That one did not end so well.",
+  "There is a cake called a simnel cake. It is older than he is."
+ ],
+ "note": "This is all from books of the time, though they do not agree about his dad, or how old he was. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was Lambert Simnel's dad?",
+   "options": [
+    "A king",
+    "A baker, or something like it",
+    "A priest"
+   ],
+   "answer": 1,
+   "explain": "Just a normal boy."
+  },
+  {
+   "q": "Where was he crowned?",
+   "options": [
+    "Dublin",
+    "Paris",
+    "In the bath"
+   ],
+   "answer": 0,
+   "explain": "With a borrowed crown."
+  },
+  {
+   "q": "How long was he \"king\"?",
+   "options": [
+    "20 years",
+    "Ten minutes",
+    "About a month"
+   ],
+   "answer": 2,
+   "explain": "I had a crown."
+  },
+  {
+   "q": "What was his job in the kitchen?",
+   "options": [
+    "Turning the meat",
+    "Tasting the wine",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explain": "Round and round."
+  },
+  {
+   "q": "What did he look after in the end?",
+   "options": [
+    "Snails",
+    "The king's hawks",
+    "The crown"
+   ],
+   "answer": 1,
+   "explain": "Not bad, for a fake."
+  }
+ ]
+}

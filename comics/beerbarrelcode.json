@@ -1,0 +1,106 @@
+{
+ "title": "The Plot in the Beer Barrel",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE PLOT IN THE BEER BARREL. England, 1586. Mary Queen of Scots has been locked up by her cousin Elizabeth for 18 years. She is not allowed letters. Then a very nice young man turns up. He says: I have got an idea. Put them in the beer. “Psst. BEER.” “I beg your pardon?”",
+  "Every week a barrel came. In the hole at the top was a little waterproof tube, with a letter inside. She wrote back, in a secret code. It had a symbol for every letter, and some that meant nothing. It was very clever. “Nobody will EVER know.” “Mind the froth.”",
+  "It was a trap. The nice young man was a spy. The brewer was a spy. Every letter went straight to Francis Walsingham, the queen's spymaster. He had a code breaker called Thomas Phelippes. He could do one over breakfast. “What does she say?” “She says the beer is flat.”",
+  "They waited. In July a rich young man called Anthony Babington wrote to her. He had a plan. Six of his friends would kill Elizabeth. An army would come from Spain. Mary would be queen. What did she think? “It is foolproof!” “Hmm.”",
+  "She wrote back. She said: yes. Phelippes read it. He drew a little picture of a gallows on the envelope. Then, to be cheeky, he faked a PS, in her own code: please send me the names of the six men. “P. S.” “Lovely handwriting.”",
+  "They got all of them. Mary was put on trial. Elizabeth did not want to sign. She was her cousin, and a queen. In the end she did. On 8 February 1587 Mary was beheaded. Under her black dress she wore dark red. When they picked her up, her little dog was hiding in her skirts. It would not leave her.",
+  "Elizabeth screamed at everybody, and said that she had not meant it. They had never met. Not once. Later Mary's son became king of England as well. He moved his mother's body to Westminster Abbey. She is right across from Elizabeth, in a slightly bigger tomb. “I did not MEAN it.” “You did sign it, ma'am.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Babington Plot, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Babington_Plot"
+  },
+  {
+   "label": "Mary, Queen of Scots, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mary,_Queen_of_Scots"
+  },
+  {
+   "label": "Francis Walsingham, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Francis_Walsingham"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Mary's secret letters go in and out in beer barrels. Who reads them?",
+  "options": [
+   "Nobody",
+   "The queen's spymaster",
+   "The brewer's cat"
+  ],
+  "answer": 1,
+  "explain": "It was a trap."
+ },
+ "recap": [
+  "The brewer was paid by everybody: by Mary, by the spies, and for the beer. He asked for a raise.",
+  "In 2023 three code breakers found and read 57 lost letters of hers. They had been in a French library.",
+  "The dog was washed, and looked after. Nobody knows what happened to it later."
+ ],
+ "note": "The barrels, the code, the fake PS and the dog are all real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Where did Mary hide her letters?",
+   "options": [
+    "In a pie",
+    "In the beer barrel",
+    "In her shoe"
+   ],
+   "answer": 1,
+   "explain": "In a waterproof tube."
+  },
+  {
+   "q": "Who was Walsingham?",
+   "options": [
+    "The queen's spymaster",
+    "Mary's cook",
+    "A brewer"
+   ],
+   "answer": 0,
+   "explain": "He read everything."
+  },
+  {
+   "q": "What did the code breaker add?",
+   "options": [
+    "A kiss",
+    "A drawing of a cat",
+    "A fake PS"
+   ],
+   "answer": 2,
+   "explain": "Names, please."
+  },
+  {
+   "q": "What was hiding in her skirts?",
+   "options": [
+    "Her little dog",
+    "A letter",
+    "A sword"
+   ],
+   "answer": 0,
+   "explain": "It would not leave her."
+  },
+  {
+   "q": "How many times did the two queens meet?",
+   "options": [
+    "Every week",
+    "Never",
+    "Twice"
+   ],
+   "answer": 1,
+   "explain": "Not once."
+  }
+ ]
+}

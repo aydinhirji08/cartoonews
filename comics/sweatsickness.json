@@ -1,0 +1,106 @@
+{
+ "title": "The Illness That Took One Day",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE ILLNESS THAT TOOK ONE DAY. London, summer 1485. A new illness has come, and nobody has ever seen it before. You feel scared, for no reason. Then you are cold. Then you are boiling hot, and you sweat, and sweat. Some people were \"merry at dinner, and dead at supper\".",
+  "It did something odd. It did not want babies, or old people, or the poor. It liked young, strong, rich men. Two lord mayors of London died in one week. And it seemed to like the English best. Abroad, they called it the English Sweat. “Is it hot in here?” “Do NOT say that.”",
+  "It came back in 1508, and 1517, and 1528. Henry VIII was not scared of anybody. He was terrified of this. He packed his bags, and RAN. He slept in a different house every night. He took hardly anybody with him. “Did somebody COUGH?” “It was the dog, sire.”",
+  "In 1528 Anne Boleyn got it. Henry was madly in love with her. So he wrote her a beautiful letter. He said that he would gladly have half of her illness. He sent his second-best doctor. He did not go himself. He went in the other direction. “Tell her that I LOVE her.” “From here, sire?”",
+  "Anne got better. Lots of people did. A doctor called John Caius wrote a whole book about it. Keep them warm, he said. Do not let them sleep for 24 hours. If you got through one day, you lived. “Stay AWAKE, love.” “Tell me about the pigs again.”",
+  "Thomas Cromwell went out to work one morning, when it was in town. His wife was fine. When he came home that night, she was dead. The next year he lost both of his little girls. It went like that, in thousands of houses.",
+  "It came for the last time in 1551. Then it stopped. It has never come back. We still do not know what it was. Scientists have guessed, but they have not found any of it. Somewhere there is an answer. Perhaps you will be the one. “It just... WENT?” “It just went.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Sweating sickness, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sweating_sickness"
+  },
+  {
+   "label": "John Caius, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Caius"
+  },
+  {
+   "label": "Thomas Cromwell, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Cromwell"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "Anne Boleyn is ill. Henry says that he loves her. What does he do?",
+  "options": [
+   "Rushes to her side",
+   "Sends a letter, and stays away",
+   "Cooks her soup"
+  ],
+  "answer": 1,
+  "explain": "From here, sire?"
+ },
+ "recap": [
+  "One guess is that it was a hantavirus, which comes from mice.",
+  "Anne's brother-in-law died of it in the same week.",
+  "Dr Caius gave money to a college in Cambridge. It is still named after him. You say it \"keys\"."
+ ],
+ "note": "The letter, the travels and Cromwell's family are all real. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "How long did the illness take?",
+   "options": [
+    "About a day",
+    "A year",
+    "A month"
+   ],
+   "answer": 0,
+   "explain": "That is why it was so scary."
+  },
+  {
+   "q": "Who did it seem to like best?",
+   "options": [
+    "Old ladies",
+    "Young, strong, rich men",
+    "Cats"
+   ],
+   "answer": 1,
+   "explain": "Nobody knows why."
+  },
+  {
+   "q": "What did Henry VIII do?",
+   "options": [
+    "He helped",
+    "He laughed",
+    "He ran away"
+   ],
+   "answer": 2,
+   "explain": "A new house every night."
+  },
+  {
+   "q": "What did Dr Caius say?",
+   "options": [
+    "Stay warm and stay awake",
+    "Eat ice cream",
+    "Go for a swim"
+   ],
+   "answer": 0,
+   "explain": "For 24 hours."
+  },
+  {
+   "q": "What was it?",
+   "options": [
+    "The flu",
+    "We still do not know",
+    "A cold"
+   ],
+   "answer": 1,
+   "explain": "It stopped in 1551."
+  }
+ ]
+}

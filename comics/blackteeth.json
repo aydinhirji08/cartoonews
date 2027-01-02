@@ -1,0 +1,106 @@
+{
+ "title": "The Queen with Black Teeth",
+ "background": "#fbf2dc",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE QUEEN WITH BLACK TEETH. England, 1590s. Here comes Queen Elizabeth I. She has 2,000 dresses. She has got pearls. She has got a red wig. She smiles at you. Oh. Oh DEAR. “Good morning.” “...Lovely... pearls.”",
+  "It was the sugar. Sugar was new, and it cost a fortune. So rich people put it on everything: fruit, meat, eggs, salad. At one party there was a whole castle made of sugar. She had a very, very sweet tooth. Then she had a black one. “Pass the sugar.” “On your FISH?”",
+  "They did brush. They used a cloth, and a paste to make their teeth white. Guess what was in the paste? More sugar. Honey, too. And crushed-up bones. “Mmm. Minty.” “That is a cow.”",
+  "One day she had terrible toothache. It had gone on for days. She was scared of having it pulled out. So an old bishop said: watch me. He sat down, and had one of his OWN teeth pulled out, right there, to show her that it was fine. “THEE? Ith FINE!” “You are bleeding.”",
+  "She did it, in the end. By the time that she was old she had lost so many that it was hard to understand her when she talked fast. A French visitor wrote that down. He did not say it to her face. “Thith ith an OUTRAGE.” “A what, madame?”",
+  "And here is the best bit. Black teeth meant that you were rich enough for sugar. So some people who were NOT rich are said to have rubbed soot on their teeth, to look posh. “Do I look like a duchess?” “You look like a CHIMNEY.”",
+  "There is one painting of her after another. There are dozens. In every one she has lovely skin, and a small, closed mouth. Now you know why. Go and brush your teeth. “What about GUMMY BEARS?” “Brush. Them.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Elizabeth I, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_I"
+  },
+  {
+   "label": "John Aylmer, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Aylmer_(bishop)"
+  },
+  {
+   "label": "History of sugar, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_sugar"
+  }
+ ],
+ "guess": {
+  "beforePanel": 4,
+  "q": "The queen is too scared to have a tooth out. What does a bishop do?",
+  "options": [
+   "He sings",
+   "He has one of his own pulled out",
+   "He gives her cake"
+  ],
+  "answer": 1,
+  "explain": "Ith fine!"
+ },
+ "recap": [
+  "The bishop was called Aylmer. He did not have many teeth left anyway.",
+  "A visitor said that her teeth were black \"from their too great use of sugar\".",
+  "Poor people had better teeth. They could not afford to ruin them."
+ ],
+ "note": "The visitors, the toothpaste and the brave bishop are all real. The soot on the teeth is often told, but it is hard to prove. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What made the queen's teeth black?",
+   "options": [
+    "Sugar",
+    "Coal",
+    "Ink"
+   ],
+   "answer": 0,
+   "explain": "On everything."
+  },
+  {
+   "q": "What was in the toothpaste?",
+   "options": [
+    "Mint",
+    "Honey and sugar",
+    "Soap"
+   ],
+   "answer": 1,
+   "explain": "That did not help."
+  },
+  {
+   "q": "What did the bishop do to help?",
+   "options": [
+    "He prayed",
+    "He ran",
+    "He had his own tooth pulled"
+   ],
+   "answer": 2,
+   "explain": "You are bleeding."
+  },
+  {
+   "q": "Why did some people make their teeth black?",
+   "options": [
+    "To look rich",
+    "For a play",
+    "To scare dogs"
+   ],
+   "answer": 0,
+   "explain": "So people say."
+  },
+  {
+   "q": "What can you see in her paintings?",
+   "options": [
+    "A big smile",
+    "A closed mouth",
+    "A tooth fairy"
+   ],
+   "answer": 1,
+   "explain": "Now you know why."
+  }
+ ]
+}

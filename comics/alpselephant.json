@@ -1,0 +1,106 @@
+{
+ "title": "Elephants on Ice",
+ "background": "#e8eff6",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: ELEPHANTS ON ICE. Spain, 218 BC. Hannibal of Carthage is 29. When he was a boy, his father made him swear to hate Rome for ever. He has an army, 37 elephants, and a really bad idea. “We are going to WALK to Rome.” “Rome is over the sea.”",
+  "The Romans were waiting for him by sea. Nobody would be mad enough to take an army over the Alps. It was almost winter. That was the whole point. “They will never expect it.” “I did not expect it.”",
+  "First, the River Rhone. Elephants do not like boats. So they built rafts, covered them in earth, and pretended that it was still the riverbank. Some of them fell in, and walked across on the bottom. “Act natural.”",
+  "Then it was up. The locals rolled rocks down at them. The path was a shelf of ice. Men and animals slid off it. About half of the army never got to the other side. “I cannot feel my face.”",
+  "A landslide blocked the way down. The story goes that they lit huge fires on the rock, poured on sour wine, and cracked it open. It took days to make a path for the elephants. “Pour the wine!” “On the ROCK?!”",
+  "After about 15 days, Hannibal walked down into Italy, out of nowhere, with elephants. Somebody had to go and tell Rome. “Elephants. From the MOUNTAIN.” “Hello.”",
+  "He stayed in Italy for about 15 years. He beat army after army. But he never took the city of Rome. For hundreds of years, Roman mothers told naughty children that Hannibal was at the gates. “Go to sleep, or Hannibal will come.” “With the ELEPHANTS?”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Hannibal's crossing of the Alps, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hannibal%27s_crossing_of_the_Alps"
+  },
+  {
+   "label": "Hannibal, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hannibal"
+  },
+  {
+   "label": "Surus, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Surus"
+  }
+ ],
+ "guess": {
+  "beforePanel": 3,
+  "q": "Elephants hate boats. How does he get them over the river?",
+  "options": [
+   "He makes rafts that look like land",
+   "He carries them",
+   "He builds a tunnel"
+  ],
+  "answer": 0,
+  "explain": "Elephants are clever, but not that clever."
+ },
+ "recap": [
+  "Most of the elephants died in the first cold winter. One of the last was called Surus. Hannibal is said to have ridden him.",
+  "Hannibal lost an eye to an infection in an Italian swamp.",
+  "He beat Rome so badly at Cannae that its generals are still taught that battle today."
+ ],
+ "note": "Historians still argue about which way he went, and the sour wine may be a tall tale. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "Why go over the mountains?",
+   "options": [
+    "It was pretty",
+    "Nobody would expect it",
+    "To ski"
+   ],
+   "answer": 1,
+   "explain": "It was mad, and it worked."
+  },
+  {
+   "q": "How many elephants did he start with?",
+   "options": [
+    "3",
+    "370",
+    "37"
+   ],
+   "answer": 2,
+   "explain": "Every one of them needed a lot of lunch."
+  },
+  {
+   "q": "How many of his men made it across?",
+   "options": [
+    "About half",
+    "All",
+    "None"
+   ],
+   "answer": 0,
+   "explain": "It was terribly hard."
+  },
+  {
+   "q": "What did they do about the blocked path?",
+   "options": [
+    "They went home",
+    "Fire and sour wine, the story goes",
+    "They flew"
+   ],
+   "answer": 1,
+   "explain": "To crack the rock."
+  },
+  {
+   "q": "Did he ever take Rome?",
+   "options": [
+    "Yes",
+    "No",
+    "Only on Sundays"
+   ],
+   "answer": 1,
+   "explain": "He was in Italy for about 15 years."
+  }
+ ]
+}

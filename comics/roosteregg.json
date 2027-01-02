@@ -1,0 +1,106 @@
+{
+ "title": "The Chicken Who Went to Court",
+ "background": "#e6eef4",
+ "panels": [
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080],
+  [800, 1080]
+ ],
+ "alt": [
+  "Title: THE CHICKEN WHO WENT TO COURT. Basel, Switzerland, 1474. A farmer has found an egg. That is not news. The problem is WHO laid it. It was the rooster. Roosters are boys. Everybody in town is now very, very frightened. “He just... did it.” “That is not RIGHT.”",
+  "People believed that if a rooster laid an egg, and a toad sat on it, out would come a cockatrice. It was half dragon and half chicken. It could kill you by LOOKING at you. So they did the sensible thing. They got a lawyer. “My client is innocent.” “Your client is a CHICKEN.”",
+  "There was a real trial, with a judge and a crowd. The rooster's lawyer was good. The egg was an accident, he said. He did not mean it. There was no deal with the Devil. An egg is not a crime. “Look at that FACE!” “Order. ORDER.”",
+  "It did not work. He was found guilty of being unnatural. They burned him, and the egg, in front of a big crowd.",
+  "This was not a one-off. All over Europe, animals were taken to court: pigs, horses, dogs, even beetles. They got a lawyer, and a fair trial. In one town, some pigs were let off because they were so young, and had been badly brought up. “They fell in with a bad crowd.” “It was their MUM.”",
+  "In France, a young lawyer defended a gang of RATS. They had not turned up. Well, no, he said. They live all over the place. They need more time. And it is not safe for them to travel, because of the cats. He became famous. “Can the court PROMISE that there are no cats?” “...He has got a point.”",
+  "It sounds crazy. But people thought that the world had rules, and that everybody had to follow them: kings, peasants and chickens. And scientists now know that a sick old hen can start to look just like a rooster. He was probably a SHE. “So she was just... a hen?” “I want a re-trial.”"
+ ],
+ "sources": "Wikipedia",
+ "links": [
+  {
+   "label": "Animal trial, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Animal_trial"
+  },
+  {
+   "label": "Cockatrice, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cockatrice"
+  },
+  {
+   "label": "Bartholomew Chassenée, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Barthélemy_de_Chasseneuz"
+  }
+ ],
+ "guess": {
+  "beforePanel": 2,
+  "q": "A rooster has laid an egg. What do the people of Basel do?",
+  "options": [
+   "They make an omelette",
+   "They take him to court",
+   "They clap"
+  ],
+  "answer": 1,
+  "explain": "He had a lawyer and everything."
+ },
+ "recap": [
+  "The rat lawyer was called Bartholomew Chassenée. He really did become a top judge.",
+  "In 1750 a donkey was let off in France, because the local people signed a letter to say that she was of good character.",
+  "Cockatrices turn up in Shakespeare, in the Bible in old English, and in Harry Potter, where they are called basilisks."
+ ],
+ "note": "The trials are in old court records, though some of the details come from much later books. The dialogue is invented.",
+ "quiz": [
+  {
+   "q": "What was so scary about the egg?",
+   "options": [
+    "It was blue",
+    "A rooster laid it",
+    "It was huge"
+   ],
+   "answer": 1,
+   "explain": "Roosters do not do that."
+  },
+  {
+   "q": "What might hatch out of it?",
+   "options": [
+    "A cockatrice",
+    "A duck",
+    "A king"
+   ],
+   "answer": 0,
+   "explain": "It could kill you with a look."
+  },
+  {
+   "q": "Why could the rats not come to court?",
+   "options": [
+    "They were busy",
+    "They had no shoes",
+    "There were cats on the way"
+   ],
+   "answer": 2,
+   "explain": "He had a point."
+  },
+  {
+   "q": "Why were the piglets let off?",
+   "options": [
+    "They were young, and had a bad mum",
+    "They were cute",
+    "They said sorry"
+   ],
+   "answer": 0,
+   "explain": "They fell in with a bad crowd."
+  },
+  {
+   "q": "What was the rooster really, probably?",
+   "options": [
+    "A dragon",
+    "A hen",
+    "A duck"
+   ],
+   "answer": 1,
+   "explain": "Old hens can look like roosters."
+  }
+ ]
+}
